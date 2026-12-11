@@ -1,0 +1,85 @@
+{
+ "_comment": "精选：真正值得给终端用户看的插件（featured=true 排在市场最前面）。标准是「装完立刻能干一件具体的事」，不是「接了个品牌」。其余条目保持可发现，但不占前排。",
+ "items": [
+  {
+   "name": "tavily-plugin",
+   "why": "联网搜索 + 正文抽取，最通用的一个装备"
+  },
+  {
+   "name": "parallel-search",
+   "why": "免费搜索与抓取，量大时不用心疼额度"
+  },
+  {
+   "name": "you",
+   "why": "搜索带引用，回答能标到出处"
+  },
+  {
+   "name": "seltz",
+   "why": "新闻/公司/领英检索，做尽调用"
+  },
+  {
+   "name": "tapline",
+   "why": "一次接 YouTube、Maps、TikTok、X 等公共数据"
+  },
+  {
+   "name": "snyk",
+   "why": "官方：代码、依赖、容器、IaC 一次扫完"
+  },
+  {
+   "name": "opendockit",
+   "why": "把 PDF/Word/PPT/Excel 读成 Markdown，喂给模型最省事"
+  },
+  {
+   "name": "secondbrain-skills",
+   "why": "把 Obsidian 库当第二大脑用，笔记即上下文"
+  },
+  {
+   "name": "memtomem",
+   "why": "Markdown 长期记忆，跨多个编码智能体共享"
+  },
+  {
+   "name": "mem-os",
+   "why": "本地优先记忆，事实存一次处处可召回"
+  },
+  {
+   "name": "momentic",
+   "why": "写、跑、修 E2E 测试，回归不用手点"
+  },
+  {
+   "name": "vertal-run",
+   "why": "Python/JS/Bash/Go/Rust 云端沙箱执行，跑不可信代码安全"
+  },
+  {
+   "name": "boxcompute",
+   "why": "给智能体开一台真 Linux 虚拟机"
+  },
+  {
+   "name": "reduck",
+   "why": "在你自己的 Chrome 里跑浏览器脚本，登录态现成"
+  },
+  {
+   "name": "getyoutubetranscript",
+   "why": "YouTube 字幕与检索，做内容/研究省时间"
+  },
+  {
+   "name": "bitquery",
+   "why": "链上数据：价格、K 线、DEX 成交"
+  },
+  {
+   "name": "tradytics",
+   "why": "期权与市场数据，交易研究常用"
+  },
+  {
+   "name": "agent-mail-gateway",
+   "why": "给智能体一个真邮箱，收发都能自动化"
+  },
+  {
+   "name": "morning-briefing",
+   "why": "每天自动生成一份个人简报"
+  },
+  {
+   "name": "taskaid",
+   "why": "任务与日程，人和智能体共用一份清单"
+  }
+ ]
+}

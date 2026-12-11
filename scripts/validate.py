@@ -279,6 +279,10 @@ def _check_catalog(root: Path, report: Report) -> None:
         where = f"catalog/plugins.json#{name}"
         if not name:
             report.error("E052", where, "缺 name")
+        if item.get("portable") is False:
+            report.error("E053", where,
+                         "Koven 只用声明式能力（skills/commands/agents/MCP），"
+                         "需要宿主运行时的插件不应收录")
         elif name in seen:
             report.error("E052", where, "重名")
         seen.add(name)

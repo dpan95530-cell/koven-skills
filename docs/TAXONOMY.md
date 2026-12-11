@@ -77,3 +77,17 @@
 ## 加新领域的规则
 
 先证明现有领域装不下（`other` 里有 ≥3 个同类技能），再把名字加进 `skillfmt.DOMAINS` 和本表。领域只增不改名——改名会打断下游的筛选配置。
+
+## 插件领域以人工判定表为准
+
+插件描述是**营销文案**，关键词匹配会误判：`plagio` 说 "the real design of any website"（网站→代码），
+`interview-prep-coach` 说 "designed for interview prep"，都会被算成 `design`。
+
+所以插件的 `category`/`subcategory` 只认 `catalog/classification.json`（`name → [领域, 子类]`），
+不走关键词。新增插件时在那里补一行；缺项会落回关键词并在同步时打印 `[warn]`。
+
+- `design` 只表示 **UI/视觉/产品设计**（目前仅 `ux3-product-design-harness`）
+- 新增长尾子类：`travel`（旅行/物流）、`shopping`（购物/零售）、`education`（教育/考试）
+- `catalog/plugins.json` **不收录需要宿主专属运行时的插件**（`plugin.yaml`、`extensions: servers/tools`、
+  `__init__.py`）。校验器 `E053` 硬拦——Koven 只用声明式能力，装完只能用一部分的插件没有收录价值。
+- `catalog/featured.json` 是精选清单（20 个），只影响排序与 `featured` 标记，不增删内容。

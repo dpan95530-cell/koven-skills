@@ -90,3 +90,12 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 1. 先用 `index.slim.json` 做关键词/BM25 召回（`name` 权重最高，其次 `tags`，再 `description`）。
 2. 只把命中的技能正文注入上下文，不要全量注入。
 3. `trusted` 优先；`community` 首次使用前应过一遍内容（`vendors/` 里存在 prompt-injection 风险，与 Hermes 的 `skills_guard` 同源问题）。
+
+## catalog_plugins 的收录边界（2026-12-11 收紧）
+
+- **只收 `portable=true`**：Agent Plugins v1（`plugin.json` + `skills/`，可选 `mcp.json`）。
+  带 `plugin.yaml`、`extensions.servers/tools`、`__init__.py` 的一律不收录（原 43 个已剔除，
+  名单见 `catalog/plugins.json` 的 `excluded_non_portable`）。
+- **`category` 由 `catalog/classification.json` 人工判定**，不是从描述里猜的。
+- **`featured` / `featured_why`**：20 个精选，按推荐顺序排在 `catalog_plugins` 最前面；
+  市场可以只渲染 featured 或用它做首屏。

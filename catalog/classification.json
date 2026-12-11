@@ -1,0 +1,833 @@
+{
+ "_comment": "插件领域的人工判定表（name → [category, subcategory]）。插件描述是营销文案，关键词匹配会把 'the real design of any website' 判成 UI 设计，所以这里一律以插件实际功能为准，不走关键词。新增插件时在这里补一行；缺项会落到 other 并在校验里提示。",
+ "items": {
+  "blender": [
+   "creative",
+   "media"
+  ],
+  "snyk": [
+   "security",
+   "security"
+  ],
+  "touchdesigner": [
+   "creative",
+   "media"
+  ],
+  "nvidia-nvflare": [
+   "ml",
+   "ai-models"
+  ],
+  "obsidian": [
+   "productivity",
+   "docs"
+  ],
+  "tavily-plugin": [
+   "research",
+   "search"
+  ],
+  "coretica": [
+   "agents",
+   "storage"
+  ],
+  "disk-space-auditor": [
+   "devops",
+   "monitoring"
+  ],
+  "hermes-dreaming": [
+   "agents",
+   "storage"
+  ],
+  "jev-memory-selector": [
+   "agents",
+   "storage"
+  ],
+  "mem-os": [
+   "agents",
+   "storage"
+  ],
+  "mnemoverse": [
+   "agents",
+   "storage"
+  ],
+  "memtomem": [
+   "agents",
+   "storage"
+  ],
+  "innernet": [
+   "agents",
+   "storage"
+  ],
+  "myeline": [
+   "agents",
+   "storage"
+  ],
+  "gurusup-brain": [
+   "agents",
+   "storage"
+  ],
+  "delx-recovery": [
+   "agents",
+   "storage"
+  ],
+  "openaccountants": [
+   "finance",
+   "other"
+  ],
+  "professional-finder": [
+   "productivity",
+   "other"
+  ],
+  "career-copilot": [
+   "productivity",
+   "other"
+  ],
+  "interview-prep-coach": [
+   "productivity",
+   "other"
+  ],
+  "ux3-product-design-harness": [
+   "design",
+   "design"
+  ],
+  "0bull": [
+   "agents",
+   "other"
+  ],
+  "aamio": [
+   "agents",
+   "agents"
+  ],
+  "arena-skill": [
+   "agents",
+   "agents"
+  ],
+  "awskills": [
+   "agents",
+   "other"
+  ],
+  "hermes-pi": [
+   "agents",
+   "agents"
+  ],
+  "parlor": [
+   "agents",
+   "agents"
+  ],
+  "totem": [
+   "agents",
+   "agents"
+  ],
+  "simular-sai": [
+   "agents",
+   "other"
+  ],
+  "jev-agent-router": [
+   "agents",
+   "agents"
+  ],
+  "jev-mcp-router": [
+   "meta",
+   "agents"
+  ],
+  "jev-skill-router-mcp": [
+   "meta",
+   "agents"
+  ],
+  "biomimetic-brain": [
+   "agents",
+   "agents"
+  ],
+  "opencode-shepherd": [
+   "agents",
+   "monitoring"
+  ],
+  "ace": [
+   "finance",
+   "research"
+  ],
+  "astro-agents": [
+   "finance",
+   "trading"
+  ],
+  "pinnfeed": [
+   "finance",
+   "trading"
+  ],
+  "tradytics": [
+   "finance",
+   "trading"
+  ],
+  "shvl-agent-plugin": [
+   "finance",
+   "other"
+  ],
+  "alphagrowth": [
+   "web3",
+   "chain"
+  ],
+  "bitquery": [
+   "web3",
+   "chain"
+  ],
+  "dexra": [
+   "web3",
+   "chain"
+  ],
+  "greyridge-token-safety": [
+   "web3",
+   "chain"
+  ],
+  "hive-intelligence": [
+   "web3",
+   "chain"
+  ],
+  "stalkchain": [
+   "web3",
+   "chain"
+  ],
+  "adplug": [
+   "productivity",
+   "marketing"
+  ],
+  "adspirer": [
+   "productivity",
+   "marketing"
+  ],
+  "adwave": [
+   "productivity",
+   "marketing"
+  ],
+  "anvilads": [
+   "productivity",
+   "marketing"
+  ],
+  "cospark": [
+   "productivity",
+   "marketing"
+  ],
+  "heycai-clinic-skills": [
+   "productivity",
+   "marketing"
+  ],
+  "hook-desk": [
+   "productivity",
+   "marketing"
+  ],
+  "hypd-ai-ads": [
+   "productivity",
+   "marketing"
+  ],
+  "markifact": [
+   "productivity",
+   "marketing"
+  ],
+  "proxy": [
+   "productivity",
+   "marketing"
+  ],
+  "quiroads-clinic-marketing": [
+   "productivity",
+   "marketing"
+  ],
+  "aeorank": [
+   "web",
+   "research"
+  ],
+  "ai-bot-access-checker": [
+   "web",
+   "research"
+  ],
+  "geo-analyzer-mcp": [
+   "web",
+   "research"
+  ],
+  "preferly": [
+   "web",
+   "research"
+  ],
+  "qqq-ai-visibility": [
+   "web",
+   "research"
+  ],
+  "atria": [
+   "web",
+   "deploy"
+  ],
+  "showly": [
+   "web",
+   "deploy"
+  ],
+  "byparr-mcp": [
+   "web",
+   "browser"
+  ],
+  "rea-captcha": [
+   "web",
+   "browser"
+  ],
+  "reduck": [
+   "web",
+   "browser"
+  ],
+  "arana": [
+   "research",
+   "search"
+  ],
+  "bot-shelf": [
+   "research",
+   "search"
+  ],
+  "comment-scraper": [
+   "research",
+   "search"
+  ],
+  "glasser": [
+   "research",
+   "search"
+  ],
+  "keenable-plugin": [
+   "research",
+   "search"
+  ],
+  "parallel-search": [
+   "research",
+   "search"
+  ],
+  "seltz": [
+   "research",
+   "search"
+  ],
+  "tapline": [
+   "research",
+   "search"
+  ],
+  "you": [
+   "research",
+   "search"
+  ],
+  "maven-bio": [
+   "research",
+   "research"
+  ],
+  "patsnap": [
+   "research",
+   "research"
+  ],
+  "claim-by-claim-fact-check": [
+   "research",
+   "research"
+  ],
+  "ajax": [
+   "security",
+   "security"
+  ],
+  "compound-security": [
+   "security",
+   "security"
+  ],
+  "penthera": [
+   "security",
+   "security"
+  ],
+  "proofable-mcp": [
+   "security",
+   "security"
+  ],
+  "hermes-creator-forge": [
+   "meta",
+   "agents"
+  ],
+  "hermes-cron": [
+   "meta",
+   "agents"
+  ],
+  "hermes-field-notes": [
+   "meta",
+   "other"
+  ],
+  "weekly-bot-upgrade-review": [
+   "meta",
+   "other"
+  ],
+  "agentplaybooks-tools": [
+   "meta",
+   "agents"
+  ],
+  "opendockit": [
+   "documents",
+   "docs"
+  ],
+  "hwpx-plugin": [
+   "documents",
+   "docs"
+  ],
+  "iwork-studio": [
+   "documents",
+   "docs"
+  ],
+  "wolfmarkdown": [
+   "documents",
+   "docs"
+  ],
+  "process-to-diagram": [
+   "documents",
+   "docs"
+  ],
+  "secondbrain-skills": [
+   "productivity",
+   "docs"
+  ],
+  "zennotes": [
+   "productivity",
+   "docs"
+  ],
+  "ori-notebook": [
+   "productivity",
+   "docs"
+  ],
+  "parrotnotes": [
+   "productivity",
+   "docs"
+  ],
+  "hermes-pages": [
+   "productivity",
+   "docs"
+  ],
+  "super-artifacts": [
+   "productivity",
+   "docs"
+  ],
+  "stacktree": [
+   "productivity",
+   "docs"
+  ],
+  "birta": [
+   "productivity",
+   "docs"
+  ],
+  "momentic": [
+   "testing",
+   "testing"
+  ],
+  "tracetrial-audit": [
+   "testing",
+   "testing"
+  ],
+  "hashtree-git": [
+   "engineering",
+   "devtools"
+  ],
+  "plagio": [
+   "engineering",
+   "devtools"
+  ],
+  "pstack-hermes": [
+   "engineering",
+   "devtools"
+  ],
+  "sem-weave": [
+   "engineering",
+   "devtools"
+  ],
+  "umt": [
+   "engineering",
+   "devtools"
+  ],
+  "vertal-run": [
+   "engineering",
+   "devtools"
+  ],
+  "aisense": [
+   "engineering",
+   "other"
+  ],
+  "dosbox-mcp": [
+   "gaming",
+   "other"
+  ],
+  "backupdrill": [
+   "devops",
+   "storage"
+  ],
+  "boxcompute": [
+   "devops",
+   "deploy"
+  ],
+  "kuma": [
+   "devops",
+   "monitoring"
+  ],
+  "reliability-desk": [
+   "devops",
+   "monitoring"
+  ],
+  "hermes-windows-ops": [
+   "devops",
+   "monitoring"
+  ],
+  "eachlabs": [
+   "creative",
+   "media"
+  ],
+  "fotor": [
+   "creative",
+   "media"
+  ],
+  "photofresco": [
+   "creative",
+   "media"
+  ],
+  "sapiens-sinteticos": [
+   "creative",
+   "media"
+  ],
+  "custom-song-gift": [
+   "creative",
+   "other"
+  ],
+  "cyoa-profile": [
+   "creative",
+   "other"
+  ],
+  "comfyrizz": [
+   "media",
+   "media"
+  ],
+  "kinocut": [
+   "media",
+   "media"
+  ],
+  "mechacut": [
+   "media",
+   "media"
+  ],
+  "loquela-remote": [
+   "media",
+   "media"
+  ],
+  "getyoutubetranscript": [
+   "media",
+   "media"
+  ],
+  "screenrig": [
+   "media",
+   "other"
+  ],
+  "twitchboard": [
+   "media",
+   "other"
+  ],
+  "onda": [
+   "media",
+   "analytics"
+  ],
+  "tubesaku-creator-insight": [
+   "media",
+   "analytics"
+  ],
+  "vidiq": [
+   "media",
+   "analytics"
+  ],
+  "aigarage": [
+   "media",
+   "search"
+  ],
+  "agent-mail-gateway": [
+   "email",
+   "comms"
+  ],
+  "gigamail": [
+   "email",
+   "comms"
+  ],
+  "mermail": [
+   "email",
+   "comms"
+  ],
+  "better-tg-cli": [
+   "communication",
+   "comms"
+  ],
+  "iris-chat": [
+   "communication",
+   "comms"
+  ],
+  "huddo": [
+   "communication",
+   "comms"
+  ],
+  "send-cards": [
+   "communication",
+   "comms"
+  ],
+  "tala": [
+   "communication",
+   "comms"
+  ],
+  "taskaid": [
+   "productivity",
+   "productivity"
+  ],
+  "morning-briefing": [
+   "productivity",
+   "productivity"
+  ],
+  "runa": [
+   "productivity",
+   "productivity"
+  ],
+  "covision": [
+   "productivity",
+   "productivity"
+  ],
+  "reading-buddy": [
+   "productivity",
+   "education"
+  ],
+  "good-student": [
+   "productivity",
+   "education"
+  ],
+  "school-feeds-mcp": [
+   "productivity",
+   "education"
+  ],
+  "certarc": [
+   "productivity",
+   "education"
+  ],
+  "lastscanned": [
+   "productivity",
+   "travel"
+  ],
+  "letsfg": [
+   "productivity",
+   "travel"
+  ],
+  "trip-deals": [
+   "productivity",
+   "travel"
+  ],
+  "pricewin": [
+   "productivity",
+   "travel"
+  ],
+  "maqami-travel": [
+   "productivity",
+   "travel"
+  ],
+  "viajante": [
+   "productivity",
+   "travel"
+  ],
+  "wigoo": [
+   "productivity",
+   "travel"
+  ],
+  "channel3": [
+   "productivity",
+   "shopping"
+  ],
+  "brickfact": [
+   "productivity",
+   "shopping"
+  ],
+  "soldgraph": [
+   "productivity",
+   "shopping"
+  ],
+  "rosegold": [
+   "productivity",
+   "shopping"
+  ],
+  "kiwi-shopping": [
+   "productivity",
+   "shopping"
+  ],
+  "titanos-mcp": [
+   "productivity",
+   "shopping"
+  ],
+  "genesispay-catalog": [
+   "payments",
+   "payments"
+  ],
+  "order-cards": [
+   "payments",
+   "payments"
+  ],
+  "foresee": [
+   "productivity",
+   "other"
+  ],
+  "corpus": [
+   "productivity",
+   "other"
+  ],
+  "recued": [
+   "productivity",
+   "other"
+  ],
+  "fleetkeep-agent-plugin": [
+   "productivity",
+   "other"
+  ],
+  "freight-reconciliation": [
+   "productivity",
+   "other"
+  ],
+  "tenderlead-agent-plugin": [
+   "productivity",
+   "other"
+  ],
+  "hermes-wrm-pro": [
+   "productivity",
+   "other"
+  ],
+  "local-mcp": [
+   "productivity",
+   "other"
+  ],
+  "make-parts-now": [
+   "productivity",
+   "other"
+  ],
+  "spanish-top-tech-companies": [
+   "productivity",
+   "other"
+  ],
+  "api-indonesia": [
+   "data",
+   "analytics"
+  ],
+  "colorado-traffic": [
+   "data",
+   "analytics"
+  ],
+  "fledly": [
+   "data",
+   "analytics"
+  ],
+  "supranalytics": [
+   "data",
+   "analytics"
+  ],
+  "weather-cards": [
+   "data",
+   "other"
+  ],
+  "mariadb-dev": [
+   "data",
+   "database"
+  ],
+  "apple-health-mcp": [
+   "health",
+   "other"
+  ],
+  "health-insights": [
+   "health",
+   "other"
+  ],
+  "healthcare": [
+   "health",
+   "other"
+  ],
+  "healthrelay": [
+   "health",
+   "other"
+  ],
+  "fitbit-mcp": [
+   "health",
+   "other"
+  ],
+  "oura-mcp": [
+   "health",
+   "other"
+  ],
+  "whoop-mcp": [
+   "health",
+   "other"
+  ],
+  "syncky": [
+   "health",
+   "other"
+  ],
+  "eatwise": [
+   "health",
+   "other"
+  ],
+  "edamam": [
+   "health",
+   "other"
+  ],
+  "keepmd-mcp-eob-decoder": [
+   "health",
+   "other"
+  ],
+  "pepbank-peptide-research": [
+   "health",
+   "research"
+  ],
+  "thefaceanalysis": [
+   "health",
+   "other"
+  ],
+  "dyscalculia": [
+   "health",
+   "other"
+  ],
+  "dyslexiasteps": [
+   "health",
+   "other"
+  ],
+  "socialmediascraper": [
+   "social",
+   "other"
+  ],
+  "wechat-social-assistant": [
+   "social",
+   "comms"
+  ],
+  "x-and-linkedin-post-draft": [
+   "social",
+   "comms"
+  ],
+  "agentic-kingdoms": [
+   "gaming",
+   "other"
+  ],
+  "wow-forever": [
+   "gaming",
+   "other"
+  ],
+  "thott-bot": [
+   "gaming",
+   "other"
+  ],
+  "nvidia-bionemo": [
+   "ml",
+   "ai-models"
+  ],
+  "tubesaku-creator-insights": [
+   "media",
+   "analytics"
+  ],
+  "weekly-bot-upgrade-reviewer": [
+   "meta",
+   "other"
+  ],
+  "x-and-linkedin-post-drafter": [
+   "social",
+   "comms"
+  ],
+  "claim-by-claim-fact-checker": [
+   "research",
+   "research"
+  ],
+  "jev-model-router": [
+   "ml",
+   "ai-models"
+  ]
+ }
+}

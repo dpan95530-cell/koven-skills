@@ -40,8 +40,25 @@ CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category
                   "url", "command", "auth", "tags")
 CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "category",
                 "subcategory", "kind_detail", "tier", "trust_level", "manifest", "manifest_path",
-                "portable", "contents", "tags_zh", "install", "security", "translation")
+                "portable", "contents", "tags_zh", "install", "security", "translation",
+                "featured", "featured_why")
 _LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
+
+
+def load_featured(root: Path) -> dict:
+    """精选清单 → {name: why}。只影响排序与 featured 标记，不改内容。"""
+    path = root / "catalog" / "featured.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out = {}
+    for rank, item in enumerate(data.get("items", [])):
+        if item.get("name"):
+            out[item["name"]] = (rank, item.get("why", ""))
+    return out
 
 
 def load_security(root: Path) -> dict:
@@ -187,6 +204,14 @@ def collect(root: Path = ROOT) -> dict:
     for bucket in (skills, plugins, connectors):
         bucket.sort(key=lambda e: e["identifier"])
     catalog = load_catalog(root)
+    featured = load_featured(root)
+    for entry in catalog:
+        rank_why = featured.get(entry.get("name", ""))
+        entry["featured"] = bool(rank_why)
+        entry["featured_why"] = (rank_why or (0, ""))[1]
+    # 精选按人工排序（featured.json 的顺序就是推荐顺序），其余按领域
+    catalog.sort(key=lambda e: (0, featured.get(e.get("name", ""), (999, ""))[0], "")
+                 if e.get("featured") else (1, 0, e.get("category", "") + e.get("name", "")))
     security = load_security(root)
     _apply_security(skills, security, lambda e: e.get("uid", ""))
     _apply_security(plugins, security, lambda e: f"plugin:{e.get('name', '')}")

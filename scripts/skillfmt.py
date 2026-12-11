@@ -639,6 +639,12 @@ FINE_KINDS: tuple[tuple[str, tuple[str, ...]], ...] = (
                   "refactor", "debugger")),
     ("productivity", ("calendar", "task", "tasks", "todo", "notes", "note", "kanban",
                       "project management", "asana", "trello", "reminder", "reminders")),
+    ("travel", ("flight", "flights", "hotel", "hotels", "travel", "trip", "trips", "booking",
+                "parcel", "parcels", "shipping", "logistics")),
+    ("shopping", ("shop", "shopping", "retail", "marketplace", "ecommerce", "e-commerce",
+                  "product search", "resale", "coupon", "deals")),
+    ("education", ("student", "students", "school", "exam", "exams", "course", "courses",
+                   "learning", "tutor", "study", "curriculum", "phonics")),
     ("marketing", ("marketing", "campaign", "campaigns", "seo", "ads", "social media",
                    "content calendar", "crm", "hubspot", "mailchimp")),
 )

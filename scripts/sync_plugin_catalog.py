@@ -84,7 +84,35 @@ KIND_TO_DOMAIN = {
 }
 
 
-def assign_taxonomy(entry: dict) -> None:
+CLASSIFICATION_PATH = ROOT / "catalog" / "classification.json"
+
+
+def load_classification() -> dict:
+    """插件的人工领域判定表。插件描述是营销文案，关键词匹配会把
+    'the real design of any website' 判成 UI 设计——所以领域只认这张表。"""
+    if not CLASSIFICATION_PATH.is_file():
+        return {}
+    try:
+        data = json.loads(CLASSIFICATION_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {k: v for k, v in (data.get("items") or {}).items() if isinstance(v, list) and len(v) == 2}
+
+
+def assign_taxonomy(entry: dict, curated: dict | None = None) -> bool:
+    """就地写入 kind / subcategory / category。返回是否命中人工判定表。"""
+    curated = curated if curated is not None else load_classification()
+    hit = curated.get(entry.get("name", ""))
+    if hit:
+        entry["category"], entry["subcategory"] = hit[0], hit[1]
+        entry["kind"] = hit[1]
+        entry["classification"] = "curated"
+        return True
+    entry["classification"] = "keyword"
+    return False
+
+
+def _legacy_assign_taxonomy(entry: dict) -> None:
     """就地写入 kind / subcategory（细分类），并在上游只给 general/other 时用 kind 推领域。"""
     entry["kind"] = fine_kind(entry)
     entry["subcategory"] = entry["kind"]
@@ -207,8 +235,24 @@ def main() -> int:
             print("catalog/plugins.json 不存在，先跑一次完整同步。", file=sys.stderr)
             return 1
         payload = json.loads(OUT.read_text(encoding="utf-8"))
+        curated = load_classification()
+        before = len(payload.get("plugins", []))
+        kept, dropped, missing = [], [], []
         for entry in payload.get("plugins", []):
-            assign_taxonomy(entry)
+            if not entry.get("portable"):
+                dropped.append(entry.get("name"))
+                continue
+            if not assign_taxonomy(entry, curated):
+                missing.append(entry.get("name"))
+            kept.append(entry)
+        payload["plugins"] = kept
+        payload["count"] = len(kept)
+        if dropped:
+            payload["excluded_non_portable"] = sorted(dropped)
+            print(f"剔除需要宿主运行时的插件 {len(dropped)} 个（{before} → {len(kept)}）")
+        if missing:
+            print(f"[warn] {len(missing)} 个插件未在 classification.json 里，落回关键词判定："
+                  f"{', '.join(missing[:10])}{' …' if len(missing) > 10 else ''}")
         payload["plugins"].sort(key=lambda e: (e.get("category", ""), e.get("name", "")))
         payload["generated_at"] = datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -273,10 +317,10 @@ def main() -> int:
                     entry.update(probe_manifest(entry, deep=True))
                 still = sum(1 for e in unresolved if e["manifest"] == "unknown")
                 print(f"unknown 慢速重试：{len(unresolved)} 个 → 仍未知 {still} 个")
-            if args.portable_only:
-                before = len(entries)
-                entries = [e for e in entries if e["portable"] or e["tier"] in ("official", "verified")]
-                print(f"portable-only：{before} → {len(entries)} 个（官方/认证档全保留）")
+            before = len(entries)
+            entries = [e for e in entries if e["portable"]]
+            print(f"portable-only：{before} → {len(entries)} 个"
+                  f"（Koven 只用声明式能力，需要宿主运行时的插件一律不收录）")
             portable = sum(1 for e in entries if e["portable"])
             print(f"形态：{portable} 个可移植包（portable=true）/ "
                   f"{len(entries) - portable} 个仅原厂运行时（portable=false）")
