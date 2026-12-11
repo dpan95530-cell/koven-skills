@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -50,6 +52,31 @@ def fetch_catalog(repo: str, path: str, workdir: Path) -> tuple[str, Path]:
     _git("sparse-checkout", "set", path, cwd=workdir)
     sha = _git("rev-parse", "HEAD", cwd=workdir)
     return sha, workdir / path
+
+
+def _http_ok(url: str, timeout: float = 15) -> bool:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "koven-skills-catalog"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status == 200
+    except Exception:
+        return False
+
+
+def probe_manifest(entry: dict) -> str:
+    """在 pinned sha 上看这个插件到底是可移植的 Agent Plugins，还是 Hermes 专有形态。
+
+    - `plugin.json`  → agent-plugins（别的客户端也能装）
+    - `plugin.yaml`  → hermes-legacy（Python 插件，只有 Hermes 能跑）
+    """
+    repo_path = entry["repo"].split("github.com/")[-1].strip("/")
+    prefix = f"{entry['subdir'].strip('/')}/" if entry.get("subdir") else ""
+    base = f"https://raw.githubusercontent.com/{repo_path}/{entry['sha']}/{prefix}"
+    if _http_ok(f"{base}plugin.json"):
+        return "agent-plugins"
+    if _http_ok(f"{base}plugin.yaml"):
+        return "hermes-legacy"
+    return "unknown"
 
 
 def normalise(entry: dict, filename: str) -> dict | None:
@@ -86,6 +113,7 @@ def main() -> int:
     ap.add_argument("--repo", default=DEFAULT_REPO)
     ap.add_argument("--path", default=DEFAULT_PATH)
     ap.add_argument("--tier", action="append", default=[])
+    ap.add_argument("--no-probe", action="store_true", help="不探测 plugin.json / plugin.yaml 形态")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -116,6 +144,15 @@ def main() -> int:
             entries.append(entry)
 
         entries.sort(key=lambda e: (e["category"], e["name"]))
+        if not args.no_probe and entries:
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                manifests = list(pool.map(probe_manifest, entries))
+            for entry, manifest in zip(entries, manifests):
+                entry["manifest"] = manifest
+                entry["portable"] = manifest == "agent-plugins"
+            portable = sum(1 for e in entries if e["portable"])
+            print(f"形态：{portable} 个 agent-plugins（跨客户端可装）/ "
+                  f"{len(entries) - portable} 个 hermes-legacy（仅 Hermes）")
         payload = {
             "schema_version": 1,
             "generated_at": datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

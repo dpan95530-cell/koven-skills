@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T04:58:43Z",
- "commit": "621356d3a4a5",
+ "generated_at": "2026-12-11T05:00:17Z",
+ "commit": "e93f848ec89e",
  "counts": {
   "skills": 65,
   "plugins": 3,
@@ -3286,6 +3286,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
@@ -3317,6 +3319,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3340,6 +3344,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3378,6 +3384,8 @@
      "HERMES_LANGFUSE_SECRET_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
@@ -3405,6 +3413,8 @@
      "MSGRAPH_CLIENT_SECRET"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3428,6 +3438,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
@@ -3453,6 +3465,8 @@
      "COREWEAVE_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/coreweave/serverless-inference-for-hermes",
     "sha": "799027698ca0171c8912df076649a67a25266c20",
@@ -3476,6 +3490,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "006253fa6fd766b05461b44b28aa613111be701b",
@@ -3505,6 +3521,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NVIDIA/switchyard-local-first-routing",
     "sha": "34046b28541098fcd1b88181a3143f91a19bdc37",
@@ -3530,6 +3548,8 @@
      "REKA_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/reka-ai/reka-hermes",
     "sha": "e3410cb9dfe6dabe7a5c12eb67c7ca2f0cc488f8",
@@ -3555,6 +3575,8 @@
      "TOGETHER_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/Nutlope/hermes-together-provider",
     "sha": "9e5396afc4ccdb071c9db9fa1aee6564bb4d713e",
@@ -3587,6 +3609,8 @@
      "FEISHU_APP_SECRET"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3641,6 +3665,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "49283ed8d9b2e96918cc732e631fa49234dfacbb",
@@ -3671,6 +3697,8 @@
      "HASS_TOKEN"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3697,6 +3725,8 @@
      "QQ_CLIENT_SECRET"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3724,6 +3754,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/elide-interfacees/hermes-stream-plugin",
     "sha": "717ca4859cd46b3930472b2ee0e6a42b38f35dfc",
@@ -3750,6 +3782,8 @@
      "WEIXIN_TOKEN"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
@@ -3775,6 +3809,8 @@
      "XCHAT_ACCESS_TOKEN"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
@@ -3798,6 +3834,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/adaptionlabs/adaption-hermes-plugin",
     "sha": "3ab5264a043ea65ad03f2fbad841219d9649fb6a",
@@ -3821,6 +3859,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3844,6 +3884,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
@@ -3867,6 +3909,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
@@ -3890,6 +3934,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
@@ -3913,6 +3959,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/trycua/hermes-cua-spaces",
     "sha": "82bb8d31517d2d1b8f1ef7f64701558dcac8aea9",
@@ -3947,6 +3995,8 @@
      "ELEVENLABS_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -3974,6 +4024,8 @@
      "ELEVENLABS_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e7a218f26db88426ab3e7376f0e000b6e356f5e7",
@@ -4011,6 +4063,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
@@ -4034,6 +4088,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -4059,6 +4115,8 @@
      "MESHY_API_KEY"
     ]
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
@@ -4082,6 +4140,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
@@ -4105,6 +4165,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
@@ -4135,6 +4197,8 @@
      "COMPASS_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NVIDIA-NeMo/nemo-compass",
     "sha": "953ed34d464a751bd3cc0712b2a77d111e1d7b10",
@@ -4158,6 +4222,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NVIDIA/skills",
     "sha": "54c603f84f1044c88bca122f6a656938fb8c36fd",
@@ -4181,6 +4247,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/obsidianmd/obsidian-skills",
     "sha": "a53f5910cd68e7bad88ea52f2f4eb95b9aa40800",
@@ -4206,6 +4274,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "6048b28ec3a824eccb4a9110ce2fd109a31d45e4",
@@ -4229,6 +4299,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
@@ -4252,6 +4324,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
@@ -4296,6 +4370,8 @@
     ],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/proof-finder",
     "sha": "fed1efe2537010f8a50c6b71565f850816c7f023",
@@ -4319,6 +4395,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
@@ -4342,6 +4420,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
@@ -4365,6 +4445,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
@@ -4396,6 +4478,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
@@ -4419,6 +4503,8 @@
     "hooks": [],
     "requires_env": []
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
@@ -4444,6 +4530,8 @@
      "TRIPO_API_KEY"
     ]
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/Tripo-Developer/tripo-hermes-plugin",
     "sha": "693b923fbec0b52304af416d456395f38c9a1125",
@@ -4479,6 +4567,8 @@
      "FISH_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/fishaudio/fish-audio-hermes",
     "sha": "539cf6fdf455d860dd62cdd9a392cf5a798e4207",
@@ -4508,6 +4598,8 @@
      "APIFY_API_TOKEN"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/apify/apify-hermes-agent-plugin",
     "sha": "f67023a651097ed00576282b8bd4571897b28bdf",
@@ -4548,6 +4640,8 @@
      "CAMOFOX_URL"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
@@ -4573,6 +4667,8 @@
      "TAVILY_API_KEY"
     ]
    },
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/tavily-ai/tavily-hermes-plugin",
     "sha": "ac556341056dc903988f63d627d595e468f1cfa9",
@@ -4609,6 +4705,8 @@
      "TINYFISH_API_KEY"
     ]
    },
+   "manifest": "hermes-legacy",
+   "portable": false,
    "install": {
     "repo": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations",
     "sha": "2b29d5c864d08fd9716d6f15c3eafdf487b148d3",

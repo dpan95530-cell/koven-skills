@@ -47,6 +47,7 @@ python3 scripts/sync_plugin_catalog.py      # 产出 catalog/plugins.json
 
 - 只收 `official` + `verified` 两档（当前 49 个），`community` 有 2900+ 条，噪声太大，按需用 `--tier community` 再开。
 - 每条含 `repo / sha / subdir / category / version / docs_url / capabilities{tools,hooks,requires_env}`，安装端按 sha 拉，天然可复现、也可审计。
+- **形态已验证**：49 个里 14 个是可移植的 Agent Plugins（`plugin.json`，Claude Code / Codex / Cursor 也能装），35 个是 Hermes 专有形态（`plugin.yaml` + Python 代码，只有 Hermes 能跑）。`catalog_plugins[].manifest` / `.portable` 标了这个，应用侧别把 legacy 的推给别的客户端。
 - 校验器强制 sha 为 40 位小写（分支、短 sha、tag 一律拒绝），和 Hermes 目录的准入规则一致。
 - 导出到各客户端时，这批会以 `plugins-catalog.json` 出现，标注"按 repo + sha 安装，代码不镜像"。
 

@@ -33,7 +33,8 @@ SKILL_SLIM = ("kind", "name", "description", "identifier", "category", "tags", "
 PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors", "trust_level")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")
-CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "tier", "trust_level", "install")
+CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "tier", "trust_level",
+                "manifest", "portable", "install")
 _LIST_FIELDS = {"tags", "skills", "connectors"}
 
 
@@ -63,6 +64,8 @@ def load_catalog(root: Path) -> list[dict]:
             "version": item.get("version", ""),
             "docs": item.get("docs_url", ""),
             "capabilities": item.get("capabilities", {}),
+            "manifest": item.get("manifest", ""),
+            "portable": bool(item.get("portable")),
             "install": {"repo": item.get("repo", ""), "sha": item.get("sha", ""),
                         "subdir": item.get("subdir", "")},
         })

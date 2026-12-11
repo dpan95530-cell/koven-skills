@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T04:58:14Z",
+ "generated_at": "2026-12-11T05:00:07Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
@@ -36,7 +36,9 @@
     "requires_env": []
    },
    "file": "accent-picker.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "google-meet",
@@ -65,7 +67,9 @@
     "requires_env": []
    },
    "file": "google-meet.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "hermes-memory-wiki",
@@ -86,7 +90,9 @@
     "requires_env": []
    },
    "file": "hermes-memory-wiki.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "langfuse",
@@ -122,7 +128,9 @@
     ]
    },
    "file": "langfuse.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "teams-pipeline",
@@ -147,7 +155,9 @@
     ]
    },
    "file": "teams-pipeline.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "claude-subscription-directsdk",
@@ -168,7 +178,9 @@
     "requires_env": []
    },
    "file": "claude-subscription-directsdk.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "coreweave",
@@ -191,7 +203,9 @@
     ]
    },
    "file": "coreweave.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "google",
@@ -212,7 +226,9 @@
     "requires_env": []
    },
    "file": "google.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "nvidia-switchyard",
@@ -239,7 +255,9 @@
     "requires_env": []
    },
    "file": "nvidia-switchyard.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "reka-provider",
@@ -262,7 +280,9 @@
     ]
    },
    "file": "reka-provider.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "together",
@@ -285,7 +305,9 @@
     ]
    },
    "file": "together.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "feishu",
@@ -315,7 +337,9 @@
     ]
    },
    "file": "feishu.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "hermes-mobile-app-connector",
@@ -367,7 +391,9 @@
     "requires_env": []
    },
    "file": "hermes-mobile-app-connector.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "homeassistant",
@@ -395,7 +421,9 @@
     ]
    },
    "file": "homeassistant.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "qqbot",
@@ -419,7 +447,9 @@
     ]
    },
    "file": "qqbot.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "stream-platform",
@@ -444,7 +474,9 @@
     "requires_env": []
    },
    "file": "stream-platform.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "weixin",
@@ -468,7 +500,9 @@
     ]
    },
    "file": "weixin.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "xchat",
@@ -491,7 +525,9 @@
     ]
    },
    "file": "xchat.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "adaption",
@@ -512,7 +548,9 @@
     "requires_env": []
    },
    "file": "adaption.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "advanced-delegation",
@@ -533,7 +571,9 @@
     "requires_env": []
    },
    "file": "advanced-delegation.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "agent-importers",
@@ -554,7 +594,9 @@
     "requires_env": []
    },
    "file": "agent-importers.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "blender",
@@ -575,7 +617,9 @@
     "requires_env": []
    },
    "file": "blender.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "bubblewrap",
@@ -596,7 +640,9 @@
     "requires_env": []
    },
    "file": "bubblewrap.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "cua-spaces",
@@ -617,7 +663,9 @@
     "requires_env": []
    },
    "file": "cua-spaces.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "elevenlabs-music",
@@ -649,7 +697,9 @@
     ]
    },
    "file": "elevenlabs-music.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "elevenlabs-sound-effects",
@@ -674,7 +724,9 @@
     ]
    },
    "file": "elevenlabs-sound-effects.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "hermes-security",
@@ -709,7 +761,9 @@
     "requires_env": []
    },
    "file": "hermes-security.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "mcp-serve",
@@ -730,7 +784,9 @@
     "requires_env": []
    },
    "file": "mcp-serve.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "meshy",
@@ -753,7 +809,9 @@
     ]
    },
    "file": "meshy.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "nvidia-app",
@@ -774,7 +832,9 @@
     "requires_env": []
    },
    "file": "nvidia-app.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "nvidia-broadcast",
@@ -795,7 +855,9 @@
     "requires_env": []
    },
    "file": "nvidia-broadcast.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "nvidia-compass",
@@ -823,7 +885,9 @@
     ]
    },
    "file": "nvidia-compass.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "nvidia-nvflare",
@@ -844,7 +908,9 @@
     "requires_env": []
    },
    "file": "nvidia-nvflare.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "obsidian",
@@ -865,7 +931,9 @@
     "requires_env": []
    },
    "file": "obsidian.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "openshell",
@@ -888,7 +956,9 @@
     "requires_env": []
    },
    "file": "openshell.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "pay",
@@ -909,7 +979,9 @@
     "requires_env": []
    },
    "file": "pay.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "pay-cli",
@@ -930,7 +1002,9 @@
     "requires_env": []
    },
    "file": "pay-cli.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "proof-finder",
@@ -972,7 +1046,9 @@
     "requires_env": []
    },
    "file": "proof-finder.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "rea",
@@ -993,7 +1069,9 @@
     "requires_env": []
    },
    "file": "rea.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "singularity",
@@ -1014,7 +1092,9 @@
     "requires_env": []
    },
    "file": "singularity.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "snyk",
@@ -1035,7 +1115,9 @@
     "requires_env": []
    },
    "file": "snyk.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "spotify",
@@ -1064,7 +1146,9 @@
     "requires_env": []
    },
    "file": "spotify.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "touchdesigner",
@@ -1085,7 +1169,9 @@
     "requires_env": []
    },
    "file": "touchdesigner.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "tripo",
@@ -1108,7 +1194,9 @@
     ]
    },
    "file": "tripo.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "fish-audio",
@@ -1141,7 +1229,9 @@
     ]
    },
    "file": "fish-audio.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "apify",
@@ -1168,7 +1258,9 @@
     ]
    },
    "file": "apify.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "camofox",
@@ -1206,7 +1298,9 @@
     ]
    },
    "file": "camofox.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   },
   {
    "name": "tavily-plugin",
@@ -1229,7 +1323,9 @@
     ]
    },
    "file": "tavily-plugin.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "agent-plugins",
+   "portable": true
   },
   {
    "name": "tinyfish",
@@ -1263,7 +1359,9 @@
     ]
    },
    "file": "tinyfish.yaml",
-   "trust_level": "trusted"
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "portable": false
   }
  ]
 }
