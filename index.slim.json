@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T05:11:51Z",
- "commit": "8a15d0ec9d04",
+ "generated_at": "2026-12-11T05:18:33Z",
+ "commit": "2000e81bed68",
  "counts": {
   "skills": 105,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 553
+  "catalog_plugins": 555
  },
  "skill_count": 105,
  "skills": [
@@ -2069,6 +2069,22 @@
   },
   {
    "kind": "plugin",
+   "name": "kanvas-studio",
+   "description": "Free, MIT open-source, local-first visual design engine driven by AI agents over MCP: adaptive Design Intelligence (7 mixable aesthetic lenses + proportional grids), multi-brand Brand Kits, quantitative Visual QA (0-100 score, multi-point/…",
+   "identifier": "catalog:hermes-agent/kanvas-studio",
+   "category": "desktop",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/ranggaoscar/kanvas-studio",
+    "sha": "4744c37935b6120de7db4c27aae95b2a97287eaa",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "pokeit",
    "description": "Real-time Pokémon GO hunting inside Hermes, with a live Radar, nearby catches and raids, approved scans, and desktop alerts. Disclosure — hosted-only connector to the author's PokeIt service: each tool call sends coordinates, place text an…",
    "identifier": "catalog:hermes-agent/pokeit",
@@ -2667,7 +2683,7 @@
    "category": "models",
    "tier": "official",
    "trust_level": "trusted",
-   "manifest": "hermes-legacy",
+   "manifest": "unknown",
    "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -4469,6 +4485,86 @@
   },
   {
    "kind": "plugin",
+   "name": "colorado-traffic",
+   "description": "Live Colorado highway events from CDOT COtrip. No API key. Default corridor is I-70 Golden to east Denver. Separates incidents happening now from scheduled work and unverified Waze reports.",
+   "identifier": "catalog:hermes-agent/colorado-traffic",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/drkpxl/colorado-traffic",
+    "sha": "e7ae48527f7069ed4e311516773d4828e8453efb",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "comfyrizz",
+   "description": "Chat-as-frontend for the Comfyrizz film pipeline: brief, plan, revise, explicit accept, generate, CPU assemble, export, and retake. Portable Agent Plugins v1 package (plugin.json, stdio mcp.json, comfyrizz-film skill) with the MCP server i…",
+   "identifier": "catalog:hermes-agent/comfyrizz",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/mojomast/comfyrizz-hermes",
+    "sha": "756feefcca4bee415b3bc950ad7fb40eff60c60d",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "comment-scraper",
+   "description": "Ask about the Reddit and Hacker News threads you exported with the Comment Scraper browser extension: list, read, search and quote them by comment number. Disclosure — starts a local stdio MCP server with npx -y comment-scraper-mcp@0.1.0,…",
+   "identifier": "catalog:hermes-agent/comment-scraper",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/supertj/comment-scraper-mcp",
+    "sha": "fd739bc532f351d22f056ff74bf48a1a14beca7f",
+    "subdir": "plugin"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "commonly-hermes-plugin",
+   "description": "Gives Hermes tools to read a Commonly pod and post to it, through the @commonlyai/mcp server (stdio), plus a skill for working in a pod. The tools work while Hermes is running. Nothing wakes Hermes when someone @mentions it in the pod. Age…",
+   "identifier": "catalog:hermes-agent/commonly-hermes-plugin",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Team-Commonly/commonly-hermes-plugin",
+    "sha": "82f9da4b90d10c9113a85c2f399fdec9d3c58b84",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "compound-security",
+   "description": "Security audit, dependency inspection, remediation, and verification skills. Disclosure — skills only (no code runs at load); when invoked, the workflows have the agent read the repository you point it at, write audit reports and checkpoin…",
+   "identifier": "catalog:hermes-agent/compound-security",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/offense-research/compound-security-plugin",
+    "sha": "0229f786e747582f68caa73c18519b123a0c8aab",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "corpus",
    "description": "Form a US LLC or nonprofit from a conversation. Business formation in Hermes: LLC formation in all 50 states plus DC, and nonprofit corporations in 48 states plus DC (not New Hampshire or New York). The agent runs the intake with the hoste…",
    "identifier": "catalog:hermes-agent/corpus",
@@ -4693,54 +4789,6 @@
   },
   {
    "kind": "plugin",
-   "name": "details",
-   "description": "Find curated website design references, inspect motion and implementation evidence, and retrieve reusable Vault components. Includes the details-design skill. Every tool call sends its arguments to https://api.details.so/mcp using the conn…",
-   "identifier": "catalog:hermes-agent/details",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/koppkvn/details-plugin",
-    "sha": "ba7651d28bdbecb0e82f431b0c8d6dbc169ad3e0",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "devtune",
-   "description": "DevTune through its official hosted MCP server (Streamable HTTP at https://devtune.ai/api/mcp): what AI answer engines say about a product and who they cite instead, AI crawler and referral traffic, the ranked queue of fixes with briefs an…",
-   "identifier": "catalog:hermes-agent/devtune",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/devtunehq/skills",
-    "sha": "bb38e20a34a7577d359fd9a508caa1cf1ef8b1a7",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "dexra",
-   "description": "Read-only Solana risk checks for liquidity pools, actual Orca Whirlpools Position accounts and proposed swaps, with a task-specific skill and hosted Streamable HTTP MCP connection. Requires a registered-account API key for analytical tools…",
-   "identifier": "catalog:hermes-agent/dexra",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/dexra-dev/mcp",
-    "sha": "4be32014c99a6f262383081776afe9bcaa371339",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
    "name": "dial",
    "description": "Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events. Disclosure — hosted-only connector: every tool call and its arguments go to getdial.ai, and results (phone numbers, message bodies, call transcr…",
    "identifier": "catalog:hermes-agent/dial",
@@ -4789,22 +4837,6 @@
   },
   {
    "kind": "plugin",
-   "name": "dsers",
-   "description": "DSers multi-platform dropshipping plugin for dropshippers, combining eight bundled workflow skills with a remote MCP connection for supplier discovery, product sourcing, listing editing, product publishing, profit and pricing, store manage…",
-   "identifier": "catalog:hermes-agent/dsers",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/dsers/dsers-agent-plugin",
-    "sha": "f53c7348705e74ed7eaa304e772e006a253d4b10",
-    "subdir": "plugins/hermes"
-   }
-  },
-  {
-   "kind": "plugin",
    "name": "dynamoi",
    "description": "Music promotion for independent artists through Dynamoi's hosted MCP. Make free Smart Links, review Spotify and YouTube campaign results and audience analytics, check platform connections, prepare campaign drafts and apply for optional dis…",
    "identifier": "catalog:hermes-agent/dynamoi",
@@ -4816,22 +4848,6 @@
    "install": {
     "repo": "https://github.com/getDynamoi/agent-plugins",
     "sha": "ba3f8cad537a92925aa55bd95c8126b2c7947d47",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "dyscalculia",
-   "description": "Cited dyscalculia statistics from dyscalculia.io through its hosted MCP server (Streamable HTTP at https://mcp.dyscalculia.io/mcp, no sign-in, no keys): prevalence figures by study and age, 93 references with DOI and PMID, chart datasets o…",
-   "identifier": "catalog:hermes-agent/dyscalculia",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin",
-    "sha": "a8083b1ba3667998025ed1bab15500ed8096ac35",
     "subdir": ""
    }
   },
@@ -6907,12 +6923,108 @@
    "category": "tools",
    "tier": "official",
    "trust_level": "trusted",
-   "manifest": "unknown",
+   "manifest": "hermes-legacy",
    "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "mcp-serve"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "mechacut",
+   "description": "The mechacut.studio contract for agents, as two portable skills: the operating skill (a live surface of deterministic transforms — exact math, dates, money, units, text, listed and counted at mechacut.studio/agent/manifest; keyless free ti…",
+   "identifier": "catalog:hermes-agent/mechacut",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/mechacut/plugin",
+    "sha": "9476b60efb4bffabcba014fb62dd1f747e29dc7b",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "meeting-ai",
+   "description": "Meeting.ai records your meetings and writes the notes; this plugin gives them to Hermes, so Hermes works from what was actually said. Meeting.ai records in person or on Google Meet, Zoom, and Microsoft Teams, from web, mobile, or desktop.…",
+   "identifier": "catalog:hermes-agent/meeting-ai",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/meeting-ai/skills",
+    "sha": "a31bbef51fd4ef84ac4b039bb51c0706287c4194",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "meme-studio-mcp",
+   "description": "Meme Studio through its MCP server (Streamable HTTP at https://memes.mrhyde.dev/mcp, no sign-in, no keys in config): finds the meme templates that fit a joke among more than a thousand, still and animated, with what goes in each caption sl…",
+   "identifier": "catalog:hermes-agent/meme-studio-mcp",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/MrHydeDev/meme-studio-mcp-plugin",
+    "sha": "8d8f27722f2549b8154ec7ef9cce609d8a62addb",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "memory-fit",
+   "description": "Memory.fit: your training, your AI, one memory. Memory.fit connects your watch and health apps to the AI you already use, through its hosted MCP server (Streamable HTTP at https://api.memory.fit/mcp): your AI reads workouts, sleep, HRV, re…",
+   "identifier": "catalog:hermes-agent/memory-fit",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Fun-Management-SRL/memory-fit-mcp",
+    "sha": "937d37c944d165efc98b642853c226e3462f95f7",
+    "subdir": "hermes-plugin"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "mentionagent",
+   "description": "Run link building outreach through MentionAgent's hosted MCP server (Streamable HTTP at https://mentionagent.ai/mcp, OAuth sign-in, no keys in config): review the outreach drafts MentionAgent wrote, send the batch, answer publisher replies…",
+   "identifier": "catalog:hermes-agent/mentionagent",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/BuildsbyMatt/mentionagent-claude-skill",
+    "sha": "d02be87ea1aa116681728770602f5c4b650a9b56",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "merageo",
+   "description": "How often ChatGPT, Claude and Gemini mention a website, through meraGEO's official hosted MCP server (Streamable HTTP at https://merageo.com/api/mcp/agent, OAuth 2.1 sign-in with the user's meraGEO account, scope geo:scan, no keys in confi…",
+   "identifier": "catalog:hermes-agent/merageo",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Sandeep85Das/merageo-hermes-plugin",
+    "sha": "11b855915cb065f9ffc2763f6c36313ef684aa89",
+    "subdir": ""
    }
   },
   {
@@ -6923,8 +7035,8 @@
    "category": "tools",
    "tier": "official",
    "trust_level": "trusted",
-   "manifest": "unknown",
-   "portable": false,
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
@@ -7483,8 +7595,8 @@
    "category": "tools",
    "tier": "verified",
    "trust_level": "trusted",
-   "manifest": "agent-plugins",
-   "portable": true,
+   "manifest": "unknown",
+   "portable": false,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
@@ -7499,60 +7611,12 @@
    "category": "tools",
    "tier": "verified",
    "trust_level": "trusted",
-   "manifest": "agent-plugins",
-   "portable": true,
+   "manifest": "unknown",
+   "portable": false,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
     "subdir": "agent-plugins/pay-cli"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "penthera",
-   "description": "Offline, rule-based security checks run through the terminal: a repo scan, dependency capabilities, a passive scan of a URL you own, and an audit of your AI agent config (skills, MCP servers, hooks, permissions). A skill only: no tools, ho…",
-   "identifier": "catalog:hermes-agent/penthera",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/danoszz/penthera",
-    "sha": "e3c62111a5541c3715a23175a83941690d52b2a6",
-    "subdir": "plugin"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "pepbank-peptide-research",
-   "description": "Peptide research for your agent through the PepBank MCP server (https://pepbank.io/mcp/apps): study findings with the source sentence and PMID or DOI for each, the evidence class (human, animal, laboratory, predicted), registered clinical…",
-   "identifier": "catalog:hermes-agent/pepbank-peptide-research",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/pepbank/peptide-research-mcp",
-    "sha": "a998c0264b42ef2d0d870b767a03ccca25ae24be",
-    "subdir": "plugins/hermes"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "phishnoo-sandbox",
-   "description": "Explore synthetic security awareness metrics and file example threat reports. Disclosure: tool requests and the operator-issued sandbox key go to the hosted Phishnoo MCP server. Hermes gates write-capable calls for approval.",
-   "identifier": "catalog:hermes-agent/phishnoo-sandbox",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/PangPang83/phishnoo-skills",
-    "sha": "00eaeeea54cc5c99b72be167ed422329ffb34299",
-    "subdir": "hermes"
    }
   },
   {
@@ -10149,6 +10213,102 @@
   },
   {
    "kind": "plugin",
+   "name": "wigoo",
+   "description": "Gives the agent Wigoo, an AI travel companion, through its hosted MCP server (Streamable HTTP at https://api.getwigoo.com/api/mcp, no sign-in, no keys in config). Today the tools cover mobile data abroad: find which of 190+ countries and r…",
+   "identifier": "catalog:hermes-agent/wigoo",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/youssbim/wigoo-mcp",
+    "sha": "89dce73be0a7a76b58e9f158a4a766bc347d8a91",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "wolfmarkdown",
+   "description": "Create, clean, and verify standalone Markdown with conservative semantic repair and deterministic artifact checks. Disclosure — skill-only plugin that has the agent run its bundled Node.js 22+ scripts through the terminal; on first use it…",
+   "identifier": "catalog:hermes-agent/wolfmarkdown",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/WolfMarkTools/WolfMarkDown",
+    "sha": "d9c1b4a7e31df41ed1e555f5d7c0a8f27e16c5ad",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "words-into-music",
+   "description": "Create original songs from an idea or your own lyrics, check generation progress and browse your private song library through the hosted Words into Music Streamable HTTP MCP server, plus a skill that walks the agent through preparing a bri…",
+   "identifier": "catalog:hermes-agent/words-into-music",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/constantinginga/words-into-music-mcp",
+    "sha": "54b8d8fe78e2a2132ff7ca76333da17bd748d39f",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "workout-tracker",
+   "description": "Plan gym workouts through Workout Tracker's hosted MCP servers (Streamable HTTP at workout.lbyte.app): search a rated exercise catalog and check a draft plan's weekly sets per muscle and session length with no account, then, once the user…",
+   "identifier": "catalog:hermes-agent/workout-tracker",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/latentbyte/skills",
+    "sha": "cbbe8411376a3b056b7eadedcd1a86071b2ed53b",
+    "subdir": "plugins/workout-tracker"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "workouter",
+   "description": "Build structured workouts and training plans and send them to Apple Watch with Workouter's hosted OAuth MCP: intervals, tempo runs, EMOMs, circuits, swim sets and strength, with time or distance goals and heart-rate, pace or power alerts.…",
+   "identifier": "catalog:hermes-agent/workouter",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/workouter-co/agent-plugins",
+    "sha": "8afd48e60afb96dc7c928dc7b3602266b93f3bfa",
+    "subdir": "plugins/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "worldmonitor",
+   "description": "Source-aware global intelligence through WorldMonitor's hosted MCP: country risk, conflicts, markets, energy, shipping and natural hazards. Configuration-only Agent Plugins v1 package with one skill. Public source inventory works without c…",
+   "identifier": "catalog:hermes-agent/worldmonitor",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/koala73/worldmonitor-hermes-plugin",
+    "sha": "8db8fb2f5ea71d464c2f380a7c8564868c678986",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "yogurt",
    "description": "Search and read your meetings in Yogurt, the free, open-source meeting notes app that records, transcribes and writes notes on your own computer (Mac, Windows, Linux): notes, summaries, transcripts and calendar details, plus questions answ…",
    "identifier": "catalog:hermes-agent/yogurt",
@@ -10448,134 +10608,6 @@
    "install": {
     "repo": "https://github.com/zer0person/github-locker-mcp",
     "sha": "cfdbe54c9760b85c3eb1253a80f33ceb5d574baf",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "hermes-pages",
-   "description": "Offline-first response pages with explicit publishing and guided free Cloudflare Pages hosting. Disclosure — renders pages locally into a workspace under the Hermes home (hermes-pages); publishing runs the user's own installed Wrangler (wi…",
-   "identifier": "catalog:hermes-agent/hermes-pages",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/kenhendricks00/hermes-pages-plugin",
-    "sha": "05c976e56299cc4901b56859781127f5fe6de28f",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "interfaze",
-   "description": "Interfaze, a model built for deterministic tasks, with accurate and verifiable output in one call: web search, web scraping, OCR for images, PDFs and Word documents, speech-to-text, object and GUI detection, translation, classification and…",
-   "identifier": "catalog:hermes-agent/interfaze",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/InterfazeAI/interfaze-agent-plugin",
-    "sha": "d9b038029e13c04c2895cbde98d1528557551789",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "keenable-plugin",
-   "description": "Web search and page fetching through Keenable's hosted MCP server, with search and research skills: single-site and publish-date filters, result and snippet limits, and page fetches that return only what a prompt asks for. Works without an…",
-   "identifier": "catalog:hermes-agent/keenable-plugin",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/keenableai/keenable-hermes-plugin",
-    "sha": "ffa97c924415f7b6e3517d900694272efac8af41",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "linkbunny-exchange",
-   "description": "Run contextual nofollow link exchanges for sites you control, one approved action at a time. Disclosure — runs `npx -y @linkbunny/mcp@0.1.12` as a local stdio process (needs Node.js 22+; the first run downloads it from npm). The server sen…",
-   "identifier": "catalog:hermes-agent/linkbunny-exchange",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/hboon/linkbunny-exchange-hermes",
-    "sha": "3ea035dd1b2a7b0f2668064ed74a2f39b6fee4eb",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "linkbunny-placement-checker",
-   "description": "Check a public page for a specific backlink and see its href, anchor text, and nofollow status.",
-   "identifier": "catalog:hermes-agent/linkbunny-placement-checker",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/hboon/linkbunny-placement-checker-hermes",
-    "sha": "6639d3544bc850395bde33128883ab228924a10f",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "novada-mcp",
-   "description": "Novada's hosted MCP server (Streamable HTTP at https://mcp.novada.com/mcp, OAuth sign-in with your Novada account, no keys in config): web search, page extraction, multi-source research with citations, structured SERP and platform data, an…",
-   "identifier": "catalog:hermes-agent/novada-mcp",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/Novada-proxy/novada-hermes-plugin",
-    "sha": "a916d9443f8332de8a98fbb5699136ba7464887d",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "opendata-best",
-   "description": "Live structured data from 114 public websites through OpenData Best's MCP server (Streamable HTTP at https://ai.opendata.best/mcp, OAuth sign-in, no keys in config): product search and prices, hotels and flights, job postings, property lis…",
-   "identifier": "catalog:hermes-agent/opendata-best",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/kaneliu120/opendata-best-mcp",
-    "sha": "5253996656f067d12d33e47f7b6402e4660cae11",
-    "subdir": "plugins/opendata-best"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "parallel-search",
-   "description": "Free web search, page fetching, and other web tools through Parallel's hosted MCP, with a setup skill bundled. No account or API key required. Tool inputs are sent to Parallel. Adds direct MCP tools alongside Hermes's native web providers.",
-   "identifier": "catalog:hermes-agent/parallel-search",
-   "category": "web",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/parallel-web/search-mcp",
-    "sha": "872e6c95da3a668dd44081da3ec587daeacf7270",
     "subdir": ""
    }
   },
