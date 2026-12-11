@@ -23,7 +23,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from skillfmt import (  # noqa: E402
-    load_connector, load_plugin, load_skill, walk_connectors, walk_plugins, walk_skills,
+    load_connector, load_plugin, load_skill, normalise_catalog_domain,
+    walk_connectors, walk_plugins, walk_skills,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,7 +60,7 @@ def load_catalog(root: Path) -> list[dict]:
             "identifier": f"{origin}/{item.get('name', '')}",
             "source": origin,
             "trust_level": item.get("trust_level", "community"),
-            "category": item.get("category", "general"),
+            "category": normalise_catalog_domain(item.get("category", "other")),
             "tier": item.get("tier", "community"),
             "path": "",
             "version": item.get("version", ""),

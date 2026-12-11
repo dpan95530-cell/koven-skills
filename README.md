@@ -45,7 +45,7 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 | `uid` | `<来源 slug>/<领域>/<技能>`，全局唯一，安装/去重的键 | `anthropic-skills/documents/pdf` |
 | `identifier` | `<领域>/<技能>`，人读的短名；**跨来源可能重复** | `documents/pdf` |
 
-`vendors/` 下的目录就是 `<领域>/<技能>/`，所以看目录树就能按领域浏览；来源信息在 `UPSTREAM.json` 和 `source` 里。领域表与映射规则见 [docs/TAXONOMY.md](docs/TAXONOMY.md)。
+`vendors/` 下的目录就是 `<领域>/<技能>/`，所以看目录树就能按领域浏览；来源信息在 `UPSTREAM.json` 和 `source` 里。领域表与映射规则见 [docs/TAXONOMY.md](docs/TAXONOMY.md)。外部插件目录（`catalog_plugins[]`）也走同一套领域，上游的粗分类留在 `upstream_category`。
 
 ## 能不能直接用 Hermes 的插件
 

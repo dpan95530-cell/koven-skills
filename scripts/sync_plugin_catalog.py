@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from skillfmt import parse_yaml  # noqa: E402
+from skillfmt import normalise_catalog_domain, parse_yaml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "catalog" / "plugins.json"
@@ -101,7 +101,8 @@ def normalise(entry: dict, filename: str) -> dict | None:
         "subdir": str(entry.get("subdir") or ""),
         "description": " ".join(str(entry.get("description") or "").split()),
         "tier": str(entry.get("tier") or "community").strip('"'),
-        "category": str(entry.get("category") or "general").strip('"'),
+        "category": normalise_catalog_domain(str(entry.get("category") or "general")),
+        "upstream_category": str(entry.get("category") or "").strip('"'),
         "version": str(entry.get("version") or ""),
         "requires_hermes": str(entry.get("requires_hermes") or ""),
         "docs_url": str(entry.get("docs_url") or ""),

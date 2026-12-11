@@ -53,6 +53,29 @@ def normalise_domain(raw: str) -> str:
     raw = (raw or "").strip().lower()
     raw = DOMAIN_ALIASES.get(raw, raw)
     return raw if raw in DOMAINS else (raw or "other")
+
+
+# 外部插件目录（Hermes plugin-catalog）用的分类名 → 我们的领域
+CATALOG_DOMAIN_MAP = {
+    "tools": "engineering",
+    "platform": "engineering",
+    "automation": "engineering",
+    "desktop": "productivity",
+    "models": "ml",
+    "memory": "agents",
+    "web": "web",
+    "voice": "media",
+    "media": "media",
+    "general": "other",
+    "data": "data",
+    "security": "security",
+    "finance": "finance",
+}
+
+
+def normalise_catalog_domain(raw: str) -> str:
+    raw = (raw or "").strip().lower().strip('"')
+    return CATALOG_DOMAIN_MAP.get(raw) or normalise_domain(raw)
 FRONTMATTER_RE = re.compile(r"\n---\s*\n")
 
 # frontmatter 允许的顶层键（其余进 extra，防止脏字段污染索引）

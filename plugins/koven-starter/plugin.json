@@ -2,7 +2,7 @@
  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
  "name": "koven-starter",
  "version": "0.1.0",
- "description": "Starter bundle: skill authoring and repo ops skills, plus the Notion and Linear MCP servers wired in.",
+ "description": "Starter bundle: skill authoring and repo ops skills for maintaining a skill source.",
  "author": {
   "name": "Koven"
  },

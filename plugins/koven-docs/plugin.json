@@ -2,7 +2,7 @@
  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
  "name": "koven-docs",
  "version": "0.1.0",
- "description": "Document pipeline bundle: PDF and Word handling plus the skill-creator workflow, no connectors required.",
+ "description": "Document pipeline bundle: PDF and Word handling plus the skill-creator workflow.",
  "author": {
   "name": "Koven"
  },

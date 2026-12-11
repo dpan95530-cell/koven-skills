@@ -50,6 +50,20 @@
 
 扁平目录的上游（anthropics/skills）没有领域子目录，在 `sources.json` 的 `category_map` 里按技能名逐个指定。
 
+## 外部插件目录的分类
+
+`catalog/plugins.json` 里的插件来自 Hermes 目录，上游自己有一套粗分类（`tools`、`desktop`、`platform`、`models`、`memory`、`voice`…）。入库时用 `skillfmt.CATALOG_DOMAIN_MAP` 归一到同一张领域表，**原始值保留在 `upstream_category`**，方便回溯：
+
+| 上游 | 领域 |
+|---|---|
+| `tools` / `platform` / `automation` | `engineering` |
+| `desktop` | `productivity` |
+| `models` | `ml` |
+| `memory` | `agents` |
+| `voice` | `media` |
+| `web` | `web` |
+| `general` | `other` |
+
 ## 加新领域的规则
 
 先证明现有领域装不下（`other` 里有 ≥3 个同类技能），再把名字加进 `skillfmt.DOMAINS` 和本表。领域只增不改名——改名会打断下游的筛选配置。

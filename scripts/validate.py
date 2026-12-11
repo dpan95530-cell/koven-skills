@@ -288,6 +288,8 @@ def _check_catalog(root: Path, report: Report) -> None:
             report.error("E054", where, "sha 必须是 40 位小写 commit sha（不能用分支/短 sha）")
         if item.get("tier") not in ("official", "verified", "community"):
             report.error("E055", where, f"tier 非法：{item.get('tier')!r}")
+        if item.get("category") not in DOMAINS:
+            report.error("E056", where, f"category {item.get('category')!r} 不在领域表里")
 
 
 def run(root: Path = ROOT) -> Report:
