@@ -207,6 +207,31 @@ def _translate_item(item: dict, cache: dict) -> tuple[str, dict | None]:
     return item["key"], entry
 
 
+def apply_manual(cache: dict, root: Path) -> int:
+    """把 i18n/manual_zh.json 里人工/智能体写的译文覆盖进缓存（优先于机器翻译）。"""
+    path = root / "i18n" / "manual_zh.json"
+    if not path.is_file():
+        return 0
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return 0
+    entries = cache.setdefault("entries", {})
+    now = datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    applied = 0
+    for key, zh in (data.get("descriptions") or {}).items():
+        zh = str(zh).strip()
+        if not zh:
+            continue
+        entry = entries.setdefault(key, {"tags_zh": [], "src_sha": "", "updated_at": now})
+        entry["description_zh"] = zh
+        entry["provider"] = "hermes-agent"
+        entry["reviewed"] = True
+        entry["updated_at"] = now
+        applied += 1
+    return applied
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--update", action="store_true")
@@ -214,6 +239,8 @@ def main() -> int:
     ap.add_argument("--review", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--apply-manual", action="store_true",
+                    help="把 i18n/manual_zh.json 的人工译文覆盖进缓存")
     ap.add_argument("--retranslate-tags", action="store_true",
                     help="只重算 tags_zh（走技术词表，不重译 description）")
     args = ap.parse_args()
@@ -221,6 +248,13 @@ def main() -> int:
     cache = load_cache()
     entries = cache.setdefault("entries", {})
     items = collect(ROOT)
+
+    if args.apply_manual:
+        applied = apply_manual(cache, ROOT)
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        OUT.write_text(json.dumps(cache, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"人工译文已应用 {applied} 条")
+        return 0
 
     if args.retranslate_tags:
         glossary = cache.setdefault("tag_glossary", {})

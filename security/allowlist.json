@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "note": "人工复核过的例外（每条都要写理由+日期）。不加理由的放行会被 guard 忽略。",
+ "items": [
+  {
+   "uid": "hermes-official/agents/grok",
+   "rule": "pipe_to_shell",
+   "reason": "上游写的是官方安装器 x.ai/cli/install.sh，且同一文件明确建议优先用 npm install；不是技能自带的远程执行逻辑。",
+   "reviewed_at": "2026-12-11"
+  },
+  {
+   "uid": "hermes-official/agents/antigravity-cli",
+   "rule": "pipe_to_shell",
+   "reason": "上游给的是厂商 CLI 的官方安装命令，属于安装说明而非技能执行逻辑。",
+   "reviewed_at": "2026-12-11"
+  }
+ ]
+}

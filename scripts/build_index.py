@@ -42,6 +42,27 @@ CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "
 _LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
 
 
+def load_security(root: Path) -> dict:
+    """security/report.json → {uid: {verdict, findings}}，用于给每个条目打风险标签。"""
+    path = root / "security" / "report.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return data.get("items") or {}
+
+
+def _apply_security(entries: list[dict], report: dict, key_of) -> None:
+    for entry in entries:
+        item = report.get(key_of(entry)) or {}
+        verdict = item.get("verdict") or "unknown"
+        findings = item.get("findings") or []
+        entry["security"] = {"verdict": verdict, "findings": len(findings),
+                             "rules": sorted({f.get("rule", "") for f in findings if f.get("rule")})}
+
+
 def load_i18n(root: Path) -> dict:
     path = root / "i18n" / "zh.json"
     if not path.is_file():
@@ -164,6 +185,19 @@ def collect(root: Path = ROOT) -> dict:
     for bucket in (skills, plugins, connectors):
         bucket.sort(key=lambda e: e["identifier"])
     catalog = load_catalog(root)
+    security = load_security(root)
+    _apply_security(skills, security, lambda e: e.get("uid", ""))
+    _apply_security(plugins, security, lambda e: f"plugin:{e.get('name', '')}")
+    _apply_security(catalog, security, lambda e: f"catalog:{e.get('name', '')}")
+    # 被隔离的条目不进索引（等于不可安装），但要留下记录
+    for bucket in (skills, catalog):
+        kept = []
+        for entry in bucket:
+            if (entry.get("security") or {}).get("verdict") == "quarantined":
+                problems.append(f"quarantined: {entry.get('uid') or entry.get('identifier')}")
+                continue
+            kept.append(entry)
+        bucket[:] = kept
     translations = load_i18n(root)
     _apply_i18n(skills, translations, lambda e: e.get("uid", ""))
     _apply_i18n(plugins, translations, lambda e: f"plugin:{e.get('name', '')}")

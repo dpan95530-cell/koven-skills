@@ -21,6 +21,9 @@ jobs:
       - name: Install dev deps
         run: pip install --quiet pyyaml
 
+      - name: Security scan (block-level)
+        run: python3 scripts/guard.py --check
+
       - name: Validate skills
         run: python3 scripts/validate.py --strict
 

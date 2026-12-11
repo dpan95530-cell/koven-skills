@@ -45,19 +45,22 @@ rollback() {
 }
 trap rollback ERR
 
-echo "[maintain] 1/7 同步上游技能"
+echo "[maintain] 1/8 同步上游技能"
 python3 scripts/sync_upstream.py
 
-echo "[maintain] 2/7 同步插件目录（official + verified + portable community）"
+echo "[maintain] 2/8 同步插件目录（official + verified + portable community）"
 python3 scripts/sync_plugin_catalog.py --tier official --tier verified --tier community --portable-only
 
-echo "[maintain] 3/7 补中文字段（description_zh / tags_zh）"
+echo "[maintain] 3/8 补中文字段（description_zh / tags_zh）"
 python3 scripts/i18n.py --update
 
-echo "[maintain] 4/7 校验"
+echo "[maintain] 4/8 安全审查（block 级隔离，自有技能命中即失败）"
+python3 scripts/guard.py
+
+echo "[maintain] 5/8 校验"
 python3 scripts/validate.py --strict
 
-echo "[maintain] 5/7 提交内容（不含索引）"
+echo "[maintain] 6/8 提交内容（不含索引）"
 git add -A -- . ':(exclude)index.json' ':(exclude)index.slim.json'
 CONTENT_CHANGED=0
 if ! git diff --cached --quiet; then
@@ -68,7 +71,7 @@ if ! git diff --cached --quiet; then
 fi
 CONTENT_SHA="$(git rev-parse HEAD)"
 
-echo "[maintain] 6/7 用内容 sha 生成索引：${CONTENT_SHA:0:12}"
+echo "[maintain] 7/8 用内容 sha 生成索引：${CONTENT_SHA:0:12}"
 KOVEN_SOURCE_COMMIT="$CONTENT_SHA" python3 scripts/build_index.py
 python3 scripts/export.py --client all --check
 
@@ -83,7 +86,7 @@ fi
 
 COUNTS="$(python3 -c 'import json;d=json.load(open("index.json"));print("/".join(str(d["counts"][k]) for k in ("skills","plugins","catalog_plugins")))')"
 
-echo "[maintain] 7/7 合并 / 推送 / 打 tag"
+echo "[maintain] 8/8 合并 / 推送 / 打 tag"
 git checkout "$BASE_BRANCH" >/dev/null 2>&1
 git merge --ff-only "$BRANCH" >/dev/null
 git branch -d "$BRANCH" >/dev/null 2>&1 || true

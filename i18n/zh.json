@@ -3,7 +3,7 @@
  "provider": "google-gtx",
  "entries": {
   "koven/meta/repo-maintenance": {
-   "description_zh": "操作 koven-skills：同步上游、验证、重建索引、发布。",
+   "description_zh": "维护 koven-skills：同步上游、校验、重建索引、发布。",
    "tags_zh": [
     "技能",
     "运维",
@@ -15,12 +15,12 @@
     "上游聚合"
    ],
    "src_sha": "0993662bd9d39292",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:54:10Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "koven/meta/skill-authoring": {
-   "description_zh": "在 koven-skills 中编写或更新一项技能：布局、frontmatter、验证。",
+   "description_zh": "在本仓库编写或更新技能：目录结构、frontmatter、校验规则。",
    "tags_zh": [
     "技能",
     "创作",
@@ -31,12 +31,12 @@
     "索引"
    ],
    "src_sha": "a5660497b4c3bbee",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:54:10Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/agent-merge-conflict-arbiter": {
-   "description_zh": "两个代理之间合并冲突的中立仲裁者。",
+   "description_zh": "在两个智能体的改动冲突时充当中立仲裁，给出可执行的合并方案。",
    "tags_zh": [
     "多Agent",
     "Git",
@@ -45,12 +45,12 @@
     "仲裁"
    ],
    "src_sha": "697d0986d34d4781",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:10Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/antigravity-cli": {
-   "description_zh": "操作 Antigravity CLI (agy)：插件、身份验证、沙箱。",
+   "description_zh": "操作 Antigravity CLI（agy）：插件、认证、沙箱。",
    "tags_zh": [
     "编码代理",
     "反重力",
@@ -60,12 +60,12 @@
     "沙盒"
    ],
    "src_sha": "ee5c4cb2a28c46c1",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:10Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/blackbox": {
-   "description_zh": "将编码任务委托给 Blackbox AI 多模型 CLI。",
+   "description_zh": "把编码任务交给 Blackbox AI 多模型 CLI 执行。",
    "tags_zh": [
     "编码代理",
     "黑匣子",
@@ -74,12 +74,12 @@
     "多型号"
    ],
    "src_sha": "eef96fbd1e7b9488",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:11Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/dynamic-workflow": {
-   "description_zh": "代码中的计划扇出、对抗性验证、波浪。",
+   "description_zh": "用代码规划并行分发、对抗性验证与多轮推进。",
    "tags_zh": [
     "编排",
     "扇出",
@@ -92,12 +92,12 @@
     "活动"
    ],
    "src_sha": "59c4185790c28746",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:11Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/grok": {
-   "description_zh": "将编码委托给 xAI Grok Build CLI（功能、PR）。",
+   "description_zh": "把编码任务交给 xAI Grok Build CLI（做功能、提 PR）。",
    "tags_zh": [
     "编码代理",
     "格罗克",
@@ -107,12 +107,12 @@
     "自动化"
    ],
    "src_sha": "a7747000e9437237",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:47Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/opencode": {
-   "description_zh": "将编码委托给 OpenCode CLI（功能、PR 审查）。",
+   "description_zh": "把编码任务交给 OpenCode CLI（做功能、审 PR）。",
    "tags_zh": [
     "编码代理",
     "开放代码",
@@ -121,12 +121,12 @@
     "代码审查"
    ],
    "src_sha": "a0eb41dfae944ba5",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:47Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/agents/openhands": {
-   "description_zh": "将编码委托给 OpenHands CLI（与模型无关，LiteLLM）。",
+   "description_zh": "把编码任务交给 OpenHands CLI（模型无关，走 LiteLLM）。",
    "tags_zh": [
     "编码代理",
     "张开双手",
@@ -134,12 +134,12 @@
     "莱特法学硕士"
    ],
    "src_sha": "634d72ac4ec686b4",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:47Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/communication/one-three-one-rule": {
-   "description_zh": "1-3-1 决策摘要：问题、三个选项、一个选择。",
+   "description_zh": "1-3-1 决策简报：说清问题、给三个选项、推荐一个。",
    "tags_zh": [
     "沟通",
     "决策",
@@ -147,12 +147,12 @@
     "权衡"
    ],
    "src_sha": "d8f870a4bda3778e",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:47Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/ai-presenter-video": {
-   "description_zh": "从脚本+图像制作经过验证的人工智能演示视频。",
+   "description_zh": "用脚本加一张图，做出可验证的 AI 数字人播报视频。",
    "tags_zh": [
     "视频",
     "主持人",
@@ -163,12 +163,12 @@
     "有创造力的"
    ],
    "src_sha": "c37e8e808b4899ad",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:48Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/archify": {
-   "description_zh": "经过验证的交互式 HTML 图表，由上游维护。",
+   "description_zh": "生成经过校验的交互式 HTML 架构图（上游维护）。",
    "tags_zh": [
     "图表",
     "建筑学",
@@ -181,12 +181,12 @@
     "svg"
    ],
    "src_sha": "d6b3a6cca3ceabe3",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:48Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/ascii-art": {
-   "description_zh": "ASCII 艺术：pyfiglet、cowsay、boxes、image-to-ascii。",
+   "description_zh": "ASCII 艺术：pyfiglet、cowsay、boxes、图片转 ASCII。",
    "tags_zh": [
     "ASCII",
     "艺术",
@@ -200,12 +200,12 @@
     "盒子"
    ],
    "src_sha": "d26b06e4e33e19ff",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:48Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/auteur": {
-   "description_zh": "设计和构建电影级、获奖级网页。",
+   "description_zh": "设计并构建有电影感、获奖级水准的网页。",
    "tags_zh": [
     "网页设计",
     "电影般的",
@@ -215,24 +215,24 @@
     "前端"
    ],
    "src_sha": "b92eb69e8998cdd4",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:48Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/baoyu-article-illustrator": {
-   "description_zh": "文章插图：类型×风格×调色板一致性。",
+   "description_zh": "为文章配图：字体、风格、配色保持统一。",
    "tags_zh": [
     "文章插图",
     "有创造力的",
     "图像生成"
    ],
    "src_sha": "bcf736b3a1e6168f",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:48Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/baoyu-comic": {
-   "description_zh": "知识漫画：教育、传记、教程。",
+   "description_zh": "知识漫画（科普、传记、教程）。",
    "tags_zh": [
     "漫画",
     "知识漫画",
@@ -240,12 +240,12 @@
     "图像生成"
    ],
    "src_sha": "91e4ec69e19ac0ca",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:49Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/brag": {
-   "description_zh": "通过 Hyperframes 发布项目视频，由上游维护。",
+   "description_zh": "用 Hyperframes 做项目发布视频（上游维护）。",
    "tags_zh": [
     "视频",
     "启动视频",
@@ -255,12 +255,12 @@
     "共享副本"
    ],
    "src_sha": "515c7fa7d27c12c0",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:49Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/concept-diagrams": {
-   "description_zh": "以 HTML 形式生成扁平、简约的教育 SVG 视觉效果。",
+   "description_zh": "生成扁平、极简的教学型 SVG 图示（HTML 承载）。",
    "tags_zh": [
     "图表",
     "svg",
@@ -271,12 +271,12 @@
     "工程"
    ],
    "src_sha": "7058b3d44fb70dd7",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:50Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/creative-ideation": {
-   "description_zh": "通过创造性实践中的命名方法产生想法。",
+   "description_zh": "用创意实践中成熟的命名方法批量产出点子。",
    "tags_zh": [
     "有创造力的",
     "构思",
@@ -285,12 +285,12 @@
     "灵感"
    ],
    "src_sha": "2124f5f54e5f7524",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:50Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/design-md": {
-   "description_zh": "创作/验证/导出 Google 的 DESIGN.md 令牌规范文件。",
+   "description_zh": "编写、校验、导出 Google DESIGN.md 设计令牌规范。",
    "tags_zh": [
     "设计",
     "设计系统",
@@ -303,12 +303,12 @@
     "谷歌"
    ],
    "src_sha": "c7cc727307a41000",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:50Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/draw-your-font": {
-   "description_zh": "将手写照片转换为可安装的 TTF 字体。",
+   "description_zh": "把一张手写字照片做成可安装的 TTF 字体。",
    "tags_zh": [
     "字体",
     "手写",
@@ -319,12 +319,12 @@
     "有创造力的"
    ],
    "src_sha": "6c25810286859ed2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:51Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/excalidraw": {
-   "description_zh": "手绘 Excalidraw JSON 图表（arch、flow、seq）。",
+   "description_zh": "生成手绘风格的 Excalidraw JSON 图（架构、流程、时序）。",
    "tags_zh": [
     "Excalidraw",
     "图表",
@@ -334,12 +334,12 @@
     "JSON"
    ],
    "src_sha": "7deddf21efe25f75",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:51Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/hyperframes": {
-   "description_zh": "从 HTML 合成中渲染 MP4/WebM 视频。",
+   "description_zh": "把 HTML 合成渲染成 MP4 / WebM 视频。",
    "tags_zh": [
     "有创造力的",
     "视频",
@@ -349,12 +349,12 @@
     "动态图形"
    ],
    "src_sha": "7261bb7d21a4391a",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:51Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/impeccable": {
-   "description_zh": "前端设计指导，上游维护（无可挑剔）。",
+   "description_zh": "前端设计指导（上游 impeccable，随源更新）。",
    "tags_zh": [
     "设计",
     "前端",
@@ -364,12 +364,12 @@
     "防坡度"
    ],
    "src_sha": "7682d5ce5682b2c6",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/ip-as-logo": {
-   "description_zh": "设计最小的可爱 IP 吉祥物标记，在 32 像素下可读。",
+   "description_zh": "设计极简可爱的 IP 吉祥物标识，32px 下仍可辨识。",
    "tags_zh": [
     "标识",
     "吉祥物",
@@ -379,12 +379,12 @@
     "有创造力的"
    ],
    "src_sha": "8f569fa4461adeb1",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/kanban-video-orchestrator": {
-   "description_zh": "规划和运行多代理视频制作管道。",
+   "description_zh": "规划并运行多智能体视频生产流水线。",
    "tags_zh": [
     "视频",
     "看板",
@@ -393,12 +393,12 @@
     "生产管道"
    ],
    "src_sha": "810b5eb11f632271",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/meme-generation": {
-   "description_zh": "从带有 Pillow 文本叠加的模板创建 meme PNG。",
+   "description_zh": "用模板加 Pillow 文字叠加生成梗图 PNG。",
    "tags_zh": [
     "有创造力的",
     "模因",
@@ -406,12 +406,12 @@
     "图像"
    ],
    "src_sha": "35c25f210027a5e7",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/mono-color": {
-   "description_zh": "生成一种或两种墨水的编辑印刷海报图像。",
+   "description_zh": "生成单色或双色的编辑排版风格海报图。",
    "tags_zh": [
     "设计",
     "海报",
@@ -422,12 +422,12 @@
     "图像生成"
    ],
    "src_sha": "ff56d14717e210e8",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/pixel-art": {
-   "description_zh": "带时代调色板的像素艺术（NES、Game Boy、PICO-8）。",
+   "description_zh": "按年代调色板（NES、Game Boy、PICO-8）做像素画。",
    "tags_zh": [
     "有创造力的",
     "像素艺术",
@@ -440,12 +440,12 @@
     "视频"
    ],
    "src_sha": "fde6fc300271e1b1",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:52Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/pretext": {
-   "description_zh": "使用无 DOM 文本布局构建创意浏览器演示。",
+   "description_zh": "用不依赖 DOM 的文本排版做创意浏览器演示。",
    "tags_zh": [
     "创意编码",
     "排版",
@@ -457,12 +457,12 @@
     "动态排版"
    ],
    "src_sha": "54832bc20e90d980",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:53Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/simple-english": {
-   "description_zh": "将文本重写为 ASD-STE100 简化技术英语。",
+   "description_zh": "按 ASD-STE100 简化技术英语规范改写文本。",
    "tags_zh": [
     "写作",
     "文档",
@@ -473,12 +473,12 @@
     "防倾斜"
    ],
    "src_sha": "fe8e429f63d91e86",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:53Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/sketch": {
-   "description_zh": "一次性 HTML 模型：要比较 2-3 个设计变体。",
+   "description_zh": "快速出 2-3 个 HTML 设计稿做对比，用完即弃。",
    "tags_zh": [
     "草图",
     "小样",
@@ -492,12 +492,12 @@
     "比较"
    ],
    "src_sha": "a7a4a08a57f117c1",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:53Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/social-media-content-calendar": {
-   "description_zh": "规划多平台社交活动：从简报到发布。",
+   "description_zh": "规划多平台社媒排期：从简报排到发布。",
    "tags_zh": [
     "社交媒体",
     "内容日历",
@@ -505,12 +505,12 @@
     "出版"
    ],
    "src_sha": "937dd12ba2b1d609",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:54Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/system-atlas": {
-   "description_zh": "以 HTML 形式构建可探索的等距架构图集。",
+   "description_zh": "构建可探索的等距视角架构图谱（HTML）。",
    "tags_zh": [
     "建筑学",
     "图表",
@@ -518,12 +518,12 @@
     "文档"
    ],
    "src_sha": "45b905270649b9f2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:54Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/creative/tldraw-offline": {
-   "description_zh": "使用代理驱动和编写 tldraw 离线画布脚本。",
+   "description_zh": "用智能体驱动和脚本化离线 tldraw 画布。",
    "tags_zh": [
     "绘制",
     "画布",
@@ -532,12 +532,12 @@
     "图表化"
    ],
    "src_sha": "7db65b5de588ff29",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:55Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/data/jupyter-notebook": {
-   "description_zh": "通过实时 Jupyter 内核 (hamelnb) 进行迭代 Python。",
+   "description_zh": "通过常驻 Jupyter 内核做迭代式 Python 开发。",
    "tags_zh": [
     "Jupyter",
     "笔记本",
@@ -547,12 +547,12 @@
     "迭代的"
    ],
    "src_sha": "0756ed539e80f74a",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:55Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/devops/docker-management": {
-   "description_zh": "管理 Docker 容器、映像、卷和 Compose。",
+   "description_zh": "管理 Docker 容器、镜像、卷与 Compose。",
    "tags_zh": [
     "Docker",
     "容器",
@@ -565,12 +565,12 @@
     "调试"
    ],
    "src_sha": "836cd02c5240ba25",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:55Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/devops/pinggy-tunnel": {
-   "description_zh": "通过 Pinggy 通过 SSH 零安装本地主机隧道。",
+   "description_zh": "通过 Pinggy 用 SSH 建零安装的本地端口隧道。",
    "tags_zh": [
     "平吉",
     "隧道",
@@ -580,12 +580,12 @@
     "本地主机"
    ],
    "src_sha": "3aa31cf60d7e6710",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:55Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/devops/setup-wizard-generator": {
-   "description_zh": "生成一个 bash 向导，指导人们完成手动设置。",
+   "description_zh": "生成引导人工完成手工配置的 bash 向导。",
    "tags_zh": [
     "向导",
     "设置",
@@ -597,12 +597,12 @@
     "人在回路"
    ],
    "src_sha": "d6e1d0a8d8ed918f",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:56Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/devops/watchers": {
-   "description_zh": "使用水印去重功能轮询 RSS、JSON API 和 GitHub。",
+   "description_zh": "轮询 RSS、JSON API 与 GitHub，按水位去重。",
    "tags_zh": [
     "计划任务",
     "轮询",
@@ -613,12 +613,12 @@
     "监控"
    ],
    "src_sha": "079b00afab29ea45",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:56Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/email/agentmail": {
-   "description_zh": "当客服人员需要 AgentMail CLI 电子邮件收件箱时使用。",
+   "description_zh": "用 AgentMail CLI 给智能体开邮箱、收发与整理邮件。",
    "tags_zh": [
     "邮件",
     "命令行",
@@ -626,12 +626,12 @@
     "沟通"
    ],
    "src_sha": "4d2ccc8c4476ee95",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:57Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/ast-grep": {
-   "description_zh": "通过 ast-grep 进行 AST 感知结构代码搜索和重写。",
+   "description_zh": "用 ast-grep 做 AST 级别的结构化代码搜索与改写。",
    "tags_zh": [
     "AST",
     "代码修改器",
@@ -642,12 +642,12 @@
     "树保姆"
    ],
    "src_sha": "e8cece0825476775",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:57Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/code-wiki": {
-   "description_zh": "为任何代码库生成 wiki 文档 + 美人鱼图。",
+   "description_zh": "为任意代码库生成 wiki 文档与 Mermaid 图。",
    "tags_zh": [
     "文档",
     "美人鱼",
@@ -657,12 +657,12 @@
     "代码分析"
    ],
    "src_sha": "481211fdd3d74b60",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:57Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/fastmcp": {
-   "description_zh": "构建、测试和部署 Python MCP 服务器。",
+   "description_zh": "用 Python 构建、测试并部署 MCP 服务器。",
    "tags_zh": [
     "MCP",
     "快速MCP",
@@ -673,12 +673,12 @@
     "部署"
    ],
    "src_sha": "8b3e5652eb53fc3e",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:57Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/grill-me": {
-   "description_zh": "实施前的对抗性计划访谈。",
+   "description_zh": "动手前先对方案做一轮对抗式盘问。",
    "tags_zh": [
     "规划",
     "对抗性的",
@@ -689,12 +689,12 @@
     "结盟"
    ],
    "src_sha": "cc424793904c0d31",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:57Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/mcporter": {
-   "description_zh": "从终端列出、验证和调用 MCP 服务器/工具。",
+   "description_zh": "在终端列出、授权并调用 MCP 服务器与工具。",
    "tags_zh": [
     "MCP",
     "工具",
@@ -703,12 +703,12 @@
     "互操作性"
    ],
    "src_sha": "ca81ed40a7d81755",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:58Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/node-inspect-debugger": {
-   "description_zh": "通过 --inspect + Chrome DevTools 协议 CLI 调试 Node.js。",
+   "description_zh": "通过 --inspect 与 Chrome DevTools 协议 CLI 调试 Node.js。",
    "tags_zh": [
     "调试",
     "节点js",
@@ -718,12 +718,12 @@
     "ui-tui"
    ],
    "src_sha": "f69aaefb664fe865",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:58Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/pr-lens": {
-   "description_zh": "将代码更改绘制为动画架构/数据流 SVG。",
+   "description_zh": "把代码改动画成动起来的架构/数据流 SVG。",
    "tags_zh": [
     "图表",
     "拉取请求",
@@ -731,12 +731,12 @@
     "svg"
    ],
    "src_sha": "ec3a9af29f68f0af",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:59Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/python-debugpy": {
-   "description_zh": "调试 Python：pdb REPL + debugpy 远程 (DAP)。",
+   "description_zh": "调试 Python：pdb 交互 + debugpy 远程（DAP）。",
    "tags_zh": [
     "调试",
     "Python",
@@ -747,12 +747,12 @@
     "尸检"
    ],
    "src_sha": "a542e3de69a586c2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:58Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/rest-graphql-debug": {
-   "description_zh": "调试 REST/GraphQL API：状态代码、身份验证、模式、重现。",
+   "description_zh": "调试 REST/GraphQL 接口：状态码、认证、schema、最小复现。",
    "tags_zh": [
     "接口",
     "休息",
@@ -764,12 +764,12 @@
     "一体化"
    ],
    "src_sha": "39baf96126869a1c",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:59Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/engineering/subagent-driven-development": {
-   "description_zh": "通过 delegate_task 子代理执行计划（两阶段审查）。",
+   "description_zh": "用 delegate_task 子代理执行计划，两阶段评审。",
    "tags_zh": [
     "委派",
     "子智能体",
@@ -778,12 +778,12 @@
     "平行线"
    ],
    "src_sha": "0cd33c2b0d2e9da2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:59Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/3-statement-model": {
-   "description_zh": "在 Excel 中构建集成的 IS/BS/CF 财务工作簿。",
+   "description_zh": "在 Excel 中搭建三表联动的财务模型（利润表/资产负债表/现金流量表）。",
    "tags_zh": [
     "金融",
     "三句话",
@@ -795,12 +795,12 @@
     "建模"
    ],
    "src_sha": "6284e08db9742fae",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:59Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/comps-analysis": {
-   "description_zh": "在 Excel 中构建可比公司估值工作簿。",
+   "description_zh": "在 Excel 中搭建可比公司估值模型。",
    "tags_zh": [
     "金融",
     "估值",
@@ -811,12 +811,12 @@
     "投资银行"
    ],
    "src_sha": "c97c66ac30e7722c",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:54:59Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/dcf-model": {
-   "description_zh": "在 Excel 中构建贴现现金流评估工作簿。",
+   "description_zh": "在 Excel 中搭建贴现现金流（DCF）估值模型。",
    "tags_zh": [
     "金融",
     "估值",
@@ -827,12 +827,12 @@
     "投资银行"
    ],
    "src_sha": "f38903119271f8c3",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:55:00Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/excel-author": {
-   "description_zh": "通过 openpyxl 构建无头的可审计财务工作簿。",
+   "description_zh": "用 openpyxl 无界面生成可审计的财务工作簿。",
    "tags_zh": [
     "Excel",
     "openpyxl",
@@ -841,12 +841,12 @@
     "建模"
    ],
    "src_sha": "394a11575c5a0671",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:00Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/lbo-model": {
-   "description_zh": "在 Excel 中使用 IRR/MOIC 构建杠杆收购工作簿。",
+   "description_zh": "在 Excel 中搭建 LBO 杠杆收购模型，含 IRR/MOIC。",
    "tags_zh": [
     "金融",
     "估值",
@@ -857,12 +857,12 @@
     "建模"
    ],
    "src_sha": "8c12a87cf35b1070",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:00Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/merger-model": {
-   "description_zh": "在 Excel 中构建并购增值/稀释工作簿。",
+   "description_zh": "在 Excel 中搭建并购增厚/摊薄（accretion/dilution）模型。",
    "tags_zh": [
     "金融",
     "m 和 a",
@@ -874,12 +874,12 @@
     "投资银行"
    ],
    "src_sha": "89f44115092e3dcb",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:01Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/polymarket": {
-   "description_zh": "查询Polymarket：市场、价格、订单、历史。",
+   "description_zh": "查询 Polymarket：市场、价格、订单簿、历史成交。",
    "tags_zh": [
     "综合市场",
     "预测市场",
@@ -887,12 +887,12 @@
     "交易"
    ],
    "src_sha": "1d6cb99c077ad636",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:01Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/pptx-author": {
-   "description_zh": "使用 python-pptx 构建无头 PowerPoint 幻灯片。",
+   "description_zh": "用 python-pptx 无界面生成演示文稿。",
    "tags_zh": [
     "PowerPoint",
     "PPT",
@@ -901,12 +901,12 @@
     "金融"
    ],
    "src_sha": "3a716b515c1ca972",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:01Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/finance/stocks": {
-   "description_zh": "通过雅虎进行股票报价、历史记录、搜索、比较、加密。",
+   "description_zh": "股票行情、历史、检索、对比与加密资产（Yahoo 数据源）。",
    "tags_zh": [
     "股票",
     "金融",
@@ -915,12 +915,12 @@
     "投资"
    ],
    "src_sha": "3f96090e59589622",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:02Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/health/fitness-nutrition": {
-   "description_zh": "通过 wger/USDA 进行锻炼计划、宏指令和身体指标。",
+   "description_zh": "训练计划、宏量营养与身体指标（wger / USDA）。",
    "tags_zh": [
     "健康",
     "营养",
@@ -929,12 +929,12 @@
     "饮食"
    ],
    "src_sha": "6b733ae08eb2661d",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:02Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/media/gif-search": {
-   "description_zh": "通过curl + jq 从 Tenor 搜索/下载 GIF。",
+   "description_zh": "用 curl + jq 从 Tenor 搜索并下载 GIF。",
    "tags_zh": [
     "GIF",
     "媒体",
@@ -943,12 +943,12 @@
     "接口"
    ],
    "src_sha": "d88e3b9a57a40ce3",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:02Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/media/songsee": {
-   "description_zh": "通过 CLI 的音频频谱图/功能（梅尔、色度、MFCC）。",
+   "description_zh": "用命令行生成音频频谱与特征（mel、chroma、MFCC）。",
    "tags_zh": [
     "音频",
     "可视化",
@@ -957,12 +957,12 @@
     "分析"
    ],
    "src_sha": "a1912f3621c06099",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:02Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/payments/stripe-link-cli": {
-   "description_zh": "通过 Stripe Link 进行代理付款 — 卡、SPT、批准。",
+   "description_zh": "用 Stripe Link 做智能体支付：卡、SPT、审批流。",
    "tags_zh": [
     "支付",
     "条纹",
@@ -971,12 +971,12 @@
     "最大功率点"
    ],
    "src_sha": "8853ebea18d38bfa",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/payments/stripe-projects": {
-   "description_zh": "通过 Stripe 项目提供 SaaS 服务 + 同步信用。",
+   "description_zh": "用 Stripe Projects 开通 SaaS 服务并同步凭据。",
    "tags_zh": [
     "支付",
     "条纹",
@@ -985,12 +985,12 @@
     "基础设施"
    ],
    "src_sha": "ad4d1b99ee795e85",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/productivity/canvas": {
-   "description_zh": "通过 API 令牌获取 Canvas LMS 课程和作业。",
+   "description_zh": "用 API token 拉取 Canvas LMS 的课程与作业。",
    "tags_zh": [
     "画布",
     "学习管理系统",
@@ -999,12 +999,12 @@
     "作业"
    ],
    "src_sha": "1b85f89bde7341d2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/productivity/decision-questionnaire": {
-   "description_zh": "将无法回答的决定变成调查问卷文档。",
+   "description_zh": "把无法直接回答的决策变成一份可填的问卷。",
    "tags_zh": [
     "问卷调查",
     "决定",
@@ -1014,12 +1014,12 @@
     "沟通"
    ],
    "src_sha": "aa632c476e59ff97",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/productivity/here-now": {
-   "description_zh": "将网站发布到 {slug}.here.now 并将文件存储在云端硬盘中。",
+   "description_zh": "把站点发布到 {slug}.here.now，并把文件存进 Drives。",
    "tags_zh": [
     "此时此地",
     "发布",
@@ -1033,12 +1033,12 @@
     "存储"
    ],
    "src_sha": "ca72912f3a6c589a",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/productivity/live-dashboard": {
-   "description_zh": "从实时来源构建自我更新的仪表板。",
+   "description_zh": "用实时数据源搭建自动更新的看板。",
    "tags_zh": [
     "仪表板",
     "监控",
@@ -1047,12 +1047,12 @@
     "报告"
    ],
    "src_sha": "f6a6a05e1ba1970c",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/productivity/siyuan": {
-   "description_zh": "通过API查询和编辑思源知识库。",
+   "description_zh": "通过 API 查询和编辑思源笔记知识库。",
    "tags_zh": [
     "思源",
     "笔记",
@@ -1061,12 +1061,12 @@
     "接口"
    ],
    "src_sha": "9798380a7e9b3d16",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:03Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/blogwatcher": {
-   "description_zh": "通过 blogwatcher-cli 工具监控博客和 RSS/Atom 源。",
+   "description_zh": "用 blogwatcher-cli 监控博客与 RSS/Atom 更新。",
    "tags_zh": [
     "RSS",
     "博客",
@@ -1074,12 +1074,12 @@
     "监控"
    ],
    "src_sha": "bc3dc6b5d5259aac",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:04Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/domain-intel": {
-   "description_zh": "子域、SSL 证书、WHOIS 和 DNS 的被动侦察。",
+   "description_zh": "被动侦察子域名、SSL 证书、WHOIS 与 DNS。",
    "tags_zh": [
     "域名",
     "开源情报",
@@ -1087,12 +1087,12 @@
     "研究"
    ],
    "src_sha": "cad02f3a2c3f4ef4",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:04Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/gitnexus-explorer": {
-   "description_zh": "提供交互式代码库知识图 Web UI。",
+   "description_zh": "启动可交互的代码库知识图谱 Web UI。",
    "tags_zh": [
     "吉特联索斯",
     "代码智能",
@@ -1100,12 +1100,12 @@
     "可视化"
    ],
    "src_sha": "99787aababb0f8be",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:04Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/llm-wiki": {
-   "description_zh": "Karpathy 的 LLM Wiki：构建/查询互连 Markdown 知识库。",
+   "description_zh": "Karpathy 的 LLM Wiki 方法：构建并查询互链 Markdown 知识库。",
    "tags_zh": [
     "维基百科",
     "知识库",
@@ -1115,12 +1115,12 @@
     "破布替代品"
    ],
    "src_sha": "1ec6b65b27da4645",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:05Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/osint-investigation": {
-   "description_zh": "通过公共记录和制裁数据追踪资金。",
+   "description_zh": "通过公共记录与制裁名单追踪资金流向。",
    "tags_zh": [
     "开源情报",
     "调查",
@@ -1134,12 +1134,12 @@
     "新闻学"
    ],
    "src_sha": "dc64aa12c891733e",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:55:05Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/research-paper-writing": {
-   "description_zh": "为 NeurIPS/ICML/ICLR 撰写 ML 论文：设计→提交。",
+   "description_zh": "写 NeurIPS/ICML/ICLR 论文：从设计到投稿。",
    "tags_zh": [
     "研究",
     "论文写作",
@@ -1157,12 +1157,12 @@
     "统计分析"
    ],
    "src_sha": "279a93569b418153",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:05Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/rss-feeds": {
-   "description_zh": "阅读 RSS、Atom、JSON 提要；发现页面后面的提要。",
+   "description_zh": "读取 RSS/Atom/JSON 订阅源，并能从网页里发现订阅地址。",
    "tags_zh": [
     "RSS",
     "原子",
@@ -1173,12 +1173,12 @@
     "发布"
    ],
    "src_sha": "5c4f96031b6c731a",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:06Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/research/scrapling": {
-   "description_zh": "通过隐身浏览和绕过 Cloudflare 抓取网站。",
+   "description_zh": "用隐蔽浏览与 Cloudflare 绕过能力抓取站点。",
    "tags_zh": [
     "网页抓取",
     "浏览器",
@@ -1188,12 +1188,12 @@
     "蜘蛛"
    ],
    "src_sha": "9cd74861d083422e",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:06Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/security/1password": {
-   "description_zh": "设置 op CLI、登录、读取或注入机密。",
+   "description_zh": "配置 op CLI、登录并读取或注入密钥。",
    "tags_zh": [
     "安全",
     "密钥",
@@ -1202,9 +1202,9 @@
     "命令行"
    ],
    "src_sha": "57d2eb87388365eb",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:06Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/security/oss-forensics": {
    "description_zh": "GitHub 供应链取证：恢复、IOC、报告。",
@@ -1215,12 +1215,12 @@
     "供应链"
    ],
    "src_sha": "02be61fbbe7e6a5e",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:06Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/security/sherlock": {
-   "description_zh": "在 400 多个平台上查找某个用户名的帐户。",
+   "description_zh": "用用户名在 400+ 平台上查账号。",
    "tags_zh": [
     "开源情报",
     "安全",
@@ -1229,12 +1229,12 @@
     "侦察"
    ],
    "src_sha": "0ce7988aa005b02e",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:07Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/social/reddit-reading": {
-   "description_zh": "阅读 Reddit：子版块、搜索、话题、用户。没有浏览器。",
+   "description_zh": "读 Reddit：版块、搜索、主题串、用户（不需要浏览器）。",
    "tags_zh": [
     "红迪网",
     "社交媒体",
@@ -1243,12 +1243,12 @@
     "社区"
    ],
    "src_sha": "2e28229e976fe9ec",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:07Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/testing/adversarial-ux-test": {
-   "description_zh": "扮演敌对用户的角色来查找和分类用户体验痛点。",
+   "description_zh": "扮演敌意用户，找出并分级 UX 痛点。",
    "tags_zh": [
     "质量保障",
     "体验",
@@ -1259,12 +1259,12 @@
     "用户测试"
    ],
    "src_sha": "07a7e5701b091124",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:07Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web/cloudflare-temporary-deploy": {
-   "description_zh": "通过 wrangler --temporary 实时部署 Worker，无需帐户。",
+   "description_zh": "用 wrangler --temporary 免账号临时部署一个 Worker。",
    "tags_zh": [
     "Cloudflare",
     "工人",
@@ -1276,12 +1276,12 @@
     "网络开发"
    ],
    "src_sha": "13a661370a516c34",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:07Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web/har-derived-api-client": {
-   "description_zh": "将站点的 XHR 记录到 HAR 中，派生 HTTP 客户端。",
+   "description_zh": "把站点的 XHR 录成 HAR，据此推导出一个 HTTP 客户端。",
    "tags_zh": [
     "浏览器",
     "哈尔",
@@ -1290,12 +1290,12 @@
     "Playwright"
    ],
    "src_sha": "9286b0493debc384",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:08Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web/page-agent": {
-   "description_zh": "在 Web 应用程序中嵌入页内自然语言 GUI 副驾驶。",
+   "description_zh": "在网页应用里嵌入页内自然语言 GUI 助手。",
    "tags_zh": [
     "网络",
     "javascript",
@@ -1308,12 +1308,12 @@
     "SaaS"
    ],
    "src_sha": "833cc7c3079d06bc",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:08Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web/publish-site": {
-   "description_zh": "版本控制站点部署到 GitHub/Cloudflare/Netlify Pages。",
+   "description_zh": "把站点按版本发布到 GitHub / Cloudflare / Netlify Pages。",
    "tags_zh": [
     "发布",
     "部署",
@@ -1327,12 +1327,12 @@
     "网络开发"
    ],
    "src_sha": "91891eb4d2035db9",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:09Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web/scrollcraft": {
-   "description_zh": "高级滚动驱动的登陆页面；滚动=时间线。",
+   "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
    "tags_zh": [
     "网络开发",
     "登陆页面",
@@ -1342,12 +1342,12 @@
     "前端"
    ],
    "src_sha": "adc7aa316ecefc17",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:10Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web3/evm": {
-   "description_zh": "只读 EVM 客户端：跨 8 个链的钱包、代币、gas。",
+   "description_zh": "只读 EVM 客户端：8 条链上的钱包、代币与 gas。",
    "tags_zh": [
     "EVM",
     "以太坊",
@@ -1369,12 +1369,12 @@
     "安全"
    ],
    "src_sha": "390e3cbfbe674cb4",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:10Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web3/hyperliquid": {
-   "description_zh": "超流动市场数据、账户历史、交易回顾。",
+   "description_zh": "Hyperliquid 行情数据、账户历史与交易复盘。",
    "tags_zh": [
     "Hyperliquid",
     "区块链",
@@ -1385,12 +1385,12 @@
     "DeFi"
    ],
    "src_sha": "831b1199e2ec1089",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:55:11Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "hermes-official/web3/solana": {
-   "description_zh": "查询以美元计价的 Solana 钱包、代币、交易和 NFT。",
+   "description_zh": "查询 Solana 钱包、代币、交易与 NFT（折算美元）。",
    "tags_zh": [
     "Solana",
     "区块链",
@@ -1401,156 +1401,156 @@
     "NFT"
    ],
    "src_sha": "7ca3994313165b34",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:11Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/creative/algorithmic-art": {
-   "description_zh": "使用具有种子随机性和交互式参数探索的 p5.js 创建算法艺术。当用户请求使用代码、生成艺术、算法艺术、流场或粒子系统创建艺术时，请使用此选项。创建原创的算法艺术而不是复制现有艺术家的作品，以避免侵犯版权。",
+   "description_zh": "用 p5.js 创作算法艺术，带随机种子与可交互参数探索。",
    "tags_zh": [
     "其他",
     "有创造力的"
    ],
    "src_sha": "3bcff68ab8b73118",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:11Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/design/brand-guidelines": {
-   "description_zh": "将 Anthropic 的官方品牌颜色和版式应用于任何可能受益于 Anthropic 外观和感觉的人工制品。当品牌颜色或风格指南、视觉格式或公司设计标准适用时使用它。",
+   "description_zh": "把 Anthropic 官方配色与字体套用到各类产出物上。",
    "tags_zh": [
     "设计"
    ],
    "src_sha": "ac63e32538a74a66",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:11Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/design/frontend-design": {
-   "description_zh": "在构建新 UI 或重塑现有 UI 时提供独特、有意的视觉设计指南。有助于美学方向、排版以及做出不被视为模板默认值的选择。",
+   "description_zh": "新建或改造 UI 时的视觉设计指导：方向、字体与细节。",
    "tags_zh": [
     "设计"
    ],
    "src_sha": "61724d87a1752626",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/design/theme-factory": {
-   "description_zh": "用于为具有主题的工件设计样式的工具包。这些工件可以是幻灯片、文档、报告、HTML 登录页面等。有 10 个带有颜色/字体的预设主题，您可以将它们应用于已创建的任何工件，或者可以即时生成新主题。",
+   "description_zh": "给幻灯片、文档、报告、落地页统一套主题（内置 10 套）。",
    "tags_zh": [
     "设计"
    ],
    "src_sha": "40b90114408f9b6c",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/documents/doc-coauthoring": {
-   "description_zh": "指导用户完成共同创作文档的结构化工作流程。当用户想要编写文档、提案、技术规范、决策文档或类似的结构化内容时使用。此工作流程可帮助用户高效地传输上下文、通过迭代细化内容并验证文档是否适合读者。当用户提到编写文档、创建提案、起草规范或类似的文档任务时触发。",
+   "description_zh": "按结构化流程陪用户共写文档、提案、技术方案与决策记录。",
    "tags_zh": [
     "文档"
    ],
    "src_sha": "480fa916378f623b",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/documents/docx": {
-   "description_zh": "每当用户想要创建、阅读、编辑或操作 Word 文档（.docx 文件）或 Word 模板（.dotx 文件）时，请使用此技能。触发因素包括：提及“Word doc”、“word 文档”、“.docx”、“.dotx”，或要求生成具有目录、标题、页码或信头等格式的专业文档。还可以在从 .docx 或 .dotx 文件中提取或重新组织内容、在文档中插入或替换图像、在 Word 文件中执行查找和替换、处理跟踪的更改或注释或将内容转换为精美的 Word 文档时使用。如果用户要求“报告”、“备忘录”、“信件”、“模板”或类似的 Word 或 .docx 文件形式的可交付成果，请使用此技能。请勿用于 PDF、电子表格、Google 文档或一般编码任务",
+   "description_zh": "创建、读取、编辑 Word 文档（.docx/.dotx）：排版、表格、批注、模板。",
    "tags_zh": [
     "文档"
    ],
    "src_sha": "204081a75c3a6583",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/documents/pdf": {
-   "description_zh": "当用户想要对 PDF 文件执行任何操作时，请使用此技能。这包括从 PDF 中读取或提取文本/表格、将多个 PDF 组合或合并为一个、拆分 PDF、旋转页面、添加水印、创建新 PDF、填写 PDF 表单、加密/解密 PDF、提取图像以及对扫描的 PDF 进行 OCR 使其可搜索。如果用户提到 .pdf 文件或要求生成一个，请使用此技能。",
+   "description_zh": "读写 PDF：提取文本表格、合并拆分、填表单、加水印、加密、OCR。",
    "tags_zh": [
     "文档"
    ],
    "src_sha": "f18aef9a65004833",
-   "provider": "google-gtx",
+   "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/documents/pptx": {
-   "description_zh": "每当以任何方式涉及 .pptx 或 .potx 文件时（作为输入、输出或两者），都可以使用此技能。这包括：创建幻灯片、宣传材料或演示文稿；从任何 .pptx 或 .potx 文件中读取、解析或提取文本（即使提取的内容将在其他地方使用，例如在电子邮件或摘要中）；编辑、修改或更新现有演示文稿；合并或拆分幻灯片文件；使用模板 (.potx)、布局、演讲者备注或评论。每当用户提到“甲板”、“幻灯片”、“演示文稿”或引用 .pptx 或 .potx 文件名时触发，无论他们随后计划如何处理内容。如果需要打开、创建或触摸 .pptx 或 .potx 文件，请使用此技能。",
+   "description_zh": "只要涉及 .pptx/.potx（输入或输出）就用它：做演示、改版式、提文字与图片。",
    "tags_zh": [
     "文档"
    ],
    "src_sha": "27f7a9efa6160df2",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:12Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/documents/xlsx": {
-   "description_zh": "当电子表格文件是主要输入或输出时，请使用此技能。这意味着用户想要执行的任何任务： 打开、读取、编辑或修复现有 .xlsx、.xlsm、.xltx、.csv 或 .tsv 文件（例如，添加列、计算公式、格式化、制图、清理混乱数据）；从头开始或从其他数据源创建新的电子表格；或在表格文件格式之间进行转换。特别是当用户通过名称或路径引用电子表格文件（甚至是随意地引用（例如“我下载的 xlsx”））并希望对其执行某些操作或从中生成某些内容时，尤其会触发。还可以触发清理或重组混乱的表格数据文件（格式错误的行、错误的标题、垃圾数据）到正确的电子表格中。可交付成果必须是电子表格文件。当主要交付药物时不要触发",
+   "description_zh": "以表格文件为主要输入或输出时用它：读、改、修、算、格式化 Excel。",
    "tags_zh": [
     "数据库",
     "文档"
    ],
    "src_sha": "8c5e711140426417",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:13Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/engineering/claude-api": {
-   "description_zh": "Claude API / Anthropic SDK 的参考 — 模型 ID、定价、参数、流媒体、工具使用、MCP、代理、缓存、令牌计数、模型迁移。 TRIGGER — 在打开目标文件之前读取；不要跳过，因为它“看起来像一句单行话”——无论何时：提示以任何形式命名 Claude/Anthropic（Claude、Anthropic、Fable、Opus、Sonnet、Haiku、`anthropic`、`@anthropic-ai`、`claude-*`、`us.anthropic.*`、`[1m]`）；用户询问 LLM（定价/模型选择/限制/缓存）——从不凭记忆回答；或者任务是 LLM 形状，未声明提供者（代理/MCP/工具定义/多代理/RAG/LLM 判断/计算机使用；通过 NL 生成/汇总/提取/分类/重写/转换；调试拒绝/截止/流/工具调用/令牌）。仅当正在处理另一个提供商时跳过（",
+   "description_zh": "Claude API / Anthropic SDK 参考：模型 ID、定价、参数、流式、工具调用、MCP、缓存、迁移。",
    "tags_zh": [
     "智能体",
     "工程"
    ],
    "src_sha": "e071fbca12bd9cc9",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:13Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/engineering/mcp-builder": {
-   "description_zh": "创建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在构建 MCP 服务器以集成外部 API 或服务时使用，无论是使用 Python (FastMCP) 还是 Node/TypeScript (MCP SDK)。",
+   "description_zh": "指导写出高质量 MCP 服务器，让大模型通过设计良好的工具调用外部服务。",
    "tags_zh": [
     "人工智能模型",
     "工程"
    ],
    "src_sha": "ede1803c108bc160",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:13Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/meta/skill-creator": {
-   "description_zh": "创建新技能、修改和改进现有技能以及衡量技能绩效。当用户想要从头开始创建技能、编辑或优化现有技能、运行评估来测试技能、通过方差分析对技能性能进行基准测试或优化技能描述以提高触发准确性时使用。",
+   "description_zh": "新建技能、改进已有技能并测量效果：写、评、优化触发描述。",
    "tags_zh": [
     "测试",
     "元"
    ],
    "src_sha": "fae96e31f57f9ec5",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:14Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/web/web-artifacts-builder": {
-   "description_zh": "使用现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建精致的多组件 claude.ai HTML 工件的工具套件。用于需要状态管理、路由或 shadcn/ui 组件的复杂工件 - 不适用于简单的单文件 HTML/JSX 工件。",
+   "description_zh": "用 React、Tailwind、shadcn/ui 搭建复杂多组件 HTML 产物。",
    "tags_zh": [
     "人工智能模型",
     "网络"
    ],
    "src_sha": "2792321f62f8631a",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:14Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "anthropic-skills/web/webapp-testing": {
-   "description_zh": "使用 Playwright 与本地 Web 应用程序交互并测试本地 Web 应用程序的工具包。支持验证前端功能、调试 UI 行为、捕获浏览器屏幕截图以及查看浏览器日志。",
+   "description_zh": "用 Playwright 操作并测试本地 Web 应用：验证功能、调 UI、截图、看日志。",
    "tags_zh": [
     "测试",
     "网络"
    ],
    "src_sha": "9cdaa077d06bc11c",
-   "provider": "google-gtx",
-   "reviewed": false,
-   "updated_at": "2026-12-11T05:55:14Z"
+   "provider": "hermes-agent",
+   "reviewed": true,
+   "updated_at": "2026-12-11T06:10:07Z"
   },
   "plugin:koven-docs": {
    "description_zh": "文档管道捆绑包：PDF 和 Word 处理以及技能创建者工作流程。",
@@ -1596,7 +1596,7 @@
    "description_zh": "夜间确定性记忆巩固（“梦想”）：用人类在不同日子实际所说的内容来证实候选事实，提出少数值得保留的逐字编辑锚点，询问过时的记忆条目是否仍然有效，并且仅在有工作时唤醒代理 - 包括接近其字符限制的内存文件。事实来源：全息存储、SQLite 或 JSONL 导出，或无。秘密和指令由梦自己的规则以及全息插件屏幕的逐字副本（scripts/holo_screen.py，MIT，同一维护者）筛选，在任何内容到达内存、报告或模型之前应用于存储的事实和人类消息。便携式代理插件 v1 包（plugin.json + Skills/）；没有工具、挂钩、中间件或环境变量。披露 — 默认情况下 t",
    "tags_zh": [
     "智能体",
-    "测试"
+    "交易"
    ],
    "src_sha": "5772db35ac21e53c",
    "provider": "google-gtx",
@@ -1747,7 +1747,7 @@
    "description_zh": "Adwave 通过其托管的 MCP 服务器提供自助广告。从企业网站制作广告，并通过预付费钱包在流媒体电视、Meta、Google 搜索、YouTube 和 Reddit 上投放广告（仅限美国和加拿大）。 Portable Agent Plugins v1 包包含一项技能。登录是OAuth，包的mcp.json无法设置，因此将mcp_servers.adwave添加到config.yaml，url为https://waverunner.adwave.com/api/mcp，auth oauth和trust untrusted。披露——创建和更改花费您钱包的真实广告活动。消费工具被标记为具有破坏性，因此房东可以先询问； Hermes 仅在信任不可信的情况下询问，否则支出前确认仅由技能指令强制执行。",
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "src_sha": "7be05640edb93c29",
    "provider": "google-gtx",
@@ -1846,7 +1846,7 @@
    "description_zh": "Hermes 中的免费、只读加密数据：通过 AlphaGrowth 托管的 MCP 服务器（流式 HTTP，无帐户或 API 密钥）提供项目指标和 TVL 历史、链、费用和收入、融资轮次和投资者、DeFi 收益池、稳定币、代币解锁和 DAO 金库，并捆绑三项研究技能。便携式代理插件 v1 包（plugin.json + mcp.json + Skills/）。披露 — 没有本地代码的仅托管连接器：每个工具调用都是对 alphagrowth.io/mcp 的 HTTPS 请求，返回的数据加入会话上下文，因此它到达用户的模型提供程序。没有工具可以写入、交易或转移资金（所有 37 个工具都带有 readOnlyHint 注释）。 AlphaGrowth 记录每次调用（工具和参数、客户端名称和版本、用户代理、IP 和大致位置）；参数和位置 ar",
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "src_sha": "9cac1643f64810ac",
    "provider": "google-gtx",
@@ -1901,7 +1901,7 @@
    "description_zh": "可验证的行星计时数据，用于通过 Astro Agents MCP 服务器进行市场分析和回溯测试（24 个工具，可在 https://astro-agent.dev/mcp 进行流式 HTTP，无需登录，配置中无需密钥）：地心和日心位置、赤纬、江恩行星线、最新事件日历（进入、停站、日食）、天空类比和加密代币发射图表和合成图，以及完整的西方和吠陀占星术（诞生）图表、行进、联盘、kundli D1-D60、dashas、doshas、KP、yogas、panchang、Gun Milan），根据 NASA/JPL DE440 星历计算，没有法学硕士；每个结果都带有 SHA-256 哈希值。供您自己分析的数据，绝不是交易信号或预测。捆绑占星技能（何时调用哪个工具、输入约定）。代理插件 v1 包 (plugin.json +",
    "tags_zh": [
     "工程",
-    "人工智能模型"
+    "交易"
    ],
    "src_sha": "d9379befb4ef6651",
    "provider": "google-gtx",
@@ -2132,7 +2132,7 @@
    "description_zh": "使用 Cospark 进行广告研究、图像和视频生成、配音和媒体检查的工作流程技能。披露：仅技能便携式包；用户通过 Hermes 原生 OAuth 分别连接 api.cospark.so/mcp。托管工具处理提供的提示和媒体，并且可以花费 Cospark 积分或更改项目文件。没有可执行插件代码、凭据访问、桥接、后台进程、自我更新程序或包遥测。",
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "src_sha": "457f81652e09530e",
    "provider": "google-gtx",
@@ -2198,7 +2198,7 @@
    "description_zh": "通过特定于任务的技能和托管的可流式 HTTP MCP 连接，对流动性池、实际 Orca Whirlpools 头寸账户和建议的掉期进行只读 Solana 风险检查。需要用于分析工具的注册帐户 API 密钥；按流量计费的通话会消耗积分。只有service_stats和score_performance是匿名报告。披露：工具调用将选定的输入发送到 api.dexra.dev；结果进入代理会话并可能到达其模型提供者。固定包提供配置和指令，而不是本地运行时代码、遥测、shell 挂钩、自我更新或后台服务。此可移植清单不会启动现有的可选 npm 桥。通过活动 Hermes 配置文件的本机 MCP/秘密设置配置帐户标头；捆绑的门",
    "tags_zh": [
     "工程",
-    "效率"
+    "交易"
    ],
    "src_sha": "7296075944ed0885",
    "provider": "google-gtx",
@@ -2209,7 +2209,7 @@
    "description_zh": "通过 dosbox-automation 自己的 MCP 桥从代理驱动 DOS 机器：键入并按键、读取屏幕、截取屏幕截图、录制视频和音频、在模拟器内运行 Lua 脚本、读取和写入其内存。代理插件 v1 包（plugin.json + mcp.json + Skills/），仅配置：它使用来自 PyPI 的 uvx dosbox-mcp==0.2.4 启动桥并捆绑一项使用技能。披露 — 运行 `uvx dosbox-mcp==0.2.4` （dosbox-automation 自己的来自 PyPI 的桥）作为本地 stdio MCP 服务器，仅与 127.0.0.1 上单独安装的 dosbox-automation 模拟器对话，使用模拟器写入其自己的配置文件夹（只读）的 API 令牌；它的工具类型键，读取屏幕，将屏幕截图和录音保存到模拟器的捕获文件夹中，在",
    "tags_zh": [
     "工程",
-    "媒体"
+    "链"
    ],
    "src_sha": "4b0075e66ece9043",
    "provider": "google-gtx",
@@ -2319,7 +2319,7 @@
    "description_zh": "Hermes 中的 iOS App Store 市场数据：已经盈利的年轻应用程序、根据市场数据评分的应用程序创意、热门排行榜、App Store 关键字研究、关键字字段检查以及通​​过 Fledly 托管的 MCP 服务器（https://fledly.app/mcp，OAuth 登录，配置中无密钥）进行的每日排名和竞争对手跟踪。捆绑快速的工作流程技能。代理插件 v1 包（plugin.json + mcp.json + Skills/），仅配置。披露——每个工具调用都会发送到 Fledly 的托管服务器 (fledly.app) 并作用于用户自己的 Fledly 帐户；该工具集在运行时由该服务器提供服务，并且不受固定 sha 覆盖。 track_app、track_keywords、untrack_keyword、track_competitor、untrack_competitor 和 save_idea 更改用户跟踪的应用程序、搜索、竞争对手和保存的创意；所有其他工具",
    "tags_zh": [
     "工程",
-    "研究"
+    "交易"
    ],
    "src_sha": "8795bde28a3b1387",
    "provider": "google-gtx",
@@ -2374,7 +2374,7 @@
    "description_zh": "搜索 GenesisPay 上列出的产品、服务和商店，并通过托管的只读 GenesisPay Catalog MCP 服务器（流式 HTTP，位于 https://catalog.genesispay.finance/mcp/catalog，无需登录，无需密钥）阅读其经过验证的购买评论，并捆绑目录技能。便携式代理插件 v1 包（mcp.json + Skills/），无 Python 或可执行文件。披露 — 对由 GenesisPay (Genesis Technologies) 运营的 Catalog.genesispay.finance 的网络调用：搜索词、过滤器和 ID 到达该服务器；不存储凭据；所有四种工具都是只读的，不能支付、订购或更改任何内容；该工具集在运行时由远程 MCP 服务器提供服务，并且不受固定 sha 覆盖。",
    "tags_zh": [
     "工程",
-    "搜索"
+    "交易"
    ],
    "src_sha": "1d9643503806a74d",
    "provider": "google-gtx",
@@ -2418,7 +2418,7 @@
    "description_zh": "Glasser 托管的 MCP：一键搜索、检查和运行 1,000 多个付费数据端点（人员和公司丰富、SEO、网络、社交媒体、美国房地产、股票报价），按调用付费。便携式代理插件 v1 包：通过 mcp-remote（浏览器登录，包中没有密钥）的 stdio 桥以及用于设置和支出规则的捆绑技能。需要 Node.js 18+。披露 — 付费数据代理：每次运行工具调用都会根据端点公布的价格向您的 Glasser 余额收取费用，无需 Hermes 内确认步骤；将 npx mcp-remote@0.14.3 作为本地 stdio 桥运行到 https://api.glasser.ai/mcp；登录令牌由 mcp-remote 缓存在 ~/.mcp-auth/ 下。",
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "src_sha": "ac84d7b79dc3b5ff",
    "provider": "google-gtx",
@@ -2440,7 +2440,7 @@
    "description_zh": "通过卷曲 Gray Ridge x402 API 的免费预览端点，对 Base ERC-20 代币（蜜罐/可销售性、测量转让税、所有者/铸币/暂停标志、流动性、安全/小心/避免判决）运行交易前安全检查的技能。仅技能：无工具、挂钩或环境变量。披露——该技能让代理使用代币地址对 Gray Ridge Signals Group LLC 的 API（x402-data-api.sigrunner.workers.dev，与 api.greyridgesignals.ai 相同的服务）运行“curl”，并获取交换门、交易方和美元规模；每个响应都带有一个付费 URL，该技能告诉代理它可以使用 x402 客户端进行调用（建议“npm i x402-fetch viem”），从给定客户端的任何钱包在 Base 上每次调用支付 0.01 USDC，并且它提到了一个未固定的“pip install git+https://github.com/rezea”",
    "tags_zh": [
     "工程",
-    "开发工具"
+    "交易"
    ],
    "src_sha": "0bae1719bf34772f",
    "provider": "google-gtx",
@@ -2473,7 +2473,7 @@
    "description_zh": "对您自己的 Apple Health 数据进行确定性、本地优先的分析 - 每周趋势、基于规则的关注检查、营养与膳食参考摄入量、IOM 能量目标、实验室结果和选择模块（GLP-1 监测、药物依从性；默认情况下全部关闭）。 Portable Agent Plugins v1 包包含十个技能，可驱动单独安装的 health-insights 命令行工具（从插件自己的固定副本安装）；插件本身不包含可执行文件。适用于自托管 HealthRelay 或 Health Bridge 接收器数据库。披露 - 它处理敏感的健康数据，因此请使用本地模型或您信任的模型；个人集成（药物计数、模型措辞）默认处于关闭状态。披露 — 技能运行单独安装的健康洞察 CLI 来读取您的 Hea",
    "tags_zh": [
     "工程",
-    "数据库"
+    "链"
    ],
    "src_sha": "7e71540ecc9a0c33",
    "provider": "google-gtx",
@@ -2495,7 +2495,7 @@
    "description_zh": "通过自托管 HealthRelay 接收器对您自己的 Apple Health 数据进行只读访问。 Portable Agent Plugins v1 软件包包含一个 stdio MCP 服务器（十个只读工具，包括摄入证据；无原始 SQL，无写入工具）以及用于设置、审查和故障排除的三项技能。需要您自己的 HealthRelay 接收器（health-bridge）和您自己签名的 iPhone 应用程序；该插件既不提供。披露 — 将您的 Apple Health 数据（只读）从您自己的接收器数据库公开到您运行的任何模型，因此请使用本地模型或您信任的健康数据模型；从 PATH 运行单独安装的 health-bridge 二进制文件；设置技巧可以使用uv工具安装从作者的git标签安装接收器。",
    "tags_zh": [
     "工程",
-    "数据库"
+    "链"
    ],
    "src_sha": "4084cae374022fb8",
    "provider": "google-gtx",
@@ -2605,7 +2605,7 @@
    "description_zh": "通过 Hive 托管的 MCP 服务器（https://mcp.hiveintelligence.xyz/mcp 上的流式 HTTP，OAuth 登录，配置中无密钥）为 AI 代理提供加密数据：查找代币、获取其价格、检查代币安全性、研究代币、分析钱包、阅读市场定位和市场概览，以及查找 DeFi 收益率和预测市场。便携式代理插件 v1 包（plugin.json + mcp.json + hive 和 hive-setup 技能），无 Python 或可执行文件。需要一个免费的 Hive 帐户（免费计划：每月 10,000 个积分）。只读：从不进行交易、转移资金或签署任何内容。披露 — 每个工具调用都会将工具名称及其输入（代币、钱包地址或查询）发送到 mcp.hiveintelligence.xyz 并花费帐户的 Hive 积分；工具列表在运行时来自 Hive 的服务器，因此 pin",
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "src_sha": "404a5bf99644d879",
    "provider": "google-gtx",
@@ -2649,7 +2649,7 @@
    "description_zh": "通过托管的 HYPD MCP 对 Google Ads、Meta (Facebook) Ads、Microsoft Ads、LinkedIn Ads、Google Analytics (GA4)、Search Console 和 Merchant Center 进行只读付费媒体分析。便携式代理插件 v1 包包含四种技能（设置、工具规则、概述、现成分析）。 OAuth 在 npx stdio 上使用固定的 mcp-remote@0.1.49，因此需要 Node.js 20.18.1+ 和 npm。只读：永远不会更改广告活动、预算或广告。披露 — 通过 npx（首次运行时从 npm 下载）运行固定的 mcp-remote@0.1.49，作为到 HYPD 托管 MCP 服务器（mcp.hypd.ai）的本地桥；工具参数以及 HYPD 返回的广告、分析、Search Console 和 Merchant Center 数据通过 HYPD 的服务器传递；登录是一个浏览器 OAuth 流程，其令牌 mcp-remote 存储在 ~/.mcp-auth 中；只读是",
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "src_sha": "016b42eadc01d67d",
    "provider": "google-gtx",
@@ -2813,7 +2813,7 @@
    "description_zh": "通过托管的 Make Parts Now MCP 服务器（流式 HTTP，无需登录即可报价）报价并订购 CAD 文件中的定制 3D 打印和 CNC 加工零件，并捆绑报价零件工作流程技能：上传 STL、STEP、3MF 或 OBJ 文件，获取每种生产速度（SLS 尼龙、FDM 塑料、CNC 铝和黄铜）的价格和发货日期，更改数量、材料或速度，并获取结帐链接。便携式代理插件 v1 包（mcp.json + Skills/），仅配置。披露——仅托管连接器，没有本地代码； every tool call goes to makepartsnow.com.为了引用本地文件，代理会通过终端工具（需要 Hermes 批准）使用curl 将该 CAD 文件上传到一次性上传链接，或者为用户提供一个上传页面。 Nothing is charged in chat: check",
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "src_sha": "f77983ffd7ae79ae",
    "provider": "google-gtx",
@@ -2901,7 +2901,7 @@
    "description_zh": "通过托管 Mermail MCP 实现隐私优先的代理电子邮件收件箱和工作区自动化。 Portable Agent Plugins v1 包（mcp.json + Skills/，捆绑了 17 个技能）；通过“hermes mcp login mermail”使用 OAuth 进行身份验证。 mcp.json 中不存储任何凭据。披露——捆绑的技能还通过托管 MCP 暴露了 Mermail 的支付宝钱包工具（x402 支付、xStocks 交易、常设赠款）；当您的消息已经说明了确切的条款时，这些技能允许代理在没有同回合确认的情况下转移资金，因此支出控制在您的 Mermail 帐户上，而不是在 Hermes 中。",
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "src_sha": "734938b911b21db1",
    "provider": "google-gtx",
@@ -3066,7 +3066,7 @@
    "description_zh": "为代理驱动的结帐购买审批卡：它会在最终按钮之前停止，并显示一个内联卡（::预览），其布局类似于 Grok Bot 的订单卡：带有缩略图的可扩展项目行，标记为“摘要”、“运送到”和“付款”部分（带有选择器）以及“取消/付款”按钮；付款后，它会显示“订单已提交”，一旦订单通过，卡片就会折叠成“已下订单”的药丸。添加静态交付快照，其中包含四个离散阶段里程碑（不是快递 GPS 或确切的完成百分比）以及在没有 --card 的主机上可读的支付文本。便携式代理插件 v1 包（仅限技能/，一个 stdlib Python 脚本）。披露——该技能引导代理使用 Hermes 自己的浏览器工具在浏览器中浏览商家结帐页面，并告诉其仅提交",
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "src_sha": "db7c13c87d440843",
    "provider": "google-gtx",
@@ -3132,7 +3132,7 @@
    "description_zh": "通过官方托管的 Pay MCP 服务器（https://connect.pay.sh/mcp 上的流式 HTTP，OAuth 登录，无密钥或本地钱包）发现稳定币中的定价 API 并按请求付费（HTTP 402、x402、MPP），并捆绑支付工作流程技能。便携式代理插件 v1 包（mcp.json + Skills/），无 Python 或可执行文件。披露 — pay.sh 的支付插件：curl 工具花费托管 Pay 帐户的稳定币余额；托管支付强制执行帐户的支出限制（在用户设置之前不会移动）并通过 MCP 诱导确认每笔付款，当无人应答时拒绝；该插件将其服务器标记为不可信，但记录的 OAuth 设置（“hermes mcp add pay”）会将该条目替换为以“trust: full”运行的本机条目，除非用户设置“mcp_servers.p”",
    "tags_zh": [
     "工程",
-    "支付"
+    "链"
    ],
    "src_sha": "3cb2a5d89249afda",
    "provider": "google-gtx",
@@ -3143,7 +3143,7 @@
    "description_zh": "通过官方 Pay CLI 的本地“pay mcp” stdio 服务器，通过捆绑的支付工作流程技能，从本机上的钱包中发现定价 API 并按请求（HTTP 402、x402、MPP）支付稳定币。便携式代理插件 v1 包（mcp.json + Skills/），无 Python 或可执行文件；用户安装“pay”CLI（brew 或 npm）并首先运行“pay setup”，并且仅当“pay”位于 PATH 上时才提供服务器。披露 - pay.sh 的支付插件：Hermes 启动“pay mcp”作为长期运行的本地进程； curl工具花费本地钱包的稳定币余额；每笔付款均由用户通过 MCP 引出进行确认（PAY_FORCE_ELICITATION=1，无人应答时拒绝），并且服务器被标记为不可信；使用该插件的每个配置文件共享同一个本地钱包。",
    "tags_zh": [
     "工程",
-    "支付"
+    "链"
    ],
    "src_sha": "6f0c36d3bae9bc2f",
    "provider": "google-gtx",
@@ -3242,7 +3242,7 @@
    "description_zh": "任何人工智能的上下文和控制。代理身份、范围访问以及跨工具的证明。披露 — 仅技能包：其工作流程技能将代理引导至 Proofable 的托管 MCP 服务器（位于 mcp.proofable.me）（您可以使用 `hermes mcp add … --auth oauth` 添加自己）来检查身份证明和代理权限，创建钱包签名证明，创建代理作业并批准或拒绝等待运行，以及撤销证明或代理权限，因此证明、代理和作业数据将转至 Proofable； Hermes 在这些 MCP 工具运行之前不会提示，除非您给服务器设置信任；这些技能还建议使用 Proofable 自己的可选 CLI，通过“npx -y @proofable/sdk”运行取消固定，它可以编辑 MCP/项目配置，并可以将现有代理的存储库、URL 或文件夹导入到 Proofable 中。",
    "tags_zh": [
     "工程",
-    "安全"
+    "链"
    ],
    "src_sha": "5f3392882196a754",
    "provider": "google-gtx",
@@ -3363,7 +3363,7 @@
    "description_zh": "获取与您在亚马逊上购买的商品相匹配的优惠和奖励，包括折扣代码、促销代码和影响者代码。 Hermes 会与 Rosegold 分享您的亚马逊订单确认中的订单详细信息，然后查找 Rosegold 为您提供的优惠、创建者代码和支出。 Rosegold 读取来自亚马逊的订单确认信息，仅限于订单号、电子邮件 ID、日期、总计以及每件商品的标题、数量和价格；它不会读取您的地址、付款详细信息或任何其他电子邮件。便携式代理插件 v1 包（仅限 mcp.json）；具有三个工具的托管 MCP 服务器，通过 OAuth 通过电子邮件发送的代码登录，无需 API 密钥；安装后一个命令（请参阅已知问题）。披露——每个工具调用都会转到rosegold.app，并且远程工具不会被pin覆盖；该工具要求代理搜索",
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "src_sha": "754cdb60e250ef93",
    "provider": "google-gtx",
@@ -3561,7 +3561,7 @@
    "description_zh": "通过官方 StalkChain Data MCP 服务器（https://data.stalkchain.com/mcp/directory 上的流式 HTTP，OAuth 登录，配置中无密钥）以简单英语进行加密货币研究：购买前检查货币，复制货币前审查交易员，了解聪明的钱在购买什么，审查钱包并设置价格警报，涵盖 Solana、以太坊、Base、BNB 链、Monad、Hyperliquid 和 Robinhood 链以及 StonkFun启动板。 Portable Agent Plugins v1 包（mcp.json + 18 项技能），无 Python 或可执行文件；需要一个有积分的 StalkChain 账户。连接器从不进行交易、转移资金或签署任何东西。确认后可以创建和删除用户自己的警报。披露 — MCP 服务器在运行时独立于固定插件提交提供其工具集。工具名称和输入",
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "src_sha": "06654927efcd9f3d",
    "provider": "google-gtx",
@@ -3879,7 +3879,7 @@
    "description_zh": "通过其托管的 MCP 服务器（https://api.getwigoo.com/api/mcp 上的流式 HTTP，无需登录，配置中无密钥）为代理 Wigoo（人工智能旅行伴侣）提供服务。如今，这些工具涵盖了国外的移动数据：查找覆盖了 190 多个国家和地区中的哪些国家和地区，读取每个旅行 eSIM 计划的网络、数据大小、有效性和日通行证，并以旅行者的货币报价计划价格，并提供在 getwigoo.com 上购买的链接。旅行计划和更多旅行服务将添加到同一服务器上。捆绑一项技能。代理插件 v1 包（plugin.json + mcp.json + Skills/），仅配置。披露 — 没有本地代码的仅托管连接器：每个工具调用都会发送到 api.getwigoo.com 并包含用户询问的内容。当前所有工具都是只读的，没有一个可以下订单：travele",
    "tags_zh": [
     "工程",
-    "其他"
+    "交易"
    ],
    "src_sha": "49d65a3a341a3783",
    "provider": "google-gtx",
@@ -3923,7 +3923,7 @@
    "description_zh": "您的座席使用 Fish Audio 进行说话和聆听：80 多种语言的富有表现力的声音、您根据句子设计的声音以及实时逐字听写。官方 Fish Audio 插件：Fish's Drama 3 模型，具有单词级方向、语音到文本、Fish Audio 的社区语音库、语音克隆和语音设计，以及 Hermes Desktop 中的语音页面。 Fish Audio 成为 Hermes 语音和转录提供商，提供语音回复、朗读、语音笔记和桌面听写功能，并在 CLI 语音模式下逐句流式传输，以及桌面和逐字实时听写字幕 (stt.streaming: true)；流媒体和实时听写需要 Hermes 0.21.6 或更高版本，并且在 0.21.5 上回复使用整个文件语音，并且听写被转录为文件。 Adds the fish_speak, fish_voices, fish_transc",
    "tags_zh": [
     "媒体",
-    "设计"
+    "链"
    ],
    "src_sha": "741e2980af1364ac",
    "provider": "google-gtx",
@@ -4107,7 +4107,7 @@
    "description_zh": "适用于任何种族、阶级和派系的《魔兽世界：永远》（暴雪官方游戏，客户端 1.60）的离线指南：赫尔墨斯桌面页面和特工技能，可从相同的捆绑数据中得到答案。选项卡：角色，职业（带有坐标的训练师，按级别的法术，职业任务），路线（升级区域和任务），专业（配方，试剂，升级计划，成本和利润），地下城（按顺序排列的老板及其战利品，加上新的永远地下城），市场（本地价格历史记录和来自拍卖机扫描的交易，TSM会计和WoWForeverBridge每日日记，以及物品）缩略图；你的派系拍卖行与房屋削减后的中立拍卖行进行比较，这显示为可编辑的农业计划，根据你每小时保留的黄金进行评分；",
    "tags_zh": [
     "效率",
-    "设计"
+    "交易"
    ],
    "src_sha": "4c838d200f924e2e",
    "provider": "google-gtx",
@@ -4656,7 +4656,8 @@
   "ai-models": "人工智能模型",
   "starter": "起动机",
   "devtools": "开发工具",
-  "finance-modeling": "财务建模"
+  "finance-modeling": "财务建模",
+  "chain": "链"
  },
  "generated_at": "2026-12-11T05:55:52Z"
 }
