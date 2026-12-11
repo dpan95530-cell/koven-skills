@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:01:44Z",
- "commit": "49834c12776658b02ac7021db5f26d825da40258",
+ "generated_at": "2026-12-11T06:10:21Z",
+ "commit": "8d6196cb62a0bf7227f59111219080c91909e48b",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -14,7 +14,7 @@
    "kind": "skill",
    "name": "agent-merge-conflict-arbiter",
    "description": "Neutral arbiter for merge conflicts between two agents.",
-   "description_zh": "两个代理之间合并冲突的中立仲裁者。",
+   "description_zh": "在两个智能体的改动冲突时充当中立仲裁，给出可执行的合并方案。",
    "uid": "hermes-official/agents/agent-merge-conflict-arbiter",
    "identifier": "agents/agent-merge-conflict-arbiter",
    "category": "agents",
@@ -43,7 +43,7 @@
    "kind": "skill",
    "name": "antigravity-cli",
    "description": "Operate the Antigravity CLI (agy): plugins, auth, sandbox.",
-   "description_zh": "操作 Antigravity CLI (agy)：插件、身份验证、沙箱。",
+   "description_zh": "操作 Antigravity CLI（agy）：插件、认证、沙箱。",
    "uid": "hermes-official/agents/antigravity-cli",
    "identifier": "agents/antigravity-cli",
    "category": "agents",
@@ -74,7 +74,7 @@
    "kind": "skill",
    "name": "blackbox",
    "description": "Delegate coding tasks to the Blackbox AI multi-model CLI.",
-   "description_zh": "将编码任务委托给 Blackbox AI 多模型 CLI。",
+   "description_zh": "把编码任务交给 Blackbox AI 多模型 CLI 执行。",
    "uid": "hermes-official/agents/blackbox",
    "identifier": "agents/blackbox",
    "category": "agents",
@@ -103,7 +103,7 @@
    "kind": "skill",
    "name": "dynamic-workflow",
    "description": "Plan-in-code fan-outs, adversarial verification, waves.",
-   "description_zh": "代码中的计划扇出、对抗性验证、波浪。",
+   "description_zh": "用代码规划并行分发、对抗性验证与多轮推进。",
    "uid": "hermes-official/agents/dynamic-workflow",
    "identifier": "agents/dynamic-workflow",
    "category": "agents",
@@ -140,7 +140,7 @@
    "kind": "skill",
    "name": "grok",
    "description": "Delegate coding to xAI Grok Build CLI (features, PRs).",
-   "description_zh": "将编码委托给 xAI Grok Build CLI（功能、PR）。",
+   "description_zh": "把编码任务交给 xAI Grok Build CLI（做功能、提 PR）。",
    "uid": "hermes-official/agents/grok",
    "identifier": "agents/grok",
    "category": "agents",
@@ -171,7 +171,7 @@
    "kind": "skill",
    "name": "opencode",
    "description": "Delegate coding to OpenCode CLI (features, PR review).",
-   "description_zh": "将编码委托给 OpenCode CLI（功能、PR 审查）。",
+   "description_zh": "把编码任务交给 OpenCode CLI（做功能、审 PR）。",
    "uid": "hermes-official/agents/opencode",
    "identifier": "agents/opencode",
    "category": "agents",
@@ -200,7 +200,7 @@
    "kind": "skill",
    "name": "openhands",
    "description": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
-   "description_zh": "将编码委托给 OpenHands CLI（与模型无关，LiteLLM）。",
+   "description_zh": "把编码任务交给 OpenHands CLI（模型无关，走 LiteLLM）。",
    "uid": "hermes-official/agents/openhands",
    "identifier": "agents/openhands",
    "category": "agents",
@@ -227,7 +227,7 @@
    "kind": "skill",
    "name": "one-three-one-rule",
    "description": "1-3-1 decision briefs: problem, three options, one pick.",
-   "description_zh": "1-3-1 决策摘要：问题、三个选项、一个选择。",
+   "description_zh": "1-3-1 决策简报：说清问题、给三个选项、推荐一个。",
    "uid": "hermes-official/communication/one-three-one-rule",
    "identifier": "communication/one-three-one-rule",
    "category": "communication",
@@ -254,7 +254,7 @@
    "kind": "skill",
    "name": "ai-presenter-video",
    "description": "Make a verified AI presenter video from script + image.",
-   "description_zh": "从脚本+图像制作经过验证的人工智能演示视频。",
+   "description_zh": "用脚本加一张图，做出可验证的 AI 数字人播报视频。",
    "uid": "hermes-official/creative/ai-presenter-video",
    "identifier": "creative/ai-presenter-video",
    "category": "creative",
@@ -287,7 +287,7 @@
    "kind": "skill",
    "name": "algorithmic-art",
    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
-   "description_zh": "使用具有种子随机性和交互式参数探索的 p5.js 创建算法艺术。当用户请求使用代码、生成艺术、算法艺术、流场或粒子系统创建艺术时，请使用此选项。创建原创的算法艺术而不是复制现有艺术家的作品，以避免侵犯版权。",
+   "description_zh": "用 p5.js 创作算法艺术，带随机种子与可交互参数探索。",
    "uid": "anthropic-skills/creative/algorithmic-art",
    "identifier": "creative/algorithmic-art",
    "category": "creative",
@@ -307,7 +307,7 @@
    "kind": "skill",
    "name": "archify",
    "description": "Validated interactive HTML diagrams, upstream-maintained.",
-   "description_zh": "经过验证的交互式 HTML 图表，由上游维护。",
+   "description_zh": "生成经过校验的交互式 HTML 架构图（上游维护）。",
    "uid": "hermes-official/creative/archify",
    "identifier": "creative/archify",
    "category": "creative",
@@ -344,7 +344,7 @@
    "kind": "skill",
    "name": "ascii-art",
    "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
-   "description_zh": "ASCII 艺术：pyfiglet、cowsay、boxes、image-to-ascii。",
+   "description_zh": "ASCII 艺术：pyfiglet、cowsay、boxes、图片转 ASCII。",
    "uid": "hermes-official/creative/ascii-art",
    "identifier": "creative/ascii-art",
    "category": "creative",
@@ -383,7 +383,7 @@
    "kind": "skill",
    "name": "auteur",
    "description": "Design and build cinematic, award-level web pages.",
-   "description_zh": "设计和构建电影级、获奖级网页。",
+   "description_zh": "设计并构建有电影感、获奖级水准的网页。",
    "uid": "hermes-official/creative/auteur",
    "identifier": "creative/auteur",
    "category": "creative",
@@ -414,7 +414,7 @@
    "kind": "skill",
    "name": "baoyu-article-illustrator",
    "description": "Article illustrations: type × style × palette consistency.",
-   "description_zh": "文章插图：类型×风格×调色板一致性。",
+   "description_zh": "为文章配图：字体、风格、配色保持统一。",
    "uid": "hermes-official/creative/baoyu-article-illustrator",
    "identifier": "creative/baoyu-article-illustrator",
    "category": "creative",
@@ -439,7 +439,7 @@
    "kind": "skill",
    "name": "baoyu-comic",
    "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
-   "description_zh": "知识漫画：教育、传记、教程。",
+   "description_zh": "知识漫画（科普、传记、教程）。",
    "uid": "hermes-official/creative/baoyu-comic",
    "identifier": "creative/baoyu-comic",
    "category": "creative",
@@ -466,7 +466,7 @@
    "kind": "skill",
    "name": "brag",
    "description": "Project launch video via Hyperframes, upstream-maintained.",
-   "description_zh": "通过 Hyperframes 发布项目视频，由上游维护。",
+   "description_zh": "用 Hyperframes 做项目发布视频（上游维护）。",
    "uid": "hermes-official/creative/brag",
    "identifier": "creative/brag",
    "category": "creative",
@@ -497,7 +497,7 @@
    "kind": "skill",
    "name": "concept-diagrams",
    "description": "Generate flat, minimal educational SVG visuals as HTML.",
-   "description_zh": "以 HTML 形式生成扁平、简约的教育 SVG 视觉效果。",
+   "description_zh": "生成扁平、极简的教学型 SVG 图示（HTML 承载）。",
    "uid": "hermes-official/creative/concept-diagrams",
    "identifier": "creative/concept-diagrams",
    "category": "creative",
@@ -530,7 +530,7 @@
    "kind": "skill",
    "name": "creative-ideation",
    "description": "Generate ideas via named methods from creative practice.",
-   "description_zh": "通过创造性实践中的命名方法产生想法。",
+   "description_zh": "用创意实践中成熟的命名方法批量产出点子。",
    "uid": "hermes-official/creative/creative-ideation",
    "identifier": "creative/creative-ideation",
    "category": "creative",
@@ -559,7 +559,7 @@
    "kind": "skill",
    "name": "design-md",
    "description": "Author/validate/export Google's DESIGN.md token spec files.",
-   "description_zh": "创作/验证/导出 Google 的 DESIGN.md 令牌规范文件。",
+   "description_zh": "编写、校验、导出 Google DESIGN.md 设计令牌规范。",
    "uid": "hermes-official/creative/design-md",
    "identifier": "creative/design-md",
    "category": "creative",
@@ -596,7 +596,7 @@
    "kind": "skill",
    "name": "draw-your-font",
    "description": "Turn a handwriting photo into an installable TTF font.",
-   "description_zh": "将手写照片转换为可安装的 TTF 字体。",
+   "description_zh": "把一张手写字照片做成可安装的 TTF 字体。",
    "uid": "hermes-official/creative/draw-your-font",
    "identifier": "creative/draw-your-font",
    "category": "creative",
@@ -629,7 +629,7 @@
    "kind": "skill",
    "name": "excalidraw",
    "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
-   "description_zh": "手绘 Excalidraw JSON 图表（arch、flow、seq）。",
+   "description_zh": "生成手绘风格的 Excalidraw JSON 图（架构、流程、时序）。",
    "uid": "hermes-official/creative/excalidraw",
    "identifier": "creative/excalidraw",
    "category": "creative",
@@ -660,7 +660,7 @@
    "kind": "skill",
    "name": "hyperframes",
    "description": "Render MP4/WebM videos from HTML compositions.",
-   "description_zh": "从 HTML 合成中渲染 MP4/WebM 视频。",
+   "description_zh": "把 HTML 合成渲染成 MP4 / WebM 视频。",
    "uid": "hermes-official/creative/hyperframes",
    "identifier": "creative/hyperframes",
    "category": "creative",
@@ -691,7 +691,7 @@
    "kind": "skill",
    "name": "impeccable",
    "description": "Frontend design guidance, upstream-maintained (impeccable).",
-   "description_zh": "前端设计指导，上游维护（无可挑剔）。",
+   "description_zh": "前端设计指导（上游 impeccable，随源更新）。",
    "uid": "hermes-official/creative/impeccable",
    "identifier": "creative/impeccable",
    "category": "creative",
@@ -722,7 +722,7 @@
    "kind": "skill",
    "name": "ip-as-logo",
    "description": "Design minimal cute IP mascot marks readable at 32px.",
-   "description_zh": "设计最小的可爱 IP 吉祥物标记，在 32 像素下可读。",
+   "description_zh": "设计极简可爱的 IP 吉祥物标识，32px 下仍可辨识。",
    "uid": "hermes-official/creative/ip-as-logo",
    "identifier": "creative/ip-as-logo",
    "category": "creative",
@@ -753,7 +753,7 @@
    "kind": "skill",
    "name": "kanban-video-orchestrator",
    "description": "Plan and run multi-agent video production pipelines.",
-   "description_zh": "规划和运行多代理视频制作管道。",
+   "description_zh": "规划并运行多智能体视频生产流水线。",
    "uid": "hermes-official/creative/kanban-video-orchestrator",
    "identifier": "creative/kanban-video-orchestrator",
    "category": "creative",
@@ -782,7 +782,7 @@
    "kind": "skill",
    "name": "meme-generation",
    "description": "Create meme PNGs from templates with Pillow text overlay.",
-   "description_zh": "从带有 Pillow 文本叠加的模板创建 meme PNG。",
+   "description_zh": "用模板加 Pillow 文字叠加生成梗图 PNG。",
    "uid": "hermes-official/creative/meme-generation",
    "identifier": "creative/meme-generation",
    "category": "creative",
@@ -809,7 +809,7 @@
    "kind": "skill",
    "name": "mono-color",
    "description": "Generate one- or two-ink editorial print poster images.",
-   "description_zh": "生成一种或两种墨水的编辑印刷海报图像。",
+   "description_zh": "生成单色或双色的编辑排版风格海报图。",
    "uid": "hermes-official/creative/mono-color",
    "identifier": "creative/mono-color",
    "category": "creative",
@@ -842,7 +842,7 @@
    "kind": "skill",
    "name": "pixel-art",
    "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
-   "description_zh": "带时代调色板的像素艺术（NES、Game Boy、PICO-8）。",
+   "description_zh": "按年代调色板（NES、Game Boy、PICO-8）做像素画。",
    "uid": "hermes-official/creative/pixel-art",
    "identifier": "creative/pixel-art",
    "category": "creative",
@@ -879,7 +879,7 @@
    "kind": "skill",
    "name": "pretext",
    "description": "Build creative browser demos with DOM-free text layout.",
-   "description_zh": "使用无 DOM 文本布局构建创意浏览器演示。",
+   "description_zh": "用不依赖 DOM 的文本排版做创意浏览器演示。",
    "uid": "hermes-official/creative/pretext",
    "identifier": "creative/pretext",
    "category": "creative",
@@ -914,7 +914,7 @@
    "kind": "skill",
    "name": "simple-english",
    "description": "Rewrite text to ASD-STE100 Simplified Technical English.",
-   "description_zh": "将文本重写为 ASD-STE100 简化技术英语。",
+   "description_zh": "按 ASD-STE100 简化技术英语规范改写文本。",
    "uid": "hermes-official/creative/simple-english",
    "identifier": "creative/simple-english",
    "category": "creative",
@@ -947,7 +947,7 @@
    "kind": "skill",
    "name": "sketch",
    "description": "Throwaway HTML mockups: 2-3 design variants to compare.",
-   "description_zh": "一次性 HTML 模型：要比较 2-3 个设计变体。",
+   "description_zh": "快速出 2-3 个 HTML 设计稿做对比，用完即弃。",
    "uid": "hermes-official/creative/sketch",
    "identifier": "creative/sketch",
    "category": "creative",
@@ -986,7 +986,7 @@
    "kind": "skill",
    "name": "social-media-content-calendar",
    "description": "Plan multi-platform social campaigns: briefs to posting.",
-   "description_zh": "规划多平台社交活动：从简报到发布。",
+   "description_zh": "规划多平台社媒排期：从简报排到发布。",
    "uid": "hermes-official/creative/social-media-content-calendar",
    "identifier": "creative/social-media-content-calendar",
    "category": "creative",
@@ -1013,7 +1013,7 @@
    "kind": "skill",
    "name": "system-atlas",
    "description": "Build explorable isometric architecture atlases as HTML.",
-   "description_zh": "以 HTML 形式构建可探索的等距架构图集。",
+   "description_zh": "构建可探索的等距视角架构图谱（HTML）。",
    "uid": "hermes-official/creative/system-atlas",
    "identifier": "creative/system-atlas",
    "category": "creative",
@@ -1040,7 +1040,7 @@
    "kind": "skill",
    "name": "tldraw-offline",
    "description": "Drive and script tldraw offline canvases with an agent.",
-   "description_zh": "使用代理驱动和编写 tldraw 离线画布脚本。",
+   "description_zh": "用智能体驱动和脚本化离线 tldraw 画布。",
    "uid": "hermes-official/creative/tldraw-offline",
    "identifier": "creative/tldraw-offline",
    "category": "creative",
@@ -1069,7 +1069,7 @@
    "kind": "skill",
    "name": "jupyter-notebook",
    "description": "Iterative Python via live Jupyter kernel (hamelnb).",
-   "description_zh": "通过实时 Jupyter 内核 (hamelnb) 进行迭代 Python。",
+   "description_zh": "通过常驻 Jupyter 内核做迭代式 Python 开发。",
    "uid": "hermes-official/data/jupyter-notebook",
    "identifier": "data/jupyter-notebook",
    "category": "data",
@@ -1100,7 +1100,7 @@
    "kind": "skill",
    "name": "brand-guidelines",
    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-   "description_zh": "将 Anthropic 的官方品牌颜色和版式应用于任何可能受益于 Anthropic 外观和感觉的人工制品。当品牌颜色或风格指南、视觉格式或公司设计标准适用时使用它。",
+   "description_zh": "把 Anthropic 官方配色与字体套用到各类产出物上。",
    "uid": "anthropic-skills/design/brand-guidelines",
    "identifier": "design/brand-guidelines",
    "category": "design",
@@ -1119,7 +1119,7 @@
    "kind": "skill",
    "name": "frontend-design",
    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
-   "description_zh": "在构建新 UI 或重塑现有 UI 时提供独特、有意的视觉设计指南。有助于美学方向、排版以及做出不被视为模板默认值的选择。",
+   "description_zh": "新建或改造 UI 时的视觉设计指导：方向、字体与细节。",
    "uid": "anthropic-skills/design/frontend-design",
    "identifier": "design/frontend-design",
    "category": "design",
@@ -1138,7 +1138,7 @@
    "kind": "skill",
    "name": "theme-factory",
    "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-   "description_zh": "用于为具有主题的工件设计样式的工具包。这些工件可以是幻灯片、文档、报告、HTML 登录页面等。有 10 个带有颜色/字体的预设主题，您可以将它们应用于已创建的任何工件，或者可以即时生成新主题。",
+   "description_zh": "给幻灯片、文档、报告、落地页统一套主题（内置 10 套）。",
    "uid": "anthropic-skills/design/theme-factory",
    "identifier": "design/theme-factory",
    "category": "design",
@@ -1157,7 +1157,7 @@
    "kind": "skill",
    "name": "docker-management",
    "description": "Manage Docker containers, images, volumes, and Compose.",
-   "description_zh": "管理 Docker 容器、映像、卷和 Compose。",
+   "description_zh": "管理 Docker 容器、镜像、卷与 Compose。",
    "uid": "hermes-official/devops/docker-management",
    "identifier": "devops/docker-management",
    "category": "devops",
@@ -1194,7 +1194,7 @@
    "kind": "skill",
    "name": "pinggy-tunnel",
    "description": "Zero-install localhost tunnels over SSH via Pinggy.",
-   "description_zh": "通过 Pinggy 通过 SSH 零安装本地主机隧道。",
+   "description_zh": "通过 Pinggy 用 SSH 建零安装的本地端口隧道。",
    "uid": "hermes-official/devops/pinggy-tunnel",
    "identifier": "devops/pinggy-tunnel",
    "category": "devops",
@@ -1225,7 +1225,7 @@
    "kind": "skill",
    "name": "setup-wizard-generator",
    "description": "Generate a bash wizard guiding a human through manual setup.",
-   "description_zh": "生成一个 bash 向导，指导人们完成手动设置。",
+   "description_zh": "生成引导人工完成手工配置的 bash 向导。",
    "uid": "hermes-official/devops/setup-wizard-generator",
    "identifier": "devops/setup-wizard-generator",
    "category": "devops",
@@ -1260,7 +1260,7 @@
    "kind": "skill",
    "name": "watchers",
    "description": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
-   "description_zh": "使用水印去重功能轮询 RSS、JSON API 和 GitHub。",
+   "description_zh": "轮询 RSS、JSON API 与 GitHub，按水位去重。",
    "uid": "hermes-official/devops/watchers",
    "identifier": "devops/watchers",
    "category": "devops",
@@ -1293,7 +1293,7 @@
    "kind": "skill",
    "name": "doc-coauthoring",
    "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
-   "description_zh": "指导用户完成共同创作文档的结构化工作流程。当用户想要编写文档、提案、技术规范、决策文档或类似的结构化内容时使用。此工作流程可帮助用户高效地传输上下文、通过迭代细化内容并验证文档是否适合读者。当用户提到编写文档、创建提案、起草规范或类似的文档任务时触发。",
+   "description_zh": "按结构化流程陪用户共写文档、提案、技术方案与决策记录。",
    "uid": "anthropic-skills/documents/doc-coauthoring",
    "identifier": "documents/doc-coauthoring",
    "category": "documents",
@@ -1312,7 +1312,7 @@
    "kind": "skill",
    "name": "docx",
    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
-   "description_zh": "每当用户想要创建、阅读、编辑或操作 Word 文档（.docx 文件）或 Word 模板（.dotx 文件）时，请使用此技能。触发因素包括：提及“Word doc”、“word 文档”、“.docx”、“.dotx”，或要求生成具有目录、标题、页码或信头等格式的专业文档。还可以在从 .docx 或 .dotx 文件中提取或重新组织内容、在文档中插入或替换图像、在 Word 文件中执行查找和替换、处理跟踪的更改或注释或将内容转换为精美的 Word 文档时使用。如果用户要求“报告”、“备忘录”、“信件”、“模板”或类似的 Word 或 .docx 文件形式的可交付成果，请使用此技能。请勿用于 PDF、电子表格、Google 文档或一般编码任务",
+   "description_zh": "创建、读取、编辑 Word 文档（.docx/.dotx）：排版、表格、批注、模板。",
    "uid": "anthropic-skills/documents/docx",
    "identifier": "documents/docx",
    "category": "documents",
@@ -1331,7 +1331,7 @@
    "kind": "skill",
    "name": "pdf",
    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-   "description_zh": "当用户想要对 PDF 文件执行任何操作时，请使用此技能。这包括从 PDF 中读取或提取文本/表格、将多个 PDF 组合或合并为一个、拆分 PDF、旋转页面、添加水印、创建新 PDF、填写 PDF 表单、加密/解密 PDF、提取图像以及对扫描的 PDF 进行 OCR 使其可搜索。如果用户提到 .pdf 文件或要求生成一个，请使用此技能。",
+   "description_zh": "读写 PDF：提取文本表格、合并拆分、填表单、加水印、加密、OCR。",
    "uid": "anthropic-skills/documents/pdf",
    "identifier": "documents/pdf",
    "category": "documents",
@@ -1350,7 +1350,7 @@
    "kind": "skill",
    "name": "pptx",
    "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
-   "description_zh": "每当以任何方式涉及 .pptx 或 .potx 文件时（作为输入、输出或两者），都可以使用此技能。这包括：创建幻灯片、宣传材料或演示文稿；从任何 .pptx 或 .potx 文件中读取、解析或提取文本（即使提取的内容将在其他地方使用，例如在电子邮件或摘要中）；编辑、修改或更新现有演示文稿；合并或拆分幻灯片文件；使用模板 (.potx)、布局、演讲者备注或评论。每当用户提到“甲板”、“幻灯片”、“演示文稿”或引用 .pptx 或 .potx 文件名时触发，无论他们随后计划如何处理内容。如果需要打开、创建或触摸 .pptx 或 .potx 文件，请使用此技能。",
+   "description_zh": "只要涉及 .pptx/.potx（输入或输出）就用它：做演示、改版式、提文字与图片。",
    "uid": "anthropic-skills/documents/pptx",
    "identifier": "documents/pptx",
    "category": "documents",
@@ -1369,7 +1369,7 @@
    "kind": "skill",
    "name": "xlsx",
    "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
-   "description_zh": "当电子表格文件是主要输入或输出时，请使用此技能。这意味着用户想要执行的任何任务： 打开、读取、编辑或修复现有 .xlsx、.xlsm、.xltx、.csv 或 .tsv 文件（例如，添加列、计算公式、格式化、制图、清理混乱数据）；从头开始或从其他数据源创建新的电子表格；或在表格文件格式之间进行转换。特别是当用户通过名称或路径引用电子表格文件（甚至是随意地引用（例如“我下载的 xlsx”））并希望对其执行某些操作或从中生成某些内容时，尤其会触发。还可以触发清理或重组混乱的表格数据文件（格式错误的行、错误的标题、垃圾数据）到正确的电子表格中。可交付成果必须是电子表格文件。当主要交付药物时不要触发",
+   "description_zh": "以表格文件为主要输入或输出时用它：读、改、修、算、格式化 Excel。",
    "uid": "anthropic-skills/documents/xlsx",
    "identifier": "documents/xlsx",
    "category": "documents",
@@ -1389,7 +1389,7 @@
    "kind": "skill",
    "name": "agentmail",
    "description": "Use when an agent needs AgentMail CLI email inboxes.",
-   "description_zh": "当客服人员需要 AgentMail CLI 电子邮件收件箱时使用。",
+   "description_zh": "用 AgentMail CLI 给智能体开邮箱、收发与整理邮件。",
    "uid": "hermes-official/email/agentmail",
    "identifier": "email/agentmail",
    "category": "email",
@@ -1416,7 +1416,7 @@
    "kind": "skill",
    "name": "ast-grep",
    "description": "AST-aware structural code search and rewrite via ast-grep.",
-   "description_zh": "通过 ast-grep 进行 AST 感知结构代码搜索和重写。",
+   "description_zh": "用 ast-grep 做 AST 级别的结构化代码搜索与改写。",
    "uid": "hermes-official/engineering/ast-grep",
    "identifier": "engineering/ast-grep",
    "category": "engineering",
@@ -1449,7 +1449,7 @@
    "kind": "skill",
    "name": "claude-api",
    "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
-   "description_zh": "Claude API / Anthropic SDK 的参考 — 模型 ID、定价、参数、流媒体、工具使用、MCP、代理、缓存、令牌计数、模型迁移。 TRIGGER — 在打开目标文件之前读取；不要跳过，因为它“看起来像一句单行话”——无论何时：提示以任何形式命名 Claude/Anthropic（Claude、Anthropic、Fable、Opus、Sonnet、Haiku、`anthropic`、`@anthropic-ai`、`claude-*`、`us.anthropic.*`、`[1m]`）；用户询问 LLM（定价/模型选择/限制/缓存）——从不凭记忆回答；或者任务是 LLM 形状，未声明提供者（代理/MCP/工具定义/多代理/RAG/LLM 判断/计算机使用；通过 NL 生成/汇总/提取/分类/重写/转换；调试拒绝/截止/流/工具调用/令牌）。仅当正在处理另一个提供商时跳过（",
+   "description_zh": "Claude API / Anthropic SDK 参考：模型 ID、定价、参数、流式、工具调用、MCP、缓存、迁移。",
    "uid": "anthropic-skills/engineering/claude-api",
    "identifier": "engineering/claude-api",
    "category": "engineering",
@@ -1469,7 +1469,7 @@
    "kind": "skill",
    "name": "code-wiki",
    "description": "Generate wiki docs + Mermaid diagrams for any codebase.",
-   "description_zh": "为任何代码库生成 wiki 文档 + 美人鱼图。",
+   "description_zh": "为任意代码库生成 wiki 文档与 Mermaid 图。",
    "uid": "hermes-official/engineering/code-wiki",
    "identifier": "engineering/code-wiki",
    "category": "engineering",
@@ -1500,7 +1500,7 @@
    "kind": "skill",
    "name": "fastmcp",
    "description": "Build, test, and deploy Python MCP servers.",
-   "description_zh": "构建、测试和部署 Python MCP 服务器。",
+   "description_zh": "用 Python 构建、测试并部署 MCP 服务器。",
    "uid": "hermes-official/engineering/fastmcp",
    "identifier": "engineering/fastmcp",
    "category": "engineering",
@@ -1533,7 +1533,7 @@
    "kind": "skill",
    "name": "grill-me",
    "description": "Adversarial plan interview before implementation.",
-   "description_zh": "实施前的对抗性计划访谈。",
+   "description_zh": "动手前先对方案做一轮对抗式盘问。",
    "uid": "hermes-official/engineering/grill-me",
    "identifier": "engineering/grill-me",
    "category": "engineering",
@@ -1566,7 +1566,7 @@
    "kind": "skill",
    "name": "mcp-builder",
    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
-   "description_zh": "创建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在构建 MCP 服务器以集成外部 API 或服务时使用，无论是使用 Python (FastMCP) 还是 Node/TypeScript (MCP SDK)。",
+   "description_zh": "指导写出高质量 MCP 服务器，让大模型通过设计良好的工具调用外部服务。",
    "uid": "anthropic-skills/engineering/mcp-builder",
    "identifier": "engineering/mcp-builder",
    "category": "engineering",
@@ -1586,7 +1586,7 @@
    "kind": "skill",
    "name": "mcporter",
    "description": "List, auth, and call MCP servers/tools from the terminal.",
-   "description_zh": "从终端列出、验证和调用 MCP 服务器/工具。",
+   "description_zh": "在终端列出、授权并调用 MCP 服务器与工具。",
    "uid": "hermes-official/engineering/mcporter",
    "identifier": "engineering/mcporter",
    "category": "engineering",
@@ -1615,7 +1615,7 @@
    "kind": "skill",
    "name": "node-inspect-debugger",
    "description": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
-   "description_zh": "通过 --inspect + Chrome DevTools 协议 CLI 调试 Node.js。",
+   "description_zh": "通过 --inspect 与 Chrome DevTools 协议 CLI 调试 Node.js。",
    "uid": "hermes-official/engineering/node-inspect-debugger",
    "identifier": "engineering/node-inspect-debugger",
    "category": "engineering",
@@ -1646,7 +1646,7 @@
    "kind": "skill",
    "name": "pr-lens",
    "description": "Draw code changes as animated architecture/data-flow SVGs.",
-   "description_zh": "将代码更改绘制为动画架构/数据流 SVG。",
+   "description_zh": "把代码改动画成动起来的架构/数据流 SVG。",
    "uid": "hermes-official/engineering/pr-lens",
    "identifier": "engineering/pr-lens",
    "category": "engineering",
@@ -1673,7 +1673,7 @@
    "kind": "skill",
    "name": "python-debugpy",
    "description": "Debug Python: pdb REPL + debugpy remote (DAP).",
-   "description_zh": "调试 Python：pdb REPL + debugpy 远程 (DAP)。",
+   "description_zh": "调试 Python：pdb 交互 + debugpy 远程（DAP）。",
    "uid": "hermes-official/engineering/python-debugpy",
    "identifier": "engineering/python-debugpy",
    "category": "engineering",
@@ -1706,7 +1706,7 @@
    "kind": "skill",
    "name": "rest-graphql-debug",
    "description": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
-   "description_zh": "调试 REST/GraphQL API：状态代码、身份验证、模式、重现。",
+   "description_zh": "调试 REST/GraphQL 接口：状态码、认证、schema、最小复现。",
    "uid": "hermes-official/engineering/rest-graphql-debug",
    "identifier": "engineering/rest-graphql-debug",
    "category": "engineering",
@@ -1741,7 +1741,7 @@
    "kind": "skill",
    "name": "subagent-driven-development",
    "description": "Execute plans via delegate_task subagents (2-stage review).",
-   "description_zh": "通过 delegate_task 子代理执行计划（两阶段审查）。",
+   "description_zh": "用 delegate_task 子代理执行计划，两阶段评审。",
    "uid": "hermes-official/engineering/subagent-driven-development",
    "identifier": "engineering/subagent-driven-development",
    "category": "engineering",
@@ -1770,7 +1770,7 @@
    "kind": "skill",
    "name": "3-statement-model",
    "description": "Build integrated IS/BS/CF financial workbooks in Excel.",
-   "description_zh": "在 Excel 中构建集成的 IS/BS/CF 财务工作簿。",
+   "description_zh": "在 Excel 中搭建三表联动的财务模型（利润表/资产负债表/现金流量表）。",
    "uid": "hermes-official/finance/3-statement-model",
    "identifier": "finance/3-statement-model",
    "category": "finance",
@@ -1805,7 +1805,7 @@
    "kind": "skill",
    "name": "comps-analysis",
    "description": "Build comparable-company valuation workbooks in Excel.",
-   "description_zh": "在 Excel 中构建可比公司估值工作簿。",
+   "description_zh": "在 Excel 中搭建可比公司估值模型。",
    "uid": "hermes-official/finance/comps-analysis",
    "identifier": "finance/comps-analysis",
    "category": "finance",
@@ -1838,7 +1838,7 @@
    "kind": "skill",
    "name": "dcf-model",
    "description": "Build discounted cash flow valuation workbooks in Excel.",
-   "description_zh": "在 Excel 中构建贴现现金流评估工作簿。",
+   "description_zh": "在 Excel 中搭建贴现现金流（DCF）估值模型。",
    "uid": "hermes-official/finance/dcf-model",
    "identifier": "finance/dcf-model",
    "category": "finance",
@@ -1871,7 +1871,7 @@
    "kind": "skill",
    "name": "excel-author",
    "description": "Build auditable financial workbooks headless via openpyxl.",
-   "description_zh": "通过 openpyxl 构建无头的可审计财务工作簿。",
+   "description_zh": "用 openpyxl 无界面生成可审计的财务工作簿。",
    "uid": "hermes-official/finance/excel-author",
    "identifier": "finance/excel-author",
    "category": "finance",
@@ -1900,7 +1900,7 @@
    "kind": "skill",
    "name": "lbo-model",
    "description": "Build leveraged buyout workbooks with IRR/MOIC in Excel.",
-   "description_zh": "在 Excel 中使用 IRR/MOIC 构建杠杆收购工作簿。",
+   "description_zh": "在 Excel 中搭建 LBO 杠杆收购模型，含 IRR/MOIC。",
    "uid": "hermes-official/finance/lbo-model",
    "identifier": "finance/lbo-model",
    "category": "finance",
@@ -1933,7 +1933,7 @@
    "kind": "skill",
    "name": "merger-model",
    "description": "Build M&A accretion/dilution workbooks in Excel.",
-   "description_zh": "在 Excel 中构建并购增值/稀释工作簿。",
+   "description_zh": "在 Excel 中搭建并购增厚/摊薄（accretion/dilution）模型。",
    "uid": "hermes-official/finance/merger-model",
    "identifier": "finance/merger-model",
    "category": "finance",
@@ -1968,7 +1968,7 @@
    "kind": "skill",
    "name": "polymarket",
    "description": "Query Polymarket: markets, prices, orderbooks, history.",
-   "description_zh": "查询Polymarket：市场、价格、订单、历史。",
+   "description_zh": "查询 Polymarket：市场、价格、订单簿、历史成交。",
    "uid": "hermes-official/finance/polymarket",
    "identifier": "finance/polymarket",
    "category": "finance",
@@ -1995,7 +1995,7 @@
    "kind": "skill",
    "name": "pptx-author",
    "description": "Build PowerPoint decks headless with python-pptx.",
-   "description_zh": "使用 python-pptx 构建无头 PowerPoint 幻灯片。",
+   "description_zh": "用 python-pptx 无界面生成演示文稿。",
    "uid": "hermes-official/finance/pptx-author",
    "identifier": "finance/pptx-author",
    "category": "finance",
@@ -2024,7 +2024,7 @@
    "kind": "skill",
    "name": "stocks",
    "description": "Stock quotes, history, search, compare, crypto via Yahoo.",
-   "description_zh": "通过雅虎进行股票报价、历史记录、搜索、比较、加密。",
+   "description_zh": "股票行情、历史、检索、对比与加密资产（Yahoo 数据源）。",
    "uid": "hermes-official/finance/stocks",
    "identifier": "finance/stocks",
    "category": "finance",
@@ -2053,7 +2053,7 @@
    "kind": "skill",
    "name": "fitness-nutrition",
    "description": "Workout planning, macros, and body metrics via wger/USDA.",
-   "description_zh": "通过 wger/USDA 进行锻炼计划、宏指令和身体指标。",
+   "description_zh": "训练计划、宏量营养与身体指标（wger / USDA）。",
    "uid": "hermes-official/health/fitness-nutrition",
    "identifier": "health/fitness-nutrition",
    "category": "health",
@@ -2084,7 +2084,7 @@
    "kind": "skill",
    "name": "gif-search",
    "description": "Search/download GIFs from Tenor via curl + jq.",
-   "description_zh": "通过curl + jq 从 Tenor 搜索/下载 GIF。",
+   "description_zh": "用 curl + jq 从 Tenor 搜索并下载 GIF。",
    "uid": "hermes-official/media/gif-search",
    "identifier": "media/gif-search",
    "category": "media",
@@ -2113,7 +2113,7 @@
    "kind": "skill",
    "name": "songsee",
    "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
-   "description_zh": "通过 CLI 的音频频谱图/功能（梅尔、色度、MFCC）。",
+   "description_zh": "用命令行生成音频频谱与特征（mel、chroma、MFCC）。",
    "uid": "hermes-official/media/songsee",
    "identifier": "media/songsee",
    "category": "media",
@@ -2142,7 +2142,7 @@
    "kind": "skill",
    "name": "repo-maintenance",
    "description": "Operate koven-skills: sync upstream, validate, rebuild index, publish.",
-   "description_zh": "操作 koven-skills：同步上游、验证、重建索引、发布。",
+   "description_zh": "维护 koven-skills：同步上游、校验、重建索引、发布。",
    "uid": "koven/meta/repo-maintenance",
    "identifier": "meta/repo-maintenance",
    "category": "meta",
@@ -2177,7 +2177,7 @@
    "kind": "skill",
    "name": "skill-authoring",
    "description": "Write or update a skill in koven-skills: layout, frontmatter, validation.",
-   "description_zh": "在 koven-skills 中编写或更新一项技能：布局、frontmatter、验证。",
+   "description_zh": "在本仓库编写或更新技能：目录结构、frontmatter、校验规则。",
    "uid": "koven/meta/skill-authoring",
    "identifier": "meta/skill-authoring",
    "category": "meta",
@@ -2210,7 +2210,7 @@
    "kind": "skill",
    "name": "skill-creator",
    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
-   "description_zh": "创建新技能、修改和改进现有技能以及衡量技能绩效。当用户想要从头开始创建技能、编辑或优化现有技能、运行评估来测试技能、通过方差分析对技能性能进行基准测试或优化技能描述以提高触发准确性时使用。",
+   "description_zh": "新建技能、改进已有技能并测量效果：写、评、优化触发描述。",
    "uid": "anthropic-skills/meta/skill-creator",
    "identifier": "meta/skill-creator",
    "category": "meta",
@@ -2230,7 +2230,7 @@
    "kind": "skill",
    "name": "stripe-link-cli",
    "description": "Agent payments via Stripe Link — cards, SPT, approvals.",
-   "description_zh": "通过 Stripe Link 进行代理付款 — 卡、SPT、批准。",
+   "description_zh": "用 Stripe Link 做智能体支付：卡、SPT、审批流。",
    "uid": "hermes-official/payments/stripe-link-cli",
    "identifier": "payments/stripe-link-cli",
    "category": "payments",
@@ -2259,7 +2259,7 @@
    "kind": "skill",
    "name": "stripe-projects",
    "description": "Provision SaaS services + sync creds via Stripe Projects.",
-   "description_zh": "通过 Stripe 项目提供 SaaS 服务 + 同步信用。",
+   "description_zh": "用 Stripe Projects 开通 SaaS 服务并同步凭据。",
    "uid": "hermes-official/payments/stripe-projects",
    "identifier": "payments/stripe-projects",
    "category": "payments",
@@ -2288,7 +2288,7 @@
    "kind": "skill",
    "name": "canvas",
    "description": "Fetch Canvas LMS courses and assignments via API token.",
-   "description_zh": "通过 API 令牌获取 Canvas LMS 课程和作业。",
+   "description_zh": "用 API token 拉取 Canvas LMS 的课程与作业。",
    "uid": "hermes-official/productivity/canvas",
    "identifier": "productivity/canvas",
    "category": "productivity",
@@ -2317,7 +2317,7 @@
    "kind": "skill",
    "name": "decision-questionnaire",
    "description": "Turn an unanswerable decision into a questionnaire doc.",
-   "description_zh": "将无法回答的决定变成调查问卷文档。",
+   "description_zh": "把无法直接回答的决策变成一份可填的问卷。",
    "uid": "hermes-official/productivity/decision-questionnaire",
    "identifier": "productivity/decision-questionnaire",
    "category": "productivity",
@@ -2348,7 +2348,7 @@
    "kind": "skill",
    "name": "here-now",
    "description": "Publish sites to {slug}.here.now and store files in Drives.",
-   "description_zh": "将网站发布到 {slug}.here.now 并将文件存储在云端硬盘中。",
+   "description_zh": "把站点发布到 {slug}.here.now，并把文件存进 Drives。",
    "uid": "hermes-official/productivity/here-now",
    "identifier": "productivity/here-now",
    "category": "productivity",
@@ -2388,7 +2388,7 @@
    "kind": "skill",
    "name": "live-dashboard",
    "description": "Build self-updating dashboards from live sources.",
-   "description_zh": "从实时来源构建自我更新的仪表板。",
+   "description_zh": "用实时数据源搭建自动更新的看板。",
    "uid": "hermes-official/productivity/live-dashboard",
    "identifier": "productivity/live-dashboard",
    "category": "productivity",
@@ -2417,7 +2417,7 @@
    "kind": "skill",
    "name": "siyuan",
    "description": "Query and edit a SiYuan knowledge base via its API.",
-   "description_zh": "通过API查询和编辑思源知识库。",
+   "description_zh": "通过 API 查询和编辑思源笔记知识库。",
    "uid": "hermes-official/productivity/siyuan",
    "identifier": "productivity/siyuan",
    "category": "productivity",
@@ -2446,7 +2446,7 @@
    "kind": "skill",
    "name": "blogwatcher",
    "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
-   "description_zh": "通过 blogwatcher-cli 工具监控博客和 RSS/Atom 源。",
+   "description_zh": "用 blogwatcher-cli 监控博客与 RSS/Atom 更新。",
    "uid": "hermes-official/research/blogwatcher",
    "identifier": "research/blogwatcher",
    "category": "research",
@@ -2473,7 +2473,7 @@
    "kind": "skill",
    "name": "domain-intel",
    "description": "Passive recon of subdomains, SSL certs, WHOIS, and DNS.",
-   "description_zh": "子域、SSL 证书、WHOIS 和 DNS 的被动侦察。",
+   "description_zh": "被动侦察子域名、SSL 证书、WHOIS 与 DNS。",
    "uid": "hermes-official/research/domain-intel",
    "identifier": "research/domain-intel",
    "category": "research",
@@ -2500,7 +2500,7 @@
    "kind": "skill",
    "name": "gitnexus-explorer",
    "description": "Serve an interactive codebase knowledge graph web UI.",
-   "description_zh": "提供交互式代码库知识图 Web UI。",
+   "description_zh": "启动可交互的代码库知识图谱 Web UI。",
    "uid": "hermes-official/research/gitnexus-explorer",
    "identifier": "research/gitnexus-explorer",
    "category": "research",
@@ -2527,7 +2527,7 @@
    "kind": "skill",
    "name": "llm-wiki",
    "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
-   "description_zh": "Karpathy 的 LLM Wiki：构建/查询互连 Markdown 知识库。",
+   "description_zh": "Karpathy 的 LLM Wiki 方法：构建并查询互链 Markdown 知识库。",
    "uid": "hermes-official/research/llm-wiki",
    "identifier": "research/llm-wiki",
    "category": "research",
@@ -2558,7 +2558,7 @@
    "kind": "skill",
    "name": "osint-investigation",
    "description": "Follow the money via public records and sanctions data.",
-   "description_zh": "通过公共记录和制裁数据追踪资金。",
+   "description_zh": "通过公共记录与制裁名单追踪资金流向。",
    "uid": "hermes-official/research/osint-investigation",
    "identifier": "research/osint-investigation",
    "category": "research",
@@ -2597,7 +2597,7 @@
    "kind": "skill",
    "name": "research-paper-writing",
    "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
-   "description_zh": "为 NeurIPS/ICML/ICLR 撰写 ML 论文：设计→提交。",
+   "description_zh": "写 NeurIPS/ICML/ICLR 论文：从设计到投稿。",
    "uid": "hermes-official/research/research-paper-writing",
    "identifier": "research/research-paper-writing",
    "category": "research",
@@ -2644,7 +2644,7 @@
    "kind": "skill",
    "name": "rss-feeds",
    "description": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
-   "description_zh": "阅读 RSS、Atom、JSON 提要；发现页面后面的提要。",
+   "description_zh": "读取 RSS/Atom/JSON 订阅源，并能从网页里发现订阅地址。",
    "uid": "hermes-official/research/rss-feeds",
    "identifier": "research/rss-feeds",
    "category": "research",
@@ -2677,7 +2677,7 @@
    "kind": "skill",
    "name": "scrapling",
    "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
-   "description_zh": "通过隐身浏览和绕过 Cloudflare 抓取网站。",
+   "description_zh": "用隐蔽浏览与 Cloudflare 绕过能力抓取站点。",
    "uid": "hermes-official/research/scrapling",
    "identifier": "research/scrapling",
    "category": "research",
@@ -2708,7 +2708,7 @@
    "kind": "skill",
    "name": "1password",
    "description": "Set up op CLI, sign in, and read or inject secrets.",
-   "description_zh": "设置 op CLI、登录、读取或注入机密。",
+   "description_zh": "配置 op CLI、登录并读取或注入密钥。",
    "uid": "hermes-official/security/1password",
    "identifier": "security/1password",
    "category": "security",
@@ -2764,7 +2764,7 @@
    "kind": "skill",
    "name": "sherlock",
    "description": "Find accounts for a username across 400+ platforms.",
-   "description_zh": "在 400 多个平台上查找某个用户名的帐户。",
+   "description_zh": "用用户名在 400+ 平台上查账号。",
    "uid": "hermes-official/security/sherlock",
    "identifier": "security/sherlock",
    "category": "security",
@@ -2793,7 +2793,7 @@
    "kind": "skill",
    "name": "reddit-reading",
    "description": "Read Reddit: subreddits, search, threads, users. No browser.",
-   "description_zh": "阅读 Reddit：子版块、搜索、话题、用户。没有浏览器。",
+   "description_zh": "读 Reddit：版块、搜索、主题串、用户（不需要浏览器）。",
    "uid": "hermes-official/social/reddit-reading",
    "identifier": "social/reddit-reading",
    "category": "social",
@@ -2822,7 +2822,7 @@
    "kind": "skill",
    "name": "adversarial-ux-test",
    "description": "Roleplay a hostile user to find and triage UX pain points.",
-   "description_zh": "扮演敌对用户的角色来查找和分类用户体验痛点。",
+   "description_zh": "扮演敌意用户，找出并分级 UX 痛点。",
    "uid": "hermes-official/testing/adversarial-ux-test",
    "identifier": "testing/adversarial-ux-test",
    "category": "testing",
@@ -2855,7 +2855,7 @@
    "kind": "skill",
    "name": "cloudflare-temporary-deploy",
    "description": "Deploy a Worker live, no account, via wrangler --temporary.",
-   "description_zh": "通过 wrangler --temporary 实时部署 Worker，无需帐户。",
+   "description_zh": "用 wrangler --temporary 免账号临时部署一个 Worker。",
    "uid": "hermes-official/web/cloudflare-temporary-deploy",
    "identifier": "web/cloudflare-temporary-deploy",
    "category": "web",
@@ -2890,7 +2890,7 @@
    "kind": "skill",
    "name": "har-derived-api-client",
    "description": "Record a site's XHR into a HAR, derive an HTTP client.",
-   "description_zh": "将站点的 XHR 记录到 HAR 中，派生 HTTP 客户端。",
+   "description_zh": "把站点的 XHR 录成 HAR，据此推导出一个 HTTP 客户端。",
    "uid": "hermes-official/web/har-derived-api-client",
    "identifier": "web/har-derived-api-client",
    "category": "web",
@@ -2919,7 +2919,7 @@
    "kind": "skill",
    "name": "page-agent",
    "description": "Embed an in-page natural-language GUI copilot in web apps.",
-   "description_zh": "在 Web 应用程序中嵌入页内自然语言 GUI 副驾驶。",
+   "description_zh": "在网页应用里嵌入页内自然语言 GUI 助手。",
    "uid": "hermes-official/web/page-agent",
    "identifier": "web/page-agent",
    "category": "web",
@@ -2956,7 +2956,7 @@
    "kind": "skill",
    "name": "publish-site",
    "description": "Versioned site deploys to GitHub/Cloudflare/Netlify Pages.",
-   "description_zh": "版本控制站点部署到 GitHub/Cloudflare/Netlify Pages。",
+   "description_zh": "把站点按版本发布到 GitHub / Cloudflare / Netlify Pages。",
    "uid": "hermes-official/web/publish-site",
    "identifier": "web/publish-site",
    "category": "web",
@@ -2995,7 +2995,7 @@
    "kind": "skill",
    "name": "scrollcraft",
    "description": "Premium scroll-driven landing pages; scroll = timeline.",
-   "description_zh": "高级滚动驱动的登陆页面；滚动=时间线。",
+   "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
    "uid": "hermes-official/web/scrollcraft",
    "identifier": "web/scrollcraft",
    "category": "web",
@@ -3026,7 +3026,7 @@
    "kind": "skill",
    "name": "web-artifacts-builder",
    "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
-   "description_zh": "使用现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建精致的多组件 claude.ai HTML 工件的工具套件。用于需要状态管理、路由或 shadcn/ui 组件的复杂工件 - 不适用于简单的单文件 HTML/JSX 工件。",
+   "description_zh": "用 React、Tailwind、shadcn/ui 搭建复杂多组件 HTML 产物。",
    "uid": "anthropic-skills/web/web-artifacts-builder",
    "identifier": "web/web-artifacts-builder",
    "category": "web",
@@ -3046,7 +3046,7 @@
    "kind": "skill",
    "name": "webapp-testing",
    "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-   "description_zh": "使用 Playwright 与本地 Web 应用程序交互并测试本地 Web 应用程序的工具包。支持验证前端功能、调试 UI 行为、捕获浏览器屏幕截图以及查看浏览器日志。",
+   "description_zh": "用 Playwright 操作并测试本地 Web 应用：验证功能、调 UI、截图、看日志。",
    "uid": "anthropic-skills/web/webapp-testing",
    "identifier": "web/webapp-testing",
    "category": "web",
@@ -3066,7 +3066,7 @@
    "kind": "skill",
    "name": "evm",
    "description": "Read-only EVM client: wallets, tokens, gas across 8 chains.",
-   "description_zh": "只读 EVM 客户端：跨 8 个链的钱包、代币、gas。",
+   "description_zh": "只读 EVM 客户端：8 条链上的钱包、代币与 gas。",
    "uid": "hermes-official/web3/evm",
    "identifier": "web3/evm",
    "category": "web3",
@@ -3121,7 +3121,7 @@
    "kind": "skill",
    "name": "hyperliquid",
    "description": "Hyperliquid market data, account history, trade review.",
-   "description_zh": "超流动市场数据、账户历史、交易回顾。",
+   "description_zh": "Hyperliquid 行情数据、账户历史与交易复盘。",
    "uid": "hermes-official/web3/hyperliquid",
    "identifier": "web3/hyperliquid",
    "category": "web3",
@@ -3154,7 +3154,7 @@
    "kind": "skill",
    "name": "solana",
    "description": "Query Solana wallets, tokens, txs, and NFTs in USD.",
-   "description_zh": "查询以美元计价的 Solana 钱包、代币、交易和 NFT。",
+   "description_zh": "查询 Solana 钱包、代币、交易与 NFT（折算美元）。",
    "uid": "hermes-official/web3/solana",
    "identifier": "web3/solana",
    "category": "web3",
@@ -3314,7 +3314,7 @@
    ],
    "tags_zh": [
     "智能体",
-    "测试"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/itpartypattaya/hermes-dreaming",
@@ -3806,7 +3806,7 @@
    ],
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/AdwaveInc/adwave-agent-plugin",
@@ -4055,7 +4055,7 @@
    ],
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/alphagrowth/alphagrowth-mcp",
@@ -4194,7 +4194,7 @@
    ],
    "tags_zh": [
     "工程",
-    "人工智能模型"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/aidatatools-dev/astro-agents-mcp",
@@ -4717,7 +4717,7 @@
    ],
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/corift/cospark-ai",
@@ -4883,7 +4883,7 @@
    ],
    "tags_zh": [
     "工程",
-    "效率"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/dexra-dev/mcp",
@@ -4911,7 +4911,7 @@
    ],
    "tags_zh": [
     "工程",
-    "媒体"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/dosbox-automation/dosbox-mcp",
@@ -5186,7 +5186,7 @@
    ],
    "tags_zh": [
     "工程",
-    "研究"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/synthentica/fledly",
@@ -5324,7 +5324,7 @@
    ],
    "tags_zh": [
     "工程",
-    "搜索"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/GenesisTechAT/genesispay-agent-skill",
@@ -5436,7 +5436,7 @@
    ],
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/glasser-ai/hermes-plugin-glasser",
@@ -5491,7 +5491,7 @@
    ],
    "tags_zh": [
     "工程",
-    "开发工具"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/rezearcher/greyridge-token-safety-skill",
@@ -5573,7 +5573,7 @@
    ],
    "tags_zh": [
     "工程",
-    "数据库"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/mwdearing/hermes-health-insights",
@@ -5629,7 +5629,7 @@
    ],
    "tags_zh": [
     "工程",
-    "数据库"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/mwdearing/hermes-healthrelay",
@@ -5900,7 +5900,7 @@
    ],
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/hive-intel/hive-sdk",
@@ -6011,7 +6011,7 @@
    ],
    "tags_zh": [
     "工程",
-    "搜索"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/HYPD-AI/hypd-hermes-plugin",
@@ -6401,7 +6401,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/makepartsnow/makepartsnow-hermes",
@@ -6595,7 +6595,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/Nudgen-Marketing/mermail-skills",
@@ -7006,7 +7006,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/kenhendricks00/hermes-order-cards",
@@ -7173,7 +7173,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
@@ -7201,7 +7201,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
@@ -7450,7 +7450,7 @@
    ],
    "tags_zh": [
     "工程",
-    "安全"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/proofable/mcp",
@@ -7754,7 +7754,7 @@
    ],
    "tags_zh": [
     "工程",
-    "支付"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/rosegold-app/hermes-plugin",
@@ -8251,7 +8251,7 @@
    ],
    "tags_zh": [
     "工程",
-    "研究"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/StalkC/stalkchain-plugin",
@@ -9028,7 +9028,7 @@
    ],
    "tags_zh": [
     "工程",
-    "其他"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/youssbim/wigoo-mcp",
@@ -9136,7 +9136,7 @@
    ],
    "tags_zh": [
     "媒体",
-    "设计"
+    "链"
    ],
    "install": {
     "repo": "https://github.com/fishaudio/fish-audio-hermes",
@@ -9594,7 +9594,7 @@
    ],
    "tags_zh": [
     "效率",
-    "设计"
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/Grizaceo/wow-forever",
