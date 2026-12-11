@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from skillfmt import (  # noqa: E402
     CONNECTOR_FIELDS, DOMAINS, KNOWN_KEYS, MCP_SCHEMA, MAX_BUNDLE_BYTES, MAX_FILE_BYTES, MAX_FILES,
-    NAME_RE, PLUGIN_FIELDS, PLUGIN_SCHEMA, load_skill, source_for_path, walk_connectors,
+    NAME_RE, PLUGIN_FIELDS, PLUGIN_SCHEMA, load_plugin, load_skill, source_for_path, walk_connectors,
     walk_plugins, walk_skills,
 )
 
@@ -302,6 +302,53 @@ def _check_catalog(root: Path, report: Report) -> None:
             report.warn("W060", where, "官方插件没有领域（category=other），市场不会展示")
 
 
+def _check_i18n(root: Path, report: Report) -> None:
+    """中文化字段必须齐全：description_zh 与 tags_zh 非空，且不能是未翻译的英文原文。"""
+    path = root / "i18n" / "zh.json"
+    if not path.is_file():
+        report.error("E070", "i18n/zh.json", "缺中文翻译缓存，运行 python3 scripts/i18n.py --update")
+        return
+    try:
+        entries = (json.loads(path.read_text(encoding="utf-8")) or {}).get("entries") or {}
+    except json.JSONDecodeError as exc:
+        report.error("E070", "i18n/zh.json", f"不是合法 JSON：{exc.msg}")
+        return
+
+    def has_cjk(text: str) -> bool:
+        return any("\u4e00" <= ch <= "\u9fff" for ch in text)
+
+    checks = []
+    for skill_dir, rel in walk_skills(root):
+        skill = load_skill(root, skill_dir, rel)
+        uid = f"{skill.source_slug}/{skill.category}/{skill.name}"
+        checks.append((f"skill:{uid}", uid, skill.description))
+    for plugin_dir, rel in walk_plugins(root):
+        plugin = load_plugin(root, plugin_dir, rel)
+        checks.append((f"plugin:{plugin['name']}", f"plugin:{plugin['name']}", plugin["description"]))
+    catalog_path = root / "catalog" / "plugins.json"
+    if catalog_path.is_file():
+        try:
+            payload = json.loads(catalog_path.read_text(encoding="utf-8"))
+        except Exception:
+            payload = {}
+        for item in payload.get("plugins", []):
+            checks.append((f"catalog:{item.get('name','')}", f"catalog:{item.get('name','')}",
+                           item.get("description", "")))
+
+    for label, key, source_desc in checks:
+        tr = entries.get(key) or {}
+        desc_zh = str(tr.get("description_zh") or "").strip()
+        tags_zh = tr.get("tags_zh") or []
+        if not desc_zh:
+            report.error("E070", label, "缺 description_zh")
+        elif not has_cjk(desc_zh):
+            report.error("E072", label, "description_zh 里没有中文（可能没翻译成功）")
+        elif source_desc and desc_zh.strip() == " ".join(source_desc.split()).strip():
+            report.warn("W073", label, "description_zh 与英文原文相同，疑似未翻译")
+        if not tags_zh:
+            report.error("E071", label, "缺 tags_zh")
+
+
 def run(root: Path = ROOT) -> Report:
     report = Report()
     seen: dict[str, str] = {}
@@ -351,6 +398,7 @@ def run(root: Path = ROOT) -> Report:
     for conn_dir, rel in connector_dirs:
         _check_connector(conn_dir, rel, report)
     _check_catalog(root, report)
+    _check_i18n(root, report)
     return report
 
 

@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from skillfmt import normalise_catalog_domain, parse_yaml  # noqa: E402
+from skillfmt import fine_kind, normalise_catalog_domain, parse_yaml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "catalog" / "plugins.json"
@@ -72,39 +72,10 @@ def _http_get(url: str, timeout: float = 15, attempts: int = 2) -> bytes | None:
 
 # Agent Plugins 包里出现这些扩展键 = 带代码/工具，不是"纯便携包"
 NON_PORTABLE_EXTENSION_KEYS = ("tools", "servers", "hooks", "middleware", "dashboard", "desktop")
-# 细分类：先匹配先赢，用于市场二级筛选（category 仍是领域）
-FINE_KINDS: tuple[tuple[str, tuple[str, ...]], ...] = (
-    ("database", ("postgres", "mysql", "sqlite", "redis", "mongodb", "sql ", "database", "db ", "neon", "supabase", "turso", "prisma")),
-    ("deploy", ("deploy", "vercel", "netlify", "railway", "cloudflare", "kubernetes", "docker", "heroku", "fly.io", "render")),
-    ("monitoring", ("sentry", "datadog", "monitor", "observability", "log", "trace", "incident", "grafana", "uptime")),
-    ("payments", ("stripe", "payment", "billing", "invoice", "subscription", "checkout", "paddle")),
-    ("design", ("figma", "design", "font", "theme", "icon", "color", "brand", "typography")),
-    ("docs", ("notion", "docs", "wiki", "confluence", "pdf", "markdown", "knowledge base", "document")),
-    ("comms", ("slack", "discord", "telegram", "email", "gmail", "outlook", "message", "chat", "sms", "twilio")),
-    ("search", ("search", "algolia", "elastic", "meilisearch", "typesense", "tavily", "exa", "brave search")),
-    ("browser", ("browser", "playwright", "puppeteer", "selenium", "scrape", "crawl", "scraping")),
-    ("media", ("image", "video", "audio", "music", "ffmpeg", "youtube", "tiktok", "gif", "podcast")),
-    ("analytics", ("analytics", "metrics", "ga4", "amplitude", "mixpanel", "posthog", "segment", "plausible")),
-    ("security", ("security", "auth", "oauth", "secret", "vault", "1password", "pentest", "vulnerability")),
-    ("ai-models", ("llm", "openai", "anthropic", "model", "embedding", "inference", "gpt", "claude", "huggingface")),
-    ("storage", ("s3", "storage", "bucket", "file", "upload", "drive", "dropbox", "box")),
-    ("devtools", ("github", "gitlab", "git ", "issue", "pull request", "ci ", "lint", "test", "code review", "linear", "jira")),
-    ("productivity", ("calendar", "task", "todo", "note", "kanban", "project management", "asana", "trello", "reminder")),
-    ("marketing", ("marketing", "campaign", "seo", "ads", "social media", "content calendar", "crm", "hubspot", "mailchimp")),
-)
-
-
-def fine_kind(entry: dict) -> str:
-    haystack = f"{entry.get('name','')} {entry.get('title','')} {entry.get('description','')}".lower()
-    for kind, keywords in FINE_KINDS:
-        if any(word in haystack for word in keywords):
-            return kind
-    return "other"
-
-
 # 上游只写 general/other 时，用细分类兜底推领域（避免官方插件落到 other）
 KIND_TO_DOMAIN = {
-    "database": "engineering", "deploy": "engineering", "monitoring": "engineering",
+    "finance-modeling": "finance", "research": "research", "testing": "testing",
+    "agents": "agents", "database": "engineering", "deploy": "engineering", "monitoring": "engineering",
     "devtools": "engineering", "storage": "engineering", "browser": "web",
     "security": "security", "ai-models": "ml", "media": "media", "design": "design",
     "docs": "productivity", "productivity": "productivity", "payments": "payments",
@@ -114,8 +85,9 @@ KIND_TO_DOMAIN = {
 
 
 def assign_taxonomy(entry: dict) -> None:
-    """就地写入 kind（细分类），并在上游只给 general/other 时用 kind 推领域。"""
+    """就地写入 kind / subcategory（细分类），并在上游只给 general/other 时用 kind 推领域。"""
     entry["kind"] = fine_kind(entry)
+    entry["subcategory"] = entry["kind"]
     raw = str(entry.get("upstream_category") or "").strip().lower()
     if raw in ("", "general", "other"):
         domain = KIND_TO_DOMAIN.get(entry["kind"], "other")

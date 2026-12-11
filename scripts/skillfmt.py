@@ -360,6 +360,9 @@ class Skill:
             "uid": f"{self.source_slug}/{self.category}/{self.name}",
             "trust_level": self.trust_level,
             "category": self.category,
+            "subcategory": str(hermes_meta.get("subcategory") or fm.get("subcategory")
+                               or fine_kind({"name": self.name, "description": self.description,
+                                             "tags": self.tags})),
             "path": self.path,
             "tags": self.tags,
             "version": str(fm.get("version") or ""),
@@ -434,6 +437,8 @@ def load_plugin(root: Path, plugin_dir: Path, rel: str) -> dict:
         "source": "koven",
         "trust_level": "trusted",
         "path": rel,
+        "category": "meta",
+        "subcategory": "bundle",
         "version": str(manifest.get("version") or ""),
         "license": str(manifest.get("license") or ""),
         "author": str((manifest.get("author") or {}).get("name") if isinstance(manifest.get("author"), dict)
@@ -583,3 +588,77 @@ def load_skill(root: Path, skill_dir: Path, rel_dir: str) -> Skill:
         tags=[str(t) for t in tags],
         upstream=upstream,
     )
+
+
+# 领域内细分类关键词（先匹配先赢）
+FINE_KINDS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    # 关键词按「词边界」匹配：research 不会被 search 吃掉，login 不会命中 log
+    ("finance-modeling", ("dcf", "lbo", "comps", "valuation", "3-statement", "three-statement",
+                          "financial model", "merger model", "cap table", "irr", "ebitda",
+                          "polymarket", "equity research", "portfolio", "earnings")),
+    ("research", ("research", "papers", "paper", "arxiv", "literature", "citation", "citations",
+                  "osint", "rss", "feeds", "blog watcher", "web research", "scraping research")),
+    ("testing", ("testing", "test", "tests", "e2e", "qa", "test suite", "regression")),
+    ("agents", ("subagent", "subagents", "orchestration", "delegation", "multi-agent",
+                "agent framework", "agent runtime")),
+    ("database", ("postgres", "postgresql", "mysql", "sqlite", "redis", "mongodb", "clickhouse",
+                  "database", "databases", "sql", "neon", "supabase", "turso", "prisma", "orm")),
+    ("deploy", ("deploy", "deploys", "deployment", "vercel", "netlify", "railway", "cloudflare",
+                "kubernetes", "k8s", "docker", "heroku", "fly.io", "render", "terraform")),
+    ("monitoring", ("sentry", "datadog", "monitoring", "observability", "apm", "grafana",
+                    "logs", "logging", "trace", "tracing", "alerting", "incident", "uptime",
+                    "opentelemetry", "langfuse")),
+    ("payments", ("stripe", "payment", "payments", "billing", "invoice", "subscription",
+                  "checkout", "paddle", "paypal")),
+    ("design", ("figma", "design", "designs", "font", "fonts", "theme", "themes", "icon", "icons",
+                "color", "colors", "brand", "typography", "layout")),
+    ("docs", ("notion", "docs", "wiki", "confluence", "pdf", "markdown", "knowledge base",
+              "document", "documents", "docx", "pptx", "xlsx", "slides")),
+    ("comms", ("slack", "discord", "telegram", "email", "gmail", "outlook", "messages", "chat",
+               "sms", "twilio", "meeting", "meetings", "calendar invites")),
+    ("search", ("search", "searches", "algolia", "elasticsearch", "meilisearch", "typesense",
+                "tavily", "exa", "semantic search", "vector search")),
+    ("browser", ("browser", "playwright", "puppeteer", "selenium", "scrape", "scraper", "scraping",
+                 "crawl", "crawler")),
+    ("media", ("image", "images", "video", "videos", "audio", "music", "ffmpeg", "youtube",
+               "tiktok", "gif", "podcast", "voice", "text-to-speech")),
+    ("analytics", ("analytics", "metrics", "ga4", "amplitude", "mixpanel", "posthog", "segment",
+                   "plausible", "dashboard")),
+    ("security", ("security", "auth", "oauth", "secrets", "vault", "1password", "pentest",
+                  "vulnerability", "sso", "encryption")),
+    ("ai-models", ("llm", "llms", "openai", "anthropic", "embedding", "embeddings", "inference",
+                   "gpt", "claude", "huggingface", "fine-tune", "finetune", "quantization",
+                   "vllm", "ollama", "model serving")),
+    ("storage", ("s3", "storage", "bucket", "buckets", "upload", "drive", "dropbox", "filesystem")),
+    ("devtools", ("github", "gitlab", "git", "issue", "issues", "pull request", "code review",
+                  "lint", "linter", "ci", "continuous integration", "linear", "jira",
+                  "refactor", "debugger")),
+    ("productivity", ("calendar", "task", "tasks", "todo", "notes", "note", "kanban",
+                      "project management", "asana", "trello", "reminder", "reminders")),
+    ("marketing", ("marketing", "campaign", "campaigns", "seo", "ads", "social media",
+                   "content calendar", "crm", "hubspot", "mailchimp")),
+)
+
+_WORD_RE_CACHE: dict[str, re.Pattern] = {}
+
+
+def _matches_keyword(haystack: str, word: str) -> bool:
+    pattern = _WORD_RE_CACHE.get(word)
+    if pattern is None:
+        pattern = re.compile(r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])")
+        _WORD_RE_CACHE[word] = pattern
+    return pattern.search(haystack) is not None
+
+
+def fine_kind(source) -> str:
+    """领域内细分类：接受 dict（技能/插件条目）或纯文本，关键词先匹配先赢。"""
+    if isinstance(source, dict):
+        text = " ".join(str(source.get(k, "")) for k in ("name", "title", "description"))
+        text += " " + " ".join(str(t) for t in (source.get("tags") or []))
+    else:
+        text = str(source)
+    haystack = text.lower()
+    for kind, keywords in FINE_KINDS:
+        if any(_matches_keyword(haystack, word) for word in keywords):
+            return kind
+    return "other"

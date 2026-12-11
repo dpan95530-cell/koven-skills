@@ -47,6 +47,10 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 
 `vendors/` 下的目录就是 `<领域>/<技能>/`，所以看目录树就能按领域浏览；来源信息在 `UPSTREAM.json` 和 `source` 里。领域表与映射规则见 [docs/TAXONOMY.md](docs/TAXONOMY.md)。外部插件目录（`catalog_plugins[]`）也走同一套领域，上游的粗分类留在 `upstream_category`。
 
+**领域内还有一层 `subcategory`**（18 个值：`database`/`deploy`/`monitoring`/`devtools`/…），由 name+description+tags 关键词推导，用来解决"engineering 一个大类装下全部工程类内容"的问题——市场可以按 `category=engineering & subcategory=database` 筛。
+
+**中文字段**：每个技能和插件都有 `description_zh` + `tags_zh`（机器翻译，术语走词表），CI 校验非空；`i18n/zh.json` 存译文与人工抽查标记，见 [docs/I18N.md](docs/I18N.md)。
+
 ## 能不能直接用 Hermes 的插件
 
 能，而且不用镜像代码。Hermes 的插件本身就是 **Agent Plugins 1.0.0**：一个 `plugin.json`（`$schema` 指向 agent-plugins.org），私有能力放在 `extensions["com.nousresearch.hermes"]`。它的官方目录 `NousResearch/hermes-agent` 的 `plugin-catalog/` 里每条都是"仓库 + 40 位 commit sha"的精确 pin，安装就是 checkout 那个 sha。

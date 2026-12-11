@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T05:52:20Z",
+ "generated_at": "2026-12-11T05:58:42Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
@@ -30,7 +30,7 @@
    "tier": "community",
    "category": "agents",
    "upstream_category": "memory",
-   "kind": "ai-models",
+   "kind": "other",
    "version": "0.1.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/Front-Line/coretica-plugins/blob/4f5e4922d63e93103d5ab1f5b4ed9d741efcb30d/README.md#hermes",
@@ -51,7 +51,39 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "other"
+  },
+  {
+   "name": "disk-space-auditor",
+   "title": "Disk Space Auditor",
+   "repo": "https://github.com/KellerAI/disk-space-auditor",
+   "sha": "ea3a26c936144384a99e04868a66ee5075a6a820",
+   "subdir": "",
+   "description": "Skills-only plugin. Audits disk usage on the computer the agent runs on, finds the biggest folders and likely leftovers, and proposes cleanup ranked by risk; deletes only items the user approves one by one. Disclosure — runs size, listing and delete commands through the host's terminal tool; ships no scripts; deletes only items you approve (per item, or a low-risk group you approve at once), unless you opt in during setup to clearing low-risk regenerable caches without asking; these limits are instructions to the model, so the host's command approval settings are what actually block an unapproved delete; no network calls, no model calls of its own, no stored credentials, no telemetry.",
+   "tier": "community",
+   "category": "agents",
+   "upstream_category": "general",
+   "kind": "other",
+   "version": "0.1.0",
+   "requires_hermes": ">=0.22.0",
+   "docs_url": "https://github.com/KellerAI/disk-space-auditor#readme",
+   "maintainer": "KellerAI",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "disk-space-auditor.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "other"
   },
   {
    "name": "hermes-dreaming",
@@ -63,7 +95,7 @@
    "tier": "community",
    "category": "agents",
    "upstream_category": "memory",
-   "kind": "database",
+   "kind": "testing",
    "version": "3.9.5",
    "requires_hermes": ">=0.21.0",
    "docs_url": "https://github.com/itpartypattaya/hermes-dreaming/blob/3f8ef81e05aaa3d5afadfd0d998bbbbe6186bcb1/README.md",
@@ -81,7 +113,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "testing"
   },
   {
    "name": "jev-memory-selector",
@@ -112,7 +145,54 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
+  },
+  {
+   "name": "langfuse",
+   "title": "langfuse",
+   "repo": "https://github.com/NousResearch/hermes-official-plugins",
+   "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
+   "subdir": "langfuse",
+   "description": "Langfuse observability for Hermes: one trace per turn, one generation per LLM call (usage and cost from Hermes' own pricing, cache and reasoning tokens included), one observation per tool call and subagent, labelled with service and environment (the machine's hostname only when host_label is turned on). Content capture is sanitized by default (metadata-only and full are opt-in); sends traces only to the Langfuse project whose keys you set. Formerly built into Hermes core as observability/langfuse; existing users are migrated automatically.",
+   "tier": "official",
+   "category": "agents",
+   "upstream_category": "general",
+   "kind": "agents",
+   "version": "2.1.0",
+   "requires_hermes": ">=0.21.7",
+   "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/langfuse",
+   "maintainer": "NousResearch",
+   "capabilities": {
+    "tools": [],
+    "hooks": [
+     "pre_api_request",
+     "post_api_request",
+     "api_request_error",
+     "pre_llm_call",
+     "post_llm_call",
+     "pre_tool_call",
+     "post_tool_call",
+     "on_session_finalize",
+     "on_session_end",
+     "subagent_start",
+     "subagent_stop"
+    ],
+    "requires_env": [
+     "HERMES_LANGFUSE_PUBLIC_KEY",
+     "HERMES_LANGFUSE_SECRET_KEY"
+    ]
+   },
+   "file": "langfuse.yaml",
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "manifest_path": "plugin.yaml",
+   "portable": false,
+   "portable_reason": "plugin.yaml",
+   "contents": [
+    "native"
+   ],
+   "subcategory": "agents"
   },
   {
    "name": "mem-os",
@@ -143,7 +223,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "mnemoverse",
@@ -174,7 +255,102 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
+  },
+  {
+   "name": "openaccountants",
+   "title": "openaccountants",
+   "repo": "https://github.com/lEWFkRAD/openaccountants-hermes-plugin",
+   "sha": "da1f65a3537340ec4025587c375e1341cc218126",
+   "subdir": "",
+   "description": "OpenAccountants connector for Hermes: today's tax figures for 190+ jurisdictions through the hosted OpenAccountants MCP server. The plugin ships no skills; tax skills install separately, per jurisdiction, from the OpenAccountants agent-skills tree. Disclosure — when enabled, connects to the hosted OpenAccountants MCP server at https://www.openaccountants.com/api/mcp and its tool results enter the conversation; runs no code, needs no credentials, writes nothing. The plugin ships no skills: the README's optional skills step pipes an installer script from the openaccountants/openaccountants main branch into sh, which is outside this pin and not reviewed here. The repository mirrors upstream's plugins/openaccountants-hermes bundle every 15 minutes; the SHA pin freezes the reviewed snapshot.",
+   "tier": "community",
+   "category": "agents",
+   "upstream_category": "general",
+   "kind": "other",
+   "version": "0.1.0",
+   "requires_hermes": ">=0.21.6",
+   "docs_url": "https://github.com/lEWFkRAD/openaccountants-hermes-plugin",
+   "maintainer": "Jeffrey Watts",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "openaccountants.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills",
+    "mcp"
+   ],
+   "subcategory": "other"
+  },
+  {
+   "name": "professional-finder",
+   "title": "Professional Finder",
+   "repo": "https://github.com/KellerAI/hermes-plugins",
+   "sha": "cf34342f951cb5dffcaea34c1c2a44f6d8ddbe22",
+   "subdir": "professional-finder",
+   "description": "Skills-only plugin. Finds, shortlists, license-checks and vets licensed professionals in any US state from public license registries and regulator records, and drafts outreach the user sends. Not a background check and not intended to be a consumer report (FCRA); confirm findings with the issuing board. Disclosure: no tools, hooks, MCP servers, shell or stored credentials; uses the agent's own web tools to open public registries; sends nothing to KellerAI.",
+   "tier": "community",
+   "category": "agents",
+   "upstream_category": "general",
+   "kind": "other",
+   "version": "1.0.0",
+   "requires_hermes": ">=0.23.0",
+   "docs_url": "https://github.com/KellerAI/hermes-plugins/tree/main/professional-finder#readme",
+   "maintainer": "KellerAI",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "professional-finder.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "other"
+  },
+  {
+   "name": "career-copilot",
+   "title": "Career Copilot",
+   "repo": "https://github.com/ricardo588/career-copilot",
+   "sha": "0d7940d0fe5ef0d9ddafff392a4a84b73b863c6b",
+   "subdir": "",
+   "description": "Privacy-first, profile-driven job-search copilot delivered as one portable Agent Plugins v1 skill. Disclosure: it registers no tools, hooks, middleware, MCP server, services, cron jobs, telemetry, configuration schema, environment variables or dependencies; install and enablement do not authenticate, make network calls, apply, message, contact, publish, or mutate a real job pipeline. Candidate workspaces are selected by the user, remain outside the repository, and contain the private profile, CV, stories, contacts and tracker; the bundled local scripts act only when the user or host agent invokes them. `draft_only` remains the default. The released core has clean, reversible local lifecycle evidence for Hermes Agent, Claude Code and OpenClaw; this catalog entry only distributes the Hermes package. Optional Google Sheets, Gmail and Obsidian integrations require separate user configuration and explicit authorization. Optional public vacancy acquisition is explicitly invoked against a candidate-confirmed Greenhouse or Lever source; no publisher-operated endpoint receives candidate data, and model/tool use follows the host's configured services and approvals.",
+   "tier": "community",
+   "category": "communication",
+   "upstream_category": "general",
+   "kind": "comms",
+   "version": "0.17.0",
+   "requires_hermes": ">=0.22.2",
+   "docs_url": "https://github.com/ricardo588/career-copilot/blob/0d7940d0fe5ef0d9ddafff392a4a84b73b863c6b/README.md",
+   "maintainer": "ricardo588",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "career-copilot.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "google-meet",
@@ -212,7 +388,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "interview-prep-coach",
@@ -242,7 +419,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "ux3-product-design-harness",
@@ -272,7 +450,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "0bull",
@@ -284,7 +463,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "1.0.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/0bull/agent-plugin#readme",
@@ -303,7 +482,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "aamio",
@@ -315,7 +495,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "comms",
    "version": "0.7.49",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/aisenseapi/aamio-claude-plugin/blob/8f13bf0cc40c15332ff2e5b94b5d202829eeaa05/README.md",
@@ -334,7 +514,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "ace",
@@ -346,7 +527,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "1.0.1",
    "requires_hermes": "",
    "docs_url": "https://www.acemarketmap.com/connect/",
@@ -365,7 +546,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "adaption",
@@ -396,7 +578,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "adplug",
@@ -426,7 +609,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "adspirer",
@@ -438,7 +622,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "media",
    "version": "1.0.0",
    "requires_hermes": ">=0.20",
    "docs_url": "https://github.com/Adspirer/adspirer-hermes-plugin#readme",
@@ -457,7 +641,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "advanced-delegation",
@@ -469,7 +654,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "agents",
    "version": "1.2.1",
    "requires_hermes": ">=0.22.5",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/advanced-delegation",
@@ -487,7 +672,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "agents"
   },
   {
    "name": "adwave",
@@ -518,7 +704,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "agent-importers",
@@ -548,7 +735,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "agent-mail-gateway",
@@ -578,7 +766,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "agentic-kingdoms",
@@ -609,7 +798,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "agentplaybooks-tools",
@@ -621,7 +811,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "other",
    "version": "0.2.1",
    "requires_hermes": ">=0.22.4",
    "docs_url": "https://github.com/matebenyovszky/agentplaybooks/tree/b0b9bcc242a5b68ca2f1a6e13a4b22ca035e6264/packages/hermes-portable/agentplaybooks-tools",
@@ -639,7 +829,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "ai-bot-access-checker",
@@ -670,7 +861,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "aigarage",
@@ -701,7 +893,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "aisense",
@@ -732,7 +925,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "ajax",
@@ -763,7 +957,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "alphagrowth",
@@ -775,7 +970,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "1.1.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/alphagrowth/alphagrowth-mcp/blob/1fb99ff5fec9e61b6dba843f9c0532b1e4d10287/README.md",
@@ -794,7 +989,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "anvilads",
@@ -827,7 +1023,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "api-indonesia",
@@ -839,7 +1036,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "storage",
+   "kind": "productivity",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/khmuhtadin/api-indonesia-examples#install-in-hermes-agent",
@@ -860,7 +1057,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "productivity"
   },
   {
    "name": "apple-health-mcp",
@@ -891,7 +1089,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "arena-skill",
@@ -903,7 +1102,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "storage",
+   "kind": "productivity",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/J182Razor/hermes-arena-skill",
@@ -921,7 +1120,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "productivity"
   },
   {
    "name": "astro-agents",
@@ -933,7 +1133,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "ai-models",
    "version": "1.8.3",
    "requires_hermes": ">=0.22.5",
    "docs_url": "https://github.com/aidatatools-dev/astro-agents-mcp",
@@ -952,7 +1152,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "ai-models"
   },
   {
    "name": "atria",
@@ -982,7 +1183,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "awskills",
@@ -994,7 +1196,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "security",
+   "kind": "ai-models",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/Aitherium/awskills#readme",
@@ -1012,7 +1214,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "ai-models"
   },
   {
    "name": "backupdrill",
@@ -1042,7 +1245,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "better-tg-cli",
@@ -1054,7 +1258,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "comms",
    "version": "0.41.2",
    "requires_hermes": ">=0.22.3",
    "docs_url": "https://github.com/TheVilfer/better-tg-cli/blob/5bb14e76313c0eb57c0692724cb29621d56939d3/agent-plugin/README.md",
@@ -1073,37 +1277,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
-  },
-  {
-   "name": "biomimetic-brain",
-   "title": "biomimetic-brain",
-   "repo": "https://github.com/ousiaresearch/biomimetic-brain",
-   "sha": "efbf72d0afc4dff0ab212542eed584114f88d70d",
-   "subdir": "",
-   "description": "Meters and a gate for a long-running agent — 25 subsystem state files (energy, fatigue, circadian phase, motivation, novelty, attention, conflict, values, open questions), one folded brain-state.json the rest of the agent reads, four maintenance passes that keep it honest, and a read-only PROCEED / CAUTION / VETO decision gate whose refusals name the numbers behind them. Provides the mind-kit skill, which seeds the files, produces the aggregate, schedules the passes and teaches the gate. Disclosure — portable Agent Plugins v1 package; it registers no hooks, no tools and no middleware, makes no network calls, and reads and writes state files only under the agent directory you choose, where a subsystem that has stopped updating reports stale instead of asserting an old number. No dependencies beyond the Python standard library (two shell scripts for the scheduled passes). Its scripts, when the agent or operator runs them, read and write JSON state under the directory chosen with MIND_AGENT_DIR (default an agent/ folder inside the plugin's own install dir), read HERMES_HOME/cron/executions.db for cron counts, and execute scripts/batch-maintenance.sh or scripts/verify-invariants.py from that agent directory if present; no network egress and no LLM calls.",
-   "tier": "community",
-   "category": "engineering",
-   "upstream_category": "general",
-   "kind": "database",
-   "version": "1.1.0",
-   "requires_hermes": "",
-   "docs_url": "https://github.com/ousiaresearch/biomimetic-brain",
-   "maintainer": "ousiaresearch",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "biomimetic-brain.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "birta",
@@ -1115,7 +1290,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "payments",
+   "kind": "finance-modeling",
    "version": "1.1.2",
    "requires_hermes": ">=0.22.6",
    "docs_url": "https://github.com/birtadev/plugins/tree/main/hermes",
@@ -1134,7 +1309,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "finance-modeling"
   },
   {
    "name": "bitquery",
@@ -1146,7 +1322,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "browser",
+   "kind": "finance-modeling",
    "version": "1.0.1",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/bitquery/hermes-plugin/blob/55c7cbe8591f355b31ca1405ce92419b3a5500a9/README.md",
@@ -1165,7 +1341,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "finance-modeling"
   },
   {
    "name": "blender",
@@ -1196,7 +1373,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "devtools"
   },
   {
    "name": "boxcompute",
@@ -1226,7 +1404,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "brickfact",
@@ -1257,7 +1436,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "bubblewrap",
@@ -1287,7 +1467,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "byparr-mcp",
@@ -1318,37 +1499,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
-  },
-  {
-   "name": "career-copilot",
-   "title": "Career Copilot",
-   "repo": "https://github.com/ricardo588/career-copilot",
-   "sha": "0d7940d0fe5ef0d9ddafff392a4a84b73b863c6b",
-   "subdir": "",
-   "description": "Privacy-first, profile-driven job-search copilot delivered as one portable Agent Plugins v1 skill. Disclosure: it registers no tools, hooks, middleware, MCP server, services, cron jobs, telemetry, configuration schema, environment variables or dependencies; install and enablement do not authenticate, make network calls, apply, message, contact, publish, or mutate a real job pipeline. Candidate workspaces are selected by the user, remain outside the repository, and contain the private profile, CV, stories, contacts and tracker; the bundled local scripts act only when the user or host agent invokes them. `draft_only` remains the default. The released core has clean, reversible local lifecycle evidence for Hermes Agent, Claude Code and OpenClaw; this catalog entry only distributes the Hermes package. Optional Google Sheets, Gmail and Obsidian integrations require separate user configuration and explicit authorization. Optional public vacancy acquisition is explicitly invoked against a candidate-confirmed Greenhouse or Lever source; no publisher-operated endpoint receives candidate data, and model/tool use follows the host's configured services and approvals.",
-   "tier": "community",
-   "category": "engineering",
-   "upstream_category": "general",
-   "kind": "monitoring",
-   "version": "0.17.0",
-   "requires_hermes": ">=0.22.2",
-   "docs_url": "https://github.com/ricardo588/career-copilot/blob/0d7940d0fe5ef0d9ddafff392a4a84b73b863c6b/README.md",
-   "maintainer": "ricardo588",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "career-copilot.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "certarc",
@@ -1360,7 +1512,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "other",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.7",
    "docs_url": "https://certarc.com/integrations",
@@ -1378,7 +1530,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "channel3",
@@ -1409,7 +1562,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "colorado-traffic",
@@ -1421,7 +1575,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "other",
    "version": "1.1.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/drkpxl/colorado-traffic#readme",
@@ -1439,7 +1593,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "comfyrizz",
@@ -1470,7 +1625,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "comment-scraper",
@@ -1501,7 +1657,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "compound-security",
@@ -1513,7 +1670,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "deploy",
+   "kind": "testing",
    "version": "0.4.1",
    "requires_hermes": ">=0.23.0",
    "docs_url": "",
@@ -1531,7 +1688,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "testing"
   },
   {
    "name": "corpus",
@@ -1543,7 +1701,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "payments",
+   "kind": "research",
    "version": "0.4.0",
    "requires_hermes": "",
    "docs_url": "https://corpuslaw.us/agents",
@@ -1562,7 +1720,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "cospark",
@@ -1574,7 +1733,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "0.5.0",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/corift/cospark-ai/tree/535535a8006b5b6b44c6a3acefa6273cf9d26a0c/plugins/cospark",
@@ -1592,7 +1751,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "covision",
@@ -1604,7 +1764,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "browser",
+   "kind": "comms",
    "version": "1.0.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/Covision-Consultants/covision-agent-plugin",
@@ -1623,7 +1783,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "cua-spaces",
@@ -1635,7 +1796,7 @@
    "tier": "verified",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "0.4.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/trycua/hermes-cua-spaces#readme",
@@ -1653,7 +1814,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "custom-song-gift",
@@ -1665,7 +1827,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "media",
+   "kind": "other",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.0",
    "docs_url": "https://customsonggift.org",
@@ -1684,7 +1846,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "cyoa-profile",
@@ -1714,7 +1877,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "delx-recovery",
@@ -1745,7 +1909,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "dexra",
@@ -1757,7 +1922,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "security",
+   "kind": "productivity",
    "version": "1.0.0",
    "requires_hermes": ">=0.23.5",
    "docs_url": "https://github.com/dexra-dev/mcp/blob/4be32014c99a6f262383081776afe9bcaa371339/docs/plugins.md",
@@ -1776,7 +1941,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "productivity"
   },
   {
    "name": "dosbox-mcp",
@@ -1788,7 +1954,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "media",
    "version": "0.2.4",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/dosbox-automation/dosbox-mcp/tree/2a3af7c9f4d7c859aad48937fac0a4ede180c08a/hermes",
@@ -1807,7 +1973,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "dyscalculia",
@@ -1819,7 +1986,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "devtools",
+   "kind": "testing",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin#readme",
@@ -1838,7 +2005,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "testing"
   },
   {
    "name": "dyslexiasteps",
@@ -1869,7 +2037,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "eachlabs",
@@ -1881,7 +2050,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "0.4.3",
    "requires_hermes": ">=0.23.2",
    "docs_url": "https://github.com/eachlabs/plugin/blob/155bcd5d3480651551c1b3b1ef539993128f14b6/README.md",
@@ -1899,7 +2068,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "eatwise",
@@ -1930,7 +2100,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "edamam",
@@ -1960,7 +2131,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "elevenlabs-music",
@@ -2001,7 +2173,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "elevenlabs-sound-effects",
@@ -2035,7 +2208,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "feishu",
@@ -2074,7 +2248,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "fitbit-mcp",
@@ -2105,7 +2280,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "fledly",
@@ -2117,7 +2293,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "0.2.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/synthentica/fledly#hermes-agent",
@@ -2136,7 +2312,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "fleetkeep-agent-plugin",
@@ -2148,7 +2325,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "ai-models",
+   "kind": "other",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.5",
    "docs_url": "https://github.com/jlucwright/fleetkeep-agent-plugin#readme",
@@ -2166,7 +2343,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "foresee",
@@ -2197,7 +2375,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "fotor",
@@ -2227,7 +2406,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "freight-reconciliation",
@@ -2258,7 +2438,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "genesispay-catalog",
@@ -2270,7 +2451,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "search",
    "version": "0.1.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/GenesisTechAT/genesispay-agent-skill/tree/main/agent-plugins/genesispay-catalog#readme",
@@ -2289,7 +2470,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "geo-analyzer-mcp",
@@ -2301,7 +2483,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "deploy",
+   "kind": "research",
    "version": "0.1.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/clance1/geo-analyzer-mcp#readme",
@@ -2320,7 +2502,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "getyoutubetranscript",
@@ -2332,7 +2515,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "docs",
+   "kind": "research",
    "version": "1.0.0",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/tubeagentkit/youtube-transcript-hermes-plugin",
@@ -2353,7 +2536,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "gigamail",
@@ -2365,7 +2549,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "comms",
    "version": "0.1.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/adecubed/hermes-plugin-gigamail#readme",
@@ -2384,7 +2568,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "glasser",
@@ -2415,7 +2600,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "good-student",
@@ -2446,7 +2632,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "greyridge-token-safety",
@@ -2476,7 +2663,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "devtools"
   },
   {
    "name": "gurusup-brain",
@@ -2507,7 +2695,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "hashtree-git",
@@ -2519,7 +2708,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "security",
+   "kind": "storage",
    "version": "0.1.1",
    "requires_hermes": "",
    "docs_url": "https://github.com/mmalmi/hashtree/blob/abaaf6975b0563019f0aa22505f898917eeaf79c/plugins/hashtree-git/README.md",
@@ -2537,7 +2726,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "storage"
   },
   {
    "name": "health-insights",
@@ -2567,7 +2757,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "healthcare",
@@ -2598,7 +2789,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "healthrelay",
@@ -2629,7 +2821,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "hermes-cron",
@@ -2641,7 +2834,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "automation",
-   "kind": "database",
+   "kind": "ai-models",
    "version": "1.5.5",
    "requires_hermes": ">=0.21.0",
    "docs_url": "https://github.com/itpartypattaya/hermes-cron/blob/3657d6ca25c0f216038b3390ae3ea34bc68fefed/README.md",
@@ -2659,7 +2852,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "ai-models"
   },
   {
    "name": "hermes-field-notes",
@@ -2689,7 +2883,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "hermes-memory-wiki",
@@ -2719,7 +2914,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "hermes-mobile-app-connector",
@@ -2780,7 +2976,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "hermes-pi",
@@ -2792,7 +2989,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "payments",
+   "kind": "security",
    "version": "0.1.0",
    "requires_hermes": ">=0.20",
    "docs_url": "https://github.com/shroomgaze/hermes-pi#readme",
@@ -2810,7 +3007,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "hermes-security",
@@ -2822,7 +3020,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "testing",
    "version": "0.1.6",
    "requires_hermes": ">=0.21.5",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/hermes-security",
@@ -2854,7 +3052,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "testing"
   },
   {
    "name": "hermes-windows-ops",
@@ -2884,7 +3083,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "hermes-wrm-pro",
@@ -2914,7 +3114,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "heycai-clinic-skills",
@@ -2944,7 +3145,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "hive-intelligence",
@@ -2956,7 +3158,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "1.20.2",
    "requires_hermes": "",
    "docs_url": "https://docs.hiveintelligence.xyz",
@@ -2975,7 +3177,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "homeassistant",
@@ -3012,7 +3215,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "huddo",
@@ -3043,7 +3247,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "hwpx-plugin",
@@ -3055,7 +3260,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "docs",
+   "kind": "design",
    "version": "8.1.0",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/airmang/python-hwpx-automation#readme",
@@ -3074,7 +3279,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "hypd-ai-ads",
@@ -3105,7 +3311,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "innernet",
@@ -3117,7 +3324,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "1.4.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://innernet.live/docs/everywhere#hermes-agent",
@@ -3136,7 +3343,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "iris-chat",
@@ -3166,7 +3374,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "iwork-studio",
@@ -3197,7 +3406,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "jev-mcp-router",
@@ -3228,7 +3438,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "jev-skill-router-mcp",
@@ -3261,7 +3472,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "keepmd-mcp-eob-decoder",
@@ -3292,7 +3504,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "kinocut",
@@ -3323,7 +3536,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "kiwi-shopping",
@@ -3354,7 +3568,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "kuma",
@@ -3385,52 +3600,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
-  },
-  {
-   "name": "langfuse",
-   "title": "langfuse",
-   "repo": "https://github.com/NousResearch/hermes-official-plugins",
-   "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
-   "subdir": "langfuse",
-   "description": "Langfuse observability for Hermes: one trace per turn, one generation per LLM call (usage and cost from Hermes' own pricing, cache and reasoning tokens included), one observation per tool call and subagent, labelled with service and environment (the machine's hostname only when host_label is turned on). Content capture is sanitized by default (metadata-only and full are opt-in); sends traces only to the Langfuse project whose keys you set. Formerly built into Hermes core as observability/langfuse; existing users are migrated automatically.",
-   "tier": "official",
-   "category": "engineering",
-   "upstream_category": "general",
-   "kind": "monitoring",
-   "version": "2.1.0",
-   "requires_hermes": ">=0.21.7",
-   "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/langfuse",
-   "maintainer": "NousResearch",
-   "capabilities": {
-    "tools": [],
-    "hooks": [
-     "pre_api_request",
-     "post_api_request",
-     "api_request_error",
-     "pre_llm_call",
-     "post_llm_call",
-     "pre_tool_call",
-     "post_tool_call",
-     "on_session_finalize",
-     "on_session_end",
-     "subagent_start",
-     "subagent_stop"
-    ],
-    "requires_env": [
-     "HERMES_LANGFUSE_PUBLIC_KEY",
-     "HERMES_LANGFUSE_SECRET_KEY"
-    ]
-   },
-   "file": "langfuse.yaml",
-   "trust_level": "trusted",
-   "manifest": "hermes-legacy",
-   "manifest_path": "plugin.yaml",
-   "portable": false,
-   "portable_reason": "plugin.yaml",
-   "contents": [
-    "native"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "lastscanned",
@@ -3461,7 +3632,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "letsfg",
@@ -3491,7 +3663,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "local-mcp",
@@ -3503,7 +3676,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "comms",
    "version": "0.1.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/colibird-ai/local-mcp-hermes-plugin#readme",
@@ -3522,7 +3695,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "loquela-remote",
@@ -3534,7 +3708,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "media",
    "version": "1.1.1",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://docs.getloquela.com/remote/mcp",
@@ -3553,7 +3727,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "make-parts-now",
@@ -3584,7 +3759,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "maqami-travel",
@@ -3615,7 +3791,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "mariadb-dev",
@@ -3646,7 +3823,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "markifact",
@@ -3677,7 +3855,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "maven-bio",
@@ -3689,7 +3868,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "0.6.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://mavenbio.com/integrations/mcp",
@@ -3708,7 +3887,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "mcp-serve",
@@ -3738,7 +3918,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "mechacut",
@@ -3768,38 +3949,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
-  },
-  {
-   "name": "memtomem",
-   "title": "memtomem",
-   "repo": "https://github.com/memtomem/memtomem",
-   "sha": "4cc62e36d73405c23fe0d025b7857ac1d81e0458",
-   "subdir": "packages/memtomem-hermes-plugin",
-   "description": "Markdown-first long-term memory shared across your coding agents: a local memtomem MCP server plus six memory skills (index, recall, remember, search, setup, status). Notes live in ~/.memtomem and are searchable from Hermes, Claude Code, Codex CLI and Kimi Code. Runs at user scope. Disclosure — the server is launched with `uvx --python 3.12` and downloaded from PyPI (memtomem[onnx]==0.7.14, with huggingface-hub held at 1.20 or later) on first start, with Python 3.12 if uv cannot find one; it runs as a stdio MCP server for the session, with PYTHON_DOTENV_DISABLED=1 so it loads no .env file and HF_HUB_DISABLE_IMPLICIT_TOKEN=1 so its Hugging Face downloads neither open a saved Hugging Face login nor use HF_TOKEN. It reads the directories you ask it to index and watches its configured index roots while it runs. With a fresh BM25-only configuration nothing else leaves the machine on its own; an existing memtomem configuration may enable Hugging Face model downloads, a remote embedding or LLM provider, Cohere reranking, search webhooks or scheduled maintenance jobs that run without a tool call and can send stored notes to the configured LLM, its fetch action downloads a URL on request, and turning reranking on through mem_do (rerank.enabled) loads the configured reranker at once, downloading the default local model from Hugging Face when it is not cached. The server runs as your user and is not confined to ~/.memtomem: actions that take a path (indexing, ingest, import) read it wherever you can, context_detect and context_diff read other coding agents' instruction files, skills, hook settings and MCP configuration, and its own writes, mostly under its configured memory and project directories, can follow existing directory links out of them and include runtime files such as locks under the system temp directory. Since 0.7.9 the context-gateway writes into other agents' files are not on MCP (the mm context CLI and the web UI keep them), and export bundles go to ~/.memtomem/exports/; see the README's \"Files outside memtomem's own data\".",
-   "tier": "community",
-   "category": "engineering",
-   "upstream_category": "general",
-   "kind": "monitoring",
-   "version": "0.1.29",
-   "requires_hermes": ">=0.21.5",
-   "docs_url": "https://github.com/memtomem/memtomem/tree/4cc62e36d73405c23fe0d025b7857ac1d81e0458/packages/memtomem-hermes-plugin",
-   "maintainer": "memtomem",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "memtomem.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills",
-    "mcp"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "mermail",
@@ -3811,7 +3962,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "platform",
-   "kind": "monitoring",
+   "kind": "payments",
    "version": "1.5.5",
    "requires_hermes": ">=0.20",
    "docs_url": "https://docs.mermail.app/ai/skills",
@@ -3830,7 +3981,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "meshy",
@@ -3863,7 +4015,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "momentic",
@@ -3875,7 +4028,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "docs",
+   "kind": "testing",
    "version": "1.1.0",
    "requires_hermes": "",
    "docs_url": "https://momentic.ai/docs",
@@ -3893,7 +4046,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "testing"
   },
   {
    "name": "morning-briefing",
@@ -3905,7 +4059,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "automation",
-   "kind": "deploy",
+   "kind": "research",
    "version": "",
    "requires_hermes": "",
    "docs_url": "https://github.com/drkpxl/morning-briefing#readme",
@@ -3923,7 +4077,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "myeline",
@@ -3935,7 +4090,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "security",
    "version": "1.0.0",
    "requires_hermes": ">=0.22",
    "docs_url": "https://myeline.si/docs",
@@ -3954,7 +4109,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "nvidia-app",
@@ -3966,7 +4122,7 @@
    "tier": "verified",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "storage",
+   "kind": "productivity",
    "version": "0.1.0",
    "requires_hermes": ">=0.21.4",
    "docs_url": "https://github.com/NousResearch/hermes-nvidia/tree/main/nvidia-app",
@@ -3985,7 +4141,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "productivity"
   },
   {
    "name": "nvidia-bionemo",
@@ -3997,7 +4154,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "database",
+   "kind": "research",
    "version": "0.2.7",
    "requires_hermes": "",
    "docs_url": "https://github.com/NVIDIA/skills/tree/main/plugins/nvidia-bionemo",
@@ -4015,7 +4172,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "nvidia-broadcast",
@@ -4046,7 +4204,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "nvidia-compass",
@@ -4058,7 +4217,7 @@
    "tier": "verified",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "0.1.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/NVIDIA-NeMo/nemo-compass/blob/953ed34d464a751bd3cc0712b2a77d111e1d7b10/integrations/hermes/README.md",
@@ -4083,7 +4242,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "nvidia-nvflare",
@@ -4113,7 +4273,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "obsidian",
@@ -4143,7 +4304,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "onda",
@@ -4155,7 +4317,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "browser",
    "version": "1.0.1",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/getondaru/onda/tree/main/hermes",
@@ -4174,7 +4336,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "opencode-shepherd",
@@ -4204,7 +4367,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "opendockit",
@@ -4235,7 +4399,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "openshell",
@@ -4247,7 +4412,7 @@
    "tier": "verified",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "storage",
+   "kind": "other",
    "version": "0.1.1",
    "requires_hermes": ">=0.23.6",
    "docs_url": "https://github.com/NousResearch/hermes-nvidia/tree/main/openshell",
@@ -4267,7 +4432,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "order-cards",
@@ -4279,7 +4445,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "deploy",
+   "kind": "payments",
    "version": "1.2.1",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/kenhendricks00/hermes-order-cards#readme",
@@ -4297,7 +4463,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "ori-notebook",
@@ -4327,7 +4494,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "oura-mcp",
@@ -4358,7 +4526,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "parlor",
@@ -4389,7 +4558,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "parrotnotes",
@@ -4420,7 +4590,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "patsnap",
@@ -4432,7 +4603,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "0.1.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/NousResearch/hermes-labs-plugins/tree/main/patsnap",
@@ -4453,7 +4624,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "pay",
@@ -4484,7 +4656,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "pay-cli",
@@ -4515,7 +4688,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "penthera",
@@ -4545,7 +4719,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "pepbank-peptide-research",
@@ -4557,7 +4732,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://pepbank.io/developers",
@@ -4576,7 +4751,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "photofresco",
@@ -4607,7 +4783,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "pinnfeed",
@@ -4619,7 +4796,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "security",
+   "kind": "other",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.2",
    "docs_url": "https://github.com/pinnfeed/pinnfeed-mcp/blob/215e0105c8739d199289dbdee2574db4870500c9/hermes-plugin/README.md",
@@ -4640,7 +4817,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "plagio",
@@ -4671,7 +4849,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "preferly",
@@ -4683,7 +4862,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "browser",
    "version": "0.2.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/preferly-ai/preferly-hermes#readme",
@@ -4702,7 +4881,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "pricewin",
@@ -4714,7 +4894,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "search",
    "version": "0.2.0",
    "requires_hermes": ">=0.21.5",
    "docs_url": "https://github.com/PriceDotWin/pricewin-hermes-plugin#readme",
@@ -4733,7 +4913,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "proof-finder",
@@ -4745,7 +4926,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "0.1.0",
    "requires_hermes": ">=1.0.0",
    "docs_url": "https://github.com/NousResearch/proof-finder/blob/main/docs/README.md",
@@ -4784,7 +4965,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "proofable-mcp",
@@ -4814,7 +4996,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "proxy",
@@ -4826,7 +5009,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "design",
+   "kind": "research",
    "version": "1.0.1",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/proxy-intell/proxy-agent-plugins/tree/main/hermes#readme",
@@ -4845,7 +5028,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "pstack-hermes",
@@ -4857,7 +5041,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "ai-models",
+   "kind": "agents",
    "version": "0.15.46-hermes.2",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/khaeransori/pstack-hermes",
@@ -4875,7 +5059,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "agents"
   },
   {
    "name": "qqbot",
@@ -4908,7 +5093,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "qqq-ai-visibility",
@@ -4920,7 +5106,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "design",
+   "kind": "research",
    "version": "1.2.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://qqq.ee/en/mcp-server/",
@@ -4939,7 +5125,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "quiroads-clinic-marketing",
@@ -4969,7 +5156,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "rea",
@@ -5000,7 +5188,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "rea-captcha",
@@ -5012,7 +5201,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "automation",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "0.3.1",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/masakaai/rea-captcha/tree/bac84a628e989d330b807974789cde0ec689be18/integrations/hermes",
@@ -5031,7 +5220,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "reading-buddy",
@@ -5062,7 +5252,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "recued",
@@ -5093,7 +5284,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "productivity"
   },
   {
    "name": "reliability-desk",
@@ -5123,7 +5315,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "rosegold",
@@ -5154,7 +5347,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "runa",
@@ -5185,7 +5379,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "sapiens-sinteticos",
@@ -5215,7 +5410,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "school-feeds-mcp",
@@ -5227,7 +5423,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "research",
    "version": "0.1.0",
    "requires_hermes": ">=0.23.6",
    "docs_url": "https://github.com/ishank26/school-feeds-mcp/blob/2b1cced0502357f167f3d2039e8c84c35803f6c9/README.md",
@@ -5246,7 +5442,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "screenrig",
@@ -5258,7 +5455,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "docs",
    "version": "26.11.231",
    "requires_hermes": ">=0.22.5",
    "docs_url": "https://screenrig.ai/docs/start/hermes",
@@ -5277,7 +5474,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "secondbrain-skills",
@@ -5307,7 +5505,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "sem-weave",
@@ -5337,7 +5536,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "devtools"
   },
   {
    "name": "send-cards",
@@ -5349,7 +5549,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "deploy",
+   "kind": "design",
    "version": "1.2.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/kenhendricks00/hermes-send-cards#readme",
@@ -5367,7 +5567,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "showly",
@@ -5398,7 +5599,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "shvl-agent-plugin",
@@ -5429,7 +5631,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "simular-sai",
@@ -5441,7 +5644,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "storage",
    "version": "0.1.2",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/simular-ai/sai-claude-plugin/tree/main/hermes#readme",
@@ -5462,7 +5665,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "storage"
   },
   {
    "name": "singularity",
@@ -5492,7 +5696,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "snyk",
@@ -5504,7 +5709,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "",
    "requires_hermes": "",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/snyk",
@@ -5523,7 +5728,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "socialmediascraper",
@@ -5535,7 +5741,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "browser",
+   "kind": "devtools",
    "version": "0.1.1",
    "requires_hermes": "",
    "docs_url": "https://github.com/aistudio12/socialmediascraper-hermes-plugin#readme",
@@ -5553,7 +5759,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "devtools"
   },
   {
    "name": "soldgraph",
@@ -5584,7 +5791,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "spanish-top-tech-companies",
@@ -5615,7 +5823,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "spotify",
@@ -5627,7 +5836,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "search",
    "version": "2.2.1",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/spotify",
@@ -5653,7 +5862,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "stacktree",
@@ -5684,7 +5894,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "stalkchain",
@@ -5696,7 +5907,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "research",
    "version": "1.1.0",
    "requires_hermes": "",
    "docs_url": "https://data.stalkchain.com/docs",
@@ -5715,7 +5926,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "stream-platform",
@@ -5749,7 +5961,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "super-artifacts",
@@ -5780,7 +5993,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "supranalytics",
@@ -5792,7 +6006,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "analytics",
    "version": "1.3.0",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://supranalytics.app/docs/mcp",
@@ -5811,7 +6025,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "analytics"
   },
   {
    "name": "syncky",
@@ -5823,7 +6038,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "comms",
    "version": "0.3.3",
    "requires_hermes": ">=0.23.2",
    "docs_url": "https://syncky.app/guides/hermes",
@@ -5842,7 +6057,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "tala",
@@ -5873,7 +6089,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "taskaid",
@@ -5904,41 +6121,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
-  },
-  {
-   "name": "teams-pipeline",
-   "title": "teams-pipeline",
-   "repo": "https://github.com/NousResearch/hermes-official-plugins",
-   "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
-   "subdir": "teams-pipeline",
-   "description": "Microsoft Teams meeting pipeline: turns Microsoft Graph change notifications from the msgraph_webhook gateway platform into durable jobs that fetch the meeting transcript (or the recording, transcribed), summarize it with your auxiliary model and deliver the summary to Teams, plus `hermes teams-pipeline` to list, inspect and re-run jobs, check Graph setup and maintain subscriptions. Summaries are also written to Notion and Linear when those sinks are enabled, and a re-run goes through the same sinks, updating the Notion page or Linear issue it already wrote. Tested with stand-ins only, not against a real Microsoft 365 tenant, Notion workspace or Linear team. Formerly built into Hermes core; existing users are migrated automatically. Disclosure: one Python dependency (httpx). It calls Microsoft Graph (login.microsoftonline.com, graph.microsoft.com) with the app-only credentials in MSGRAPH_TENANT_ID / MSGRAPH_CLIENT_ID / MSGRAPH_CLIENT_SECRET, reading the meeting artifacts your app registration is granted. Transcripts go to your configured auxiliary model (and a recording to your transcription provider) to be summarized; summaries go only to the destinations you enable: Teams, plus Notion (api.notion.com, NOTION_API_KEY) and Linear (api.linear.app, LINEAR_API_KEY) when those sinks are on. Job state, including the Graph subscription clientState, is kept in teams_pipeline_store.json in your profile.",
-   "tier": "official",
-   "category": "engineering",
-   "upstream_category": "general",
-   "kind": "monitoring",
-   "version": "0.2.2",
-   "requires_hermes": ">=0.21.7",
-   "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/teams-pipeline",
-   "maintainer": "NousResearch",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": [
-     "MSGRAPH_TENANT_ID",
-     "MSGRAPH_CLIENT_ID",
-     "MSGRAPH_CLIENT_SECRET"
-    ]
-   },
-   "file": "teams-pipeline.yaml",
-   "trust_level": "trusted",
-   "manifest": "hermes-legacy",
-   "manifest_path": "plugin.yaml",
-   "portable": false,
-   "portable_reason": "plugin.yaml",
-   "contents": [
-    "native"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "tenderlead-agent-plugin",
@@ -5968,7 +6152,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "thefaceanalysis",
@@ -5980,7 +6165,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/The-Face-Analysis/thefaceanalysis-agent-plugin#readme",
@@ -5999,7 +6184,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "thott-bot",
@@ -6030,7 +6216,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "titanos-mcp",
@@ -6042,7 +6229,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "0.3.0",
    "requires_hermes": "",
    "docs_url": "https://github.com/guilherme-vasques-ltda/hermes-plugin-titanos",
@@ -6061,7 +6248,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "totem",
@@ -6073,7 +6261,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "comms",
+   "kind": "agents",
    "version": "0.3.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/totemlayer/totem-harness-plugins/tree/b211af34b688e16ae92b0182bdec120eb35dc51f/harnesses/hermes",
@@ -6092,7 +6280,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "agents"
   },
   {
    "name": "touchdesigner",
@@ -6104,7 +6293,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "design",
+   "kind": "storage",
    "version": "",
    "requires_hermes": "",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/touchdesigner",
@@ -6123,7 +6312,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "storage"
   },
   {
    "name": "tracetrial-audit",
@@ -6153,7 +6343,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "tradytics",
@@ -6165,7 +6356,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "security",
+   "kind": "finance-modeling",
    "version": "1.0.5",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://tradytics.com/docs/mcp",
@@ -6184,7 +6375,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "finance-modeling"
   },
   {
    "name": "trip-deals",
@@ -6215,7 +6407,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "tripo",
@@ -6227,7 +6420,7 @@
    "tier": "verified",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "deploy",
+   "kind": "comms",
    "version": "0.1.1",
    "requires_hermes": ">=0.22.3",
    "docs_url": "https://github.com/Tripo-Developer/tripo-hermes-plugin#readme",
@@ -6248,7 +6441,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "tubesaku-creator-insights",
@@ -6260,7 +6454,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "1.0.2",
    "requires_hermes": ">=0.23.0",
    "docs_url": "",
@@ -6279,7 +6473,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "twitchboard",
@@ -6291,7 +6486,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "database",
+   "kind": "finance-modeling",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://www.twitchboard.net/mcp-server/",
@@ -6310,7 +6505,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "finance-modeling"
   },
   {
    "name": "umt",
@@ -6322,7 +6518,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "search",
+   "kind": "research",
    "version": "",
    "requires_hermes": "",
    "docs_url": "https://github.com/Markgatcha/universal-mcp-toolkit#readme",
@@ -6341,7 +6537,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "vertal-run",
@@ -6372,7 +6569,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "viajante",
@@ -6384,7 +6582,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "search",
    "version": "1.5.2",
    "requires_hermes": ">=0.21.4",
    "docs_url": "https://github.com/felipebasurto/viajante/tree/9a004462616bd6efa9d1e725e45c59f915234f18/integrations/hermes",
@@ -6403,7 +6601,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "vidiq",
@@ -6433,7 +6632,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "media"
   },
   {
    "name": "weather-cards",
@@ -6445,7 +6645,7 @@
    "tier": "community",
    "category": "engineering",
    "upstream_category": "tools",
-   "kind": "monitoring",
+   "kind": "other",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.6",
    "docs_url": "https://github.com/kenhendricks00/hermes-weather-cards#readme",
@@ -6463,7 +6663,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "wechat-social-assistant",
@@ -6494,7 +6695,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "weekly-bot-upgrade-reviewer",
@@ -6524,7 +6726,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "weixin",
@@ -6536,7 +6739,7 @@
    "tier": "official",
    "category": "engineering",
    "upstream_category": "platform",
-   "kind": "monitoring",
+   "kind": "docs",
    "version": "2.0.2",
    "requires_hermes": ">=0.22.3",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/weixin",
@@ -6557,7 +6760,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "whoop-mcp",
@@ -6588,7 +6792,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "security"
   },
   {
    "name": "wigoo",
@@ -6619,7 +6824,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "wolfmarkdown",
@@ -6649,7 +6855,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "xchat",
@@ -6681,7 +6888,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "zennotes",
@@ -6711,7 +6919,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "database"
   },
   {
    "name": "fish-audio",
@@ -6723,7 +6932,7 @@
    "tier": "verified",
    "category": "media",
    "upstream_category": "voice",
-   "kind": "monitoring",
+   "kind": "design",
    "version": "1.17.2",
    "requires_hermes": ">=0.21.5",
    "docs_url": "https://github.com/fishaudio/fish-audio-hermes#readme",
@@ -6753,7 +6962,101 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "design"
+  },
+  {
+   "name": "hook-desk",
+   "title": "Hook Desk",
+   "repo": "https://github.com/KellerAI/hermes-plugins",
+   "sha": "b4b6df4da6a21e493b09628d7ca1d28a10348f40",
+   "subdir": "hook-desk",
+   "description": "Skills-only plugin. Studies the opening lines of posts you paste, names the pattern, keeps a sourced formula file and drafts opening lines in your voice for your approval. Never posts or browses. Disclosure: no network calls, no model calls of its own, no shell, no stored credentials; reads only text the user provides.",
+   "tier": "community",
+   "category": "media",
+   "upstream_category": "general",
+   "kind": "media",
+   "version": "1.0.0",
+   "requires_hermes": ">=0.23.0",
+   "docs_url": "https://github.com/KellerAI/hermes-plugins/tree/main/hook-desk#readme",
+   "maintainer": "KellerAI",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "hook-desk.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "media"
+  },
+  {
+   "name": "x-and-linkedin-post-drafter",
+   "title": "X and LinkedIn Post Drafter",
+   "repo": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
+   "sha": "a931f44fc6653e51b1b4eb51e11f96f1d1636ac8",
+   "subdir": "",
+   "description": "Skills-only plugin. Drafts X and LinkedIn posts and replies in the user's own voice from a short voice card, with a claim check and a character count on every draft. Never posts. Disclosure: no network calls of its own, no model calls of its own, no shell, no stored credentials, no telemetry.",
+   "tier": "community",
+   "category": "media",
+   "upstream_category": "general",
+   "kind": "media",
+   "version": "0.1.0",
+   "requires_hermes": ">=0.22.0",
+   "docs_url": "https://github.com/KellerAI/x-and-linkedin-post-drafter#readme",
+   "maintainer": "KellerAI",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "x-and-linkedin-post-drafter.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "media"
+  },
+  {
+   "name": "biomimetic-brain",
+   "title": "biomimetic-brain",
+   "repo": "https://github.com/ousiaresearch/biomimetic-brain",
+   "sha": "efbf72d0afc4dff0ab212542eed584114f88d70d",
+   "subdir": "",
+   "description": "Meters and a gate for a long-running agent — 25 subsystem state files (energy, fatigue, circadian phase, motivation, novelty, attention, conflict, values, open questions), one folded brain-state.json the rest of the agent reads, four maintenance passes that keep it honest, and a read-only PROCEED / CAUTION / VETO decision gate whose refusals name the numbers behind them. Provides the mind-kit skill, which seeds the files, produces the aggregate, schedules the passes and teaches the gate. Disclosure — portable Agent Plugins v1 package; it registers no hooks, no tools and no middleware, makes no network calls, and reads and writes state files only under the agent directory you choose, where a subsystem that has stopped updating reports stale instead of asserting an old number. No dependencies beyond the Python standard library (two shell scripts for the scheduled passes). Its scripts, when the agent or operator runs them, read and write JSON state under the directory chosen with MIND_AGENT_DIR (default an agent/ folder inside the plugin's own install dir), read HERMES_HOME/cron/executions.db for cron counts, and execute scripts/batch-maintenance.sh or scripts/verify-invariants.py from that agent directory if present; no network egress and no LLM calls.",
+   "tier": "community",
+   "category": "ml",
+   "upstream_category": "general",
+   "kind": "ai-models",
+   "version": "1.1.0",
+   "requires_hermes": "",
+   "docs_url": "https://github.com/ousiaresearch/biomimetic-brain",
+   "maintainer": "ousiaresearch",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "biomimetic-brain.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "subcategory": "ai-models"
   },
   {
    "name": "claim-by-claim-fact-checker",
@@ -6765,7 +7068,7 @@
    "tier": "community",
    "category": "ml",
    "upstream_category": "general",
-   "kind": "ai-models",
+   "kind": "other",
    "version": "0.1.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/KellerAI/claim-by-claim-fact-checker#readme",
@@ -6783,7 +7086,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "claude-subscription-directsdk",
@@ -6795,7 +7099,7 @@
    "tier": "official",
    "category": "ml",
    "upstream_category": "models",
-   "kind": "monitoring",
+   "kind": "payments",
    "version": "0.5.2",
    "requires_hermes": ">=0.21.4",
    "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/claude-subscription-directsdk",
@@ -6813,7 +7117,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "coreweave",
@@ -6845,37 +7150,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
-  },
-  {
-   "name": "disk-space-auditor",
-   "title": "Disk Space Auditor",
-   "repo": "https://github.com/KellerAI/disk-space-auditor",
-   "sha": "ea3a26c936144384a99e04868a66ee5075a6a820",
-   "subdir": "",
-   "description": "Skills-only plugin. Audits disk usage on the computer the agent runs on, finds the biggest folders and likely leftovers, and proposes cleanup ranked by risk; deletes only items the user approves one by one. Disclosure — runs size, listing and delete commands through the host's terminal tool; ships no scripts; deletes only items you approve (per item, or a low-risk group you approve at once), unless you opt in during setup to clearing low-risk regenerable caches without asking; these limits are instructions to the model, so the host's command approval settings are what actually block an unapproved delete; no network calls, no model calls of its own, no stored credentials, no telemetry.",
-   "tier": "community",
-   "category": "ml",
-   "upstream_category": "general",
-   "kind": "ai-models",
-   "version": "0.1.0",
-   "requires_hermes": ">=0.22.0",
-   "docs_url": "https://github.com/KellerAI/disk-space-auditor#readme",
-   "maintainer": "KellerAI",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "disk-space-auditor.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "google",
@@ -6887,7 +7163,7 @@
    "tier": "official",
    "category": "ml",
    "upstream_category": "models",
-   "kind": "search",
+   "kind": "research",
    "version": "1.0.2",
    "requires_hermes": ">=0.23.6",
    "docs_url": "https://hermes-agent.nousresearch.com/docs/guides/google-gemini",
@@ -6905,37 +7181,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
-  },
-  {
-   "name": "hook-desk",
-   "title": "Hook Desk",
-   "repo": "https://github.com/KellerAI/hermes-plugins",
-   "sha": "b4b6df4da6a21e493b09628d7ca1d28a10348f40",
-   "subdir": "hook-desk",
-   "description": "Skills-only plugin. Studies the opening lines of posts you paste, names the pattern, keeps a sourced formula file and drafts opening lines in your voice for your approval. Never posts or browses. Disclosure: no network calls, no model calls of its own, no shell, no stored credentials; reads only text the user provides.",
-   "tier": "community",
-   "category": "ml",
-   "upstream_category": "general",
-   "kind": "ai-models",
-   "version": "1.0.0",
-   "requires_hermes": ">=0.23.0",
-   "docs_url": "https://github.com/KellerAI/hermes-plugins/tree/main/hook-desk#readme",
-   "maintainer": "KellerAI",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "hook-desk.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "jev-model-router",
@@ -6966,7 +7213,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "nvidia-switchyard",
@@ -7002,7 +7250,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "monitoring"
   },
   {
    "name": "process-to-diagram",
@@ -7014,7 +7263,7 @@
    "tier": "community",
    "category": "ml",
    "upstream_category": "general",
-   "kind": "ai-models",
+   "kind": "other",
    "version": "0.1.0",
    "requires_hermes": ">=0.22.0",
    "docs_url": "https://github.com/KellerAI/process-to-diagram#readme",
@@ -7032,7 +7281,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "reka-provider",
@@ -7064,7 +7314,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "together",
@@ -7096,98 +7347,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
-  },
-  {
-   "name": "x-and-linkedin-post-drafter",
-   "title": "X and LinkedIn Post Drafter",
-   "repo": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
-   "sha": "a931f44fc6653e51b1b4eb51e11f96f1d1636ac8",
-   "subdir": "",
-   "description": "Skills-only plugin. Drafts X and LinkedIn posts and replies in the user's own voice from a short voice card, with a claim check and a character count on every draft. Never posts. Disclosure: no network calls of its own, no model calls of its own, no shell, no stored credentials, no telemetry.",
-   "tier": "community",
-   "category": "ml",
-   "upstream_category": "general",
-   "kind": "ai-models",
-   "version": "0.1.0",
-   "requires_hermes": ">=0.22.0",
-   "docs_url": "https://github.com/KellerAI/x-and-linkedin-post-drafter#readme",
-   "maintainer": "KellerAI",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "x-and-linkedin-post-drafter.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
-  },
-  {
-   "name": "openaccountants",
-   "title": "openaccountants",
-   "repo": "https://github.com/lEWFkRAD/openaccountants-hermes-plugin",
-   "sha": "da1f65a3537340ec4025587c375e1341cc218126",
-   "subdir": "",
-   "description": "OpenAccountants connector for Hermes: today's tax figures for 190+ jurisdictions through the hosted OpenAccountants MCP server. The plugin ships no skills; tax skills install separately, per jurisdiction, from the OpenAccountants agent-skills tree. Disclosure — when enabled, connects to the hosted OpenAccountants MCP server at https://www.openaccountants.com/api/mcp and its tool results enter the conversation; runs no code, needs no credentials, writes nothing. The plugin ships no skills: the README's optional skills step pipes an installer script from the openaccountants/openaccountants main branch into sh, which is outside this pin and not reviewed here. The repository mirrors upstream's plugins/openaccountants-hermes bundle every 15 minutes; the SHA pin freezes the reviewed snapshot.",
-   "tier": "community",
-   "category": "other",
-   "upstream_category": "general",
-   "kind": "other",
-   "version": "0.1.0",
-   "requires_hermes": ">=0.21.6",
-   "docs_url": "https://github.com/lEWFkRAD/openaccountants-hermes-plugin",
-   "maintainer": "Jeffrey Watts",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "openaccountants.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills",
-    "mcp"
-   ]
-  },
-  {
-   "name": "professional-finder",
-   "title": "Professional Finder",
-   "repo": "https://github.com/KellerAI/hermes-plugins",
-   "sha": "cf34342f951cb5dffcaea34c1c2a44f6d8ddbe22",
-   "subdir": "professional-finder",
-   "description": "Skills-only plugin. Finds, shortlists, license-checks and vets licensed professionals in any US state from public license registries and regulator records, and drafts outreach the user sends. Not a background check and not intended to be a consumer report (FCRA); confirm findings with the issuing board. Disclosure: no tools, hooks, MCP servers, shell or stored credentials; uses the agent's own web tools to open public registries; sends nothing to KellerAI.",
-   "tier": "community",
-   "category": "other",
-   "upstream_category": "general",
-   "kind": "other",
-   "version": "1.0.0",
-   "requires_hermes": ">=0.23.0",
-   "docs_url": "https://github.com/KellerAI/hermes-plugins/tree/main/professional-finder#readme",
-   "maintainer": "KellerAI",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "file": "professional-finder.yaml",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "portable_reason": "agent-plugins-v1",
-   "contents": [
-    "skills"
-   ]
+   ],
+   "subcategory": "comms"
   },
   {
    "name": "jev-agent-router",
@@ -7218,7 +7379,43 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "payments"
+  },
+  {
+   "name": "teams-pipeline",
+   "title": "teams-pipeline",
+   "repo": "https://github.com/NousResearch/hermes-official-plugins",
+   "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+   "subdir": "teams-pipeline",
+   "description": "Microsoft Teams meeting pipeline: turns Microsoft Graph change notifications from the msgraph_webhook gateway platform into durable jobs that fetch the meeting transcript (or the recording, transcribed), summarize it with your auxiliary model and deliver the summary to Teams, plus `hermes teams-pipeline` to list, inspect and re-run jobs, check Graph setup and maintain subscriptions. Summaries are also written to Notion and Linear when those sinks are enabled, and a re-run goes through the same sinks, updating the Notion page or Linear issue it already wrote. Tested with stand-ins only, not against a real Microsoft 365 tenant, Notion workspace or Linear team. Formerly built into Hermes core; existing users are migrated automatically. Disclosure: one Python dependency (httpx). It calls Microsoft Graph (login.microsoftonline.com, graph.microsoft.com) with the app-only credentials in MSGRAPH_TENANT_ID / MSGRAPH_CLIENT_ID / MSGRAPH_CLIENT_SECRET, reading the meeting artifacts your app registration is granted. Transcripts go to your configured auxiliary model (and a recording to your transcription provider) to be summarized; summaries go only to the destinations you enable: Teams, plus Notion (api.notion.com, NOTION_API_KEY) and Linear (api.linear.app, LINEAR_API_KEY) when those sinks are on. Job state, including the Graph subscription clientState, is kept in teams_pipeline_store.json in your profile.",
+   "tier": "official",
+   "category": "payments",
+   "upstream_category": "general",
+   "kind": "payments",
+   "version": "0.2.2",
+   "requires_hermes": ">=0.21.7",
+   "docs_url": "https://github.com/NousResearch/hermes-official-plugins/tree/main/teams-pipeline",
+   "maintainer": "NousResearch",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": [
+     "MSGRAPH_TENANT_ID",
+     "MSGRAPH_CLIENT_ID",
+     "MSGRAPH_CLIENT_SECRET"
+    ]
+   },
+   "file": "teams-pipeline.yaml",
+   "trust_level": "trusted",
+   "manifest": "hermes-legacy",
+   "manifest_path": "plugin.yaml",
+   "portable": false,
+   "portable_reason": "plugin.yaml",
+   "contents": [
+    "native"
+   ],
+   "subcategory": "payments"
   },
   {
    "name": "accent-picker",
@@ -7248,7 +7445,40 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "design"
+  },
+  {
+   "name": "memtomem",
+   "title": "memtomem",
+   "repo": "https://github.com/memtomem/memtomem",
+   "sha": "4cc62e36d73405c23fe0d025b7857ac1d81e0458",
+   "subdir": "packages/memtomem-hermes-plugin",
+   "description": "Markdown-first long-term memory shared across your coding agents: a local memtomem MCP server plus six memory skills (index, recall, remember, search, setup, status). Notes live in ~/.memtomem and are searchable from Hermes, Claude Code, Codex CLI and Kimi Code. Runs at user scope. Disclosure — the server is launched with `uvx --python 3.12` and downloaded from PyPI (memtomem[onnx]==0.7.14, with huggingface-hub held at 1.20 or later) on first start, with Python 3.12 if uv cannot find one; it runs as a stdio MCP server for the session, with PYTHON_DOTENV_DISABLED=1 so it loads no .env file and HF_HUB_DISABLE_IMPLICIT_TOKEN=1 so its Hugging Face downloads neither open a saved Hugging Face login nor use HF_TOKEN. It reads the directories you ask it to index and watches its configured index roots while it runs. With a fresh BM25-only configuration nothing else leaves the machine on its own; an existing memtomem configuration may enable Hugging Face model downloads, a remote embedding or LLM provider, Cohere reranking, search webhooks or scheduled maintenance jobs that run without a tool call and can send stored notes to the configured LLM, its fetch action downloads a URL on request, and turning reranking on through mem_do (rerank.enabled) loads the configured reranker at once, downloading the default local model from Hugging Face when it is not cached. The server runs as your user and is not confined to ~/.memtomem: actions that take a path (indexing, ingest, import) read it wherever you can, context_detect and context_diff read other coding agents' instruction files, skills, hook settings and MCP configuration, and its own writes, mostly under its configured memory and project directories, can follow existing directory links out of them and include runtime files such as locks under the system temp directory. Since 0.7.9 the context-gateway writes into other agents' files are not on MCP (the mm context CLI and the web UI keep them), and export bundles go to ~/.memtomem/exports/; see the README's \"Files outside memtomem's own data\".",
+   "tier": "community",
+   "category": "productivity",
+   "upstream_category": "general",
+   "kind": "docs",
+   "version": "0.1.29",
+   "requires_hermes": ">=0.21.5",
+   "docs_url": "https://github.com/memtomem/memtomem/tree/4cc62e36d73405c23fe0d025b7857ac1d81e0458/packages/memtomem-hermes-plugin",
+   "maintainer": "memtomem",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "memtomem.yaml",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills",
+    "mcp"
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "wow-forever",
@@ -7260,7 +7490,7 @@
    "tier": "community",
    "category": "productivity",
    "upstream_category": "desktop",
-   "kind": "database",
+   "kind": "design",
    "version": "2.4.1",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/Grizaceo/wow-forever#readme",
@@ -7278,7 +7508,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "design"
   },
   {
    "name": "hermes-creator-forge",
@@ -7290,7 +7521,7 @@
    "tier": "community",
    "category": "security",
    "upstream_category": "general",
-   "kind": "security",
+   "kind": "other",
    "version": "0.1.0",
    "requires_hermes": "",
    "docs_url": "",
@@ -7308,7 +7539,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "other"
   },
   {
    "name": "aeorank",
@@ -7320,7 +7552,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "monitoring",
+   "kind": "docs",
    "version": "2.2.1",
    "requires_hermes": "",
    "docs_url": "https://aeorank.app/learn",
@@ -7339,7 +7571,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "docs"
   },
   {
    "name": "apify",
@@ -7375,7 +7608,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "arana",
@@ -7387,7 +7621,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "monitoring",
+   "kind": "research",
    "version": "0.3.3",
    "requires_hermes": ">=0.23.3",
    "docs_url": "https://github.com/mevarx/Arana/blob/ff5af1d59792d2b892bbd6f572f71da7fba2f289/README.md",
@@ -7406,7 +7640,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "bot-shelf",
@@ -7437,7 +7672,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "camofox",
@@ -7484,7 +7720,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "hermes-pages",
@@ -7514,7 +7751,8 @@
    "portable_reason": "agent-plugins-v1",
    "contents": [
     "skills"
-   ]
+   ],
+   "subcategory": "deploy"
   },
   {
    "name": "keenable-plugin",
@@ -7526,7 +7764,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "search",
+   "kind": "research",
    "version": "1.0.0",
    "requires_hermes": ">=0.21.5",
    "docs_url": "https://github.com/keenableai/keenable-hermes-plugin#readme",
@@ -7545,7 +7783,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "parallel-search",
@@ -7576,7 +7815,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "reduck",
@@ -7588,7 +7828,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "monitoring",
+   "kind": "browser",
    "version": "0.1.0",
    "requires_hermes": ">=0.22.3",
    "docs_url": "https://docs.reduck.ai",
@@ -7607,7 +7847,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "browser"
   },
   {
    "name": "seltz",
@@ -7619,7 +7860,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "docs",
+   "kind": "search",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.2",
    "docs_url": "https://github.com/seltz-ai/seltz-hermes-plugin/blob/cfa816cfcd6532baa13bb33877b7b5fddc1a9647/README.md",
@@ -7640,7 +7881,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "tapline",
@@ -7673,7 +7915,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "tavily-plugin",
@@ -7685,7 +7928,7 @@
    "tier": "verified",
    "category": "web",
    "upstream_category": "web",
-   "kind": "search",
+   "kind": "research",
    "version": "1.0.0",
    "requires_hermes": ">=0.22.2",
    "docs_url": "https://github.com/tavily-ai/tavily-hermes-plugin/blob/ac556341056dc903988f63d627d595e468f1cfa9/README.md",
@@ -7706,7 +7949,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   },
   {
    "name": "tinyfish",
@@ -7718,7 +7962,7 @@
    "tier": "verified",
    "category": "web",
    "upstream_category": "web",
-   "kind": "monitoring",
+   "kind": "search",
    "version": "0.2.5",
    "requires_hermes": ">=0.19",
    "docs_url": "https://docs.tinyfish.ai",
@@ -7749,7 +7993,8 @@
    "portable_reason": "plugin.yaml",
    "contents": [
     "native"
-   ]
+   ],
+   "subcategory": "search"
   },
   {
    "name": "you",
@@ -7761,7 +8006,7 @@
    "tier": "community",
    "category": "web",
    "upstream_category": "web",
-   "kind": "search",
+   "kind": "research",
    "version": "0.6.0",
    "requires_hermes": ">=0.20",
    "docs_url": "https://github.com/youdotcom-oss/agent-skills#readme",
@@ -7780,7 +8025,8 @@
    "contents": [
     "skills",
     "mcp"
-   ]
+   ],
+   "subcategory": "research"
   }
  ]
 }

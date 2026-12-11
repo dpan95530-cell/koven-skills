@@ -30,15 +30,36 @@ from skillfmt import (  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_VERSION = 3
 
-SKILL_SLIM = ("kind", "name", "description", "uid", "identifier", "category", "tags",
-              "path", "source", "trust_level", "license", "bytes")
-PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors",
-               "trust_level", "license", "bytes")
+SKILL_SLIM = ("kind", "name", "description", "description_zh", "uid", "identifier", "category",
+              "subcategory", "tags", "tags_zh", "path", "source", "trust_level", "license", "bytes")
+PLUGIN_SLIM = ("kind", "name", "description", "description_zh", "identifier", "path", "skills",
+               "connectors", "trust_level", "license", "bytes", "category", "subcategory", "tags_zh")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")
-CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "kind_detail", "tier",
-                "trust_level", "manifest", "manifest_path", "portable", "contents", "install")
-_LIST_FIELDS = {"tags", "skills", "connectors"}
+CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "category",
+                "subcategory", "kind_detail", "tier", "trust_level", "manifest", "manifest_path",
+                "portable", "contents", "tags_zh", "install")
+_LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
+
+
+def load_i18n(root: Path) -> dict:
+    path = root / "i18n" / "zh.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return data.get("entries") or {}
+
+
+def _apply_i18n(entries: list[dict], translations: dict, key_of) -> None:
+    for entry in entries:
+        tr = translations.get(key_of(entry)) or {}
+        entry["description_zh"] = tr.get("description_zh", "")
+        entry["tags_zh"] = tr.get("tags_zh", [])
+        entry["translation"] = {"provider": tr.get("provider", ""),
+                                "reviewed": bool(tr.get("reviewed"))} if tr else {}
 
 
 def load_catalog(root: Path) -> list[dict]:
@@ -62,6 +83,7 @@ def load_catalog(root: Path) -> list[dict]:
             "source": origin,
             "trust_level": item.get("trust_level", "community"),
             "category": normalise_catalog_domain(item.get("category", "other")),
+            "subcategory": item.get("kind", ""),
             "kind_detail": item.get("kind", ""),
             "tier": item.get("tier", "community"),
             "path": "",
@@ -142,6 +164,10 @@ def collect(root: Path = ROOT) -> dict:
     for bucket in (skills, plugins, connectors):
         bucket.sort(key=lambda e: e["identifier"])
     catalog = load_catalog(root)
+    translations = load_i18n(root)
+    _apply_i18n(skills, translations, lambda e: e.get("uid", ""))
+    _apply_i18n(plugins, translations, lambda e: f"plugin:{e.get('name', '')}")
+    _apply_i18n(catalog, translations, lambda e: f"catalog:{e.get('name', '')}")
     return {"skills": skills, "plugins": plugins, "connectors": connectors,
             "catalog_plugins": catalog, "problems": problems}
 
@@ -238,6 +264,21 @@ def main() -> int:
         by_source[entry["source"]] = by_source.get(entry["source"], 0) + 1
     for source, n in sorted(by_source.items(), key=lambda kv: -kv[1]):
         print(f"  {source:<28} {n}")
+
+    # 领域 → 子领域分布：engineering 不再是一个黑洞
+    breakdown: dict[str, dict[str, int]] = {}
+    for bucket in ("skills", "plugins", "catalog_plugins"):
+        for entry in built["full"][bucket]:
+            cat = entry.get("category") or "other"
+            sub = entry.get("subcategory") or "other"
+            breakdown.setdefault(cat, {})
+            breakdown[cat][sub] = breakdown[cat].get(sub, 0) + 1
+    total = sum(sum(v.values()) for v in breakdown.values()) or 1
+    print("领域分布（含子领域，前 6）：")
+    for cat, subs in sorted(breakdown.items(), key=lambda kv: -sum(kv[1].values()))[:6]:
+        top = ", ".join(f"{k}={v}" for k, v in sorted(subs.items(), key=lambda kv: -kv[1])[:5])
+        share = 100 * sum(subs.values()) / total
+        print(f"  {cat:<14} {sum(subs.values()):>4} ({share:4.1f}%)  {top}")
     return 0
 
 
