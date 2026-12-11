@@ -27,6 +27,9 @@ jobs:
       - name: Index is up to date
         run: python3 scripts/build_index.py --check
 
+      - name: Export smoke test (all clients)
+        run: python3 scripts/export.py --client all --check
+
       - name: Index stats
         run: |
           python3 - <<'PY'

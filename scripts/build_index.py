@@ -1,11 +1,13 @@
-"""生成技能索引：index.json（完整）与 index.slim.json（轻量检索）。
+"""生成清单：index.json（完整）与 index.slim.json（轻量检索）。
 
-供智能体应用直接拉取的静态清单，字段与 Hermes 的 skills-index.json 对齐。
+一次索引覆盖三类资产：
+  * skills      —— Agent Skills 标准的 SKILL.md
+  * plugins     —— Agent Plugins 1.0.0 的 plugin.json（可打包 skills + mcp）
+  * connectors  —— MCP 连接器（connector.json 元数据 + mcp.json 服务定义）
 
 用法：
     python3 scripts/build_index.py                 # 写入 index.json / index.slim.json
-    python3 scripts/build_index.py --check         # CI 用：索引过期则退出码 1
-    python3 scripts/build_index.py --print-stats   # 只打统计
+    python3 scripts/build_index.py --check         # CI：与目录不一致则退出码 1
 """
 
 from __future__ import annotations
@@ -20,11 +22,18 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from skillfmt import load_skill, walk_skills  # noqa: E402
+from skillfmt import (  # noqa: E402
+    load_connector, load_plugin, load_skill, walk_connectors, walk_plugins, walk_skills,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
-INDEX_VERSION = 1
-SLIM_FIELDS = ("name", "description", "identifier", "category", "tags", "path", "source", "trust_level")
+INDEX_VERSION = 2
+
+SKILL_SLIM = ("kind", "name", "description", "identifier", "category", "tags", "path", "source", "trust_level")
+PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors", "trust_level")
+CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
+                  "url", "command", "auth", "tags")
+_LIST_FIELDS = {"tags", "skills", "connectors"}
 
 
 def _git_commit() -> str:
@@ -50,53 +59,71 @@ def _generated_at() -> str:
     return ts.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def collect(root: Path = ROOT) -> tuple[list[dict], list[str]]:
-    entries, problems = [], []
+def _slim(entries: list[dict], fields: tuple[str, ...]) -> list[dict]:
+    return [{k: (e.get(k) if e.get(k) is not None else ([] if k in _LIST_FIELDS else ""))
+             for k in fields} for e in entries]
+
+
+def collect(root: Path = ROOT) -> dict:
+    problems: list[str] = []
+    skills, plugins, connectors = [], [], []
     for skill_dir, rel in walk_skills(root):
         try:
-            skill = load_skill(root, skill_dir, rel)
-        except Exception as exc:  # 单个技能损坏不应让整个索引构建失败
+            skills.append(load_skill(root, skill_dir, rel).to_index_entry())
+        except Exception as exc:  # 单个坏条目不应让整个索引构建失败
             problems.append(f"{rel}: {exc}")
-            continue
-        entries.append(skill.to_index_entry())
-    entries.sort(key=lambda e: e["identifier"])
-    return entries, problems
+    for plugin_dir, rel in walk_plugins(root):
+        try:
+            plugins.append(load_plugin(root, plugin_dir, rel))
+        except Exception as exc:
+            problems.append(f"{rel}: {exc}")
+    for conn_dir, rel in walk_connectors(root):
+        try:
+            connectors.append(load_connector(root, conn_dir, rel))
+        except Exception as exc:
+            problems.append(f"{rel}: {exc}")
+    for bucket in (skills, plugins, connectors):
+        bucket.sort(key=lambda e: e["identifier"])
+    return {"skills": skills, "plugins": plugins, "connectors": connectors, "problems": problems}
 
 
 def build(root: Path = ROOT, *, stamp: bool = True) -> dict:
-    entries, problems = collect(root)
-    commit = _git_commit()
-    index = {
+    data = collect(root)
+    meta = {
         "schema_version": INDEX_VERSION,
         "generated_at": _generated_at() if stamp else "",
-        "commit": commit,
-        "skill_count": len(entries),
-        "skills": entries,
+        "commit": _git_commit(),
+        "counts": {k: len(data[k]) for k in ("skills", "plugins", "connectors")},
+        "skill_count": len(data["skills"]),   # 旧消费方兼容字段
     }
-    slim = {
-        "schema_version": INDEX_VERSION,
-        "generated_at": index["generated_at"],
-        "commit": index["commit"],
-        "skill_count": len(entries),
-        "skills": [{k: e.get(k, "" if k != "tags" else []) for k in SLIM_FIELDS} for e in entries],
-    }
-    return {"full": index, "slim": slim, "problems": problems}
+    full = dict(meta, **{k: data[k] for k in ("skills", "plugins", "connectors")})
+    slim = dict(meta,
+                skills=_slim(data["skills"], SKILL_SLIM),
+                plugins=_slim(data["plugins"], PLUGIN_SLIM),
+                connectors=_slim(data["connectors"], CONNECTOR_SLIM))
+    return {"full": full, "slim": slim, "problems": data["problems"]}
 
 
 def _dump(path: Path, data: dict) -> None:
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def _strip_volatile(index: dict) -> dict:
+    clone = json.loads(json.dumps(index, ensure_ascii=False))
+    clone.pop("generated_at", None)
+    clone.pop("commit", None)
+    return clone
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="索引过期则失败（不写文件）")
-    ap.add_argument("--print-stats", action="store_true")
     ap.add_argument("--no-stamp", action="store_true", help="不写时间戳/commit（可复现构建）")
     args = ap.parse_args()
 
     built = build(stamp=not args.no_stamp)
     for problem in built["problems"]:
-        print(f"[warn] 跳过损坏技能：{problem}", file=sys.stderr)
+        print(f"[warn] 跳过损坏条目：{problem}", file=sys.stderr)
 
     full_path, slim_path = ROOT / "index.json", ROOT / "index.slim.json"
 
@@ -106,34 +133,32 @@ def main() -> int:
             if not path.is_file():
                 stale.append(f"{path.name} 不存在")
                 continue
-            current = json.loads(path.read_text(encoding="utf-8"))
-            expected = json.loads(json.dumps(built[key], ensure_ascii=False))
-            current.pop("generated_at", None)
-            expected.pop("generated_at", None)
-            current.pop("commit", None)
-            expected.pop("commit", None)
+            current = _strip_volatile(json.loads(path.read_text(encoding="utf-8")))
+            expected = _strip_volatile(built[key])
             if current != expected:
-                stale.append(f"{path.name} 与技能目录不一致")
+                stale.append(f"{path.name} 与仓库内容不一致")
         if stale:
             for item in stale:
                 print(f"[stale] {item}", file=sys.stderr)
             print("请运行 python3 scripts/build_index.py 后提交。", file=sys.stderr)
             return 1
-        print(f"索引最新（{built['full']['skill_count']} 个技能）。")
+        counts = built["full"]["counts"]
+        print(f"索引最新（{counts['skills']} 技能 / {counts['plugins']} 插件 / {counts['connectors']} 连接器）。")
         return 0
 
     _dump(full_path, built["full"])
     _dump(slim_path, built["slim"])
-    count = built["full"]["skill_count"]
-    print(f"已写入 {full_path.name} / {slim_path.name}：{count} 个技能")
+    counts = built["full"]["counts"]
+    print(f"已写入 {full_path.name} / {slim_path.name}："
+          f"{counts['skills']} 技能 / {counts['plugins']} 插件 / {counts['connectors']} 连接器")
     if not built["full"]["commit"]:
         print("[note] commit 为空（构建时还没有 HEAD）。锁版本请用 git tag，见 docs/CONSUMING.md", file=sys.stderr)
-    if args.print_stats or True:
-        by_source: dict[str, int] = {}
-        for entry in built["full"]["skills"]:
-            by_source[entry["source"]] = by_source.get(entry["source"], 0) + 1
-        for source, n in sorted(by_source.items(), key=lambda kv: -kv[1]):
-            print(f"  {source:<28} {n}")
+
+    by_source: dict[str, int] = {}
+    for entry in built["full"]["skills"]:
+        by_source[entry["source"]] = by_source.get(entry["source"], 0) + 1
+    for source, n in sorted(by_source.items(), key=lambda kv: -kv[1]):
+        print(f"  {source:<28} {n}")
     return 0
 
 

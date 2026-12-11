@@ -19,8 +19,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from skillfmt import (  # noqa: E402
-    KNOWN_KEYS, MAX_BUNDLE_BYTES, MAX_FILE_BYTES, MAX_FILES, NAME_RE,
-    load_skill, source_for_path, walk_skills,
+    CONNECTOR_FIELDS, KNOWN_KEYS, MCP_SCHEMA, MAX_BUNDLE_BYTES, MAX_FILE_BYTES, MAX_FILES, NAME_RE,
+    PLUGIN_FIELDS, PLUGIN_SCHEMA, load_skill, source_for_path, walk_connectors, walk_plugins, walk_skills,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -40,6 +40,9 @@ PLACEHOLDER_RE = re.compile(r"(x{4,}|\.\.\.|<[^>]+>|\$\{|\{\{|YOUR_|your_)", re.
 
 # vendors/ 下这些 warning 降级为 info（上游作者风格，不由我们控制）
 VENDOR_IGNORED_WARNINGS = {"W006", "W012", "W017", "W018", "W014", "W011"}
+# 上游技能里常见「运行后才会生成的产物路径」被写成 scripts/…、examples/…；
+# 我们改不了上游，也不该让 CI 因为上游的死链红掉——降级为 info，保留记录。
+VENDOR_TOLERATED_ERRORS = {"E008"}
 
 
 class Report:
@@ -172,6 +175,93 @@ def _check_vendor(skill, skill_dir: Path, rel: str, report: Report) -> None:
         report.error("E016", rel, "vendors/ 下的技能必须带 UPSTREAM.json 记录来源与 commit")
 
 
+def _load_json(path: Path, rel: str, report: Report, label: str) -> dict | None:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        report.error("E030", rel, f"缺少 {label}")
+        return None
+    except json.JSONDecodeError as exc:
+        report.error("E031", rel, f"{label} 不是合法 JSON：{exc.msg} (line {exc.lineno})")
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def _check_plugin(root: Path, plugin_dir: Path, rel: str, report: Report,
+                  skill_ids: set[str], connector_ids: set[str]) -> None:
+    manifest = _load_json(plugin_dir / "plugin.json", rel, report, "plugin.json")
+    if manifest is None:
+        return
+    if manifest.get("$schema") != PLUGIN_SCHEMA:
+        report.error("E032", rel, f"plugin.json 的 $schema 必须是 {PLUGIN_SCHEMA}")
+    name = manifest.get("name")
+    if not isinstance(name, str) or not name or name != plugin_dir.name:
+        report.error("E033", rel, f"name 必须等于目录名（{plugin_dir.name}）")
+    elif not re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?", name) or "--" in name:
+        report.error("E033", rel, f"name 不符合 Agent Plugins 约束：{name!r}")
+    for key in manifest:
+        if key not in PLUGIN_FIELDS:
+            report.warn("W034", rel, f"plugin.json 未知顶层字段 {key!r}")
+    if not manifest.get("description"):
+        report.warn("W035", rel, "plugin.json 缺 description（列表页会空白）")
+    if not manifest.get("version"):
+        report.warn("W017", rel, "plugin.json 缺 version")
+
+    ext = manifest.get("extensions") if isinstance(manifest.get("extensions"), dict) else {}
+    koven = ext.get("com.koven.manifest") if isinstance(ext.get("com.koven.manifest"), dict) else {}
+    for ref in koven.get("skills") or []:
+        if ref not in skill_ids:
+            report.error("E036", rel, f"引用了不存在的技能：{ref}")
+    for ref in koven.get("connectors") or []:
+        if ref not in connector_ids:
+            report.error("E037", rel, f"引用了不存在的连接器：{ref}")
+
+
+def _check_connector(conn_dir: Path, rel: str, report: Report) -> None:
+    meta = _load_json(conn_dir / "connector.json", rel, report, "connector.json")
+    if meta is None:
+        return
+    slug = meta.get("slug")
+    if slug != conn_dir.name:
+        report.error("E040", rel, f"slug 必须等于目录名（{conn_dir.name}）")
+    elif not re.fullmatch(r"[a-z0-9][a-z0-9-]*", str(slug)):
+        report.error("E040", rel, f"slug 只能小写字母数字和连字符：{slug!r}")
+    for field in ("name", "description"):
+        if not meta.get(field):
+            report.error("E041", rel, f"connector.json 缺 {field}")
+    docs = meta.get("docs")
+    if not docs or not str(docs).startswith("https://"):
+        report.error("E042", rel, "docs 必须是 https:// 链接（溯源用）")
+    for key in meta:
+        if key not in CONNECTOR_FIELDS:
+            report.warn("W043", rel, f"connector.json 未知字段 {key!r}")
+
+    mcp = _load_json(conn_dir / "mcp.json", rel, report, "mcp.json")
+    if mcp is None:
+        return
+    if mcp.get("$schema") != MCP_SCHEMA:
+        report.error("E044", rel, f"mcp.json 的 $schema 必须是 {MCP_SCHEMA}")
+    servers = mcp.get("mcpServers")
+    if not isinstance(servers, dict) or not servers:
+        report.error("E045", rel, "mcp.json 缺 mcpServers")
+        return
+    if set(servers) != {slug}:
+        report.error("E046", rel, f"mcpServers 必须只有一个条目且名为 {slug}，实际 {sorted(servers)}")
+    server = next(iter(servers.values()))
+    transport = server.get("type")
+    if transport not in ("stdio", "streamable-http", "sse"):
+        report.error("E047", rel, f"不支持的 transport：{transport!r}")
+    if transport == "stdio":
+        if not server.get("command"):
+            report.error("E047", rel, "stdio 服务器缺 command")
+    else:
+        url = str(server.get("url") or "")
+        if not url.startswith("https://"):
+            report.error("E048", rel, f"远程服务器 url 必须是 https://（实际 {url!r}）")
+    if meta.get("transport") and meta["transport"] != transport:
+        report.error("E049", rel, f"connector.json transport={meta['transport']} 与 mcp.json type={transport} 不一致")
+
+
 def run(root: Path = ROOT) -> Report:
     report = Report()
     seen: dict[str, str] = {}
@@ -179,7 +269,6 @@ def run(root: Path = ROOT) -> Report:
     if not skills:
         report.error("E000", ".", "没有找到任何技能（skills/<category>/<name>/SKILL.md）")
         return report
-
     for skill_dir, rel in skills:
         try:
             skill = load_skill(root, skill_dir, rel)
@@ -199,6 +288,9 @@ def run(root: Path = ROOT) -> Report:
             for item in report.items:
                 if item["path"] == rel and item["code"] in VENDOR_IGNORED_WARNINGS:
                     item["severity"] = "info"
+                elif item["path"] == rel and item["code"] in VENDOR_TOLERATED_ERRORS:
+                    item["severity"] = "info"
+                    item["message"] = "上游死链（不改上游，仅记录）：" + item["message"]
 
         identifier = f"{skill.category}/{skill.name}"
         if identifier in seen:
@@ -206,7 +298,12 @@ def run(root: Path = ROOT) -> Report:
         else:
             seen[identifier] = rel
 
-        _, _, _, _ = source_for_path(rel, root)
+    connector_dirs = walk_connectors(root)
+    connector_ids = {rel.rsplit("/", 1)[-1] for _, rel in connector_dirs}
+    for plugin_dir, rel in walk_plugins(root):
+        _check_plugin(root, plugin_dir, rel, report, set(seen), connector_ids)
+    for conn_dir, rel in connector_dirs:
+        _check_connector(conn_dir, rel, report)
     return report
 
 

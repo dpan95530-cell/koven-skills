@@ -1,0 +1,19 @@
+{
+ "slug": "sentry",
+ "name": "Sentry",
+ "description": "Investigate issues, events, and releases",
+ "category": "engineering",
+ "transport": "streamable-http",
+ "vendor": "Sentry",
+ "auth": "oauth",
+ "docs": "https://docs.sentry.io/product/sentry-mcp/",
+ "verified_at": "2026-12-11",
+ "tags": [
+  "errors",
+  "apm",
+  "monitoring",
+  "incidents",
+  "logs"
+ ],
+ "url": "https://mcp.sentry.dev/mcp"
+}

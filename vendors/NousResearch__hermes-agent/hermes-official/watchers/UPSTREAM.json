@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/devops/watchers",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "e62f4fdead86b1e2b5ccdb2ff199b41f066d446ed0e3b9eb0003514b0dad5dd4"
+}

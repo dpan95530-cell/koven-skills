@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/devops/docker-management",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "214e455cd4fc7b92751c4aefbdbfa628296af4b3b9ca7aa719aafd88605a6215"
+}

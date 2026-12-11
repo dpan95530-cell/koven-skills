@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/finance/3-statement-model",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "30ac48bce0dac99719eef8f6b5066ce89b0be6e842f229f95d9b865460f905a9"
+}

@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/web-development/publish-site",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "75434290aeb6e5b5a14879e2eea0ddb3ffa61c020ee6e0f3f6b51beec2454256"
+}

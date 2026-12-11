@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/payments/stripe-link-cli",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "64352662536b52a2193d53f3d0e2e4730b57e2f134597bf92104af8e2a600e07"
+}

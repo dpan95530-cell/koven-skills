@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/communication/one-three-one-rule",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "4fdf19138dc8b566ff662963ea081461342e547b4bd56d917e4765ee7aaaa48a"
+}

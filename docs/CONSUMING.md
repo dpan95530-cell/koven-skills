@@ -42,19 +42,33 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 
 `vendors/` 里的技能同样可以直接软链或复制进 `<app_home>/skills/`，前提是你的加载器递归扫描 SKILL.md（Hermes 支持 `skills/<category>/<name>/` 两层）。
 
-## 索引字段契约
+## 索引字段契约（schema_version = 2）
+
+顶层：`schema_version / generated_at / commit / counts{skills,plugins,connectors} / skill_count`（兼容旧字段），下面三个数组 `skills[] / plugins[] / connectors[]`。
+
+`skills[]`：
 
 | 字段 | 说明 |
 |---|---|
-| `schema_version` | 索引结构版本，破坏性变更时 +1 |
-| `commit` | 生成索引时的仓库 commit（拉文件时固定用它） |
-| `skills[].identifier` | `<category>/<name>`，全局唯一，做去重/安装目录名 |
-| `skills[].source` | `koven`（自有）或 `vendor:<owner>/<repo>` |
-| `skills[].trust_level` | `trusted`（自有）/ `community`（同步来的） |
-| `skills[].path` | 仓库内相对路径，如 `skills/meta/skill-authoring` |
-| `skills[].tags` | 检索词，做关键词召回 |
-| `skills[].bundle_sha256` | 技能包内容哈希，变化即代表需要更新 |
-| `skills[].upstream` | 仅 vendors：`repo/path/commit/license` |
+| `kind` | 固定 `skill` |
+| `identifier` | `<category>/<name>`，全局唯一，做去重/安装目录名 |
+| `source` | `koven`（自有）或 `vendor:<owner>/<repo>` |
+| `trust_level` | `trusted`（自有）/ `community`（同步来的） |
+| `path` | 仓库内相对路径，如 `skills/meta/skill-authoring` |
+| `tags` | 检索词，做关键词召回 |
+| `files` | 技能包内全部相对路径（按同一 REF 逐个拉） |
+| `bundle_sha256` | 技能包内容哈希，变化即代表需要更新 |
+| `upstream` | 仅 vendors：`repo/path/commit/license` |
+
+`plugins[]`：`name / description / path / version / skills[]（技能 identifier 引用）/ connectors[]（连接器 slug）/ mcp_servers[] / bundle_sha256`。
+
+`connectors[]`：`slug / name / description / category / transport（stdio|streamable-http|sse）/ url 或 command / auth / docs / verified_at / mcp_server`（完整 server 定义，可直接合并进 `mcpServers`）。
+
+## 三类资产的用法
+
+- **技能**：命中后把目录整个拉下来放到客户端的 skills 目录（或只注入 `SKILL.md` 正文）。
+- **插件**：`plugin.json` 里 `extensions["com.koven.manifest"].skills/connectors` 声明打包内容；直接装插件就等于装一批技能 + MCP。
+- **连接器**：取 `mcp_server` 塞进客户端 MCP 配置（键名差异见 [FORMATS.md](FORMATS.md)），再走各家的 OAuth 授权。
 
 ## 检索建议
 

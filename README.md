@@ -1,33 +1,31 @@
 # koven-skills
 
-给智能体应用用的**技能来源仓库**（skill source），不是文档站。产物是两份机器可读索引：
+给智能体应用用的**能力来源仓库**：技能（skills）、插件（plugins）、连接器（connectors）各一份 canonical 内容，下发给各家 agent 客户端。产物是两份机器可读索引：
 
 | 文件 | 用途 | 体积 |
 |---|---|---|
 | `index.slim.json` | 检索用（name / description / tags / path / bundle_sha256） | 小 |
-| `index.json` | 完整索引（含文件清单、license、upstream 溯源） | 中 |
+| `index.json` | 完整索引（含文件清单、license、upstream 溯源、MCP 定义） | 中 |
 
-字段与 Hermes 的 `skills-index.json` 对齐，迁移成本接近零。消费方式见 [docs/CONSUMING.md](docs/CONSUMING.md)。
+字段与 Hermes 的 `skills-index.json` 对齐，迁移成本接近零。消费方式见 [docs/CONSUMING.md](docs/CONSUMING.md)，各家格式差异见 [docs/FORMATS.md](docs/FORMATS.md)。
 
-仓库是 **public** 的，索引和技能文件都能直接拉：
+仓库是 **public** 的，索引和内容都能直接拉：
 
 ```bash
 curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/index.slim.json
 ```
 
-## 为什么是这个结构（Hermes 机制拆解）
+## 三类资产
 
-分析对象：Hermes Agent 的技能子系统（107,771 条索引，实测数据）。
+| 资产 | 位置 | 标准 | 干什么 |
+|---|---|---|---|
+| 技能 | `skills/<category>/<name>/SKILL.md` | [Agent Skills](https://agentskills.io/specification) | 按需加载的操作手册 |
+| 插件 | `plugins/<name>/plugin.json` | [Agent Plugins 1.0.0](https://agent-plugins.org/) | 把技能 + MCP 打包成一个可安装单元 |
+| 连接器 | `connectors/<slug>/{connector.json,mcp.json}` | MCP | 外部服务（Notion / Linear / Stripe / Sentry / Supabase / Vercel / Neon） |
 
-1. **技能 = 目录 + `SKILL.md`**，YAML frontmatter 至少 `name` + `description`，可选 `metadata.hermes.tags/category/homepage`。加载器递归扫描 `skills/<category>/<name>/SKILL.md`，正文按需注入，`references/` `scripts/` `templates/` `assets/` 同级存放。
-2. **发现走集中式静态索引**，不是每次搜 GitHhub：`https://hermes-agent.nousresearch.com/docs/api/skills-index.json`（`version/generated_at/skill_count/skills[]`），客户端缓存 6 小时、失败时降级到过期缓存。单条记录字段：`name/description/source/identifier/trust_level/repo/path/tags/extra`。
-3. **多来源 + 信任分级**：每个来源一个 adapter（官方 / GitHub / skills.sh / ClawHub / LobeHub / browse.sh），`trust_level` 三档 `builtin > trusted > community`，按 `identifier` 去重时保留高信任的一份。
-4. **安装是安全流程**：下载 bundle → 隔离区 → 静态扫描（`skills_guard`：密钥、prompt injection、路径穿越）→ 内容哈希 → 写 lock 文件（`installed[identifier] = {path, sha, source}`）→ 落到 `skills/`。
-5. **自定义来源 = tap**：`{"repo": "owner/repo", "path": "skills/"}` 存进 `skills/.hub/taps.json`，即把一个 GitHub 仓库变成可搜索来源。
+技能的**发现**靠索引，**加载**靠客户端扫目录，所以索引是静态产物、仓库就是数据库、CI 就是索引器——没人需要手写每一个技能。
 
-**结论**：索引是静态产物 + 技能是普通文件 + 信任分级按来源区分。所以不需要“手写每一个技能”，也不需要自建服务——仓库本身就是数据库，CI 就是索引器。
-
-## 三种技能来源（解决「不可能手写每个技能」）
+## 内容从哪来（解决「不可能手写每个技能」）
 
 | 层 | 位置 | 写法 | trust |
 |---|---|---|---|
@@ -35,21 +33,41 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 | 聚合 | `vendors/<owner>__<repo>/<category>/<name>/` | 脚本从上游拉，按 commit 固定，带 `UPSTREAM.json` | `community` |
 | 生成 | 同上 | 由文档/API spec/一次真实任务产出，agent 起草 + 人 review | 按来源定 |
 
-手写只花在**你家独有的知识**上；通用能力靠聚合；重复出现的任务由 agent 起草技能再由你审。
+上游来源清单在 `sources.json`（白名单 `include`，只收 MIT/Apache 且真有用的）。目前聚合：`anthropics/skills`（13 个文档/设计/工程技能）+ `NousResearch/hermes-agent optional-skills`（50 个：区块链、金融建模、开发调试、研究、安全）。
+
+## 下发给哪个客户端
+
+```bash
+python3 scripts/export.py --client all --out dist
+```
+
+| client | 产出 |
+|---|---|
+| `hermes` | `skills/<category>/<name>/` + `plugins/<name>/plugin.json` |
+| `claude-code` | `.claude/skills/<name>/` + `.claude-plugin/plugins/<name>/` + `.mcp.json` |
+| `codex` | `.agents/skills/<name>/` + `.codex-plugin/plugins/<name>/` + `.agents/plugins/marketplace.json` + `.codex/config.toml` |
+| `cursor` | `.cursor/skills/<name>/` + `.cursor/mcp.json` |
+| `agents-md` | 单个 `AGENTS.md` 路由表 + `mcp.json` |
+| `mcp` | 合并后的 `mcp.json` |
+
+转换逻辑都在 `scripts/export.py`，加客户端只需加一个 `export_<client>` 函数。
 
 ## 目录
 
 ```
-skills/<category>/<name>/SKILL.md          自有技能
-skills/<category>/<name>/{references,scripts,templates,assets,examples}/
+skills/<category>/<name>/SKILL.md           自有技能
 vendors/<owner>__<repo>/<category>/<name>/  聚合技能（必须带 UPSTREAM.json）
+plugins/<name>/plugin.json                  插件清单（Agent Plugins 1.0.0）
+connectors/<slug>/{connector.json,mcp.json} 连接器元数据 + MCP 定义
 templates/SKILL.md.tmpl                     新技能模板
-sources.json                                上游来源清单
+sources.json                                上游来源清单（白名单）
 scripts/skillfmt.py                         frontmatter 解析 / bundle 哈希（零依赖）
 scripts/build_index.py                      生成 index.json + index.slim.json
-scripts/validate.py                         CI 校验（命名/链接/体积/密钥/脚本语法）
+scripts/validate.py                         CI 校验（技能/插件/连接器）
 scripts/sync_upstream.py                    从上游聚合（按 commit，pinned）
+scripts/export.py                           按客户端导出
 scripts/new_skill.py                        脚手架
+docs/FORMATS.md                             各家 agent 格式对照（技能/插件/连接器）
 docs/CONSUMING.md                           应用侧接法 + 索引字段契约
 ```
 
@@ -59,19 +77,20 @@ docs/CONSUMING.md                           应用侧接法 + 索引字段契约
 python3 scripts/new_skill.py --category web3 --name near-intents --description "Use when ..."
 python3 scripts/validate.py --strict
 python3 scripts/build_index.py
-python3 scripts/build_index.py --check          # CI：索引是否与目录一致
-python3 scripts/sync_upstream.py --dry-run      # 干跑聚合
-python3 scripts/sync_upstream.py --only anthropic-skills
+python3 scripts/build_index.py --check              # CI：索引是否与目录一致
+python3 scripts/sync_upstream.py --dry-run          # 干跑聚合
+python3 scripts/sync_upstream.py --only hermes-official
+python3 scripts/export.py --client all --out dist   # 按客户端导出
 ```
 
 ## CI
 
-- `ci.yml`：每次 push/PR 跑 `validate --strict` + `build_index --check`。索引过期或校验失败直接红。
+- `ci.yml`：每次 push/PR 跑 `validate --strict` + `build_index --check` + `export --check`。索引过期、校验失败、导出报错都直接红。
 - `sync.yml`：每周一 + 手动触发，拉 `sources.json` 里 enabled 的来源，重建索引后开 PR 到 `automation/upstream-sync` 分支，由你审。
 
 ## 发布 / 锁版本
 
-应用侧要「同一次索引 + 同一批技能文件」，锁版本用 tag：
+应用侧要「同一次索引 + 同一批内容」，锁版本用 tag：
 
 ```bash
 git tag -a v2026.12.11 -m "skills snapshot" && git push --tags
@@ -83,5 +102,7 @@ git tag -a v2026.12.11 -m "skills snapshot" && git push --tags
 
 - `index.json` / `index.slim.json` **永不手改**，只由脚本生成。
 - 技能目录名 = frontmatter `name`；`identifier = <category>/<name>` 全局唯一。
+- 插件用 Agent Plugins 1.0.0 的 `plugin.json`，`extensions["com.koven.manifest"]` 声明打包哪些技能/连接器。
+- 连接器只收**官方文档里查到端点**的，`connector.json` 的 `verified_at` 记录核验日期。
 - `vendors/` 只收 license 允许再分发的上游技能，原文 license 保留在 `UPSTREAM.json`。
 - 正文写「必须照做的东西」，细节沉到 `references/`。

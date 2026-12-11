@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/finance/lbo-model",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "e8e7f5840fc85d8d75dc3d0fb3cc1032e3e3938ce46455f9a8b0c525840f613d"
+}

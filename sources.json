@@ -1,6 +1,6 @@
 {
- "schema_version": 1,
- "_comment": "上游技能来源清单。sync_upstream.py 按此把技能聚合进 vendors/<owner>__<repo>/<category>/<name>/，并写 UPSTREAM.json 保留溯源。只放 license 明确允许再分发的仓库；proprietary 的不要加。白名单 include 优先，避免一次拉几百个技能。",
+ "schema_version": 2,
+ "_comment": "上游来源清单。sync_upstream.py 按此把技能聚合进 vendors/<owner>__<repo>/<category>/<name>/ 并写 UPSTREAM.json。include 是白名单（按技能目录名匹配），只收 license 允许再分发且确实有用的。",
  "sources": [
   {
    "slug": "anthropic-skills",
@@ -10,8 +10,40 @@
    "license": "MIT",
    "trust_level": "community",
    "enabled": true,
-   "include": ["pdf", "docx", "skill-creator", "webapp-testing"],
-   "exclude": ["*internal*"]
+   "include": [
+    "pdf", "docx", "xlsx", "pptx", "doc-coauthoring",
+    "skill-creator", "mcp-builder", "webapp-testing", "web-artifacts-builder", "claude-api",
+    "canvas-design", "frontend-design", "brand-guidelines", "theme-factory",
+    "internal-comms"
+   ],
+   "exclude": ["template", "algorithmic-art", "slack-gif-creator", "*internal*"]
+  },
+  {
+   "slug": "hermes-official",
+   "repo": "NousResearch/hermes-agent",
+   "path": "optional-skills",
+   "category": "",
+   "license": "MIT",
+   "trust_level": "trusted",
+   "enabled": true,
+   "include": [
+    "evm", "hyperliquid", "solana",
+    "fastmcp", "mcporter",
+    "docker-management", "watchers",
+    "ast-grep", "code-wiki", "pr-lens", "python-debugpy", "subagent-driven-development",
+    "rest-graphql-debug", "node-inspect-debugger", "grill-me",
+    "publish-site", "page-agent", "cloudflare-temporary-deploy", "har-derived-api-client", "scrollcraft",
+    "jupyter-notebook",
+    "research-paper-writing", "blogwatcher", "rss-feeds", "scrapling",
+    "dcf-model", "comps-analysis", "excel-author", "stocks", "polymarket", "pptx-author",
+    "3-statement-model", "lbo-model", "merger-model",
+    "stripe-link-cli", "stripe-projects", "agentmail",
+    "canvas", "live-dashboard", "decision-questionnaire",
+    "1password", "sherlock",
+    "gif-search", "songsee", "reddit-reading",
+    "excalidraw", "concept-diagrams", "design-md", "simple-english", "one-three-one-rule"
+   ],
+   "exclude": []
   },
   {
    "slug": "openai-skills",
@@ -21,17 +53,7 @@
    "license": "见仓库 LICENSE",
    "trust_level": "community",
    "enabled": false,
-   "include": ["*"],
-   "exclude": []
-  },
-  {
-   "slug": "hermes-official",
-   "repo": "NousResearch/hermes-agent",
-   "path": "optional-skills",
-   "category": "",
-   "license": "MIT",
-   "trust_level": "trusted",
-   "enabled": false,
+   "_comment": "仓库已标记 deprecated，官方迁移到 github.com/openai/plugins（Codex plugin 格式），需要时单独接。",
    "include": ["*"],
    "exclude": []
   }

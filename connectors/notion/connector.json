@@ -1,0 +1,19 @@
+{
+ "slug": "notion",
+ "name": "Notion",
+ "description": "Search, read, and edit pages and databases",
+ "category": "productivity",
+ "transport": "streamable-http",
+ "vendor": "Notion",
+ "auth": "oauth",
+ "docs": "https://developers.notion.com/guides/mcp/overview",
+ "verified_at": "2026-12-11",
+ "tags": [
+  "notes",
+  "wiki",
+  "docs",
+  "database",
+  "knowledge-base"
+ ],
+ "url": "https://mcp.notion.com/mcp"
+}

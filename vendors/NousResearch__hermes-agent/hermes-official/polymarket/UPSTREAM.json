@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/finance/polymarket",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "d8d3fbeb969ac3b664389bb5ca95b8df1b8323b57678332ca273069e5550d2c2"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "supabase",
+ "name": "Supabase",
+ "description": "Manage Postgres projects, tables, and migrations",
+ "category": "engineering",
+ "transport": "streamable-http",
+ "vendor": "Supabase",
+ "auth": "oauth",
+ "docs": "https://supabase.com/docs/guides/getting-started/mcp",
+ "verified_at": "2026-12-11",
+ "tags": [
+  "postgres",
+  "database",
+  "auth",
+  "storage",
+  "edge-functions"
+ ],
+ "url": "https://mcp.supabase.com/mcp"
+}

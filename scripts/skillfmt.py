@@ -240,6 +240,120 @@ def _sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def hash_files(files: list[dict]) -> str:
+    """对 [{'path','sha256'}] 排序后做内容哈希：内容变则哈希变，可当版本号用。"""
+    h = hashlib.sha256()
+    for item in sorted(files, key=lambda x: x["path"]):
+        h.update(item["path"].encode())
+        h.update(b"\0")
+        h.update(item["sha256"].encode())
+        h.update(b"\n")
+    return h.hexdigest()
+
+
+# --------------------------------------------------------------------------
+# 插件 / 连接器（Agent Plugins 1.0.0 形状）
+# --------------------------------------------------------------------------
+PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
+MCP_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json"
+KOVEN_EXTENSION = "com.koven.manifest"
+HERMES_EXTENSION = "com.nousresearch.hermes"
+PLUGIN_FIELDS = {"$schema", "name", "version", "description", "author", "homepage",
+                 "repository", "license", "keywords", "extensions"}
+CONNECTOR_FIELDS = {"slug", "name", "description", "category", "transport", "url", "command",
+                    "args", "auth", "docs", "verified_at", "vendor", "logo", "tags"}
+
+
+def _read_json(path: Path) -> dict:
+    import json
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def load_plugin(root: Path, plugin_dir: Path, rel: str) -> dict:
+    manifest = _read_json(plugin_dir / "plugin.json")
+    ext = manifest.get("extensions") if isinstance(manifest.get("extensions"), dict) else {}
+    koven = ext.get(KOVEN_EXTENSION) if isinstance(ext.get(KOVEN_EXTENSION), dict) else {}
+    hermes = ext.get(HERMES_EXTENSION) if isinstance(ext.get(HERMES_EXTENSION), dict) else {}
+    files = bundle_files(plugin_dir)
+    mcp = _read_json(plugin_dir / "mcp.json")
+    return {
+        "kind": "plugin",
+        "name": str(manifest.get("name") or plugin_dir.name),
+        "description": str(manifest.get("description") or ""),
+        "identifier": f"plugins/{plugin_dir.name}",
+        "source": "koven",
+        "trust_level": "trusted",
+        "path": rel,
+        "version": str(manifest.get("version") or ""),
+        "license": str(manifest.get("license") or ""),
+        "author": str((manifest.get("author") or {}).get("name") if isinstance(manifest.get("author"), dict)
+                      else (manifest.get("author") or "")),
+        "keywords": manifest.get("keywords") or [],
+        "skills": list(koven.get("skills") or hermes.get("skills") or []),
+        "connectors": list(koven.get("connectors") or hermes.get("connectors") or []),
+        "mcp_servers": sorted((mcp.get("mcpServers") or {}).keys()),
+        "files": [f["path"] for f in sorted(files, key=lambda x: x["path"])],
+        "bytes": sum(f["bytes"] for f in files),
+        "bundle_sha256": hash_files(files),
+    }
+
+
+def load_connector(root: Path, conn_dir: Path, rel: str) -> dict:
+    meta = _read_json(conn_dir / "connector.json")
+    files = bundle_files(conn_dir)
+    mcp = _read_json(conn_dir / "mcp.json")
+    servers = mcp.get("mcpServers") or {}
+    server = next(iter(servers.values()), {}) if isinstance(servers, dict) else {}
+    entry = {
+        "kind": "connector",
+        "name": str(meta.get("name") or conn_dir.name),
+        "description": str(meta.get("description") or ""),
+        "identifier": f"connectors/{conn_dir.name}",
+        "source": "koven",
+        "trust_level": "trusted",
+        "path": rel,
+        "slug": str(meta.get("slug") or conn_dir.name),
+        "category": str(meta.get("category") or "other"),
+        "transport": str(meta.get("transport") or server.get("type") or ""),
+        "auth": str(meta.get("auth") or ""),
+        "docs": str(meta.get("docs") or ""),
+        "vendor": str(meta.get("vendor") or ""),
+        "verified_at": str(meta.get("verified_at") or ""),
+        "tags": [str(t) for t in (meta.get("tags") or [])],
+        "mcp_server": dict(server),
+        "files": [f["path"] for f in sorted(files, key=lambda x: x["path"])],
+        "bundle_sha256": hash_files(files),
+    }
+    if server.get("url"):
+        entry["url"] = server["url"]
+    if server.get("command"):
+        entry["command"] = " ".join([server["command"], *(server.get("args") or [])])
+    return entry
+
+
+def walk_plugins(root: Path) -> list[tuple[Path, str]]:
+    found = []
+    for manifest in sorted((root / "plugins").glob("*/plugin.json")):
+        rel = manifest.parent.relative_to(root).as_posix()
+        found.append((manifest.parent, rel))
+    return found
+
+
+def walk_connectors(root: Path) -> list[tuple[Path, str]]:
+    found = []
+    conn_root = root / "connectors"
+    if not conn_root.is_dir():
+        return found
+    for meta in sorted(conn_root.glob("*/connector.json")):
+        rel = meta.parent.relative_to(root).as_posix()
+        found.append((meta.parent, rel))
+    return found
+
+
 def bundle_files(skill_dir: Path) -> list[dict]:
     files = []
     for path in sorted(skill_dir.rglob("*")):

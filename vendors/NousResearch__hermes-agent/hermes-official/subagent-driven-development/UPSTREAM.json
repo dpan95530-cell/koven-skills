@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/software-development/subagent-driven-development",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "a1a659b46ce70eebec02e92cb3387c6cd24837ed28f11f0a412a4ecde37ea4dc"
+}

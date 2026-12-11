@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/mcp/mcporter",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "91dccd87f0ab67fc9e92b6c9b08b2f892e7c7257c59e70a215ecc67b66bdb5bf"
+}

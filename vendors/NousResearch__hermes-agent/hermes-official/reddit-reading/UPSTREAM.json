@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/social-media/reddit-reading",
+ "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "c582abf6418c2ac2f8a108dff8bb346c8dee72b9413d79b23cb0b155d8883478"
+}

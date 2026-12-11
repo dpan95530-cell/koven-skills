@@ -1,9 +1,215 @@
 {
- "schema_version": 1,
- "generated_at": "2026-12-11T04:46:53Z",
- "commit": "df85dea68d82",
- "skill_count": 6,
+ "schema_version": 2,
+ "generated_at": "2026-12-11T04:55:39Z",
+ "commit": "49329bbdaef5",
+ "counts": {
+  "skills": 65,
+  "plugins": 3,
+  "connectors": 7
+ },
+ "skill_count": 65,
  "skills": [
+  {
+   "name": "brand-guidelines",
+   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/brand-guidelines",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/brand-guidelines",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 13838,
+   "bundle_sha256": "a9cbde4b2c6b2298ba54b82eabb83ad60667ce2fb6a96a317198bc4c1fe79926",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/brand-guidelines",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "1c61da88830381352c1097830139f141a5aa6a2f9627ef0ec2f131f8220802b1"
+   }
+  },
+  {
+   "name": "claude-api",
+   "description": "|-",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/claude-api",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/claude-api",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "csharp/claude-api/README.md",
+    "csharp/claude-api/batches.md",
+    "csharp/claude-api/content-and-headers.md",
+    "csharp/claude-api/files-api.md",
+    "csharp/claude-api/opentelemetry.md",
+    "csharp/claude-api/streaming.md",
+    "csharp/claude-api/tool-use.md",
+    "curl/examples.md",
+    "curl/managed-agents.md",
+    "go/claude-api/README.md",
+    "go/claude-api/batches.md",
+    "go/claude-api/files-api.md",
+    "go/claude-api/opentelemetry.md",
+    "go/claude-api/streaming.md",
+    "go/claude-api/tool-use.md",
+    "go/managed-agents/README.md",
+    "java/claude-api/README.md",
+    "java/claude-api/batches.md",
+    "java/claude-api/files-api.md",
+    "java/claude-api/opentelemetry.md",
+    "java/claude-api/streaming.md",
+    "java/claude-api/tool-use.md",
+    "java/managed-agents/README.md",
+    "php/claude-api/README.md",
+    "php/claude-api/batches.md",
+    "php/claude-api/client-options.md",
+    "php/claude-api/files-api.md",
+    "php/claude-api/opentelemetry.md",
+    "php/claude-api/streaming.md",
+    "php/claude-api/tool-use.md",
+    "php/managed-agents/README.md",
+    "python/claude-api/README.md",
+    "python/claude-api/batches.md",
+    "python/claude-api/files-api.md",
+    "python/claude-api/opentelemetry.md",
+    "python/claude-api/sdk-upgrade.md",
+    "python/claude-api/streaming.md",
+    "python/claude-api/tool-use.md",
+    "python/managed-agents/README.md",
+    "ruby/claude-api/README.md",
+    "ruby/claude-api/opentelemetry.md",
+    "ruby/claude-api/streaming.md",
+    "ruby/claude-api/tool-use.md",
+    "ruby/managed-agents/README.md",
+    "shared/admin-api.md",
+    "shared/agent-design.md",
+    "shared/anthropic-cli.md",
+    "shared/api-version-migration.md",
+    "shared/claude-platform-on-aws.md",
+    "shared/cost-optimization.md",
+    "shared/error-codes.md",
+    "shared/evals/build-eval.md",
+    "shared/evals/cost-hillclimb.md",
+    "shared/evals/eval-audit.md",
+    "shared/evals/eval-hillclimb.md",
+    "shared/evals/report/SCHEMA.md",
+    "shared/evals/report/build-report-lite.mjs",
+    "shared/evals/report/runner-scaffold.mjs",
+    "shared/google-cloud-anthropic-managed.md",
+    "shared/harness-audit.md",
+    "shared/latency-optimization.md",
+    "shared/latency-optimization/latency_probe.py",
+    "shared/latency-optimization/levers.md",
+    "shared/latency-optimization/measuring.md",
+    "shared/latency-optimization/search.md",
+    "shared/live-sources.md",
+    "shared/managed-agents-api-reference.md",
+    "shared/managed-agents-client-patterns.md",
+    "shared/managed-agents-core.md",
+    "shared/managed-agents-environments.md",
+    "shared/managed-agents-events.md",
+    "shared/managed-agents-memory.md",
+    "shared/managed-agents-multiagent.md",
+    "shared/managed-agents-onboarding-from-quickstart.md",
+    "shared/managed-agents-onboarding-from-url.md",
+    "shared/managed-agents-onboarding.md",
+    "shared/managed-agents-outcomes.md",
+    "shared/managed-agents-overview.md",
+    "shared/managed-agents-quickstarts/bug-hunter.md",
+    "shared/managed-agents-quickstarts/contract-tracker.md",
+    "shared/managed-agents-quickstarts/data-analyst.md",
+    "shared/managed-agents-quickstarts/deep-researcher.md",
+    "shared/managed-agents-quickstarts/field-monitor.md",
+    "shared/managed-agents-quickstarts/incident-commander.md",
+    "shared/managed-agents-quickstarts/sprint-retro-facilitator.md",
+    "shared/managed-agents-quickstarts/stock-watchlist-scanner.md",
+    "shared/managed-agents-quickstarts/structured-extractor.md",
+    "shared/managed-agents-quickstarts/support-agent.md",
+    "shared/managed-agents-quickstarts/support-to-eng-escalator.md",
+    "shared/managed-agents-quickstarts/video-explainer-maker.md",
+    "shared/managed-agents-scheduled-deployments.md",
+    "shared/managed-agents-self-hosted-sandboxes.md",
+    "shared/managed-agents-tools.md",
+    "shared/managed-agents-webhooks.md",
+    "shared/message-threads.md",
+    "shared/model-migration.md",
+    "shared/models.md",
+    "shared/opentelemetry.md",
+    "shared/platform-availability.md",
+    "shared/preserved-thinking-migration.md",
+    "shared/preserved-thinking-migration/causes.md",
+    "shared/preserved-thinking-migration/drop_block_probe.py",
+    "shared/preserved-thinking-migration/prefix_diff.py",
+    "shared/prompt-audit.md",
+    "shared/prompt-caching.md",
+    "shared/token-counting.md",
+    "shared/tool-use-concepts.md",
+    "shared/vision-coordinates.md",
+    "typescript/claude-api/README.md",
+    "typescript/claude-api/batches.md",
+    "typescript/claude-api/files-api.md",
+    "typescript/claude-api/opentelemetry.md",
+    "typescript/claude-api/streaming.md",
+    "typescript/claude-api/tool-use.md",
+    "typescript/managed-agents/README.md"
+   ],
+   "bytes": 2706775,
+   "bundle_sha256": "36af6ff82a60741a8f4ec77ab1487769c5268b21ac4ad187a8156e52a1e03a87",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/claude-api",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "5aeda9c0cd3d43964a97e9f8e2e7830c7a9b88119cbc233513e849e00ecbf51d"
+   }
+  },
+  {
+   "name": "doc-coauthoring",
+   "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/doc-coauthoring",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/doc-coauthoring",
+   "tags": [],
+   "version": "",
+   "license": "",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 16072,
+   "bundle_sha256": "3fa0f24084f4083300a4825e7565f17a4b49575bfd345573f99ec20ae0213483",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/doc-coauthoring",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "960d2aa7fa7307c4dad4d9d368c9f041df595023897cb122bb16aff56f30e3df"
+   }
+  },
   {
    "name": "docx",
    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
@@ -93,6 +299,73 @@
    }
   },
   {
+   "name": "frontend-design",
+   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/frontend-design",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/frontend-design",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 19821,
+   "bundle_sha256": "bc81dd5d224ebf68fde5a02a0cf6b2dfa91302774ce77ce386f056c97fa7a52e",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/frontend-design",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "d53a0cc01606d9756f70ef3c4e4a0a36769e7e2105f24553a1aed823dfc5eb40"
+   }
+  },
+  {
+   "name": "mcp-builder",
+   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/mcp-builder",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/mcp-builder",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "reference/evaluation.md",
+    "reference/mcp_best_practices.md",
+    "reference/node_mcp_server.md",
+    "reference/node_mcp_server_v2.md",
+    "reference/python_mcp_server.md",
+    "scripts/connections.py",
+    "scripts/evaluation.py",
+    "scripts/example_evaluation.xml",
+    "scripts/requirements.txt"
+   ],
+   "bytes": 159412,
+   "bundle_sha256": "05b186b6e91d48c79bc9e0cbcb957c354432c547841547f6fb324b60a36952aa",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/mcp-builder",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "6a9007f3b3d3533cc6cd22e20a0be7a868f7a1056de6207705bca6c56d0b2145"
+   }
+  },
+  {
    "name": "pdf",
    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
    "source": "vendor:anthropics/skills",
@@ -129,6 +402,91 @@
     "license": "MIT",
     "trust_level": "community",
     "origin_sha256": "731459233c4fbb22fea58721705f2efe0eaa6494bf4e613a80e6e87a16555ceb"
+   }
+  },
+  {
+   "name": "pptx",
+   "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/pptx",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/pptx",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/__init__.py",
+    "scripts/add_slide.py",
+    "scripts/apply_theme.js",
+    "scripts/clean.py",
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/helpers/pptx_chart.py",
+    "scripts/office/helpers/pptx_slide.py",
+    "scripts/office/helpers/pptx_theme.py",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "scripts/office/schemas/mce/mc.xsd",
+    "scripts/office/schemas/microsoft/wml-2010.xsd",
+    "scripts/office/schemas/microsoft/wml-2012.xsd",
+    "scripts/office/schemas/microsoft/wml-2018.xsd",
+    "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "scripts/office/soffice.py",
+    "scripts/office/validate.py",
+    "scripts/office/validators/__init__.py",
+    "scripts/office/validators/base.py",
+    "scripts/office/validators/docx.py",
+    "scripts/office/validators/pptx.py",
+    "scripts/office/validators/redlining.py",
+    "scripts/slide_text.py",
+    "scripts/thumbnail.py"
+   ],
+   "bytes": 1199907,
+   "bundle_sha256": "93c7a9a39497ddb5acd6a2581163d6f3fa9fb861fbfb8a6606a9e48d6477acf4",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/pptx",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "cb7255e8a6e7b703994d7ce404a28a88edabcd416133dc182ba0dd4edd3f8fad"
    }
   },
   {
@@ -177,6 +535,78 @@
    }
   },
   {
+   "name": "theme-factory",
+   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/theme-factory",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/theme-factory",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "theme-showcase.pdf",
+    "themes/arctic-frost.md",
+    "themes/botanical-garden.md",
+    "themes/desert-rose.md",
+    "themes/forest-canopy.md",
+    "themes/golden-hour.md",
+    "themes/midnight-galaxy.md",
+    "themes/modern-minimalist.md",
+    "themes/ocean-depths.md",
+    "themes/sunset-boulevard.md",
+    "themes/tech-innovation.md"
+   ],
+   "bytes": 144349,
+   "bundle_sha256": "9b9d069ebf7be7a8c6c00584b92671aa4a62bae9a9aaac79ed80cd5dbbe20fc2",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/theme-factory",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "534b93dc7a777e60d570e42414c7ec5d9ded3e803ea2848136d7396d1ec9110e"
+   }
+  },
+  {
+   "name": "web-artifacts-builder",
+   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/web-artifacts-builder",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/web-artifacts-builder",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/bundle-artifact.sh",
+    "scripts/init-artifact.sh",
+    "scripts/shadcn-components.tar.gz"
+   ],
+   "bytes": 46103,
+   "bundle_sha256": "66afb29c43fdfbad49a3985cc56929f0a2735cb76c967a0732b18fd9213979a8",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/web-artifacts-builder",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "0607ab35a7660c9ea4c029a8683585de7bad3a4f8b1c0c5eee5bab135540f3ac"
+   }
+  },
+  {
    "name": "webapp-testing",
    "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
    "source": "vendor:anthropics/skills",
@@ -210,6 +640,1648 @@
    }
   },
   {
+   "name": "xlsx",
+   "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+   "source": "vendor:anthropics/skills",
+   "identifier": "anthropic-skills/xlsx",
+   "trust_level": "community",
+   "category": "anthropic-skills",
+   "path": "vendors/anthropics__skills/anthropic-skills/xlsx",
+   "tags": [],
+   "version": "",
+   "license": "Complete terms in LICENSE.txt",
+   "author": "",
+   "platforms": [],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/helpers/pptx_chart.py",
+    "scripts/office/helpers/pptx_slide.py",
+    "scripts/office/helpers/pptx_theme.py",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "scripts/office/schemas/mce/mc.xsd",
+    "scripts/office/schemas/microsoft/wml-2010.xsd",
+    "scripts/office/schemas/microsoft/wml-2012.xsd",
+    "scripts/office/schemas/microsoft/wml-2018.xsd",
+    "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "scripts/office/soffice.py",
+    "scripts/office/validate.py",
+    "scripts/office/validators/__init__.py",
+    "scripts/office/validators/base.py",
+    "scripts/office/validators/docx.py",
+    "scripts/office/validators/pptx.py",
+    "scripts/office/validators/redlining.py",
+    "scripts/recalc.py"
+   ],
+   "bytes": 1164867,
+   "bundle_sha256": "eab48f234e8004f282ba5cf549d3ce5969975746fb888126ae08ae9a504f2856",
+   "upstream": {
+    "repo": "anthropics/skills",
+    "path": "skills/xlsx",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "MIT",
+    "trust_level": "community",
+    "origin_sha256": "166c2837780caa3b84df309dd9691bad0867f5e8ab8800118379c58676d525ec"
+   }
+  },
+  {
+   "name": "evm",
+   "description": "Read-only EVM client: wallets, tokens, gas across 8 chains.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "blockchain/evm",
+   "trust_level": "community",
+   "category": "blockchain",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/evm",
+   "tags": [
+    "EVM",
+    "Ethereum",
+    "BNB",
+    "BSC",
+    "Base",
+    "Arbitrum",
+    "Polygon",
+    "Optimism",
+    "Avalanche",
+    "zkSync",
+    "Blockchain",
+    "Crypto",
+    "Web3",
+    "DeFi",
+    "NFT",
+    "ENS",
+    "Whale",
+    "Security"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Mibayy (@Mibayy), youssefea (@youssefea), ethernet8023 (@ethernet8023), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/evm_client.py"
+   ],
+   "bytes": 64471,
+   "bundle_sha256": "604bfcf84fe4e8a543e3af8a859a8bc78902f49b13951b5b97bbb380a6d4680f",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/blockchain/evm",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "eb6823a4ab125a5128327a67e5535c9ca041a1289414dd3c2457ec8948399108"
+   }
+  },
+  {
+   "name": "one-three-one-rule",
+   "description": "1-3-1 decision briefs: problem, three options, one pick.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "communication/one-three-one-rule",
+   "trust_level": "community",
+   "category": "communication",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/one-three-one-rule",
+   "tags": [
+    "communication",
+    "decision-making",
+    "proposals",
+    "trade-offs"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Willard Moore",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 4868,
+   "bundle_sha256": "6d5cf8b8c2f3fd5627047d58a9f54aa4e4cf5bdcb6810c137d7b371628f2134c",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/communication/one-three-one-rule",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "4fdf19138dc8b566ff662963ea081461342e547b4bd56d917e4765ee7aaaa48a"
+   }
+  },
+  {
+   "name": "simple-english",
+   "description": "Rewrite text to ASD-STE100 Simplified Technical English.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "creative/simple-english",
+   "trust_level": "community",
+   "category": "creative",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/simple-english",
+   "tags": [
+    "writing",
+    "documentation",
+    "ste",
+    "asd-ste100",
+    "technical-writing",
+    "editing",
+    "anti-ai-slop"
+   ],
+   "version": "1.2.0",
+   "license": "MIT",
+   "author": "AminBlg (https://github.com/AminBlg/SimpleEnglish), ported by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/checklist.md",
+    "references/use-cases.md"
+   ],
+   "bytes": 27846,
+   "bundle_sha256": "33763dd36b1f76843ccb473626e47d067eb777a61abd5750abc67220960dd576",
+   "homepage": "https://github.com/AminBlg/SimpleEnglish",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/creative/simple-english",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "c3557b3476d26fd810f620cce592185a10500df56af0a36a3652fed0eb619b69"
+   }
+  },
+  {
+   "name": "jupyter-notebook",
+   "description": "Iterative Python via live Jupyter kernel (hamelnb).",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "data-science/jupyter-notebook",
+   "trust_level": "community",
+   "category": "data-science",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/jupyter-notebook",
+   "tags": [
+    "jupyter",
+    "notebook",
+    "repl",
+    "data-science",
+    "exploration",
+    "iterative"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 6289,
+   "bundle_sha256": "cd5e069c8cc8004c95e6a84118a8bea697c4756278090bf1779aeec87dd6e56d",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/data-science/jupyter-notebook",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "931ceb35e54b639be746608f38b3426141508e9d9b4c4b694cc3c13ffa05cf84"
+   }
+  },
+  {
+   "name": "docker-management",
+   "description": "Manage Docker containers, images, volumes, and Compose.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "devops/docker-management",
+   "trust_level": "community",
+   "category": "devops",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/docker-management",
+   "tags": [
+    "docker",
+    "containers",
+    "devops",
+    "infrastructure",
+    "compose",
+    "images",
+    "volumes",
+    "networks",
+    "debugging"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "sprmn24",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 10707,
+   "bundle_sha256": "5bcec81ba6f633ec21acaf20c42c7df8d1fbe6ed8a4edfa2cd376723677196ce",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/devops/docker-management",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "214e455cd4fc7b92751c4aefbdbfa628296af4b3b9ca7aa719aafd88605a6215"
+   }
+  },
+  {
+   "name": "watchers",
+   "description": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "devops/watchers",
+   "trust_level": "community",
+   "category": "devops",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/watchers",
+   "tags": [
+    "cron",
+    "polling",
+    "rss",
+    "github",
+    "http",
+    "automation",
+    "monitoring"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/_watermark.py",
+    "scripts/watch_github.py",
+    "scripts/watch_http_json.py",
+    "scripts/watch_rss.py"
+   ],
+   "bytes": 25405,
+   "bundle_sha256": "1cf0828d0e5b1e29ace43fecff1bcdbbe1f77788988940fb71d43b193d70e960",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/devops/watchers",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "e62f4fdead86b1e2b5ccdb2ff199b41f066d446ed0e3b9eb0003514b0dad5dd4"
+   }
+  },
+  {
+   "name": "stocks",
+   "description": "Stock quotes, history, search, compare, crypto via Yahoo.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "finance/stocks",
+   "trust_level": "community",
+   "category": "finance",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/stocks",
+   "tags": [
+    "Stocks",
+    "Finance",
+    "Market",
+    "Crypto",
+    "Investing"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Mibay (Mibayy), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/stocks_client.py"
+   ],
+   "bytes": 27865,
+   "bundle_sha256": "ccdd66e9ea967e76231c0a69c2d120128fc7a1662d015aed21fa501ff49bb5e4",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/stocks",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "05d5c57bdec999df8a71420f8c3c2c7361cb5c775952f1bda5586592aced388f"
+   }
+  },
+  {
+   "name": "3-statement-model",
+   "description": "Build integrated IS/BS/CF financial workbooks in Excel.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/3-statement-model",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/3-statement-model",
+   "tags": [
+    "finance",
+    "three-statement",
+    "income-statement",
+    "balance-sheet",
+    "cash-flow",
+    "excel",
+    "openpyxl",
+    "modeling"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/formatting.md",
+    "references/formulas.md",
+    "references/sec-filings.md"
+   ],
+   "bytes": 38619,
+   "bundle_sha256": "0797379eaf4c4fcc7a3a05b93c7f46a0b98e1b0aaae3187c65c30f66399bc3d5",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/3-statement-model",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "30ac48bce0dac99719eef8f6b5066ce89b0be6e842f229f95d9b865460f905a9"
+   }
+  },
+  {
+   "name": "agentmail",
+   "description": "Use when an agent needs AgentMail CLI email inboxes.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/agentmail",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/agentmail",
+   "tags": [
+    "Email",
+    "CLI",
+    "AgentMail",
+    "Communication"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Haakam Aujla (Haakam21), AgentMail",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/core.md",
+    "references/mcp.md",
+    "references/signup.md",
+    "references/webhooks.md",
+    "references/websockets.md"
+   ],
+   "bytes": 9891,
+   "bundle_sha256": "edd6ac404cf52dbd21d20aa0485803f303735862f3bc56797472a2481e5827a9",
+   "homepage": "https://agentmail.to",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/email/agentmail",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "cf97de3f3453da696d5ace07780813db1729f39fcfe0042d34ad155559fb7f23"
+   }
+  },
+  {
+   "name": "blogwatcher",
+   "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/blogwatcher",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/blogwatcher",
+   "tags": [
+    "RSS",
+    "Blogs",
+    "Feed-Reader",
+    "Monitoring"
+   ],
+   "version": "2.0.0",
+   "license": "MIT",
+   "author": "JulienTant (fork of Hyaxia/blogwatcher)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 6700,
+   "bundle_sha256": "258fd3ada619302fc961078701b621c8b564a5e47eccee9d062a50c541e00696",
+   "homepage": "https://github.com/JulienTant/blogwatcher-cli",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/research/blogwatcher",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "7d70b7ca88ca3d924f72bbc74ce754a822d849b6129214ff6681efcb1934493b"
+   }
+  },
+  {
+   "name": "canvas",
+   "description": "Fetch Canvas LMS courses and assignments via API token.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/canvas",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/canvas",
+   "tags": [
+    "Canvas",
+    "LMS",
+    "Education",
+    "Courses",
+    "Assignments"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "community",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/canvas_api.py"
+   ],
+   "bytes": 8728,
+   "bundle_sha256": "44e819c11c9abe8cbf9745be07d0e9ba4b12b4ac87429bd0de6ab300925cec38",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/productivity/canvas",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "da0e7534aea134736bec7ed97e78df4614047bc6020aa9d3f3926cdb0e9c13a1"
+   }
+  },
+  {
+   "name": "code-wiki",
+   "description": "Generate wiki docs + Mermaid diagrams for any codebase.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/code-wiki",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/code-wiki",
+   "tags": [
+    "Documentation",
+    "Mermaid",
+    "Architecture",
+    "Diagrams",
+    "Wiki",
+    "Code-Analysis"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "templates/README.md",
+    "templates/architecture.md",
+    "templates/getting-started.md",
+    "templates/module.md"
+   ],
+   "bytes": 16920,
+   "bundle_sha256": "ea11857d30a5612eb4df26cceb6f6ac849e3a4c7f77a7d581227dc8b45317471",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/code-wiki",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "6550c84c6bbb55ad6fd7dc2fe4eae79f5681e8641e7ca163276bae93f40dbb9f"
+   }
+  },
+  {
+   "name": "comps-analysis",
+   "description": "Build comparable-company valuation workbooks in Excel.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/comps-analysis",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/comps-analysis",
+   "tags": [
+    "finance",
+    "valuation",
+    "comps",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 31205,
+   "bundle_sha256": "9c6238dad41d7ecb7e3b0181eded4db8058d818dbccf6967dc6b652be66063eb",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/comps-analysis",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "2c5d94e6282682b1ee8dc8d6ec0214305098c901219e138d9f42f2e1b585cf42"
+   }
+  },
+  {
+   "name": "concept-diagrams",
+   "description": "Generate flat, minimal educational SVG visuals as HTML.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/concept-diagrams",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/concept-diagrams",
+   "tags": [
+    "diagrams",
+    "svg",
+    "visualization",
+    "education",
+    "physics",
+    "chemistry",
+    "engineering"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "v1k22 (original PR), ported into hermes-agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "examples/apartment-floor-plan-conversion.md",
+    "examples/automated-password-reset-flow.md",
+    "examples/autonomous-llm-research-agent-flow.md",
+    "examples/banana-journey-tree-to-smoothie.md",
+    "examples/commercial-aircraft-structure.md",
+    "examples/cpu-ooo-microarchitecture.md",
+    "examples/electricity-grid-flow.md",
+    "examples/feature-film-production-pipeline.md",
+    "examples/hospital-emergency-department-flow.md",
+    "examples/ml-benchmark-grouped-bar-chart.md",
+    "examples/place-order-uml-sequence.md",
+    "examples/smart-city-infrastructure.md",
+    "examples/smartphone-layer-anatomy.md",
+    "examples/sn2-reaction-mechanism.md",
+    "examples/wind-turbine-structure.md",
+    "references/dashboard-patterns.md",
+    "references/infrastructure-patterns.md",
+    "references/physical-shape-cookbook.md",
+    "templates/template.html"
+   ],
+   "bytes": 177634,
+   "bundle_sha256": "200c48343ed03d28b63eb33679a37ffadd3b67bb3de558d87a149e77470ed855",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/creative/concept-diagrams",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "fd6e65c60c446d952d16a4a336f1b4a95ff94caffc490779de89d3585b75b194"
+   }
+  },
+  {
+   "name": "dcf-model",
+   "description": "Build discounted cash flow valuation workbooks in Excel.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/dcf-model",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/dcf-model",
+   "tags": [
+    "finance",
+    "valuation",
+    "dcf",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "TROUBLESHOOTING.md",
+    "UPSTREAM.json",
+    "requirements.txt",
+    "scripts/validate_dcf.py"
+   ],
+   "bytes": 62708,
+   "bundle_sha256": "6ed522d0afc2bcc1a5f4f82a5e8cc7517396f54bd7247b38b3ccf97eecc3f02b",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/dcf-model",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "2a90d301110c9caaf0bcc8e0bf6d93d9b5599f9f047ac6df29606f7ace0ea851"
+   }
+  },
+  {
+   "name": "decision-questionnaire",
+   "description": "Turn an unanswerable decision into a questionnaire doc.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/decision-questionnaire",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/decision-questionnaire",
+   "tags": [
+    "questionnaire",
+    "decision",
+    "async",
+    "stakeholder",
+    "discovery",
+    "communication"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Matt Pocock (mattpocock/skills, to-questionnaire) + Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 4463,
+   "bundle_sha256": "28122f8aeaabb12e7a8209da0d0e60883623ab6f1f49e7d66f7770deb0b3095f",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/productivity/decision-questionnaire",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "4891a0c9355d3b7a01d7a7ac5d98c306e0c96fc2601b35a84564c427fc9610b1"
+   }
+  },
+  {
+   "name": "design-md",
+   "description": "Author/validate/export Google's DESIGN.md token spec files.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/design-md",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/design-md",
+   "tags": [
+    "design",
+    "design-system",
+    "tokens",
+    "ui",
+    "accessibility",
+    "wcag",
+    "tailwind",
+    "dtcg",
+    "google"
+   ],
+   "version": "1.1.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "templates/starter.md"
+   ],
+   "bytes": 11318,
+   "bundle_sha256": "cc297de960db8d1cf2a74ff7be84106bd5ad3b35fa091f818ef0a46ce030ef24",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/creative/design-md",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "21ec36330a141e34358cce063b97dacdf404fda80d1cd9ea66509a26f07f44c3"
+   }
+  },
+  {
+   "name": "excalidraw",
+   "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/excalidraw",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/excalidraw",
+   "tags": [
+    "Excalidraw",
+    "Diagrams",
+    "Flowcharts",
+    "Architecture",
+    "Visualization",
+    "JSON"
+   ],
+   "version": "1.0.1",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/colors.md",
+    "references/dark-mode.md",
+    "references/examples.md",
+    "scripts/upload.py"
+   ],
+   "bytes": 29675,
+   "bundle_sha256": "85295d220ba7d92833950bf291540fda9932dd0680588c211d0bd0393711d5c8",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/creative/excalidraw",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "7ad32885ce83a444be113a44d40471df4e3c70bbe8fc6c0acce5737e778dbc45"
+   }
+  },
+  {
+   "name": "excel-author",
+   "description": "Build auditable financial workbooks headless via openpyxl.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/excel-author",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/excel-author",
+   "tags": [
+    "excel",
+    "openpyxl",
+    "finance",
+    "spreadsheet",
+    "modeling"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/recalc.py"
+   ],
+   "bytes": 14084,
+   "bundle_sha256": "df53f74e077a9ac6a08f1152205a21310305b5a8995d2baa4aba7b519f26632c",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/excel-author",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "4d54662907a664aad211ac6d57a0adce1cdba918591e5e635f8ed5c319ec8a59"
+   }
+  },
+  {
+   "name": "fastmcp",
+   "description": "Build, test, and deploy Python MCP servers.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/fastmcp",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/fastmcp",
+   "tags": [
+    "MCP",
+    "FastMCP",
+    "Python",
+    "Tools",
+    "Resources",
+    "Prompts",
+    "Deployment"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/fastmcp-cli.md",
+    "scripts/scaffold_fastmcp.py",
+    "templates/api_wrapper.py",
+    "templates/database_server.py",
+    "templates/file_processor.py"
+   ],
+   "bytes": 18293,
+   "bundle_sha256": "7ab567c4453b7b67ed62f9bd5bbcef1e67cbfb4066a1acca5a69536b9ce1c04a",
+   "homepage": "https://gofastmcp.com",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/mcp/fastmcp",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "c37e1533f028fd99195f13389bb2012be6aa8778329b8982968dfd36981d7411"
+   }
+  },
+  {
+   "name": "gif-search",
+   "description": "Search/download GIFs from Tenor via curl + jq.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/gif-search",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/gif-search",
+   "tags": [
+    "GIF",
+    "Media",
+    "Search",
+    "Tenor",
+    "API"
+   ],
+   "version": "1.1.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 2993,
+   "bundle_sha256": "c1cc01fd279e60379ea12beda7a068aff63fb587c6db6981d0a780de327ba725",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/media/gif-search",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "65df35aa79367955a0df5e1b876d102a1388a4781c7c6862a64532ce1c041c3d"
+   }
+  },
+  {
+   "name": "grill-me",
+   "description": "Adversarial plan interview before implementation.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/grill-me",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/grill-me",
+   "tags": [
+    "planning",
+    "adversarial",
+    "interview",
+    "decision-tree",
+    "pre-implementation",
+    "review",
+    "alignment"
+   ],
+   "version": "2.0.0",
+   "license": "MIT",
+   "author": "Rafael Zendron (rafaumeu) + Matt Pocock (mattpocock/skills, grilling) + Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 4975,
+   "bundle_sha256": "3ba399c22df953f483a7ab729e07fc08a34053f8c8cf1ef758a05d5a137500a4",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/grill-me",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "db8fc3d395c5cae8743ac30c6df0d4b3178ef4f8be7bf669636008b7aa822c36"
+   }
+  },
+  {
+   "name": "hyperliquid",
+   "description": "Hyperliquid market data, account history, trade review.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/hyperliquid",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/hyperliquid",
+   "tags": [
+    "Hyperliquid",
+    "Blockchain",
+    "Crypto",
+    "Trading",
+    "Perpetuals",
+    "Spot",
+    "DeFi"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Hugo Sequier (Hugo-SEQUIER), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/hyperliquid_client.py"
+   ],
+   "bytes": 67373,
+   "bundle_sha256": "cdb2d041dcfed7a6ab52f3543f7aed371efc01f47cf5459537e9ab129e0310f0",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/blockchain/hyperliquid",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "ec8f25db713b23db74620954147b38f3e9315bca9b877386ebc8a26746572358"
+   }
+  },
+  {
+   "name": "lbo-model",
+   "description": "Build leveraged buyout workbooks with IRR/MOIC in Excel.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/lbo-model",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/lbo-model",
+   "tags": [
+    "finance",
+    "valuation",
+    "lbo",
+    "private-equity",
+    "excel",
+    "openpyxl",
+    "modeling"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 17174,
+   "bundle_sha256": "71fbf335782f3924d3a51309b1098f7245b7bd6c98641fb4343d019af1502174",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/lbo-model",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "e8e7f5840fc85d8d75dc3d0fb3cc1032e3e3938ce46455f9a8b0c525840f613d"
+   }
+  },
+  {
+   "name": "mcporter",
+   "description": "List, auth, and call MCP servers/tools from the terminal.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/mcporter",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/mcporter",
+   "tags": [
+    "MCP",
+    "Tools",
+    "API",
+    "Integrations",
+    "Interop"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "community",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 3349,
+   "bundle_sha256": "a62ac91169765c12471c82ccc281cc70c25dba54b4cebd1d5e4455248e640e19",
+   "homepage": "https://mcporter.dev",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/mcp/mcporter",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "91dccd87f0ab67fc9e92b6c9b08b2f892e7c7257c59e70a215ecc67b66bdb5bf"
+   }
+  },
+  {
+   "name": "merger-model",
+   "description": "Build M&A accretion/dilution workbooks in Excel.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/merger-model",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/merger-model",
+   "tags": [
+    "finance",
+    "m-and-a",
+    "merger",
+    "accretion-dilution",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 5570,
+   "bundle_sha256": "e2cd16f9ac290c06af925da3c16a1af2338abde094de1ac4ff0f4aba2793b273",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/merger-model",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "4a915810e9861cd33e08847d368269f65b0f06954e013fdcbe676b25e7e594dd"
+   }
+  },
+  {
+   "name": "node-inspect-debugger",
+   "description": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/node-inspect-debugger",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/node-inspect-debugger",
+   "tags": [
+    "debugging",
+    "nodejs",
+    "node-inspect",
+    "cdp",
+    "breakpoints",
+    "ui-tui"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 11365,
+   "bundle_sha256": "b29c33f133bfc91f9bd0f3daf2a4717d9f6e60fc161fcf851a43fdfb59813147",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/node-inspect-debugger",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "402d21fb3a5afc34c58a7aa46ddadc9ae12260f32f1773143b4e12cced59c886"
+   }
+  },
+  {
+   "name": "polymarket",
+   "description": "Query Polymarket: markets, prices, orderbooks, history.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/polymarket",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/polymarket",
+   "tags": [
+    "polymarket",
+    "prediction-markets",
+    "market-data",
+    "trading"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent + Teknium",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/api-endpoints.md",
+    "scripts/polymarket.py"
+   ],
+   "bytes": 18016,
+   "bundle_sha256": "d2da67474e09502a53e90386eec67d3ff2c82dac48d4476b9d010aa04b580017",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/polymarket",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "d8d3fbeb969ac3b664389bb5ca95b8df1b8323b57678332ca273069e5550d2c2"
+   }
+  },
+  {
+   "name": "pptx-author",
+   "description": "Build PowerPoint decks headless with python-pptx.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/pptx-author",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/pptx-author",
+   "tags": [
+    "powerpoint",
+    "pptx",
+    "python-pptx",
+    "presentation",
+    "finance"
+   ],
+   "version": "1.0.0",
+   "license": "Apache-2.0",
+   "author": "Anthropic (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 8931,
+   "bundle_sha256": "f11fa7a9dc8bfa6da028e60a1b6065403c07194ec90690f0b10d97831cf546d3",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/finance/pptx-author",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "b3e410e3ff3937aeb8b24e7a2f255beea6bf88158b7b57d8180ee271e0b173c4"
+   }
+  },
+  {
+   "name": "python-debugpy",
+   "description": "Debug Python: pdb REPL + debugpy remote (DAP).",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/python-debugpy",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/python-debugpy",
+   "tags": [
+    "debugging",
+    "python",
+    "pdb",
+    "debugpy",
+    "breakpoints",
+    "dap",
+    "post-mortem"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 15286,
+   "bundle_sha256": "053d85836649a17e57450b1f4918f1d839927a95e7f265bf9db06c840a47bcae",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/python-debugpy",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "fb4be0236360069756c13ab61ccfeeca5a245035433206f1e37847f96fa19e47"
+   }
+  },
+  {
+   "name": "reddit-reading",
+   "description": "Read Reddit: subreddits, search, threads, users. No browser.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/reddit-reading",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/reddit-reading",
+   "tags": [
+    "Reddit",
+    "Social Media",
+    "Research",
+    "Discussions",
+    "Community"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/reddit.py"
+   ],
+   "bytes": 20981,
+   "bundle_sha256": "eee62a22c6f0cd704515cbeadc2ddc9b6042bc1535494fda3c187ea12e3bcca3",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/social-media/reddit-reading",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "c582abf6418c2ac2f8a108dff8bb346c8dee72b9413d79b23cb0b155d8883478"
+   }
+  },
+  {
+   "name": "rss-feeds",
+   "description": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/rss-feeds",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/rss-feeds",
+   "tags": [
+    "RSS",
+    "Atom",
+    "Feeds",
+    "Monitoring",
+    "Research",
+    "Blogs",
+    "Releases"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/feed.py"
+   ],
+   "bytes": 15220,
+   "bundle_sha256": "298fd900901d89a2b056ac36acacb66c9619b46ad97b06ca7e8b9b2d172c2e16",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/research/rss-feeds",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "7922b6eaf9cc71913a617ab60ccdbf31c1f684d620021d936a328c97ef611650"
+   }
+  },
+  {
+   "name": "scrapling",
+   "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/scrapling",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/scrapling",
+   "tags": [
+    "Web Scraping",
+    "Browser",
+    "Cloudflare",
+    "Stealth",
+    "Crawling",
+    "Spider"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "FEUAZUR",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 9249,
+   "bundle_sha256": "d0c3f50b70bfa7f3e8727aa41016b77a45f1d2e9b46a28fcc93aac0a410f1816",
+   "homepage": "https://github.com/D4Vinci/Scrapling",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/research/scrapling",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "6a5a96e7c1a73cf8f5b18c6db93bf1ac4a96555b05db6411960f8f55e83e0454"
+   }
+  },
+  {
+   "name": "solana",
+   "description": "Query Solana wallets, tokens, txs, and NFTs in USD.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/solana",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/solana",
+   "tags": [
+    "Solana",
+    "Blockchain",
+    "Crypto",
+    "Web3",
+    "RPC",
+    "DeFi",
+    "NFT"
+   ],
+   "version": "0.2.0",
+   "license": "MIT",
+   "author": "Deniz Alagoz (gizdusum), enhanced by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/solana_client.py"
+   ],
+   "bytes": 32727,
+   "bundle_sha256": "504f142a1f072d8f48f5d2617441f5f5b0a9804ebe44a9aa4e1b4132e029808b",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/blockchain/solana",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "1981773569f990289285adb8486177a512798cf8a7414b18c73256e52e913820"
+   }
+  },
+  {
+   "name": "songsee",
+   "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/songsee",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/songsee",
+   "tags": [
+    "Audio",
+    "Visualization",
+    "Spectrogram",
+    "Music",
+    "Analysis"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "community",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 2606,
+   "bundle_sha256": "7d63c614b6843d88503de92d1e9ae2f3c5b056c3e0ad28abbb375b0989902a82",
+   "homepage": "https://github.com/steipete/songsee",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/media/songsee",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "f36dca75f1faab9ff6d681552c10690c243a4e5ab015e94c6f6459b355785132"
+   }
+  },
+  {
+   "name": "stripe-link-cli",
+   "description": "Agent payments via Stripe Link — cards, SPT, approvals.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/stripe-link-cli",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/stripe-link-cli",
+   "tags": [
+    "Payments",
+    "Stripe",
+    "Link",
+    "Checkout",
+    "MPP"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 7104,
+   "bundle_sha256": "ea3d229303dfcb19c1a5547cb1517a17ac0a138ba48f5b54d033e916725a60c5",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/payments/stripe-link-cli",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "64352662536b52a2193d53f3d0e2e4730b57e2f134597bf92104af8e2a600e07"
+   }
+  },
+  {
+   "name": "stripe-projects",
+   "description": "Provision SaaS services + sync creds via Stripe Projects.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/stripe-projects",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/stripe-projects",
+   "tags": [
+    "Payments",
+    "Stripe",
+    "Projects",
+    "Provisioning",
+    "Infrastructure"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 4791,
+   "bundle_sha256": "e6b3da0d2e44f30b478315c2899147c31fc4151158646cc6913bc2c100da6c9b",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/payments/stripe-projects",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "cca38c0d111e54567e6a1afa55e6cdaa7f0de68922139b650fb1d1b6484458d8"
+   }
+  },
+  {
+   "name": "subagent-driven-development",
+   "description": "Execute plans via delegate_task subagents (2-stage review).",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "hermes-official/subagent-driven-development",
+   "trust_level": "community",
+   "category": "hermes-official",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/subagent-driven-development",
+   "tags": [
+    "delegation",
+    "subagent",
+    "implementation",
+    "workflow",
+    "parallel"
+   ],
+   "version": "1.1.0",
+   "license": "MIT",
+   "author": "Hermes Agent (adapted from obra/superpowers)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/context-budget-discipline.md",
+    "references/gates-taxonomy.md"
+   ],
+   "bytes": 19881,
+   "bundle_sha256": "b25199a2d0c5e2cf139119505aefe1ea673e3048ae50bf2582b62ddf4a8c48fb",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/subagent-driven-development",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "a1a659b46ce70eebec02e92cb3387c6cd24837ed28f11f0a412a4ecde37ea4dc"
+   }
+  },
+  {
    "name": "repo-maintenance",
    "description": "Operate koven-skills: sync upstream, validate, rebuild index, publish.",
    "source": "koven",
@@ -238,8 +2310,8 @@
    "files": [
     "SKILL.md"
    ],
-   "bytes": 3784,
-   "bundle_sha256": "5e9420f7d252c1fdb67afd61c9ab6b8a17db6c6c234a39ee78f6971d04e97c7b"
+   "bytes": 4792,
+   "bundle_sha256": "72e1337348c0e112edae401eb66df98523bbdd12e818a6447996fff8de0529bc"
   },
   {
    "name": "skill-authoring",
@@ -273,6 +2345,926 @@
    "bytes": 4974,
    "bundle_sha256": "f503d64aaeeefff3b71b306ab8bab73cea4d7977d1cadfec6e0e42121f305190",
    "homepage": "https://github.com/dpan95530-cell/koven-skills"
+  },
+  {
+   "name": "live-dashboard",
+   "description": "Build self-updating dashboards from live sources.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "productivity/live-dashboard",
+   "trust_level": "community",
+   "category": "productivity",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/live-dashboard",
+   "tags": [
+    "dashboards",
+    "monitoring",
+    "status",
+    "automation",
+    "reporting"
+   ],
+   "version": "0.2.0",
+   "license": "MIT",
+   "author": "Teknium (teknium1), Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 8612,
+   "bundle_sha256": "42724a8ff0be89f11c0a6210a1b263dadd18514d6c86720cb84a7410ed9c3f96",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/productivity/live-dashboard",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "a472323d1fb56bba37f72f294db23323181bf110761dbd9b48f0b9326a9e7924"
+   }
+  },
+  {
+   "name": "research-paper-writing",
+   "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "research/research-paper-writing",
+   "trust_level": "community",
+   "category": "research",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/research-paper-writing",
+   "tags": [
+    "Research",
+    "Paper Writing",
+    "Experiments",
+    "ML",
+    "AI",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "ACL",
+    "AAAI",
+    "COLM",
+    "LaTeX",
+    "Citations",
+    "Statistical Analysis"
+   ],
+   "version": "1.1.0",
+   "license": "MIT",
+   "author": "Orchestra Research",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/autoreason-methodology.md",
+    "references/checklists.md",
+    "references/citation-workflow.md",
+    "references/experiment-patterns.md",
+    "references/human-evaluation.md",
+    "references/paper-types.md",
+    "references/phase5-paper-drafting.md",
+    "references/reviewer-guidelines.md",
+    "references/sources.md",
+    "references/writing-guide.md",
+    "templates/README.md",
+    "templates/aaai2026/README.md",
+    "templates/aaai2026/aaai2026-unified-supp.tex",
+    "templates/aaai2026/aaai2026-unified-template.tex",
+    "templates/aaai2026/aaai2026.bib",
+    "templates/aaai2026/aaai2026.bst",
+    "templates/aaai2026/aaai2026.sty",
+    "templates/acl/README.md",
+    "templates/acl/acl.sty",
+    "templates/acl/acl_latex.tex",
+    "templates/acl/acl_lualatex.tex",
+    "templates/acl/acl_natbib.bst",
+    "templates/acl/anthology.bib.txt",
+    "templates/acl/custom.bib",
+    "templates/acl/formatting.md",
+    "templates/colm2025/README.md",
+    "templates/colm2025/colm2025_conference.bib",
+    "templates/colm2025/colm2025_conference.bst",
+    "templates/colm2025/colm2025_conference.pdf",
+    "templates/colm2025/colm2025_conference.sty",
+    "templates/colm2025/colm2025_conference.tex",
+    "templates/colm2025/fancyhdr.sty",
+    "templates/colm2025/math_commands.tex",
+    "templates/colm2025/natbib.sty",
+    "templates/iclr2026/fancyhdr.sty",
+    "templates/iclr2026/iclr2026_conference.bib",
+    "templates/iclr2026/iclr2026_conference.bst",
+    "templates/iclr2026/iclr2026_conference.pdf",
+    "templates/iclr2026/iclr2026_conference.sty",
+    "templates/iclr2026/iclr2026_conference.tex",
+    "templates/iclr2026/math_commands.tex",
+    "templates/iclr2026/natbib.sty",
+    "templates/icml2026/algorithm.sty",
+    "templates/icml2026/algorithmic.sty",
+    "templates/icml2026/example_paper.bib",
+    "templates/icml2026/example_paper.pdf",
+    "templates/icml2026/example_paper.tex",
+    "templates/icml2026/fancyhdr.sty",
+    "templates/icml2026/icml2026.bst",
+    "templates/icml2026/icml2026.sty",
+    "templates/icml2026/icml_numpapers.pdf",
+    "templates/neurips2025/Makefile",
+    "templates/neurips2025/extra_pkgs.tex",
+    "templates/neurips2025/main.tex",
+    "templates/neurips2025/neurips.sty"
+   ],
+   "bytes": 1410298,
+   "bundle_sha256": "6aeae984d573a6a5ae32d1e2a972f63c06d77bae3606884f528342b4479ba08e",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/research/research-paper-writing",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "272766bd5432410066f2067862ce8007a0f2a64d11fbbe3e5cc2a95b05e1eeab"
+   }
+  },
+  {
+   "name": "1password",
+   "description": "Set up op CLI, sign in, and read or inject secrets.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "security/1password",
+   "trust_level": "community",
+   "category": "security",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/1password",
+   "tags": [
+    "security",
+    "secrets",
+    "1password",
+    "op",
+    "cli"
+   ],
+   "version": "1.2.0",
+   "license": "MIT",
+   "author": "arceus77-7, enhanced by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/cli-examples.md",
+    "references/get-started.md"
+   ],
+   "bytes": 7114,
+   "bundle_sha256": "8c09065b3ed785839679cb8ee1bc1ab41eb59ea41d679799039d5a3456018d0b",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/security/1password",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "f580bd22b601bb99491a49c799613f678fcd5eb0de7479a1ec09af1b6ed94ba7"
+   }
+  },
+  {
+   "name": "sherlock",
+   "description": "Find accounts for a username across 400+ platforms.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "security/sherlock",
+   "trust_level": "community",
+   "category": "security",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/sherlock",
+   "tags": [
+    "osint",
+    "security",
+    "username",
+    "social-media",
+    "reconnaissance"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "unmodeled-tyler",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 6295,
+   "bundle_sha256": "c60530c061752c30c7fe05b46714cd8c59fcbe1ebd68588fcdfe7e44f43acc9c",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/security/sherlock",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "a2379614438d2dd4ff0c035e04b8687d8ddfc617a211b5b09aa2bb03f068dd8b"
+   }
+  },
+  {
+   "name": "ast-grep",
+   "description": "AST-aware structural code search and rewrite via ast-grep.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "software-development/ast-grep",
+   "trust_level": "community",
+   "category": "software-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/ast-grep",
+   "tags": [
+    "ast",
+    "codemod",
+    "refactoring",
+    "structural-search",
+    "code-search",
+    "rewrite",
+    "tree-sitter"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Yeongyu Kim (code-yeongyu), adapted by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "LICENSE",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "install.ps1",
+    "install.sh",
+    "references/cli.md",
+    "references/install.md",
+    "references/patterns.md",
+    "references/pitfalls.md",
+    "references/recipes.md",
+    "references/sgconfig.md",
+    "references/yaml-rules.md",
+    "scripts/ast_grep_helper.py",
+    "tests/smoke.ps1",
+    "tests/smoke.sh"
+   ],
+   "bytes": 123910,
+   "bundle_sha256": "be5f7cf33e7860108aa0f228729e181f9d91daeca24bad6ddd8300c042ff5760",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/ast-grep",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "3038e04957a8ae737edfbc730bb62a8443e20a181b655373502ec21a223906aa"
+   }
+  },
+  {
+   "name": "pr-lens",
+   "description": "Draw code changes as animated architecture/data-flow SVGs.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "software-development/pr-lens",
+   "trust_level": "community",
+   "category": "software-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/pr-lens",
+   "tags": [
+    "diagrams",
+    "pull-requests",
+    "code-review",
+    "svg"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Coldtea AI (adapted by Nous Research)",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/config.md",
+    "references/example.graph.json",
+    "references/graph-document.md"
+   ],
+   "bytes": 46118,
+   "bundle_sha256": "2f5b86fb3debce73b2fed996d376946eab046cec9880fc8f8b186a9369fa9e4f",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/pr-lens",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "17bd6e936ab01ab186320db44d2af00f12065047e4637bc57926a0abcbf58333"
+   }
+  },
+  {
+   "name": "rest-graphql-debug",
+   "description": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "software-development/rest-graphql-debug",
+   "trust_level": "community",
+   "category": "software-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/rest-graphql-debug",
+   "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "http",
+    "debugging",
+    "testing",
+    "curl",
+    "integration"
+   ],
+   "version": "1.2.0",
+   "license": "MIT",
+   "author": "eren-karakus0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 15932,
+   "bundle_sha256": "ab30e3368601fe82dcc97b1227aae8c6c4b1ece335d7b9b93f7d7a1a1c7b3b48",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/software-development/rest-graphql-debug",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "b06186e35b4a7ded8ed5cb2e993fcd136f44f53aa9d3e0133f83c47db746a28c"
+   }
+  },
+  {
+   "name": "cloudflare-temporary-deploy",
+   "description": "Deploy a Worker live, no account, via wrangler --temporary.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web-development/cloudflare-temporary-deploy",
+   "trust_level": "community",
+   "category": "web-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/cloudflare-temporary-deploy",
+   "tags": [
+    "cloudflare",
+    "workers",
+    "wrangler",
+    "deploy",
+    "temporary",
+    "agent",
+    "serverless",
+    "web-development"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/parse_deploy_output.py"
+   ],
+   "bytes": 12040,
+   "bundle_sha256": "26d6eb15c7ce631bddc83d536ae70aeadb1f3bb8750f9ab67903c6469ffdfaf8",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/web-development/cloudflare-temporary-deploy",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "f5ae0650acce6d120517f91082317c216c25f96a6e68980620a01ec844191d95"
+   }
+  },
+  {
+   "name": "har-derived-api-client",
+   "description": "Record a site's XHR into a HAR, derive an HTTP client.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web-development/har-derived-api-client",
+   "trust_level": "community",
+   "category": "web-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/har-derived-api-client",
+   "tags": [
+    "Browser",
+    "HAR",
+    "API",
+    "Reverse-Engineering",
+    "Playwright"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "scripts/har_capture.py",
+    "scripts/har_capture_cdp.py",
+    "scripts/har_to_client.py"
+   ],
+   "bytes": 23783,
+   "bundle_sha256": "c737f616d25ded683123bfc186fa9b6d6ba3c88a2b849b721b477005b3a9c449",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/web-development/har-derived-api-client",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "b3e237bd57c729f2d0ef30b8f6cd9dd0ed1082071454b733fe9fdeb4d8c01c57"
+   }
+  },
+  {
+   "name": "page-agent",
+   "description": "Embed an in-page natural-language GUI copilot in web apps.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web-development/page-agent",
+   "trust_level": "community",
+   "category": "web-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/page-agent",
+   "tags": [
+    "web",
+    "javascript",
+    "agent",
+    "browser",
+    "gui",
+    "alibaba",
+    "embed",
+    "copilot",
+    "saas"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 8846,
+   "bundle_sha256": "472f8be085b5b7157bb2540e02f73853a44a8b57daf534cc03efe5159db0277a",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/web-development/page-agent",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "44e853192c33df869ad297c209d364896d1119cf8193e1c70f88b6485e2d9bc7"
+   }
+  },
+  {
+   "name": "publish-site",
+   "description": "Versioned site deploys to GitHub/Cloudflare/Netlify Pages.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web-development/publish-site",
+   "trust_level": "community",
+   "category": "web-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/publish-site",
+   "tags": [
+    "publish",
+    "deploy",
+    "hosting",
+    "github-pages",
+    "cloudflare-pages",
+    "netlify",
+    "static-site",
+    "versioning",
+    "rollback",
+    "web-development"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "Hermes Agent (Nous Research)",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 8988,
+   "bundle_sha256": "0efd6e1bd252c494eeeb146127494766fd3eee7bb3ce0da0f3468f3a11486a11",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/web-development/publish-site",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "75434290aeb6e5b5a14879e2eea0ddb3ffa61c020ee6e0f3f6b51beec2454256"
+   }
+  },
+  {
+   "name": "scrollcraft",
+   "description": "Premium scroll-driven landing pages; scroll = timeline.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web-development/scrollcraft",
+   "trust_level": "community",
+   "category": "web-development",
+   "path": "vendors/NousResearch__hermes-agent/hermes-official/scrollcraft",
+   "tags": [
+    "web-development",
+    "landing-page",
+    "scrollytelling",
+    "animation",
+    "design",
+    "frontend"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "nateherkai (upstream scroll-craft), ported by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "engine/scrollcraft.css",
+    "engine/scrollcraft.js",
+    "references/assets.md",
+    "references/device-diag.html",
+    "references/devices.md",
+    "references/feel.md",
+    "references/taste.md",
+    "references/template.html",
+    "references/uniqueness.md",
+    "references/verify.md",
+    "references/worldflight.md",
+    "references/worlds.md",
+    "scripts/doctor.mjs",
+    "scripts/encode.sh",
+    "scripts/kie.mjs",
+    "scripts/serve.mjs",
+    "scripts/shoot.mjs",
+    "scripts/workspace.mjs",
+    "scripts/worldflight-assert.mjs",
+    "templates/FINGERPRINTS.md"
+   ],
+   "bytes": 312101,
+   "bundle_sha256": "f771ebb7ed6fbd607f320d01ac901d4ff901aa696695d756aab6178a05ffdbe5",
+   "homepage": "https://github.com/nateherkai/scroll-craft",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "path": "optional-skills/web-development/scrollcraft",
+    "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "997a9f4453bacde4ee654b94191cee3ea237b14011c0186519f6723bd870f82a"
+   }
+  }
+ ],
+ "plugins": [
+  {
+   "kind": "plugin",
+   "name": "koven-docs",
+   "description": "Document pipeline bundle: PDF and Word handling plus the skill-creator workflow, no connectors required.",
+   "identifier": "plugins/koven-docs",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "plugins/koven-docs",
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Koven",
+   "keywords": [
+    "documents",
+    "pdf",
+    "docx",
+    "skills",
+    "authoring"
+   ],
+   "skills": [
+    "anthropic-skills/pdf",
+    "anthropic-skills/docx",
+    "anthropic-skills/skill-creator"
+   ],
+   "connectors": [],
+   "mcp_servers": [],
+   "files": [
+    "plugin.json"
+   ],
+   "bytes": 811,
+   "bundle_sha256": "3b8e6129a045d9e518a7cee3e97ed59f1c33cec54395893b7e9b11492ac0038e"
+  },
+  {
+   "kind": "plugin",
+   "name": "koven-eng",
+   "description": "Engineering stack connectors only: Sentry, Vercel, Supabase, Stripe, and Neon over MCP.",
+   "identifier": "plugins/koven-eng",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "plugins/koven-eng",
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Koven",
+   "keywords": [
+    "engineering",
+    "connectors",
+    "mcp",
+    "sentry",
+    "vercel",
+    "supabase",
+    "stripe",
+    "neon"
+   ],
+   "skills": [],
+   "connectors": [
+    "sentry",
+    "vercel",
+    "supabase",
+    "stripe",
+    "neon"
+   ],
+   "mcp_servers": [],
+   "files": [
+    "plugin.json"
+   ],
+   "bytes": 762,
+   "bundle_sha256": "d1cebe6c422e492a8d418aa8ec8f0da19775df6d239b03ee7aee1ac6a2cfb0c3"
+  },
+  {
+   "kind": "plugin",
+   "name": "koven-starter",
+   "description": "Starter bundle: skill authoring and repo ops skills, wired to the Notion and Linear connectors.",
+   "identifier": "plugins/koven-starter",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "plugins/koven-starter",
+   "version": "0.1.0",
+   "license": "MIT",
+   "author": "Koven",
+   "keywords": [
+    "skills",
+    "starter",
+    "authoring",
+    "notion",
+    "linear",
+    "mcp"
+   ],
+   "skills": [
+    "meta/skill-authoring",
+    "meta/repo-maintenance"
+   ],
+   "connectors": [
+    "notion",
+    "linear"
+   ],
+   "mcp_servers": [],
+   "files": [
+    "plugin.json"
+   ],
+   "bytes": 783,
+   "bundle_sha256": "7134d63a4110c2213d37b61ba68d59797af227e2ad1055b3de861485cbe53a29"
+  }
+ ],
+ "connectors": [
+  {
+   "kind": "connector",
+   "name": "Linear",
+   "description": "Find, create, and update issues, projects, and comments",
+   "identifier": "connectors/linear",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/linear",
+   "slug": "linear",
+   "category": "engineering",
+   "transport": "streamable-http",
+   "auth": "oauth",
+   "docs": "https://linear.app/docs/mcp",
+   "vendor": "Linear",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "issues",
+    "tracker",
+    "projects",
+    "sprints",
+    "readonly-alternative"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.linear.app/mcp"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "8a34e0f31a16c71e15c4b8e4957588fbdd26130f2d49edb20ea53af9b11ed073",
+   "url": "https://mcp.linear.app/mcp"
+  },
+  {
+   "kind": "connector",
+   "name": "Neon",
+   "description": "Manage Postgres projects and branches, run SQL",
+   "identifier": "connectors/neon",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/neon",
+   "slug": "neon",
+   "category": "engineering",
+   "transport": "stdio",
+   "auth": "oauth|api-key",
+   "docs": "https://neon.com/docs/ai/neon-mcp-server",
+   "vendor": "Neon",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "postgres",
+    "database",
+    "branching",
+    "sql",
+    "serverless"
+   ],
+   "mcp_server": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+     "-y",
+     "neon@latest",
+     "mcp"
+    ]
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "002eb2b883a71aa7fdfda594d6334ae5802691fadfe4b1f270be12fd107d9ceb",
+   "command": "npx -y neon@latest mcp"
+  },
+  {
+   "kind": "connector",
+   "name": "Notion",
+   "description": "Search, read, and edit pages and databases",
+   "identifier": "connectors/notion",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/notion",
+   "slug": "notion",
+   "category": "productivity",
+   "transport": "streamable-http",
+   "auth": "oauth",
+   "docs": "https://developers.notion.com/guides/mcp/overview",
+   "vendor": "Notion",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "notes",
+    "wiki",
+    "docs",
+    "database",
+    "knowledge-base"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.notion.com/mcp"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "4f93fd46909e9a0219fad1cd796b4eecd8859e4d942e93129b87a2e1c79ca34f",
+   "url": "https://mcp.notion.com/mcp"
+  },
+  {
+   "kind": "connector",
+   "name": "Sentry",
+   "description": "Investigate issues, events, and releases",
+   "identifier": "connectors/sentry",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/sentry",
+   "slug": "sentry",
+   "category": "engineering",
+   "transport": "streamable-http",
+   "auth": "oauth",
+   "docs": "https://docs.sentry.io/product/sentry-mcp/",
+   "vendor": "Sentry",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "errors",
+    "apm",
+    "monitoring",
+    "incidents",
+    "logs"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.sentry.dev/mcp"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "12bdf6b9a01abf3f2f188f5e4ecc31e1f415c4c5b023accfa2cc33e0c5c344d5",
+   "url": "https://mcp.sentry.dev/mcp"
+  },
+  {
+   "kind": "connector",
+   "name": "Stripe",
+   "description": "Inspect payments, customers, invoices; search Stripe docs",
+   "identifier": "connectors/stripe",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/stripe",
+   "slug": "stripe",
+   "category": "payments",
+   "transport": "streamable-http",
+   "auth": "oauth|api-key",
+   "docs": "https://docs.stripe.com/mcp",
+   "vendor": "Stripe",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "payments",
+    "billing",
+    "invoices",
+    "subscriptions"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.stripe.com"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "b322646bad627eb639f8b2e7ce280ebaffd24e975fb3a99cf92251871c1bc714",
+   "url": "https://mcp.stripe.com"
+  },
+  {
+   "kind": "connector",
+   "name": "Supabase",
+   "description": "Manage Postgres projects, tables, and migrations",
+   "identifier": "connectors/supabase",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/supabase",
+   "slug": "supabase",
+   "category": "engineering",
+   "transport": "streamable-http",
+   "auth": "oauth",
+   "docs": "https://supabase.com/docs/guides/getting-started/mcp",
+   "vendor": "Supabase",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "postgres",
+    "database",
+    "auth",
+    "storage",
+    "edge-functions"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.supabase.com/mcp"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "5cabffc23e03f61930311b915f3d2a04f2ad3e5c1ae1b32f95e6d627ad5033eb",
+   "url": "https://mcp.supabase.com/mcp"
+  },
+  {
+   "kind": "connector",
+   "name": "Vercel",
+   "description": "Manage projects and deployments, and read logs",
+   "identifier": "connectors/vercel",
+   "source": "koven",
+   "trust_level": "trusted",
+   "path": "connectors/vercel",
+   "slug": "vercel",
+   "category": "engineering",
+   "transport": "streamable-http",
+   "auth": "oauth",
+   "docs": "https://vercel.com/docs/mcp",
+   "vendor": "Vercel",
+   "verified_at": "2026-12-11",
+   "tags": [
+    "deploy",
+    "hosting",
+    "logs",
+    "domains",
+    "serverless"
+   ],
+   "mcp_server": {
+    "type": "streamable-http",
+    "url": "https://mcp.vercel.com"
+   },
+   "files": [
+    "connector.json",
+    "mcp.json"
+   ],
+   "bundle_sha256": "3bda13633a3b0a34ac26a4ace984636ac271e6400970014c4f207160a597f4fa",
+   "url": "https://mcp.vercel.com"
   }
  ]
 }

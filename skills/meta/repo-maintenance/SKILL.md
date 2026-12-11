@@ -45,7 +45,22 @@ metadata:
 python3 scripts/validate.py --strict      # 0 error / 0 warning
 python3 scripts/build_index.py            # 重建 index.json / index.slim.json
 python3 scripts/build_index.py --check    # 确认与目录一致（CI 同款）
+python3 scripts/export.py --client all --check   # 确认各客户端导出没坏
 ```
+
+## Workflow：加一个插件 / 连接器
+
+插件（Agent Plugins 1.0.0）：
+
+1. `plugins/<name>/plugin.json`，`$schema` 必须是 `https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`，`name` 等于目录名。
+2. 用 `extensions["com.koven.manifest"]` 声明 `{"skills": ["<category>/<name>", ...], "connectors": ["<slug>", ...]}`，引用必须真实存在（校验器会拦 E036/E037）。
+3. 不要往插件目录里复制技能：导出时 `scripts/export.py` 按引用把技能打进去，canonical 只有一份。
+
+连接器：
+
+1. 先查官方文档拿到端点，`docs` 填那个页面，`verified_at` 填你核对的日期。
+2. `connectors/<slug>/connector.json`（元数据）+ `mcp.json`（`$schema` = agent-plugins mcp schema，`mcpServers` 只有一个键且等于 slug）。
+3. 远程端点必须 `https://`；stdio 用 `command` + `args`。**查不到端点就不要加**，别凭记忆填 URL。
 
 ## 关键设计约束（改脚本前先读）
 
