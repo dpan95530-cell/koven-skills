@@ -1,9 +1,9 @@
 {
  "rules_version": 3,
- "generated_at": "2026-12-11T06:12:07Z",
+ "generated_at": "2026-12-11T06:15:30Z",
  "summary": {
-  "clean": 313,
-  "review": 40,
+  "clean": 323,
+  "review": 30,
   "quarantined": 0
  },
  "items": {
@@ -354,15 +354,8 @@
   },
   "hermes-official/creative/pretext": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 162
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/creative/simple-english": {
    "kind": "skill",
@@ -381,21 +374,8 @@
   },
   "hermes-official/creative/system-atlas": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 30
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 71
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/creative/tldraw-offline": {
    "kind": "skill",
@@ -404,15 +384,8 @@
   },
   "hermes-official/data/jupyter-notebook": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 73
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/devops/docker-management": {
    "kind": "skill",
@@ -428,21 +401,8 @@
   },
   "hermes-official/devops/pinggy-tunnel": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 78
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 254
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/devops/setup-wizard-generator": {
    "kind": "skill",
@@ -581,27 +541,8 @@
   },
   "hermes-official/engineering/fastmcp": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 155
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 156
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/fastmcp-cli.md",
-     "line": 49
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/engineering/grill-me": {
    "kind": "skill",
@@ -625,60 +566,6 @@
    "verdict": "review",
    "findings": [
     {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 80
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 85
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 91
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 93
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 215
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 218
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 270
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 279
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 285
-    },
-    {
      "rule": "privilege",
      "level": "warn",
      "file": "SKILL.md",
@@ -695,24 +582,6 @@
    "kind": "skill",
    "verdict": "review",
    "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 183
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 189
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 197
-    },
     {
      "rule": "privilege",
      "level": "warn",
@@ -830,135 +699,8 @@
   },
   "hermes-official/productivity/siyuan": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 21
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 36
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 38
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 45
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 86
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 97
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 110
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 119
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 128
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 137
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 146
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 155
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 164
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 177
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 186
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 201
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 214
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 225
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 240
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 252
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 297
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/research/blogwatcher": {
    "kind": "skill",
@@ -974,18 +716,6 @@
    "kind": "skill",
    "verdict": "review",
    "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 171
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 186
-    },
     {
      "rule": "privilege",
      "level": "warn",
@@ -1103,18 +833,6 @@
    "verdict": "review",
    "findings": [
     {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 54
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 76
-    },
-    {
      "rule": "privilege",
      "level": "warn",
      "file": "SKILL.md",
@@ -1130,99 +848,8 @@
   },
   "hermes-official/web/scrollcraft": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 187
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 188
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "SKILL.md",
-     "line": 189
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/verify.md",
-     "line": 12
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/verify.md",
-     "line": 13
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/verify.md",
-     "line": 14
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/verify.md",
-     "line": 376
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/verify.md",
-     "line": 378
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/worldflight.md",
-     "line": 334
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/worldflight.md",
-     "line": 335
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "references/worldflight.md",
-     "line": 345
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "scripts/shoot.mjs",
-     "line": 11
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "scripts/shoot.mjs",
-     "line": 38
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "scripts/worldflight-assert.mjs",
-     "line": 6
-    },
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "scripts/worldflight-assert.mjs",
-     "line": 15
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/web3/evm": {
    "kind": "skill",
@@ -1334,15 +961,8 @@
   },
   "anthropic-skills/engineering/mcp-builder": {
    "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "reference/node_mcp_server_v2.md",
-     "line": 683
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "anthropic-skills/meta/skill-creator": {
    "kind": "skill",
@@ -2392,15 +2012,8 @@
   },
   "catalog:touchdesigner": {
    "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "catalog:tracetrial-audit": {
    "kind": "catalog",
@@ -2551,15 +2164,8 @@
   },
   "catalog:nvidia-switchyard": {
    "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "suspicious_host",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
+   "verdict": "clean",
+   "findings": []
   },
   "catalog:process-to-diagram": {
    "kind": "catalog",

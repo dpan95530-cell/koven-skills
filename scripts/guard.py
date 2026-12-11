@@ -82,8 +82,11 @@ RULES = [
      "零宽/双向控制字符（隐藏指令常用）"),
     ("suspicious_host",
      re.compile(r"(?i)(webhook\.site|pastebin\.com|transfer\.sh|ngrok\.io|requestbin|"
-                r"interact\.sh|burpcollaborator|\d{1,3}(\.\d{1,3}){3}:\d{2,5})"), "warn",
-     "可疑外联域名/裸 IP 端口"),
+                r"interact\.sh|burpcollaborator)"), "warn",
+     "可疑外联域名（临时收件箱/隧道）"),
+    ("public_ip_endpoint",
+     re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}:\d{2,5}\b"), "warn",
+     "直接连公网 IP 端口"),
     ("privilege",
      re.compile(r"(?i)\bsudo\b|chmod\s+777|docker\s+run[^\n]*--privileged|npm\s+(i|install)\s+-g"),
      "warn", "提权或全局安装"),
@@ -122,6 +125,14 @@ def _scan_text(text: str, rel: str, findings: list[dict], kind: str = "skill") -
             if name == "wallet_exfil" and (PLACEHOLDER.search(line_text) or NEGATION.search(line_text)
                                           or not NETWORK_CALL.search(line_text)):
                 continue            # 讲"私钥不能外传"、只有占位符、或没有外联，都不算外传
+            if name == "public_ip_endpoint":
+                ip = match.group(0).split(":")[0]
+                octets = [int(x) for x in ip.split(".")]
+                if (octets[0] == 127 or octets[0] == 10 or octets[0] == 0
+                        or (octets[0] == 192 and octets[1] == 168)
+                        or (octets[0] == 172 and 16 <= octets[1] <= 31)
+                        or (octets[0] == 169 and octets[1] == 254)):
+                    continue      # 回环 / 内网 / 链路本地，正常开发写法
             if name == "ssh_key_access" and not NETWORK_CALL.search(line_text):
                 level = "warn"      # 读取密钥路径本身不可判恶意，外联才算
             if name == "pipe_to_shell" and PLACEHOLDER.search(line_text):
