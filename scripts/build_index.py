@@ -133,6 +133,8 @@ def load_catalog(root: Path) -> list[dict]:
             "manifest": item.get("manifest", ""),
             "manifest_path": item.get("manifest_path", ""),
             "portable": bool(item.get("portable")),
+            "capability": item.get("capability", ""),
+            "capability_why": item.get("capability_why", ""),
             "contents": item.get("contents", []),
             "install": {"repo": item.get("repo", ""), "sha": item.get("sha", ""),
                         "subdir": item.get("subdir", "")},
