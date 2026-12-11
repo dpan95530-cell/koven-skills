@@ -18,9 +18,10 @@ curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$REF/$PA
 
 要点：
 
+- 仓库是 **public**，`raw.githubusercontent.com` 无需 token 直接可拉。
 - 索引里的 `commit` 是**构建时**的 HEAD，首次构建可能为空（索引文件和它自身所在 commit 不可能自洽）；**锁版本请用 tag**，不要依赖这个字段。
 - 索引里的 `files` 列出技能包内全部相对路径，逐个按同一 REF 拉即可。
-- 私有仓库：`raw.githubusercontent.com` 不带 token 会 404，改用 GitHub API contents 端点（`gh api repos/<owner>/<repo>/contents/<path>?ref=<tag>`）或应用侧内置只读 token。要彻底省事就把仓库设为 public。
+- 若将来改回 private：`raw` 会 404，改用 GitHub API contents（`gh api repos/<owner>/<repo>/contents/<path>?ref=<tag>`）或内置只读 token。
 
 ## B. 稀疏克隆（可靠、可离线）
 

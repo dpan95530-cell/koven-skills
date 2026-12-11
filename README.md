@@ -9,6 +9,12 @@
 
 字段与 Hermes 的 `skills-index.json` 对齐，迁移成本接近零。消费方式见 [docs/CONSUMING.md](docs/CONSUMING.md)。
 
+仓库是 **public** 的，索引和技能文件都能直接拉：
+
+```bash
+curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/index.slim.json
+```
+
 ## 为什么是这个结构（Hermes 机制拆解）
 
 分析对象：Hermes Agent 的技能子系统（107,771 条索引，实测数据）。
