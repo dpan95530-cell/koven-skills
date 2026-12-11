@@ -4,7 +4,7 @@
  "path": "optional-skills/dogfood/adversarial-ux-test",
  "domain": "testing",
  "upstream_dir": "dogfood",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "39acf6929da16407114f8b44e0722c013d6da7e93c0e40f054f64259b2aabd55"

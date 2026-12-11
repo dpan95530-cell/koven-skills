@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/productivity/maps",
+ "domain": "productivity",
+ "upstream_dir": "productivity",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "fb650d313b16c5a3f56020db44850af469f58d1d788fcb4f6ec901ae172beb4b"
+}

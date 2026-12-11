@@ -13,6 +13,12 @@
    "rule": "pipe_to_shell",
    "reason": "上游给的是厂商 CLI 的官方安装命令，属于安装说明而非技能执行逻辑。",
    "reviewed_at": "2026-12-11"
+  },
+  {
+   "uid": "hermes-builtin/social/xurl",
+   "rule": "pipe_to_shell",
+   "reason": "上游给的是 X 开发者平台官方 CLI 的安装命令（xdevplatform/xurl install.sh），属于安装说明而非技能执行逻辑。",
+   "reviewed_at": "2026-12-11"
   }
  ]
 }

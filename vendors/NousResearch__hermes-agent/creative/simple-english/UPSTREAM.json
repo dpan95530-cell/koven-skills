@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/simple-english",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "c3557b3476d26fd810f620cce592185a10500df56af0a36a3652fed0eb619b69"

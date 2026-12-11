@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/research/grounded-citations",
+ "domain": "research",
+ "upstream_dir": "research",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "d52f9acf4dd2ab9af9a85ac5d36df0ecd3d57d73bb3b96bec6a22aff219a85ce"
+}

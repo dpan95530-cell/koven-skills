@@ -1,9 +1,9 @@
 {
  "rules_version": 3,
- "generated_at": "2026-12-11T06:15:30Z",
+ "generated_at": "2026-12-11T15:08:12Z",
  "summary": {
-  "clean": 323,
-  "review": 30,
+  "clean": 178,
+  "review": 31,
   "quarantined": 0
  },
  "items": {
@@ -50,6 +50,48 @@
      "level": "warn",
      "file": "SKILL.md",
      "line": 23
+    }
+   ]
+  },
+  "hermes-builtin/agents/claude-code": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 20
+    }
+   ]
+  },
+  "hermes-builtin/agents/codex": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 29
+    }
+   ]
+  },
+  "hermes-builtin/agents/computer-use": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "pipe_to_shell",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 308
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 308
     }
    ]
   },
@@ -165,6 +207,11 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/creative/baoyu-infographic": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/creative/brag": {
    "kind": "skill",
    "verdict": "clean",
@@ -191,6 +238,11 @@
    "findings": []
   },
   "hermes-official/creative/excalidraw": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/creative/humanizer": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -337,12 +389,22 @@
     }
    ]
   },
+  "hermes-builtin/creative/manim-video": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/creative/meme-generation": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
   },
   "hermes-official/creative/mono-color": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/creative/p5js": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -372,6 +434,11 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/creative/songwriting-and-ai-music": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/creative/system-atlas": {
    "kind": "skill",
    "verdict": "clean",
@@ -383,6 +450,21 @@
    "findings": []
   },
   "hermes-official/data/jupyter-notebook": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/design/architecture-diagram": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/design/claude-design": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/design/popular-web-designs": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -435,6 +517,23 @@
      "level": "warn",
      "file": "references/signup.md",
      "line": 9
+    }
+   ]
+  },
+  "hermes-builtin/email/email-inbox-triage": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/email/himalaya": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "cloud_creds",
+     "level": "warn",
+     "file": "references/configuration.md",
+     "line": 51
     }
    ]
   },
@@ -539,10 +638,80 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/engineering/codebase-inspection": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/engineering/dogfood": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/engineering/fastmcp": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
+  },
+  "hermes-builtin/engineering/github": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "ssh_key_access",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 110
+    },
+    {
+     "rule": "ssh_key_access",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 113
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 25
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 29
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 300
+    },
+    {
+     "rule": "history_read",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 183
+    },
+    {
+     "rule": "history_read",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 213
+    },
+    {
+     "rule": "history_read",
+     "level": "warn",
+     "file": "references/auth.md",
+     "line": 214
+    },
+    {
+     "rule": "ssh_key_access",
+     "level": "warn",
+     "file": "references/repo-management.md",
+     "line": 295
+    }
+   ]
   },
   "hermes-official/engineering/grill-me": {
    "kind": "skill",
@@ -590,12 +759,42 @@
     }
    ]
   },
+  "hermes-builtin/engineering/requesting-code-review": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/engineering/rest-graphql-debug": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/engineering/sdlc-review": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/engineering/simplify-code": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/engineering/spike": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/engineering/subagent-driven-development": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/engineering/systematic-debugging": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/engineering/test-driven-development": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -660,6 +859,11 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/media/youtube-content": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/payments/stripe-link-cli": {
    "kind": "skill",
    "verdict": "review",
@@ -687,6 +891,11 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/productivity/document-to-action-items": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/productivity/here-now": {
    "kind": "skill",
    "verdict": "clean",
@@ -697,12 +906,52 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/productivity/maps": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/productivity/meeting-action-items": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/productivity/microsoft-office": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/productivity/obsidian": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/productivity/product-price-monitor": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/productivity/siyuan": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/productivity/weekly-review-planning": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/research/arxiv": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/research/blogwatcher": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/research/competitor-news-monitor": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -730,6 +979,11 @@
     }
    ]
   },
+  "hermes-builtin/research/grounded-citations": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
   "hermes-official/research/llm-wiki": {
    "kind": "skill",
    "verdict": "review",
@@ -753,30 +1007,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "hermes-official/research/research-paper-writing": {
-   "kind": "skill",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "privilege",
-     "level": "warn",
-     "file": "references/phase5-paper-drafting.md",
-     "line": 713
-    },
-    {
-     "rule": "privilege",
-     "level": "warn",
-     "file": "templates/README.md",
-     "line": 14
-    }
-   ]
-  },
   "hermes-official/research/rss-feeds": {
-   "kind": "skill",
-   "verdict": "clean",
-   "findings": []
-  },
-  "hermes-official/research/scrapling": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -808,7 +1039,36 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-builtin/social/xurl": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "pipe_to_shell",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 59
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 58
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "SKILL.md",
+     "line": 65
+    }
+   ]
+  },
   "hermes-official/testing/adversarial-ux-test": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-builtin/web/blocked-page-recovery": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -846,11 +1106,6 @@
     }
    ]
   },
-  "hermes-official/web/scrollcraft": {
-   "kind": "skill",
-   "verdict": "clean",
-   "findings": []
-  },
   "hermes-official/web3/evm": {
    "kind": "skill",
    "verdict": "clean",
@@ -872,6 +1127,11 @@
    "findings": []
   },
   "anthropic-skills/design/brand-guidelines": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "anthropic-skills/design/canvas-design": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -996,27 +1256,17 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:coretica": {
+  "catalog:arena-skill": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:disk-space-auditor": {
+  "catalog:hermes-pi": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:hermes-dreaming": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:jev-memory-selector": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:langfuse": {
+  "catalog:innernet": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1026,169 +1276,22 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:mnemoverse": {
+  "catalog:memtomem": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:openaccountants": {
+  "catalog:opencode-shepherd": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:professional-finder": {
+  "catalog:parlor": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:career-copilot": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:google-meet": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:interview-prep-coach": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:ux3-product-design-harness": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:0bull": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:aamio": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:ace": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:adaption": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:adplug": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:adspirer": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:advanced-delegation": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:adwave": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:agent-importers": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:agent-mail-gateway": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:agentic-kingdoms": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:agentplaybooks-tools": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:ai-bot-access-checker": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:aigarage": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:aisense": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:ajax": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:alphagrowth": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:anvilads": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:api-indonesia": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:apple-health-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:arena-skill": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:astro-agents": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:atria": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:awskills": {
-   "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "pipe_to_shell",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
-  },
-  "catalog:backupdrill": {
+  "catalog:simular-sai": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1205,12 +1308,7 @@
     }
    ]
   },
-  "catalog:birta": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:bitquery": {
+  "catalog:send-cards": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1220,164 +1318,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:boxcompute": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:brickfact": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:bubblewrap": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:byparr-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:certarc": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:channel3": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:colorado-traffic": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:comfyrizz": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:comment-scraper": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:compound-security": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:corpus": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:cospark": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:covision": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:cua-spaces": {
-   "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "privilege",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
-  },
-  "catalog:custom-song-gift": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:cyoa-profile": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:delx-recovery": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:dexra": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:dosbox-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:dyscalculia": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:dyslexiasteps": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
   "catalog:eachlabs": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:eatwise": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:edamam": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:elevenlabs-music": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:elevenlabs-sound-effects": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:feishu": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:fitbit-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:fledly": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:fleetkeep-agent-plugin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:foresee": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1387,17 +1328,82 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:freight-reconciliation": {
+  "catalog:sapiens-sinteticos": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:genesispay-catalog": {
+  "catalog:touchdesigner": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:geo-analyzer-mcp": {
+  "catalog:backupdrill": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:boxcompute": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:kuma": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:hwpx-plugin": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:iwork-studio": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:opendockit": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:process-to-diagram": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:agent-mail-gateway": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:mermail": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:vertal-run": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:ace": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:pinnfeed": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:tradytics": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:apple-health-mcp": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1407,54 +1413,22 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:gigamail": {
+  "catalog:kinocut": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:glasser": {
+  "catalog:vidiq": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:good-student": {
+  "catalog:agentplaybooks-tools": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:greyridge-token-safety": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:gurusup-brain": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hashtree-git": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:health-insights": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:healthcare": {
-   "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "cloud_creds",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
-  },
-  "catalog:healthrelay": {
+  "catalog:hermes-creator-forge": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1469,214 +1443,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:hermes-memory-wiki": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-mobile-app-connector": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-pi": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-security": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-windows-ops": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-wrm-pro": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:heycai-clinic-skills": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hive-intelligence": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:homeassistant": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:huddo": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hwpx-plugin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hypd-ai-ads": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:innernet": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:iris-chat": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:iwork-studio": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:jev-mcp-router": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:jev-skill-router-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:keepmd-mcp-eob-decoder": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:kinocut": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:kiwi-shopping": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:kuma": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:lastscanned": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:letsfg": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:local-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:loquela-remote": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:make-parts-now": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:maqami-travel": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:mariadb-dev": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:markifact": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:maven-bio": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:mcp-serve": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:mechacut": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:mermail": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:meshy": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:momentic": {
-   "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "pipe_to_shell",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
-  },
-  "catalog:morning-briefing": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:myeline": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:nvidia-app": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:nvidia-bionemo": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:nvidia-broadcast": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:nvidia-compass": {
+  "catalog:jev-model-router": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1693,187 +1460,32 @@
     }
    ]
   },
+  "catalog:adplug": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:birta": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:hermes-pages": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:markifact": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:morning-briefing": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
   "catalog:obsidian": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:onda": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:opencode-shepherd": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:opendockit": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:openshell": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:order-cards": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:ori-notebook": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:oura-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:parlor": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:parrotnotes": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:patsnap": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pay": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pay-cli": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:penthera": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pepbank-peptide-research": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:photofresco": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pinnfeed": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:plagio": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:preferly": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pricewin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:proof-finder": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:proofable-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:proxy": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:pstack-hermes": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:qqbot": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:qqq-ai-visibility": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:quiroads-clinic-marketing": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:rea": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:rea-captcha": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:reading-buddy": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:recued": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:reliability-desk": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:rosegold": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:runa": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:sapiens-sinteticos": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:school-feeds-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:screenrig": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1890,92 +1502,7 @@
     }
    ]
   },
-  "catalog:sem-weave": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:send-cards": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:showly": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:shvl-agent-plugin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:simular-sai": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:singularity": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:snyk": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:socialmediascraper": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:soldgraph": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:spanish-top-tech-companies": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:spotify": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:stacktree": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:stalkchain": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:stream-platform": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
   "catalog:super-artifacts": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:supranalytics": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:syncky": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:tala": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -1985,147 +1512,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:tenderlead-agent-plugin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:thefaceanalysis": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:thott-bot": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:titanos-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:totem": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:touchdesigner": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:tracetrial-audit": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:tradytics": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:trip-deals": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:tripo": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:tubesaku-creator-insights": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:twitchboard": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:umt": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:vertal-run": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:viajante": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:vidiq": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:weather-cards": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:wechat-social-assistant": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:weekly-bot-upgrade-reviewer": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:weixin": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:whoop-mcp": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:wigoo": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:wolfmarkdown": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:xchat": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:zennotes": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:fish-audio": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hook-desk": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:x-and-linkedin-post-drafter": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:biomimetic-brain": {
+  "catalog:arana": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -2135,114 +1522,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:claude-subscription-directsdk": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:coreweave": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:google": {
-   "kind": "catalog",
-   "verdict": "review",
-   "findings": [
-    {
-     "rule": "cloud_creds",
-     "level": "warn",
-     "file": "catalog/plugins.json",
-     "line": 1
-    }
-   ]
-  },
-  "catalog:jev-model-router": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:nvidia-switchyard": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:process-to-diagram": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:reka-provider": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:together": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:jev-agent-router": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:teams-pipeline": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:accent-picker": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:memtomem": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:wow-forever": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-creator-forge": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:aeorank": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:apify": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:arana": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:bot-shelf": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:camofox": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:hermes-pages": {
-   "kind": "catalog",
-   "verdict": "clean",
-   "findings": []
-  },
-  "catalog:keenable-plugin": {
+  "catalog:maven-bio": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -2252,7 +1532,7 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:reduck": {
+  "catalog:patsnap": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
@@ -2272,12 +1552,79 @@
    "verdict": "clean",
    "findings": []
   },
-  "catalog:tinyfish": {
+  "catalog:you": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
   },
-  "catalog:you": {
+  "catalog:ajax": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:compound-security": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:snyk": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:x-and-linkedin-post-drafter": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:momentic": {
+   "kind": "catalog",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "pipe_to_shell",
+     "level": "warn",
+     "file": "catalog/plugins.json",
+     "line": 1
+    }
+   ]
+  },
+  "catalog:tracetrial-audit": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:aeorank": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:byparr-mcp": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:geo-analyzer-mcp": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:reduck": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:bitquery": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:dexra": {
+   "kind": "catalog",
+   "verdict": "clean",
+   "findings": []
+  },
+  "catalog:hive-intelligence": {
    "kind": "catalog",
    "verdict": "clean",
    "findings": []

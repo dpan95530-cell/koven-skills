@@ -115,3 +115,30 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 
 索引里每个插件条目多两个字段：`capability`（能力分组）与 `capability_why`（这个能力干什么用），
 市场可以按能力分组渲染，比按领域更贴合「我要让智能体会做什么」。
+
+## 插件卡片需要的标签字段（2026-12-11 补）
+
+每个 `catalog_plugins[]` 条目现在带：
+
+| 字段 | 含义 | 示例 |
+|---|---|---|
+| `provides` | 声明式能力：`skills`/`mcp` 布尔，`commands`/`agents`/`tools`/`hooks` 计数 | `{"skills":true,"mcp":true,"tools":0,"hooks":0}` |
+| `env` | 运行前需要的环境变量名（只是名字，不是值） | `["TAVILY_API_KEY"]` |
+| `requires_hermes` | 依赖的宿主版本区间（我们只做展示，不参与安装判定） | `">=0.22.0"` |
+
+注意：`portable=true` 的定义本身就不含 tools/hooks，所以**收录范围内这两个计数恒为 0**。
+截图里「工具 2 / 钩子 1」来自需要宿主运行时的插件，那类已被 `E053` 挡在门外。
+真正有信息量的是 `env`（69 个插件里 7 个需要 API key）。
+
+## 技能来源（2026-12-11 扩充）
+
+`hermes-builtin`：`NousResearch/hermes-agent` 的 `skills/` 目录（内置技能），
+与 `hermes-official`（`optional-skills/`）互补。补进来的主要是 Claude 家族与通用开发技能：
+
+`claude-code`、`codex`、`computer-use`、`claude-design`、`popular-web-designs`、`p5js`、
+`humanizer`、`manim-video`、`songwriting-and-ai-music`、`youtube-content`、`obsidian`、
+`google-workspace`?、`microsoft-office`、`arxiv`、`grounded-citations`、`github`、
+`systematic-debugging`、`test-driven-development`、`requesting-code-review`、`simplify-code`、
+`spike`、`dogfood`、`codebase-inspection`、`sdlc-review`、`maps`、`himalaya`、`email-inbox-triage`
+
+排除：`hermes-agent`（Hermes 自身运维）、`apple-*`（macOS 专属）、`pdf`（与 Anthropic 版重复）。

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/software-development/test-driven-development",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "c48d5d146d65010d729d90f12365541fc4bd25c6441e3319d466dfa2fccdd781"
+}

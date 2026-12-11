@@ -4,7 +4,7 @@
  "path": "optional-skills/autonomous-ai-agents/openhands",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "449d442179d50f4730f9b73401bc7445c703b1d4658cc27db751af27a0c4bdae"

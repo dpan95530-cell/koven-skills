@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/pptx-author",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "b3e410e3ff3937aeb8b24e7a2f255beea6bf88158b7b57d8180ee271e0b173c4"

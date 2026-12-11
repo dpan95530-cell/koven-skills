@@ -4,7 +4,7 @@
  "path": "optional-skills/email/agentmail",
  "domain": "email",
  "upstream_dir": "email",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "cf97de3f3453da696d5ace07780813db1729f39fcfe0042d34ad155559fb7f23"

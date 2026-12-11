@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/popular-web-designs",
+ "domain": "design",
+ "upstream_dir": "creative",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "c44087a200d153c5e01f0f9ef240919aca018c1da04169690584b463c2d80b84"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/research/competitor-news-monitor",
+ "domain": "research",
+ "upstream_dir": "research",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "5699986adff86aac991f4304bfd4989c47d3b046883b23b11779c7fe7fce78ae"
+}

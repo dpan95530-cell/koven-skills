@@ -4,7 +4,7 @@
  "path": "optional-skills/devops/watchers",
  "domain": "devops",
  "upstream_dir": "devops",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "e62f4fdead86b1e2b5ccdb2ff199b41f066d446ed0e3b9eb0003514b0dad5dd4"

@@ -4278,6 +4278,544 @@
    "provider": "google-gtx",
    "reviewed": false,
    "updated_at": "2026-12-11T05:55:51Z"
+  },
+  "hermes-builtin/agents/claude-code": {
+   "description_zh": "将编码委托给 Claude Code CLI（功能、PR）。",
+   "tags_zh": [
+    "编码代理",
+    "Claude",
+    "Anthropic",
+    "代码审查",
+    "重构",
+    "PTY",
+    "自动化"
+   ],
+   "src_sha": "fe6c8cbd55cd7b14",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:25Z"
+  },
+  "hermes-builtin/agents/codex": {
+   "description_zh": "将编码委托给 OpenAI Codex CLI（功能、PR）。",
+   "tags_zh": [
+    "编码代理",
+    "法典",
+    "OpenAI",
+    "代码审查",
+    "重构"
+   ],
+   "src_sha": "6ff49533f0d5dc57",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:25Z"
+  },
+  "hermes-builtin/agents/computer-use": {
+   "description_zh": "驱动桌面后台优先；信号升级。",
+   "tags_zh": [
+    "计算机使用",
+    "桌面",
+    "自动化",
+    "桂",
+    "跨平台"
+   ],
+   "src_sha": "4ab0c7d374f2a3cb",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:25Z"
+  },
+  "hermes-builtin/creative/baoyu-infographic": {
+   "description_zh": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
+   "tags_zh": [
+    "信息图表",
+    "视觉总结",
+    "有创造力的",
+    "图像生成"
+   ],
+   "src_sha": "c04715fa8029c3a5",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:25Z"
+  },
+  "hermes-builtin/creative/humanizer": {
+   "description_zh": "人性化文本：剥离人工智能主义并添加真实声音。",
+   "tags_zh": [
+    "写作",
+    "编辑",
+    "人性化",
+    "防倾斜",
+    "语音",
+    "散文",
+    "文本"
+   ],
+   "src_sha": "02393ec3413df3ca",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:26Z"
+  },
+  "hermes-builtin/creative/manim-video": {
+   "description_zh": "Manim CE 动画：3Blue1Brown 数学/算法视频。",
+   "tags_zh": [
+    "马尼姆",
+    "动画片",
+    "数学",
+    "视频"
+   ],
+   "src_sha": "b100b9e34204258c",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:26Z"
+  },
+  "hermes-builtin/creative/p5js": {
+   "description_zh": "p5.j​​s 草图：gen art、着色器、交互式、3D。",
+   "tags_zh": [
+    "创意编码",
+    "生成艺术",
+    "p5js",
+    "画布",
+    "交互的",
+    "可视化",
+    "网页GL",
+    "着色器",
+    "动画片"
+   ],
+   "src_sha": "3884ce28b34f6b1a",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:26Z"
+  },
+  "hermes-builtin/creative/songwriting-and-ai-music": {
+   "description_zh": "歌曲创作技巧和Suno AI音乐提示。",
+   "tags_zh": [
+    "歌曲创作",
+    "音乐",
+    "苏诺",
+    "戏仿",
+    "歌词",
+    "有创造力的"
+   ],
+   "src_sha": "b90b70ceb4de7c7f",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:26Z"
+  },
+  "hermes-builtin/design/architecture-diagram": {
+   "description_zh": "HTML 格式的深色主题 SVG 架构/云/基础设施图。",
+   "tags_zh": [
+    "建筑学",
+    "图表",
+    "svg",
+    "html",
+    "可视化",
+    "基础设施",
+    "云"
+   ],
+   "src_sha": "ff6e0489babcc755",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:26Z"
+  },
+  "hermes-builtin/design/claude-design": {
+   "description_zh": "设计一次性 HTML 工件（登陆、演示、原型）。",
+   "tags_zh": [
+    "设计",
+    "html",
+    "原型",
+    "体验",
+    "界面",
+    "有创造力的",
+    "人工制品",
+    "甲板",
+    "运动",
+    "设计系统"
+   ],
+   "src_sha": "2b117401df546401",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:27Z"
+  },
+  "hermes-builtin/design/popular-web-designs": {
+   "description_zh": "54 个真实的设计系统（Stripe、Linear、Vercel）作为 HTML/CSS。",
+   "tags_zh": [
+    "设计",
+    "CSS",
+    "html",
+    "界面",
+    "网络开发",
+    "设计系统",
+    "模板"
+   ],
+   "src_sha": "36e349dddf778ee5",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:27Z"
+  },
+  "hermes-builtin/email/email-inbox-triage": {
+   "description_zh": "对收件箱进行分类：优先考虑话题，安全草拟回复。",
+   "tags_zh": [
+    "邮件",
+    "收件箱",
+    "分诊",
+    "回复",
+    "效率"
+   ],
+   "src_sha": "fc04c51179731c64",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:27Z"
+  },
+  "hermes-builtin/email/himalaya": {
+   "description_zh": "Himalaya CLI：来自终端的 IMAP/SMTP 电子邮件。",
+   "tags_zh": [
+    "邮件",
+    "IMAP",
+    "邮件传输协议",
+    "命令行",
+    "沟通"
+   ],
+   "src_sha": "edbeb28767e83ff1",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:27Z"
+  },
+  "hermes-builtin/engineering/codebase-inspection": {
+   "description_zh": "使用 pygount 检查代码库：LOC、语言、比率。",
+   "tags_zh": [
+    "LOC",
+    "代码分析",
+    "皮古恩特",
+    "代码库",
+    "指标",
+    "仓库"
+   ],
+   "src_sha": "b0e95f0cdc24d3d0",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:28Z"
+  },
+  "hermes-builtin/engineering/dogfood": {
+   "description_zh": "Web 应用程序的探索性 QA：查找错误、证据、报告。",
+   "tags_zh": [
+    "质量保障",
+    "测试",
+    "浏览器",
+    "网络",
+    "狗粮"
+   ],
+   "src_sha": "6c6bd7639074ef1c",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:28Z"
+  },
+  "hermes-builtin/engineering/github": {
+   "description_zh": "通过 gh CLI 访问 GitHub：PR、问题、评论、存储库、授权。",
+   "tags_zh": [
+    "GitHub",
+    "GH",
+    "Git",
+    "拉取请求",
+    "议题",
+    "代码审查",
+    "回购协议",
+    "认证",
+    "持续集成"
+   ],
+   "src_sha": "9aff3250ee22f744",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:28Z"
+  },
+  "hermes-builtin/engineering/requesting-code-review": {
+   "description_zh": "提交前审查：安全扫描、质量门、自动修复。",
+   "tags_zh": [
+    "代码审查",
+    "安全",
+    "确认",
+    "质量",
+    "预提交",
+    "自动修复"
+   ],
+   "src_sha": "6c919076a72150db",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:28Z"
+  },
+  "hermes-builtin/engineering/sdlc-review": {
+   "description_zh": "审查看板交接并路由经过验证的结果。",
+   "tags_zh": [
+    "看板",
+    "评审",
+    "质量",
+    "确认"
+   ],
+   "src_sha": "21e47603920a376f",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:28Z"
+  },
+  "hermes-builtin/engineering/simplify-code": {
+   "description_zh": "最近代码更改的并行 4 代理清理。",
+   "tags_zh": [
+    "代码审查",
+    "清理",
+    "重构",
+    "委派",
+    "子智能体",
+    "平行线",
+    "简化"
+   ],
+   "src_sha": "a8bc94af69eeba5a",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:29Z"
+  },
+  "hermes-builtin/engineering/spike": {
+   "description_zh": "在构建之前进行一次性实验来验证想法。",
+   "tags_zh": [
+    "长钉",
+    "原型",
+    "实验",
+    "可行性",
+    "丢弃",
+    "勘探",
+    "研究",
+    "规划",
+    "最有价值球员",
+    "概念验证"
+   ],
+   "src_sha": "9db03c3f017d3ddf",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/engineering/systematic-debugging": {
+   "description_zh": "4 阶段根本原因调试：在修复之前了解错误。",
+   "tags_zh": [
+    "调试",
+    "故障排除",
+    "解决问题",
+    "根本原因",
+    "调查"
+   ],
+   "src_sha": "280559c1fb793be2",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/engineering/test-driven-development": {
+   "description_zh": "TDD：强制执行红绿重构，在代码之前进行测试。",
+   "tags_zh": [
+    "测试",
+    "时差",
+    "发展",
+    "质量",
+    "红绿重构"
+   ],
+   "src_sha": "9b3971a6e4047c12",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/media/youtube-content": {
+   "description_zh": "YouTube 转录为摘要、主题、博客。",
+   "tags_zh": [
+    "YouTube",
+    "视频",
+    "成绩单",
+    "媒体"
+   ],
+   "src_sha": "23c08a883ae97935",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/productivity/document-to-action-items": {
+   "description_zh": "从文件中提取引用的义务、截止日期、任务。",
+   "tags_zh": [
+    "文档",
+    "光学字符识别",
+    "行动项目",
+    "截止日期",
+    "萃取"
+   ],
+   "src_sha": "71d05eae3d3ffc90",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/productivity/maps": {
+   "description_zh": "通过 OpenStreetMap/OSRM 进行地理编码、POI、路线、时区。",
+   "tags_zh": [
+    "地图",
+    "地理编码",
+    "地方",
+    "路由",
+    "距离",
+    "方向",
+    "附近",
+    "地点",
+    "打开街道地图",
+    "提名人",
+    "立交桥",
+    "奥斯姆"
+   ],
+   "src_sha": "e545101dc66c96dc",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:30Z"
+  },
+  "hermes-builtin/productivity/meeting-action-items": {
+   "description_zh": "将会议记录转化为引用的决策、所有者、门票。",
+   "tags_zh": [
+    "会议",
+    "行动项目",
+    "跟进",
+    "效率"
+   ],
+   "src_sha": "3f91c38d8bef495e",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:31Z"
+  },
+  "hermes-builtin/productivity/microsoft-office": {
+   "description_zh": "创建、读取和编辑 Word、PowerPoint 和 Excel 文件。",
+   "tags_zh": [
+    "办公室",
+    "Word",
+    "PowerPoint",
+    "PPT",
+    "Excel",
+    "数据集",
+    "文档",
+    "幻灯片",
+    "电子表格"
+   ],
+   "src_sha": "91774b7b1db73822",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:31Z"
+  },
+  "hermes-builtin/productivity/obsidian": {
+   "description_zh": "在黑曜石保险库中阅读、搜索、创建和编辑笔记。",
+   "tags_zh": [
+    "Obsidian",
+    "笔记",
+    "Markdown",
+    "密钥库"
+   ],
+   "src_sha": "0ddd58025634174b",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:31Z"
+  },
+  "hermes-builtin/productivity/product-price-monitor": {
+   "description_zh": "查看产品、航班或列表价格；对目标发出警报。",
+   "tags_zh": [
+    "价格",
+    "可用性",
+    "购物",
+    "旅行",
+    "警报"
+   ],
+   "src_sha": "7dfd6147a12739a7",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:32Z"
+  },
+  "hermes-builtin/productivity/weekly-review-planning": {
+   "description_zh": "每周重置：承诺、停滞的工作、下周计划。",
+   "tags_zh": [
+    "每周回顾",
+    "规划",
+    "任务",
+    "日历",
+    "效率"
+   ],
+   "src_sha": "152e68248bd90ac5",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:32Z"
+  },
+  "hermes-builtin/research/arxiv": {
+   "description_zh": "按关键字、作者、类别或 ID 搜索 arXiv 论文。",
+   "tags_zh": [
+    "研究",
+    "arXiv",
+    "文件",
+    "学术的",
+    "科学",
+    "接口"
+   ],
+   "src_sha": "fbc134464254dfd6",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:32Z"
+  },
+  "hermes-builtin/research/competitor-news-monitor": {
+   "description_zh": "关注指定公司的重大新闻；引用的摘要。",
+   "tags_zh": [
+    "竞争对手",
+    "消息",
+    "市场研究",
+    "监控"
+   ],
+   "src_sha": "0c1edb0872a064b2",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:33Z"
+  },
+  "hermes-builtin/research/grounded-citations": {
+   "description_zh": "引用的、可验证的来源中的基本答案和文件。",
+   "tags_zh": [
+    "研究",
+    "引文",
+    "接地",
+    "来源",
+    "网络",
+    "报告"
+   ],
+   "src_sha": "928dcc8ab5ac9325",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:33Z"
+  },
+  "hermes-builtin/social/xurl": {
+   "description_zh": "X/Twitter 通过 xurl CLI：原始帖子搜索、发帖、DM、媒体。",
+   "tags_zh": [
+    "叽叽喳喳",
+    "x",
+    "社交媒体",
+    "链接地址",
+    "官方API"
+   ],
+   "src_sha": "2f6aecc3ce7f37d0",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:33Z"
+  },
+  "hermes-builtin/web/blocked-page-recovery": {
+   "description_zh": "当获取失败时使用：403/429、付费墙、WAF、机器人墙。",
+   "tags_zh": [
+    "研究",
+    "档案",
+    "回溯",
+    "付费专区",
+    "WAF",
+    "倒退"
+   ],
+   "src_sha": "71a6753299b0f3c9",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:33Z"
+  },
+  "anthropic-skills/design/canvas-design": {
+   "description_zh": "使用设计理念在 .png 和 .pdf 文档中创建美丽的视觉艺术。当用户要求创建海报、艺术品、设计或其他静态作品时，您应该使用此技能。创建原创视觉设计，切勿复制现有艺术家的作品，以避免侵犯版权。",
+   "tags_zh": [
+    "设计"
+   ],
+   "src_sha": "c34d8d862be08eaf",
+   "provider": "google-gtx",
+   "reviewed": false,
+   "updated_at": "2026-12-11T15:07:34Z"
   }
  },
  "tag_glossary": {
@@ -4657,7 +5195,110 @@
   "starter": "起动机",
   "devtools": "开发工具",
   "finance-modeling": "财务建模",
-  "chain": "链"
+  "chain": "链",
+  "infographic": "信息图表",
+  "codex": "法典",
+  "pty": "PTY",
+  "visual-summary": "视觉总结",
+  "computer-use": "计算机使用",
+  "cross-platform": "跨平台",
+  "humanize": "人性化",
+  "prose": "散文",
+  "text": "文本",
+  "cloud": "云",
+  "manim": "马尼姆",
+  "songwriting": "歌曲创作",
+  "generative-art": "生成艺术",
+  "math": "数学",
+  "suno": "苏诺",
+  "parody": "戏仿",
+  "lyrics": "歌词",
+  "artifact": "人工制品",
+  "deck": "甲板",
+  "motion": "运动",
+  "p5js": "p5js",
+  "css": "CSS",
+  "interactive": "交互的",
+  "inbox": "收件箱",
+  "design-systems": "设计系统",
+  "webgl": "网页GL",
+  "templates": "模板",
+  "shaders": "着色器",
+  "imap": "IMAP",
+  "loc": "LOC",
+  "smtp": "邮件传输协议",
+  "triage": "分诊",
+  "replies": "回复",
+  "code analysis": "代码分析",
+  "quality": "质量",
+  "pygount": "皮古恩特",
+  "gh": "GH",
+  "pre-commit": "预提交",
+  "cleanup": "清理",
+  "auto-fix": "自动修复",
+  "codebase": "代码库",
+  "repos": "回购协议",
+  "simplify": "简化",
+  "spike": "长钉",
+  "youtube": "YouTube",
+  "tdd": "时差",
+  "experiment": "实验",
+  "troubleshooting": "故障排除",
+  "transcripts": "成绩单",
+  "feasibility": "可行性",
+  "development": "发展",
+  "throwaway": "丢弃",
+  "mvp": "最有价值球员",
+  "proof-of-concept": "概念验证",
+  "problem-solving": "解决问题",
+  "red-green-refactor": "红绿重构",
+  "ocr": "光学字符识别",
+  "maps": "地图",
+  "geocoding": "地理编码",
+  "action-items": "行动项目",
+  "root-cause": "根本原因",
+  "places": "地方",
+  "deadlines": "截止日期",
+  "routing": "路由",
+  "extraction": "萃取",
+  "distance": "距离",
+  "directions": "方向",
+  "nearby": "附近",
+  "location": "地点",
+  "meetings": "会议",
+  "office": "办公室",
+  "csv": "数据集",
+  "openstreetmap": "打开街道地图",
+  "spreadsheets": "电子表格",
+  "follow-up": "跟进",
+  "nominatim": "提名人",
+  "overpass": "立交桥",
+  "prices": "价格",
+  "availability": "可用性",
+  "shopping": "购物",
+  "osrm": "奥斯姆",
+  "travel": "旅行",
+  "papers": "文件",
+  "alerts": "警报",
+  "academic": "学术的",
+  "science": "科学",
+  "weekly-review": "每周回顾",
+  "tasks": "任务",
+  "grounding": "接地",
+  "twitter": "叽叽喳喳",
+  "sources": "来源",
+  "x": "x",
+  "competitors": "竞争对手",
+  "reports": "报告",
+  "news": "消息",
+  "archives": "档案",
+  "market-research": "市场研究",
+  "xurl": "链接地址",
+  "wayback": "回溯",
+  "paywall": "付费专区",
+  "official-api": "官方API",
+  "waf": "WAF",
+  "fallback": "倒退"
  },
- "generated_at": "2026-12-11T05:55:52Z"
+ "generated_at": "2026-12-11T15:07:34Z"
 }

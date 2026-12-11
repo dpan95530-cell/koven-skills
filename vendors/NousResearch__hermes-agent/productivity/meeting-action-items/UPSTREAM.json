@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/productivity/meeting-action-items",
+ "domain": "productivity",
+ "upstream_dir": "productivity",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "397ce11664f18722c77c7bd66c4b7c384b04fc75c7d59a61fd5854f29c8525c6"
+}

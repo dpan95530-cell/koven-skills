@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/excel-author",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "4d54662907a664aad211ac6d57a0adce1cdba918591e5e635f8ed5c319ec8a59"

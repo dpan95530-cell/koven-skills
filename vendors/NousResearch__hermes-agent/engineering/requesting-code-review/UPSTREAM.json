@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/software-development/requesting-code-review",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "f2e37aedc0ece6841b67b2825e9e26bf6426615e6c5fef66afcd55a9d9db7035"
+}

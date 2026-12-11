@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/architecture-diagram",
+ "domain": "design",
+ "upstream_dir": "creative",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "0223a71e4cf8e3577cf094955828a91672720befda44cb054f79804dde9e136d"
+}

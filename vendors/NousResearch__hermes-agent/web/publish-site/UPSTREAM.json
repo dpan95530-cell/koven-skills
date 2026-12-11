@@ -4,7 +4,7 @@
  "path": "optional-skills/web-development/publish-site",
  "domain": "web",
  "upstream_dir": "web-development",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "75434290aeb6e5b5a14879e2eea0ddb3ffa61c020ee6e0f3f6b51beec2454256"

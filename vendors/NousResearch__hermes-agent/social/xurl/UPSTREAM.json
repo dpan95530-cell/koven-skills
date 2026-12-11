@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/social-media/xurl",
+ "domain": "social",
+ "upstream_dir": "social-media",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "6a2119a3ab2ebff8f4f17bba607db13ff84ce22c78d97c645dd1c0041f576a13"
+}

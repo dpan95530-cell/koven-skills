@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/autonomous-ai-agents/claude-code",
+ "domain": "agents",
+ "upstream_dir": "autonomous-ai-agents",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "190b63d06b3bb050985266ee55fdd72460e984dc159478729c9b384d05c6bfb5"
+}

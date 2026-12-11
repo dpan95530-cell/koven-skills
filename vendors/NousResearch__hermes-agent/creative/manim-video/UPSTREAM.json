@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/manim-video",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "09560ee49adcd36e1aff5c276e12bf987b86189daa3d14c5f15ebecd1ae547da"
+}

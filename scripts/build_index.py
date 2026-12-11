@@ -41,7 +41,8 @@ CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category
 CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "category",
                 "subcategory", "kind_detail", "tier", "trust_level", "manifest", "manifest_path",
                 "portable", "contents", "tags_zh", "install", "security", "translation",
-                "featured", "featured_why", "capability", "capability_why")
+                "featured", "featured_why", "capability", "capability_why",
+                "provides", "env", "requires_hermes")
 _LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
 
 
@@ -102,6 +103,20 @@ def _apply_i18n(entries: list[dict], translations: dict, key_of) -> None:
                                 "reviewed": bool(tr.get("reviewed"))} if tr else {}
 
 
+def _provides(item: dict) -> dict:
+    """插件声明式能力清单：市场卡片上「技能 / MCP / 工具 N / 钩子 N」这几个标签的数据源。"""
+    caps = item.get("capabilities") or {}
+    contents = item.get("contents") or []
+    return {
+        "skills": "skills" in contents or bool(caps.get("skills")),
+        "commands": len(caps.get("commands") or []),
+        "agents": len(caps.get("agents") or []),
+        "mcp": "mcp" in contents,
+        "tools": len(caps.get("tools") or []),
+        "hooks": len(caps.get("hooks") or []),
+    }
+
+
 def load_catalog(root: Path) -> list[dict]:
     """catalog/plugins.json：外部插件目录（repo + 40 位 sha pin，不镜像代码）。"""
     path = root / "catalog" / "plugins.json"
@@ -135,6 +150,9 @@ def load_catalog(root: Path) -> list[dict]:
             "portable": bool(item.get("portable")),
             "capability": item.get("capability", ""),
             "capability_why": item.get("capability_why", ""),
+            "provides": _provides(item),
+            "env": list((item.get("capabilities") or {}).get("requires_env") or []),
+            "requires_hermes": item.get("requires_hermes", ""),
             "contents": item.get("contents", []),
             "install": {"repo": item.get("repo", ""), "sha": item.get("sha", ""),
                         "subdir": item.get("subdir", "")},

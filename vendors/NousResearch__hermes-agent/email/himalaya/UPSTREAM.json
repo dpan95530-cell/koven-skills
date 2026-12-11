@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/email/himalaya",
+ "domain": "email",
+ "upstream_dir": "email",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "ed8829e9b7a90ac4f3e14c834d61cf5d0181936e32441b406ee93864b74242e7"
+}

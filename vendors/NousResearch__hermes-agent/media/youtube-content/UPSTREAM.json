@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/media/youtube-content",
+ "domain": "media",
+ "upstream_dir": "media",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "1e356df60c5d6b4c3fd96c839536c0a46febd587133dd722d77e62caffba2578"
+}

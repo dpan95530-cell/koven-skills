@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/software-development/systematic-debugging",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "a366fa029e68b16ba557cff1cb1e48f2147c5451384d7ac65af8fd3576c83b9d"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/web/blocked-page-recovery",
+ "domain": "web",
+ "upstream_dir": "web",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "04121a2538543594cd3b84a522ea4e11c315e86e680e9ace8b8ec1bf74a9161a"
+}

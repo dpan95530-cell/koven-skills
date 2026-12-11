@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/software-development/simplify-code",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "592db2fcfcdf4301445ae236aa48de686ce22d8b9f8c1876abc2c7d7fd233ab1"
+}

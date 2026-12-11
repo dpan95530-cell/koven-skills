@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/software-development/codebase-inspection",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "88082dc7e2b0f54e092be7b64253c4c521581af0d056cd1f7c4a18015d63e180"
+}

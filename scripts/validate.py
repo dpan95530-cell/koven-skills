@@ -356,7 +356,9 @@ def _check_i18n(root: Path, report: Report) -> None:
         elif not has_cjk(desc_zh):
             report.error("E072", label, "description_zh 里没有中文（可能没翻译成功）")
         elif source_desc and desc_zh.strip() == " ".join(source_desc.split()).strip():
-            report.warn("W073", label, "description_zh 与英文原文相同，疑似未翻译")
+            # 原文本来就是中文（信息图/漫画这类上游自带中文）时不算未翻译
+            if not has_cjk(source_desc):
+                report.warn("W073", label, "description_zh 与英文原文相同，疑似未翻译")
         if not tags_zh:
             report.error("E071", label, "缺 tags_zh")
 

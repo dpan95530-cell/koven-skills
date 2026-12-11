@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/baoyu-infographic",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "1c938f6f2cb4eddc3edbb1c5de18c4a977680d4485012ee2bffff9b1a631faa3"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/songwriting-and-ai-music",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "7e05a70fd85151d3db848e2c319817337e919334558a1f37c9bad08a1902e11d"
+}

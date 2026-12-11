@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/productivity/product-price-monitor",
+ "domain": "productivity",
+ "upstream_dir": "productivity",
+ "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "d25d5e50563d3089be54857cf42518e656b4474b353356ebd50682e674fed530"
+}

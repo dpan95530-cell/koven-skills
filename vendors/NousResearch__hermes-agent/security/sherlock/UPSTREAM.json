@@ -4,7 +4,7 @@
  "path": "optional-skills/security/sherlock",
  "domain": "security",
  "upstream_dir": "security",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "a2379614438d2dd4ff0c035e04b8687d8ddfc617a211b5b09aa2bb03f068dd8b"

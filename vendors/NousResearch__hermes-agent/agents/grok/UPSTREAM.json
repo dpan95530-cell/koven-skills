@@ -4,7 +4,7 @@
  "path": "optional-skills/autonomous-ai-agents/grok",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "67aea5e33c51be549679bf0965797431c63ba268c2384682b69bc0d6b8375336"

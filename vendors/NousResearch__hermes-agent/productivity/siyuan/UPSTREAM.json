@@ -4,7 +4,7 @@
  "path": "optional-skills/productivity/siyuan",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "8554496db465b98179a61a2ae024c21068f42b9009b3a437890fb6bd0a9a9fb3"
