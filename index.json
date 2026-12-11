@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:00:29Z",
- "commit": "b1bd14e7d584c1649dc5796b68c6b2cf7cd920f9",
+ "generated_at": "2026-12-11T06:01:44Z",
+ "commit": "49834c12776658b02ac7021db5f26d825da40258",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -233,7 +233,7 @@
     "编排",
     "扇出",
     "分代理",
-    "代表团",
+    "委派",
     "确认",
     "迁移",
     "审计",
@@ -421,7 +421,7 @@
    "uid": "hermes-official/communication/one-three-one-rule",
    "trust_level": "community",
    "category": "communication",
-   "subcategory": "other",
+   "subcategory": "trading",
    "path": "vendors/NousResearch__hermes-agent/communication/one-three-one-rule",
    "tags": [
     "communication",
@@ -2831,7 +2831,7 @@
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -3901,8 +3901,8 @@
    },
    "description_zh": "通过 delegate_task 子代理执行计划（两阶段审查）。",
    "tags_zh": [
-    "代表团",
-    "子代理",
+    "委派",
+    "子智能体",
     "执行",
     "工作流",
     "平行线"
@@ -3969,8 +3969,8 @@
     "资产负债表",
     "现金周转",
     "Excel",
-    "开放式pyxl",
-    "造型"
+    "openpyxl",
+    "建模"
    ],
    "translation": {
     "provider": "google-gtx",
@@ -4026,10 +4026,10 @@
    "tags_zh": [
     "金融",
     "估值",
-    "比较",
+    "可比公司",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "translation": {
@@ -4089,15 +4089,15 @@
    "tags_zh": [
     "金融",
     "估值",
-    "折算率",
+    "DCF",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -4147,10 +4147,10 @@
    "description_zh": "通过 openpyxl 构建无头的可审计财务工作簿。",
    "tags_zh": [
     "Excel",
-    "开放式pyxl",
+    "openpyxl",
     "金融",
     "表格",
-    "造型"
+    "建模"
    ],
    "translation": {
     "provider": "google-gtx",
@@ -4206,11 +4206,11 @@
    "tags_zh": [
     "金融",
     "估值",
-    "杠杆率",
+    "LBO",
     "私募股权",
     "Excel",
-    "开放式pyxl",
-    "造型"
+    "openpyxl",
+    "建模"
    ],
    "translation": {
     "provider": "google-gtx",
@@ -4270,8 +4270,8 @@
     "合并",
     "增生稀释",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "translation": {
@@ -4328,7 +4328,7 @@
     "综合市场",
     "预测市场",
     "市场数据",
-    "贸易"
+    "交易"
    ],
    "translation": {
     "provider": "google-gtx",
@@ -4669,7 +4669,7 @@
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -4719,7 +4719,7 @@
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -5504,7 +5504,7 @@
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -5865,7 +5865,7 @@
    "description_zh": "GitHub 供应链取证：恢复、IOC、报告。",
    "tags_zh": [
     "安全",
-    "法证学",
+    "取证",
     "GitHub",
     "供应链"
    ],
@@ -6483,7 +6483,7 @@
    "uid": "hermes-official/web3/evm",
    "trust_level": "community",
    "category": "web3",
-   "subcategory": "security",
+   "subcategory": "chain",
    "path": "vendors/NousResearch__hermes-agent/web3/evm",
    "tags": [
     "EVM",
@@ -6546,7 +6546,7 @@
     "区块链",
     "加密货币",
     "Web3",
-    "去中心化金融",
+    "DeFi",
     "NFT",
     "ENS",
     "鲸",
@@ -6566,7 +6566,7 @@
    "uid": "hermes-official/web3/hyperliquid",
    "trust_level": "community",
    "category": "web3",
-   "subcategory": "other",
+   "subcategory": "trading",
    "path": "vendors/NousResearch__hermes-agent/web3/hyperliquid",
    "tags": [
     "Hyperliquid",
@@ -6608,14 +6608,14 @@
     "Hyperliquid",
     "区块链",
     "加密货币",
-    "贸易",
+    "交易",
     "永续",
     "点",
-    "去中心化金融"
+    "DeFi"
    ],
    "translation": {
     "provider": "google-gtx",
-    "reviewed": false
+    "reviewed": true
    }
   },
   {
@@ -6627,7 +6627,7 @@
    "uid": "hermes-official/web3/solana",
    "trust_level": "community",
    "category": "web3",
-   "subcategory": "other",
+   "subcategory": "chain",
    "path": "vendors/NousResearch__hermes-agent/web3/solana",
    "tags": [
     "Solana",
@@ -6671,7 +6671,7 @@
     "加密货币",
     "Web3",
     "远程过程调用",
-    "去中心化金融",
+    "DeFi",
     "NFT"
    ],
    "translation": {
@@ -6866,8 +6866,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "agents",
-   "subcategory": "testing",
-   "kind_detail": "testing",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "3.9.5",
@@ -7614,8 +7614,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "search",
-   "kind_detail": "search",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "1.1.0",
@@ -7980,8 +7980,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "research",
-   "kind_detail": "research",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "1.1.0",
@@ -8188,8 +8188,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "ai-models",
-   "kind_detail": "ai-models",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.8.3",
@@ -8959,8 +8959,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "research",
-   "kind_detail": "research",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.5.0",
@@ -9202,8 +9202,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "productivity",
-   "kind_detail": "productivity",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.0.0",
@@ -9243,8 +9243,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "media",
-   "kind_detail": "media",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.2.4",
@@ -9672,8 +9672,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "research",
-   "kind_detail": "research",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "0.2.0",
@@ -9875,8 +9875,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "search",
-   "kind_detail": "search",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "0.1.0",
@@ -10041,8 +10041,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "search",
-   "kind_detail": "search",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.1.1",
@@ -10123,8 +10123,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "devtools",
-   "kind_detail": "devtools",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "0.1.0",
@@ -10244,8 +10244,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "database",
-   "kind_detail": "database",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.3.2",
@@ -10325,8 +10325,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "database",
-   "kind_detail": "database",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.4.6",
@@ -10771,8 +10771,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "research",
-   "kind_detail": "research",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "1.20.2",
@@ -10941,8 +10941,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "search",
-   "kind_detail": "search",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "1.0.0",
@@ -11515,8 +11515,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.0.1",
@@ -11800,8 +11800,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.5.5",
@@ -12418,8 +12418,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.2.1",
@@ -12664,8 +12664,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "trusted",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "verified",
    "path": "",
    "version": "0.1.0",
@@ -12705,8 +12705,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "trusted",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "verified",
    "path": "",
    "version": "0.1.0",
@@ -13095,8 +13095,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "security",
-   "kind_detail": "security",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "0.1.12",
@@ -13544,8 +13544,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "payments",
-   "kind_detail": "payments",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.0.1",
@@ -14285,8 +14285,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "research",
-   "kind_detail": "research",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "community",
    "path": "",
    "version": "1.1.0",
@@ -15435,8 +15435,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "engineering",
-   "subcategory": "other",
-   "kind_detail": "other",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "1.0.0",
@@ -15598,8 +15598,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "trusted",
    "category": "media",
-   "subcategory": "design",
-   "kind_detail": "design",
+   "subcategory": "chain",
+   "kind_detail": "chain",
    "tier": "verified",
    "path": "",
    "version": "1.17.2",
@@ -16305,8 +16305,8 @@
    "source": "catalog:hermes-agent",
    "trust_level": "community",
    "category": "productivity",
-   "subcategory": "design",
-   "kind_detail": "design",
+   "subcategory": "trading",
+   "kind_detail": "trading",
    "tier": "community",
    "path": "",
    "version": "2.4.1",
