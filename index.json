@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:12:14Z",
- "commit": "ad2f814773fc9edc06980e8a48400def30803037",
+ "generated_at": "2026-12-11T06:15:47Z",
+ "commit": "da97b30c005425e9d65ac4cd7d589497f9638a1d",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -2031,11 +2031,9 @@
     "origin_sha256": "9cbb7f78e45b5a3d048d16d382ce18ebfe839057b4840f9f7ba0854780c4df14"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "用不依赖 DOM 的文本排版做创意浏览器演示。",
    "tags_zh": [
@@ -2299,11 +2297,9 @@
     "origin_sha256": "9436364ad5eddd6bf66f515a97a0f1b23ba614e0e420c0f19427fffa57d65281"
    },
    "security": {
-    "verdict": "review",
-    "findings": 2,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "构建可探索的等距视角架构图谱（HTML）。",
    "tags_zh": [
@@ -2426,11 +2422,9 @@
     "origin_sha256": "931ceb35e54b639be746608f38b3426141508e9d9b4c4b694cc3c13ffa05cf84"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "通过常驻 Jupyter 内核做迭代式 Python 开发。",
    "tags_zh": [
@@ -2717,11 +2711,9 @@
     "origin_sha256": "dad36283689debc24921aadbaa01f6c9202837da1e5e65606cb304dc81e75e48"
    },
    "security": {
-    "verdict": "review",
-    "findings": 2,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "通过 Pinggy 用 SSH 建零安装的本地端口隧道。",
    "tags_zh": [
@@ -3722,11 +3714,9 @@
     "origin_sha256": "c37e1533f028fd99195f13389bb2012be6aa8778329b8982968dfd36981d7411"
    },
    "security": {
-    "verdict": "review",
-    "findings": 3,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "用 Python 构建、测试并部署 MCP 服务器。",
    "tags_zh": [
@@ -3852,11 +3842,9 @@
     "origin_sha256": "6a9007f3b3d3533cc6cd22e20a0be7a868f7a1056de6207705bca6c56d0b2145"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "指导写出高质量 MCP 服务器，让大模型通过设计良好的工具调用外部服务。",
    "tags_zh": [
@@ -3978,10 +3966,9 @@
    },
    "security": {
     "verdict": "review",
-    "findings": 10,
+    "findings": 1,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "description_zh": "通过 --inspect 与 Chrome DevTools 协议 CLI 调试 Node.js。",
@@ -4106,10 +4093,9 @@
    },
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 1,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "description_zh": "调试 Python：pdb 交互 + debugpy 远程（DAP）。",
@@ -5631,11 +5617,9 @@
     "origin_sha256": "8554496db465b98179a61a2ae024c21068f42b9009b3a437890fb6bd0a9a9fb3"
    },
    "security": {
-    "verdict": "review",
-    "findings": 21,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "通过 API 查询和编辑思源笔记知识库。",
    "tags_zh": [
@@ -5815,10 +5799,9 @@
    },
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 2,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "description_zh": "启动可交互的代码库知识图谱 Web UI。",
@@ -6833,10 +6816,9 @@
    },
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 2,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "description_zh": "把站点按版本发布到 GitHub / Cloudflare / Netlify Pages。",
@@ -6924,11 +6906,9 @@
     "origin_sha256": "997a9f4453bacde4ee654b94191cee3ea237b14011c0186519f6723bd870f82a"
    },
    "security": {
-    "verdict": "review",
-    "findings": 15,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
    "tags_zh": [
@@ -16384,11 +16364,9 @@
     "subdir": "touchdesigner"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "通过 Twozero MCP 服务器（127.0.0.1:40404 上的 Streamable HTTP）驱动实时 TouchDesigner 会话，并捆绑 touchdesigner-mcp 工作流程技能。便携式代理插件 v1 包（mcp.json + Skills/）； TouchDesigner 本身可以在 macOS/Windows 上运行。",
    "tags_zh": [
@@ -17730,11 +17708,9 @@
     "subdir": "switchyard"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "description_zh": "本地和云模型之间的自动推理路由，仅在需要时升级任务。使用验证门控路由 (VGR)，每次都会在本地模型上进行尝试、检查，并仅在检查失败时升级到云模型。任一模型可以是任意 URL 或在 Hermes 中设置的第三方模型提供商；每个提供商的条款和条件均适用。预设可以选择为 switchyard/<preset> 模型，桌面页面和仪表板选项卡实时显示每个决策。披露 — 从 PyPI 安装 nemo-switchyard；在 127.0.0.1:4110 上运行一个环回 sidecar，该 sidecar 在 Hermes 退出后继续运行（“hermes switchyard stop”），并且在浏览器中打开会启动 Hermes 的 Web 仪表板；读取每个模型请求和响应以路由它，并将特定于模型的提示添加到每个层的系统提示中",
    "tags_zh": [

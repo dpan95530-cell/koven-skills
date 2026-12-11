@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:12:14Z",
- "commit": "ad2f814773fc9edc06980e8a48400def30803037",
+ "generated_at": "2026-12-11T06:15:47Z",
+ "commit": "da97b30c005425e9d65ac4cd7d589497f9638a1d",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -1177,11 +1177,9 @@
    "license": "MIT",
    "bytes": 80759,
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -1341,11 +1339,9 @@
    "license": "MIT",
    "bytes": 70309,
    "security": {
-    "verdict": "review",
-    "findings": 2,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -1421,11 +1417,9 @@
    "license": "MIT",
    "bytes": 6369,
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -1595,11 +1589,9 @@
    "license": "MIT",
    "bytes": 14470,
    "security": {
-    "verdict": "review",
-    "findings": 2,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -2021,11 +2013,9 @@
    "license": "MIT",
    "bytes": 18371,
    "security": {
-    "verdict": "review",
-    "findings": 3,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -2094,11 +2084,9 @@
    "license": "Complete terms in LICENSE.txt",
    "bytes": 159494,
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -2177,10 +2165,9 @@
    "bytes": 11460,
    "security": {
     "verdict": "review",
-    "findings": 10,
+    "findings": 1,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "translation": {
@@ -2258,10 +2245,9 @@
    "bytes": 15381,
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 1,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "translation": {
@@ -3220,11 +3206,9 @@
    "license": "MIT",
    "bytes": 9593,
    "security": {
-    "verdict": "review",
-    "findings": 21,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -3331,10 +3315,9 @@
    "bytes": 11535,
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 2,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "translation": {
@@ -3934,10 +3917,9 @@
    "bytes": 9070,
    "security": {
     "verdict": "review",
-    "findings": 4,
+    "findings": 2,
     "rules": [
-     "privilege",
-     "suspicious_host"
+     "privilege"
     ]
    },
    "translation": {
@@ -3976,11 +3958,9 @@
    "license": "MIT",
    "bytes": 312183,
    "security": {
-    "verdict": "review",
-    "findings": 15,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -11366,11 +11346,9 @@
     "subdir": "touchdesigner"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "google-gtx",
@@ -12424,11 +12402,9 @@
     "subdir": "switchyard"
    },
    "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "suspicious_host"
-    ]
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "google-gtx",
