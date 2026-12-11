@@ -53,6 +53,8 @@ python3 scripts/sync_plugin_catalog.py --tier official --tier verified --tier co
 
 echo "[maintain] 3/8 补中文字段（description_zh / tags_zh）"
 python3 scripts/i18n.py --update
+python3 scripts/i18n.py --apply-manual
+python3 scripts/i18n.py --sync-catalog
 
 echo "[maintain] 4/8 安全审查（block 级隔离，自有技能命中即失败）"
 python3 scripts/guard.py

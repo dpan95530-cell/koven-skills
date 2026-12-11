@@ -239,6 +239,8 @@ def main() -> int:
     ap.add_argument("--review", nargs="*", default=[])
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--sync-catalog", action="store_true",
+                    help="把中文写回 catalog/plugins.json（导出的 plugins-catalog.json 才有中文）")
     ap.add_argument("--apply-manual", action="store_true",
                     help="把 i18n/manual_zh.json 的人工译文覆盖进缓存")
     ap.add_argument("--retranslate-tags", action="store_true",
@@ -248,6 +250,27 @@ def main() -> int:
     cache = load_cache()
     entries = cache.setdefault("entries", {})
     items = collect(ROOT)
+
+    if args.sync_catalog:
+        cat_path = ROOT / "catalog" / "plugins.json"
+        if not cat_path.is_file():
+            print("catalog/plugins.json 不存在", file=sys.stderr)
+            return 1
+        payload = json.loads(cat_path.read_text(encoding="utf-8"))
+        injected = 0
+        for item in payload.get("plugins", []):
+            tr = entries.get(f"catalog:{item.get('name','')}") or {}
+            desc_zh = tr.get("description_zh") or ""
+            tags_zh = tr.get("tags_zh") or []
+            if item.get("description_zh") != desc_zh or item.get("tags_zh") != tags_zh:
+                injected += 1
+            item["description_zh"] = desc_zh
+            item["tags_zh"] = tags_zh
+            item["translation"] = {"provider": tr.get("provider", ""),
+                                   "reviewed": bool(tr.get("reviewed"))}
+        cat_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"已把中文写回 catalog/plugins.json（{len(payload.get('plugins', []))} 条，变更 {injected}）")
+        return 0
 
     if args.apply_manual:
         applied = apply_manual(cache, ROOT)

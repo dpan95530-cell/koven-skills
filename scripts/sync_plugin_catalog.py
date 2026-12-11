@@ -287,6 +287,20 @@ def main() -> int:
                     reasons[key] = reasons.get(key, 0) + 1
             if reasons:
                 print("不可移植原因：" + ", ".join(f"{k}={v}" for k, v in sorted(reasons.items(), key=lambda kv: -kv[1])[:6]))
+        # 保留上一轮已有的中文（sync 只负责抓上游，不该把译文冲掉）
+        previous: dict[str, dict] = {}
+        if OUT.is_file():
+            try:
+                old = json.loads(OUT.read_text(encoding="utf-8"))
+                previous = {p.get("name"): p for p in old.get("plugins", [])}
+            except Exception:
+                previous = {}
+        for entry in entries:
+            carried = previous.get(entry["name"]) or {}
+            for key in ("description_zh", "tags_zh", "translation"):
+                if key in carried:
+                    entry[key] = carried[key]
+
         payload = {
             "schema_version": 2,
             "generated_at": datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
