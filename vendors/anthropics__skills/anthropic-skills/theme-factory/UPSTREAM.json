@@ -1,8 +1,0 @@
-{
- "repo": "anthropics/skills",
- "path": "skills/theme-factory",
- "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
- "license": "MIT",
- "trust_level": "community",
- "origin_sha256": "534b93dc7a777e60d570e42414c7ec5d9ded3e803ea2848136d7396d1ec9110e"
-}

@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/creative/meme-generation",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "20cc30bb5c06b3122cc3bfc82bf081886e9cf72a74176f7a313d024698046890"
-}

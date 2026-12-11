@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/creative/excalidraw",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "7ad32885ce83a444be113a44d40471df4e3c70bbe8fc6c0acce5737e778dbc45"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/creative/simple-english",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "c3557b3476d26fd810f620cce592185a10500df56af0a36a3652fed0eb619b69"
+}

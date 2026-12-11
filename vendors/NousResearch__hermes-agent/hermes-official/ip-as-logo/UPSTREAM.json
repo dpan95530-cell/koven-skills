@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/creative/ip-as-logo",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "bace4fa1cc0c6926e9540bd5f8428f2a7f0dd2fbe145516d72c18b6c144bfd29"
-}

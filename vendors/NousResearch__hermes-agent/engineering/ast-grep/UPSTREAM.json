@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/software-development/ast-grep",
+ "domain": "engineering",
+ "upstream_dir": "software-development",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "3038e04957a8ae737edfbc730bb62a8443e20a181b655373502ec21a223906aa"
+}

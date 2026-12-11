@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/autonomous-ai-agents/dynamic-workflow",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "6f08d1da94e84ab658a379d736d9e472adeb8d2cd36c32e7cca5cabccf7e6bd0"
-}

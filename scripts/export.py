@@ -59,7 +59,7 @@ def _safe_names(skills) -> dict[str, str]:
     mapping = {}
     for skill in skills:
         if seen[skill.name] > 1:
-            mapping[skill.path] = f"{skill.source.replace('vendor:', '')}--{skill.name}".replace("/", "-")
+            mapping[skill.path] = f"{skill.source_slug}--{skill.name}".replace("/", "-")
         else:
             mapping[skill.path] = skill.name
     return mapping

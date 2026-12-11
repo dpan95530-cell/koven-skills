@@ -29,10 +29,23 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 | 层 | 位置 | 写法 | trust |
 |---|---|---|---|
 | 自有 | `skills/<category>/<name>/` | 手写，覆盖你家领域（web3 / 交易 / 你的产品） | `trusted` |
-| 聚合 | `vendors/<owner>__<repo>/<category>/<name>/` | 脚本从上游拉，按 commit 固定，带 `UPSTREAM.json` | `community` |
+| 聚合 | `vendors/<owner>__<repo>/<领域>/<name>/` | 脚本从上游拉，按 commit 固定，带 `UPSTREAM.json` | `community` |
 | 生成 | 同上 | 由文档/API spec/一次真实任务产出，agent 起草 + 人 review | 按来源定 |
 
 上游来源清单在 `sources.json`（白名单 `include`，只收 MIT/Apache 且真有用的）。目前聚合：`anthropics/skills`（14 个文档/设计/工程技能）+ `NousResearch/hermes-agent optional-skills`（89 个：区块链、金融建模、开发调试、研究、安全、创意）。
+
+## 分类模型：领域 / 来源 / uid
+
+三个维度分开，别混：
+
+| 字段 | 含义 | 例子 |
+|---|---|---|
+| `category` | **领域**，封闭集合（`docs/TAXONOMY.md`） | `documents`、`finance`、`web3` |
+| `source` | 来源，溯源用 | `koven`、`vendor:anthropics/skills` |
+| `uid` | `<来源 slug>/<领域>/<技能>`，全局唯一，安装/去重的键 | `anthropic-skills/documents/pdf` |
+| `identifier` | `<领域>/<技能>`，人读的短名；**跨来源可能重复** | `documents/pdf` |
+
+`vendors/` 下的目录就是 `<领域>/<技能>/`，所以看目录树就能按领域浏览；来源信息在 `UPSTREAM.json` 和 `source` 里。领域表与映射规则见 [docs/TAXONOMY.md](docs/TAXONOMY.md)。
 
 ## 能不能直接用 Hermes 的插件
 
@@ -71,7 +84,7 @@ python3 scripts/export.py --client all --out dist
 
 ```
 skills/<category>/<name>/SKILL.md           自有技能
-vendors/<owner>__<repo>/<category>/<name>/  聚合技能（必须带 UPSTREAM.json）
+vendors/<owner>__<repo>/<领域>/<name>/    聚合技能（必须带 UPSTREAM.json）
 plugins/<name>/plugin.json                  插件清单（Agent Plugins 1.0.0）
 templates/SKILL.md.tmpl                     新技能模板
 sources.json                                上游来源清单（白名单）

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/mcp/mcporter",
+ "domain": "engineering",
+ "upstream_dir": "mcp",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "91dccd87f0ab67fc9e92b6c9b08b2f892e7c7257c59e70a215ecc67b66bdb5bf"
+}

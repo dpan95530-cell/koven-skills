@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/creative/tldraw-offline",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "b0d084d7edb82fbe495d05044336ab6f019f37c5ad6bb7e99774344253b1917a"
+}

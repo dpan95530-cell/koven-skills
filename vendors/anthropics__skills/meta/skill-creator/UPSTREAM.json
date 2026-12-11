@@ -1,0 +1,11 @@
+{
+ "repo": "anthropics/skills",
+ "slug": "anthropic-skills",
+ "path": "skills/skill-creator",
+ "domain": "meta",
+ "upstream_dir": "skills",
+ "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+ "license": "MIT",
+ "trust_level": "community",
+ "origin_sha256": "5417b93ecd9cc85989b76b97b0f1fd07c54250b201591872942fb2458653a6d1"
+}

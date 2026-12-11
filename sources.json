@@ -1,12 +1,12 @@
 {
- "schema_version": 2,
- "_comment": "上游来源清单。sync_upstream.py 按此把技能聚合进 vendors/<owner>__<repo>/<category>/<name>/ 并写 UPSTREAM.json。include 是白名单（按技能目录名匹配），只收 license 允许再分发且确实有用的。",
+ "schema_version": 3,
+ "_comment": "上游来源清单。category 只写领域（见 skillfmt.DOMAINS），来源由 slug/source 表达。sync_upstream.py 把技能写到 vendors/<owner>__<repo>/<领域>/<name>/ 并写 UPSTREAM.json（含 slug）。category_map 按技能名覆盖领域，用于上游是扁平目录、没有领域子目录的来源。",
  "sources": [
   {
    "slug": "anthropic-skills",
    "repo": "anthropics/skills",
    "path": "skills",
-   "category": "",
+   "category": "documents",
    "license": "MIT",
    "trust_level": "community",
    "enabled": true,
@@ -16,6 +16,24 @@
     "canvas-design", "frontend-design", "brand-guidelines", "theme-factory",
     "internal-comms", "algorithmic-art"
    ],
+   "category_map": {
+    "pdf": "documents",
+    "docx": "documents",
+    "xlsx": "documents",
+    "pptx": "documents",
+    "doc-coauthoring": "documents",
+    "skill-creator": "meta",
+    "mcp-builder": "engineering",
+    "webapp-testing": "web",
+    "web-artifacts-builder": "web",
+    "claude-api": "engineering",
+    "canvas-design": "design",
+    "frontend-design": "design",
+    "brand-guidelines": "design",
+    "theme-factory": "design",
+    "internal-comms": "communication",
+    "algorithmic-art": "creative"
+   },
    "exclude": ["template", "slack-gif-creator", "*internal*"]
   },
   {
@@ -26,6 +44,7 @@
    "license": "MIT",
    "trust_level": "trusted",
    "enabled": true,
+   "_comment": "上游按 optional-skills/<领域>/<技能>/ 组织，领域直接取目录名（经 DOMAIN_ALIASES 归一）。",
    "include": [
     "evm", "hyperliquid", "solana",
     "fastmcp", "mcporter",
@@ -35,7 +54,7 @@
     "opencode", "grok", "blackbox", "openhands", "antigravity-cli", "dynamic-workflow",
     "agent-merge-conflict-arbiter",
     "publish-site", "page-agent", "cloudflare-temporary-deploy", "har-derived-api-client",
-    "scrollcraft", "cloudflare-temporary-deploy",
+    "scrollcraft",
     "jupyter-notebook",
     "research-paper-writing", "blogwatcher", "rss-feeds", "scrapling",
     "domain-intel", "osint-investigation", "llm-wiki", "gitnexus-explorer",
@@ -52,13 +71,18 @@
     "kanban-video-orchestrator", "social-media-content-calendar", "creative-ideation", "brag",
     "adversarial-ux-test", "fitness-nutrition"
    ],
+   "category_map": {
+    "adversarial-ux-test": "testing",
+    "fastmcp": "engineering",
+    "mcporter": "engineering"
+   },
    "exclude": []
   },
   {
    "slug": "openai-skills",
    "repo": "openai/skills",
    "path": "skills/.curated",
-   "category": "",
+   "category": "other",
    "license": "见仓库 LICENSE",
    "trust_level": "community",
    "enabled": false,

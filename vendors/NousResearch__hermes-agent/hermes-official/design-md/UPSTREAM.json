@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/creative/design-md",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "21ec36330a141e34358cce063b97dacdf404fda80d1cd9ea66509a26f07f44c3"
-}

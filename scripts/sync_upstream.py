@@ -30,6 +30,8 @@ from pathlib import Path, PurePosixPath
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from skillfmt import normalise_domain  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
 SKIP_BLOBS = (".github/", "node_modules/", "__pycache__/", ".git/")
@@ -128,10 +130,11 @@ def sync_source(gh: Gh, cfg: dict, *, force: bool, dry_run: bool) -> dict:
         if not _included(skill_name, cfg):
             skipped += 1
             continue
-        # vendors 的 category 固定为来源 slug：与自有技能命名空间隔离，identifier 不会撞车
-        category = cfg.get("category") or slug
-
-        target = vendor_root / category / skill_name
+        # 领域：category_map 覆盖 > 上游目录名（归一）> 来源默认
+        subdir = PurePosixPath(skill_dir).parent.name if skill_dir and "/" in skill_dir else ""
+        domain = ((cfg.get("category_map") or {}).get(skill_name)
+                  or normalise_domain(subdir or cfg.get("category") or "other"))
+        target = vendor_root / domain / skill_name
         upstream_file = target / "UPSTREAM.json"
         if upstream_file.is_file() and not force and not dry_run:
             try:
@@ -184,7 +187,10 @@ def sync_source(gh: Gh, cfg: dict, *, force: bool, dry_run: bool) -> dict:
 
         manifest = {
             "repo": repo,
+            "slug": slug,
             "path": skill_dir,
+            "domain": domain,
+            "upstream_dir": subdir,
             "commit": commit_sha,
             "license": cfg.get("license", ""),
             "trust_level": cfg.get("trust_level", "community"),

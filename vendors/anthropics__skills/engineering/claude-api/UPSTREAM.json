@@ -1,0 +1,11 @@
+{
+ "repo": "anthropics/skills",
+ "slug": "anthropic-skills",
+ "path": "skills/claude-api",
+ "domain": "engineering",
+ "upstream_dir": "skills",
+ "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+ "license": "MIT",
+ "trust_level": "community",
+ "origin_sha256": "5aeda9c0cd3d43964a97e9f8e2e7830c7a9b88119cbc233513e849e00ecbf51d"
+}

@@ -1,8 +1,0 @@
-{
- "repo": "anthropics/skills",
- "path": "skills/doc-coauthoring",
- "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
- "license": "MIT",
- "trust_level": "community",
- "origin_sha256": "960d2aa7fa7307c4dad4d9d368c9f041df595023897cb122bb16aff56f30e3df"
-}

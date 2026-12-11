@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/finance/stocks",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "05d5c57bdec999df8a71420f8c3c2c7361cb5c775952f1bda5586592aced388f"
-}

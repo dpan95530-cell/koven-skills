@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "9bd85938a9bd7a45d57953aed6aa71b5c036e3d9d07fec9f9a21b5f62d9bddef"
-}

@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/creative/system-atlas",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "9436364ad5eddd6bf66f515a97a0f1b23ba614e0e420c0f19427fffa57d65281"
+}

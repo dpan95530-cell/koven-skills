@@ -21,6 +21,7 @@
 7. **不写真实密钥**，只用 `<YOUR_TOKEN>` 之类占位符。CI 会按正则拦 AWS/GitHub/OpenAI/Slack/Telegram/私钥。
 8. **引用即存在。** 正文写 `references/x.md` 就必须有那个文件，否则 `E008`。
 9. **一个技能 ≤200 文件 / ≤5MB / 单文件 ≤1MB**；正文 ≤2000 行，超出拆 `references/`。
+10. **`category` 只能是领域**（`docs/TAXONOMY.md` 的封闭集合）。来源写 `source`/`uid`，不要把来源名塞进 `category`。
 
 ## 提交格式
 

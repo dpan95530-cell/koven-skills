@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/productivity/decision-questionnaire",
+ "domain": "productivity",
+ "upstream_dir": "productivity",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "4891a0c9355d3b7a01d7a7ac5d98c306e0c96fc2601b35a84564c427fc9610b1"
+}

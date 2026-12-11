@@ -27,9 +27,10 @@ from skillfmt import (  # noqa: E402
 )
 
 ROOT = Path(__file__).resolve().parent.parent
-INDEX_VERSION = 2
+INDEX_VERSION = 3
 
-SKILL_SLIM = ("kind", "name", "description", "identifier", "category", "tags", "path", "source", "trust_level")
+SKILL_SLIM = ("kind", "name", "description", "uid", "identifier", "category", "tags",
+              "path", "source", "trust_level")
 PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors", "trust_level")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")

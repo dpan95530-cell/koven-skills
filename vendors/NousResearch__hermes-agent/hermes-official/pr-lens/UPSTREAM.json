@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/software-development/pr-lens",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "17bd6e936ab01ab186320db44d2af00f12065047e4637bc57926a0abcbf58333"
-}

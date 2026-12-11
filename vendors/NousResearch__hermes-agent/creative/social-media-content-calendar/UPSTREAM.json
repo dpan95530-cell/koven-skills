@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/creative/social-media-content-calendar",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "37258d2ba1736e8d7ef1e4eaab2fbf3c93b241c9850a3e2327740f4e6cc5bd87"
+}

@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/research/llm-wiki",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "1b9ac3e3a245f03ee1ecf6d7526340a97c97a247831936bb0c3a38dcceb40387"
-}

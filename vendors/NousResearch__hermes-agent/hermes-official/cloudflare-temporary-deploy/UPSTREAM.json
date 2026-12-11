@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/web-development/cloudflare-temporary-deploy",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "f5ae0650acce6d120517f91082317c216c25f96a6e68980620a01ec844191d95"
-}

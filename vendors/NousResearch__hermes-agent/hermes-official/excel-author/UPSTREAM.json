@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/finance/excel-author",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "4d54662907a664aad211ac6d57a0adce1cdba918591e5e635f8ed5c319ec8a59"
-}

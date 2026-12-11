@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/web-development/har-derived-api-client",
+ "domain": "web",
+ "upstream_dir": "web-development",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "b3e237bd57c729f2d0ef30b8f6cd9dd0ed1082071454b733fe9fdeb4d8c01c57"
+}

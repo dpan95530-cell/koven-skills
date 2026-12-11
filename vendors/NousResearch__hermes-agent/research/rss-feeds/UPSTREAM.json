@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/research/rss-feeds",
+ "domain": "research",
+ "upstream_dir": "research",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "7922b6eaf9cc71913a617ab60ccdbf31c1f684d620021d936a328c97ef611650"
+}

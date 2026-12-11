@@ -1,8 +1,0 @@
-{
- "repo": "anthropics/skills",
- "path": "skills/docx",
- "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
- "license": "MIT",
- "trust_level": "community",
- "origin_sha256": "e687148a9f9e6a56fb71b4b0552e99175cdcc629d8de4cdabd2de37b560e18bb"
-}

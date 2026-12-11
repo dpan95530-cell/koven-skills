@@ -1,0 +1,11 @@
+{
+ "repo": "anthropics/skills",
+ "slug": "anthropic-skills",
+ "path": "skills/web-artifacts-builder",
+ "domain": "web",
+ "upstream_dir": "skills",
+ "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+ "license": "MIT",
+ "trust_level": "community",
+ "origin_sha256": "0607ab35a7660c9ea4c029a8683585de7bad3a4f8b1c0c5eee5bab135540f3ac"
+}

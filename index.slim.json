@@ -1,7 +1,7 @@
 {
- "schema_version": 2,
- "generated_at": "2026-12-11T05:24:26Z",
- "commit": "394007ae95e4",
+ "schema_version": 3,
+ "generated_at": "2026-12-11T05:27:44Z",
+ "commit": "8770b0e86209",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -11,165 +11,67 @@
  "skill_count": 105,
  "skills": [
   {
-   "kind": "",
-   "name": "algorithmic-art",
-   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
-   "identifier": "anthropic-skills/algorithmic-art",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/algorithmic-art",
-   "source": "vendor:anthropics/skills",
+   "kind": "skill",
+   "name": "agent-merge-conflict-arbiter",
+   "description": "Neutral arbiter for merge conflicts between two agents.",
+   "uid": "hermes-official/agents/agent-merge-conflict-arbiter",
+   "identifier": "agents/agent-merge-conflict-arbiter",
+   "category": "agents",
+   "tags": [
+    "Multi-Agent",
+    "Git",
+    "Merge-Conflict",
+    "Kanban",
+    "Arbitration"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/agent-merge-conflict-arbiter",
+   "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
-   "name": "brand-guidelines",
-   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-   "identifier": "anthropic-skills/brand-guidelines",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/brand-guidelines",
-   "source": "vendor:anthropics/skills",
+   "kind": "skill",
+   "name": "antigravity-cli",
+   "description": "Operate the Antigravity CLI (agy): plugins, auth, sandbox.",
+   "uid": "hermes-official/agents/antigravity-cli",
+   "identifier": "agents/antigravity-cli",
+   "category": "agents",
+   "tags": [
+    "Coding-Agent",
+    "Antigravity",
+    "CLI",
+    "Auth",
+    "Plugins",
+    "Sandbox"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/antigravity-cli",
+   "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
-   "name": "claude-api",
-   "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
-   "identifier": "anthropic-skills/claude-api",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/claude-api",
-   "source": "vendor:anthropics/skills",
+   "kind": "skill",
+   "name": "blackbox",
+   "description": "Delegate coding tasks to the Blackbox AI multi-model CLI.",
+   "uid": "hermes-official/agents/blackbox",
+   "identifier": "agents/blackbox",
+   "category": "agents",
+   "tags": [
+    "Coding-Agent",
+    "Blackbox",
+    "Multi-Agent",
+    "Judge",
+    "Multi-Model"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/blackbox",
+   "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
-   "name": "doc-coauthoring",
-   "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
-   "identifier": "anthropic-skills/doc-coauthoring",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/doc-coauthoring",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "docx",
-   "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
-   "identifier": "anthropic-skills/docx",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/docx",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "frontend-design",
-   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
-   "identifier": "anthropic-skills/frontend-design",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/frontend-design",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "mcp-builder",
-   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
-   "identifier": "anthropic-skills/mcp-builder",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/mcp-builder",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pdf",
-   "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-   "identifier": "anthropic-skills/pdf",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/pdf",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pptx",
-   "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
-   "identifier": "anthropic-skills/pptx",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/pptx",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "skill-creator",
-   "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
-   "identifier": "anthropic-skills/skill-creator",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/skill-creator",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "theme-factory",
-   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-   "identifier": "anthropic-skills/theme-factory",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/theme-factory",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "web-artifacts-builder",
-   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
-   "identifier": "anthropic-skills/web-artifacts-builder",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/web-artifacts-builder",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "webapp-testing",
-   "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-   "identifier": "anthropic-skills/webapp-testing",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/webapp-testing",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "xlsx",
-   "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
-   "identifier": "anthropic-skills/xlsx",
-   "category": "anthropic-skills",
-   "tags": [],
-   "path": "vendors/anthropics__skills/anthropic-skills/xlsx",
-   "source": "vendor:anthropics/skills",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
+   "kind": "skill",
    "name": "dynamic-workflow",
    "description": "Plan-in-code fan-outs, adversarial verification, waves.",
-   "identifier": "autonomous-ai-agents/dynamic-workflow",
-   "category": "autonomous-ai-agents",
+   "uid": "hermes-official/agents/dynamic-workflow",
+   "identifier": "agents/dynamic-workflow",
+   "category": "agents",
    "tags": [
     "orchestration",
     "fan-out",
@@ -181,16 +83,1807 @@
     "research",
     "campaign"
    ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/dynamic-workflow",
+   "path": "vendors/NousResearch__hermes-agent/agents/dynamic-workflow",
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
+   "kind": "skill",
+   "name": "grok",
+   "description": "Delegate coding to xAI Grok Build CLI (features, PRs).",
+   "uid": "hermes-official/agents/grok",
+   "identifier": "agents/grok",
+   "category": "agents",
+   "tags": [
+    "Coding-Agent",
+    "Grok",
+    "xAI",
+    "Code-Review",
+    "Refactoring",
+    "Automation"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/grok",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "opencode",
+   "description": "Delegate coding to OpenCode CLI (features, PR review).",
+   "uid": "hermes-official/agents/opencode",
+   "identifier": "agents/opencode",
+   "category": "agents",
+   "tags": [
+    "Coding-Agent",
+    "OpenCode",
+    "Autonomous",
+    "Refactoring",
+    "Code-Review"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/opencode",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "openhands",
+   "description": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
+   "uid": "hermes-official/agents/openhands",
+   "identifier": "agents/openhands",
+   "category": "agents",
+   "tags": [
+    "Coding-Agent",
+    "OpenHands",
+    "Model-Agnostic",
+    "LiteLLM"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/agents/openhands",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "one-three-one-rule",
+   "description": "1-3-1 decision briefs: problem, three options, one pick.",
+   "uid": "hermes-official/communication/one-three-one-rule",
+   "identifier": "communication/one-three-one-rule",
+   "category": "communication",
+   "tags": [
+    "communication",
+    "decision-making",
+    "proposals",
+    "trade-offs"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/communication/one-three-one-rule",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "ai-presenter-video",
+   "description": "Make a verified AI presenter video from script + image.",
+   "uid": "hermes-official/creative/ai-presenter-video",
+   "identifier": "creative/ai-presenter-video",
+   "category": "creative",
+   "tags": [
+    "video",
+    "presenter",
+    "avatar",
+    "lipsync",
+    "tts",
+    "captions",
+    "creative"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/ai-presenter-video",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "algorithmic-art",
+   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+   "uid": "anthropic-skills/creative/algorithmic-art",
+   "identifier": "creative/algorithmic-art",
+   "category": "creative",
+   "tags": [],
+   "path": "vendors/anthropics__skills/creative/algorithmic-art",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "archify",
+   "description": "Validated interactive HTML diagrams, upstream-maintained.",
+   "uid": "hermes-official/creative/archify",
+   "identifier": "creative/archify",
+   "category": "creative",
+   "tags": [
+    "diagram",
+    "architecture",
+    "workflow",
+    "sequence",
+    "dataflow",
+    "state-machine",
+    "mermaid",
+    "html",
+    "svg"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/archify",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "ascii-art",
+   "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
+   "uid": "hermes-official/creative/ascii-art",
+   "identifier": "creative/ascii-art",
+   "category": "creative",
+   "tags": [
+    "ASCII",
+    "Art",
+    "Banners",
+    "Creative",
+    "Unicode",
+    "Text-Art",
+    "pyfiglet",
+    "figlet",
+    "cowsay",
+    "boxes"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/ascii-art",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "auteur",
+   "description": "Design and build cinematic, award-level web pages.",
+   "uid": "hermes-official/creative/auteur",
+   "identifier": "creative/auteur",
+   "category": "creative",
+   "tags": [
+    "web-design",
+    "cinematic",
+    "scroll-animation",
+    "design-system",
+    "anti-slop",
+    "frontend"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/auteur",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "baoyu-article-illustrator",
+   "description": "Article illustrations: type × style × palette consistency.",
+   "uid": "hermes-official/creative/baoyu-article-illustrator",
+   "identifier": "creative/baoyu-article-illustrator",
+   "category": "creative",
+   "tags": [
+    "article-illustration",
+    "creative",
+    "image-generation"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/baoyu-article-illustrator",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "baoyu-comic",
+   "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
+   "uid": "hermes-official/creative/baoyu-comic",
+   "identifier": "creative/baoyu-comic",
+   "category": "creative",
+   "tags": [
+    "comic",
+    "knowledge-comic",
+    "creative",
+    "image-generation"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/baoyu-comic",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "brag",
+   "description": "Project launch video via Hyperframes, upstream-maintained.",
+   "uid": "hermes-official/creative/brag",
+   "identifier": "creative/brag",
+   "category": "creative",
+   "tags": [
+    "video",
+    "launch-video",
+    "marketing",
+    "hyperframes",
+    "motion-graphics",
+    "share-copy"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/brag",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "concept-diagrams",
+   "description": "Generate flat, minimal educational SVG visuals as HTML.",
+   "uid": "hermes-official/creative/concept-diagrams",
+   "identifier": "creative/concept-diagrams",
+   "category": "creative",
+   "tags": [
+    "diagrams",
+    "svg",
+    "visualization",
+    "education",
+    "physics",
+    "chemistry",
+    "engineering"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/concept-diagrams",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "creative-ideation",
+   "description": "Generate ideas via named methods from creative practice.",
+   "uid": "hermes-official/creative/creative-ideation",
+   "identifier": "creative/creative-ideation",
+   "category": "creative",
+   "tags": [
+    "Creative",
+    "Ideation",
+    "Brainstorming",
+    "Methods",
+    "Inspiration"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/creative-ideation",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "design-md",
+   "description": "Author/validate/export Google's DESIGN.md token spec files.",
+   "uid": "hermes-official/creative/design-md",
+   "identifier": "creative/design-md",
+   "category": "creative",
+   "tags": [
+    "design",
+    "design-system",
+    "tokens",
+    "ui",
+    "accessibility",
+    "wcag",
+    "tailwind",
+    "dtcg",
+    "google"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/design-md",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "draw-your-font",
+   "description": "Turn a handwriting photo into an installable TTF font.",
+   "uid": "hermes-official/creative/draw-your-font",
+   "identifier": "creative/draw-your-font",
+   "category": "creative",
+   "tags": [
+    "font",
+    "handwriting",
+    "typography",
+    "ttf",
+    "woff",
+    "vision",
+    "creative"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/draw-your-font",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "excalidraw",
+   "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+   "uid": "hermes-official/creative/excalidraw",
+   "identifier": "creative/excalidraw",
+   "category": "creative",
+   "tags": [
+    "Excalidraw",
+    "Diagrams",
+    "Flowcharts",
+    "Architecture",
+    "Visualization",
+    "JSON"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/excalidraw",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "hyperframes",
+   "description": "Render MP4/WebM videos from HTML compositions.",
+   "uid": "hermes-official/creative/hyperframes",
+   "identifier": "creative/hyperframes",
+   "category": "creative",
+   "tags": [
+    "creative",
+    "video",
+    "animation",
+    "html",
+    "gsap",
+    "motion-graphics"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/hyperframes",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "impeccable",
+   "description": "Frontend design guidance, upstream-maintained (impeccable).",
+   "uid": "hermes-official/creative/impeccable",
+   "identifier": "creative/impeccable",
+   "category": "creative",
+   "tags": [
+    "design",
+    "frontend",
+    "ui",
+    "ux",
+    "web-design",
+    "anti-slop"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/impeccable",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "ip-as-logo",
+   "description": "Design minimal cute IP mascot marks readable at 32px.",
+   "uid": "hermes-official/creative/ip-as-logo",
+   "identifier": "creative/ip-as-logo",
+   "category": "creative",
+   "tags": [
+    "logo",
+    "mascot",
+    "branding",
+    "ip-character",
+    "image-generation",
+    "creative"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/ip-as-logo",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "kanban-video-orchestrator",
+   "description": "Plan and run multi-agent video production pipelines.",
+   "uid": "hermes-official/creative/kanban-video-orchestrator",
+   "identifier": "creative/kanban-video-orchestrator",
+   "category": "creative",
+   "tags": [
+    "video",
+    "kanban",
+    "multi-agent",
+    "orchestration",
+    "production-pipeline"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/kanban-video-orchestrator",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "meme-generation",
+   "description": "Create meme PNGs from templates with Pillow text overlay.",
+   "uid": "hermes-official/creative/meme-generation",
+   "identifier": "creative/meme-generation",
+   "category": "creative",
+   "tags": [
+    "creative",
+    "memes",
+    "humor",
+    "images"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/meme-generation",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "mono-color",
+   "description": "Generate one- or two-ink editorial print poster images.",
+   "uid": "hermes-official/creative/mono-color",
+   "identifier": "creative/mono-color",
+   "category": "creative",
+   "tags": [
+    "design",
+    "poster",
+    "print",
+    "duotone",
+    "risograph",
+    "editorial",
+    "image-generation"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/mono-color",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pixel-art",
+   "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
+   "uid": "hermes-official/creative/pixel-art",
+   "identifier": "creative/pixel-art",
+   "category": "creative",
+   "tags": [
+    "creative",
+    "pixel-art",
+    "arcade",
+    "snes",
+    "nes",
+    "gameboy",
+    "retro",
+    "image",
+    "video"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/pixel-art",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pretext",
+   "description": "Build creative browser demos with DOM-free text layout.",
+   "uid": "hermes-official/creative/pretext",
+   "identifier": "creative/pretext",
+   "category": "creative",
+   "tags": [
+    "creative-coding",
+    "typography",
+    "pretext",
+    "ascii-art",
+    "canvas",
+    "generative",
+    "text-layout",
+    "kinetic-typography"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/pretext",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "simple-english",
+   "description": "Rewrite text to ASD-STE100 Simplified Technical English.",
+   "uid": "hermes-official/creative/simple-english",
+   "identifier": "creative/simple-english",
+   "category": "creative",
+   "tags": [
+    "writing",
+    "documentation",
+    "ste",
+    "asd-ste100",
+    "technical-writing",
+    "editing",
+    "anti-ai-slop"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/simple-english",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "sketch",
+   "description": "Throwaway HTML mockups: 2-3 design variants to compare.",
+   "uid": "hermes-official/creative/sketch",
+   "identifier": "creative/sketch",
+   "category": "creative",
+   "tags": [
+    "sketch",
+    "mockup",
+    "design",
+    "ui",
+    "prototype",
+    "html",
+    "variants",
+    "exploration",
+    "wireframe",
+    "comparison"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/sketch",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "social-media-content-calendar",
+   "description": "Plan multi-platform social campaigns: briefs to posting.",
+   "uid": "hermes-official/creative/social-media-content-calendar",
+   "identifier": "creative/social-media-content-calendar",
+   "category": "creative",
+   "tags": [
+    "Social-Media",
+    "Content-Calendar",
+    "Campaigns",
+    "Publishing"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/social-media-content-calendar",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "system-atlas",
+   "description": "Build explorable isometric architecture atlases as HTML.",
+   "uid": "hermes-official/creative/system-atlas",
+   "identifier": "creative/system-atlas",
+   "category": "creative",
+   "tags": [
+    "architecture",
+    "diagrams",
+    "isometric",
+    "documentation"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/system-atlas",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "tldraw-offline",
+   "description": "Drive and script tldraw offline canvases with an agent.",
+   "uid": "hermes-official/creative/tldraw-offline",
+   "identifier": "creative/tldraw-offline",
+   "category": "creative",
+   "tags": [
+    "tldraw",
+    "canvas",
+    "whiteboard",
+    "document-script",
+    "diagramming"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/tldraw-offline",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "jupyter-notebook",
+   "description": "Iterative Python via live Jupyter kernel (hamelnb).",
+   "uid": "hermes-official/data/jupyter-notebook",
+   "identifier": "data/jupyter-notebook",
+   "category": "data",
+   "tags": [
+    "jupyter",
+    "notebook",
+    "repl",
+    "data-science",
+    "exploration",
+    "iterative"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/data/jupyter-notebook",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "brand-guidelines",
+   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+   "uid": "anthropic-skills/design/brand-guidelines",
+   "identifier": "design/brand-guidelines",
+   "category": "design",
+   "tags": [],
+   "path": "vendors/anthropics__skills/design/brand-guidelines",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "frontend-design",
+   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+   "uid": "anthropic-skills/design/frontend-design",
+   "identifier": "design/frontend-design",
+   "category": "design",
+   "tags": [],
+   "path": "vendors/anthropics__skills/design/frontend-design",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "theme-factory",
+   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+   "uid": "anthropic-skills/design/theme-factory",
+   "identifier": "design/theme-factory",
+   "category": "design",
+   "tags": [],
+   "path": "vendors/anthropics__skills/design/theme-factory",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "docker-management",
+   "description": "Manage Docker containers, images, volumes, and Compose.",
+   "uid": "hermes-official/devops/docker-management",
+   "identifier": "devops/docker-management",
+   "category": "devops",
+   "tags": [
+    "docker",
+    "containers",
+    "devops",
+    "infrastructure",
+    "compose",
+    "images",
+    "volumes",
+    "networks",
+    "debugging"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/devops/docker-management",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pinggy-tunnel",
+   "description": "Zero-install localhost tunnels over SSH via Pinggy.",
+   "uid": "hermes-official/devops/pinggy-tunnel",
+   "identifier": "devops/pinggy-tunnel",
+   "category": "devops",
+   "tags": [
+    "Pinggy",
+    "Tunnel",
+    "Networking",
+    "SSH",
+    "Webhook",
+    "Localhost"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/devops/pinggy-tunnel",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "setup-wizard-generator",
+   "description": "Generate a bash wizard guiding a human through manual setup.",
+   "uid": "hermes-official/devops/setup-wizard-generator",
+   "identifier": "devops/setup-wizard-generator",
+   "category": "devops",
+   "tags": [
+    "wizard",
+    "setup",
+    "onboarding",
+    "credentials",
+    "secrets",
+    "migration",
+    "bash",
+    "human-in-the-loop"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/devops/setup-wizard-generator",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "watchers",
+   "description": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
+   "uid": "hermes-official/devops/watchers",
+   "identifier": "devops/watchers",
+   "category": "devops",
+   "tags": [
+    "cron",
+    "polling",
+    "rss",
+    "github",
+    "http",
+    "automation",
+    "monitoring"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/devops/watchers",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "doc-coauthoring",
+   "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+   "uid": "anthropic-skills/documents/doc-coauthoring",
+   "identifier": "documents/doc-coauthoring",
+   "category": "documents",
+   "tags": [],
+   "path": "vendors/anthropics__skills/documents/doc-coauthoring",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "docx",
+   "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+   "uid": "anthropic-skills/documents/docx",
+   "identifier": "documents/docx",
+   "category": "documents",
+   "tags": [],
+   "path": "vendors/anthropics__skills/documents/docx",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pdf",
+   "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+   "uid": "anthropic-skills/documents/pdf",
+   "identifier": "documents/pdf",
+   "category": "documents",
+   "tags": [],
+   "path": "vendors/anthropics__skills/documents/pdf",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pptx",
+   "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+   "uid": "anthropic-skills/documents/pptx",
+   "identifier": "documents/pptx",
+   "category": "documents",
+   "tags": [],
+   "path": "vendors/anthropics__skills/documents/pptx",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "xlsx",
+   "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+   "uid": "anthropic-skills/documents/xlsx",
+   "identifier": "documents/xlsx",
+   "category": "documents",
+   "tags": [],
+   "path": "vendors/anthropics__skills/documents/xlsx",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "agentmail",
+   "description": "Use when an agent needs AgentMail CLI email inboxes.",
+   "uid": "hermes-official/email/agentmail",
+   "identifier": "email/agentmail",
+   "category": "email",
+   "tags": [
+    "Email",
+    "CLI",
+    "AgentMail",
+    "Communication"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/email/agentmail",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "ast-grep",
+   "description": "AST-aware structural code search and rewrite via ast-grep.",
+   "uid": "hermes-official/engineering/ast-grep",
+   "identifier": "engineering/ast-grep",
+   "category": "engineering",
+   "tags": [
+    "ast",
+    "codemod",
+    "refactoring",
+    "structural-search",
+    "code-search",
+    "rewrite",
+    "tree-sitter"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/ast-grep",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "claude-api",
+   "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
+   "uid": "anthropic-skills/engineering/claude-api",
+   "identifier": "engineering/claude-api",
+   "category": "engineering",
+   "tags": [],
+   "path": "vendors/anthropics__skills/engineering/claude-api",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "code-wiki",
+   "description": "Generate wiki docs + Mermaid diagrams for any codebase.",
+   "uid": "hermes-official/engineering/code-wiki",
+   "identifier": "engineering/code-wiki",
+   "category": "engineering",
+   "tags": [
+    "Documentation",
+    "Mermaid",
+    "Architecture",
+    "Diagrams",
+    "Wiki",
+    "Code-Analysis"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/code-wiki",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "fastmcp",
+   "description": "Build, test, and deploy Python MCP servers.",
+   "uid": "hermes-official/engineering/fastmcp",
+   "identifier": "engineering/fastmcp",
+   "category": "engineering",
+   "tags": [
+    "MCP",
+    "FastMCP",
+    "Python",
+    "Tools",
+    "Resources",
+    "Prompts",
+    "Deployment"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/fastmcp",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "grill-me",
+   "description": "Adversarial plan interview before implementation.",
+   "uid": "hermes-official/engineering/grill-me",
+   "identifier": "engineering/grill-me",
+   "category": "engineering",
+   "tags": [
+    "planning",
+    "adversarial",
+    "interview",
+    "decision-tree",
+    "pre-implementation",
+    "review",
+    "alignment"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/grill-me",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "mcp-builder",
+   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+   "uid": "anthropic-skills/engineering/mcp-builder",
+   "identifier": "engineering/mcp-builder",
+   "category": "engineering",
+   "tags": [],
+   "path": "vendors/anthropics__skills/engineering/mcp-builder",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "mcporter",
+   "description": "List, auth, and call MCP servers/tools from the terminal.",
+   "uid": "hermes-official/engineering/mcporter",
+   "identifier": "engineering/mcporter",
+   "category": "engineering",
+   "tags": [
+    "MCP",
+    "Tools",
+    "API",
+    "Integrations",
+    "Interop"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/mcporter",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "node-inspect-debugger",
+   "description": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
+   "uid": "hermes-official/engineering/node-inspect-debugger",
+   "identifier": "engineering/node-inspect-debugger",
+   "category": "engineering",
+   "tags": [
+    "debugging",
+    "nodejs",
+    "node-inspect",
+    "cdp",
+    "breakpoints",
+    "ui-tui"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/node-inspect-debugger",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pr-lens",
+   "description": "Draw code changes as animated architecture/data-flow SVGs.",
+   "uid": "hermes-official/engineering/pr-lens",
+   "identifier": "engineering/pr-lens",
+   "category": "engineering",
+   "tags": [
+    "diagrams",
+    "pull-requests",
+    "code-review",
+    "svg"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/pr-lens",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "python-debugpy",
+   "description": "Debug Python: pdb REPL + debugpy remote (DAP).",
+   "uid": "hermes-official/engineering/python-debugpy",
+   "identifier": "engineering/python-debugpy",
+   "category": "engineering",
+   "tags": [
+    "debugging",
+    "python",
+    "pdb",
+    "debugpy",
+    "breakpoints",
+    "dap",
+    "post-mortem"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/python-debugpy",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "rest-graphql-debug",
+   "description": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
+   "uid": "hermes-official/engineering/rest-graphql-debug",
+   "identifier": "engineering/rest-graphql-debug",
+   "category": "engineering",
+   "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "http",
+    "debugging",
+    "testing",
+    "curl",
+    "integration"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/rest-graphql-debug",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "subagent-driven-development",
+   "description": "Execute plans via delegate_task subagents (2-stage review).",
+   "uid": "hermes-official/engineering/subagent-driven-development",
+   "identifier": "engineering/subagent-driven-development",
+   "category": "engineering",
+   "tags": [
+    "delegation",
+    "subagent",
+    "implementation",
+    "workflow",
+    "parallel"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/engineering/subagent-driven-development",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "3-statement-model",
+   "description": "Build integrated IS/BS/CF financial workbooks in Excel.",
+   "uid": "hermes-official/finance/3-statement-model",
+   "identifier": "finance/3-statement-model",
+   "category": "finance",
+   "tags": [
+    "finance",
+    "three-statement",
+    "income-statement",
+    "balance-sheet",
+    "cash-flow",
+    "excel",
+    "openpyxl",
+    "modeling"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/3-statement-model",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "comps-analysis",
+   "description": "Build comparable-company valuation workbooks in Excel.",
+   "uid": "hermes-official/finance/comps-analysis",
+   "identifier": "finance/comps-analysis",
+   "category": "finance",
+   "tags": [
+    "finance",
+    "valuation",
+    "comps",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/comps-analysis",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "dcf-model",
+   "description": "Build discounted cash flow valuation workbooks in Excel.",
+   "uid": "hermes-official/finance/dcf-model",
+   "identifier": "finance/dcf-model",
+   "category": "finance",
+   "tags": [
+    "finance",
+    "valuation",
+    "dcf",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/dcf-model",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "excel-author",
+   "description": "Build auditable financial workbooks headless via openpyxl.",
+   "uid": "hermes-official/finance/excel-author",
+   "identifier": "finance/excel-author",
+   "category": "finance",
+   "tags": [
+    "excel",
+    "openpyxl",
+    "finance",
+    "spreadsheet",
+    "modeling"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/excel-author",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "lbo-model",
+   "description": "Build leveraged buyout workbooks with IRR/MOIC in Excel.",
+   "uid": "hermes-official/finance/lbo-model",
+   "identifier": "finance/lbo-model",
+   "category": "finance",
+   "tags": [
+    "finance",
+    "valuation",
+    "lbo",
+    "private-equity",
+    "excel",
+    "openpyxl",
+    "modeling"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/lbo-model",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "merger-model",
+   "description": "Build M&A accretion/dilution workbooks in Excel.",
+   "uid": "hermes-official/finance/merger-model",
+   "identifier": "finance/merger-model",
+   "category": "finance",
+   "tags": [
+    "finance",
+    "m-and-a",
+    "merger",
+    "accretion-dilution",
+    "excel",
+    "openpyxl",
+    "modeling",
+    "investment-banking"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/merger-model",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "polymarket",
+   "description": "Query Polymarket: markets, prices, orderbooks, history.",
+   "uid": "hermes-official/finance/polymarket",
+   "identifier": "finance/polymarket",
+   "category": "finance",
+   "tags": [
+    "polymarket",
+    "prediction-markets",
+    "market-data",
+    "trading"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/polymarket",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "pptx-author",
+   "description": "Build PowerPoint decks headless with python-pptx.",
+   "uid": "hermes-official/finance/pptx-author",
+   "identifier": "finance/pptx-author",
+   "category": "finance",
+   "tags": [
+    "powerpoint",
+    "pptx",
+    "python-pptx",
+    "presentation",
+    "finance"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/pptx-author",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "stocks",
+   "description": "Stock quotes, history, search, compare, crypto via Yahoo.",
+   "uid": "hermes-official/finance/stocks",
+   "identifier": "finance/stocks",
+   "category": "finance",
+   "tags": [
+    "Stocks",
+    "Finance",
+    "Market",
+    "Crypto",
+    "Investing"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/finance/stocks",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "fitness-nutrition",
+   "description": "Workout planning, macros, and body metrics via wger/USDA.",
+   "uid": "hermes-official/health/fitness-nutrition",
+   "identifier": "health/fitness-nutrition",
+   "category": "health",
+   "tags": [
+    "health",
+    "fitness",
+    "nutrition",
+    "gym",
+    "workout",
+    "diet",
+    "exercise"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/health/fitness-nutrition",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "gif-search",
+   "description": "Search/download GIFs from Tenor via curl + jq.",
+   "uid": "hermes-official/media/gif-search",
+   "identifier": "media/gif-search",
+   "category": "media",
+   "tags": [
+    "GIF",
+    "Media",
+    "Search",
+    "Tenor",
+    "API"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/media/gif-search",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "songsee",
+   "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
+   "uid": "hermes-official/media/songsee",
+   "identifier": "media/songsee",
+   "category": "media",
+   "tags": [
+    "Audio",
+    "Visualization",
+    "Spectrogram",
+    "Music",
+    "Analysis"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/media/songsee",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "repo-maintenance",
+   "description": "Operate koven-skills: sync upstream, validate, rebuild index, publish.",
+   "uid": "koven/meta/repo-maintenance",
+   "identifier": "meta/repo-maintenance",
+   "category": "meta",
+   "tags": [
+    "skills",
+    "ops",
+    "sync",
+    "upstream",
+    "index",
+    "ci",
+    "release",
+    "vendoring"
+   ],
+   "path": "skills/meta/repo-maintenance",
+   "source": "koven",
+   "trust_level": "trusted"
+  },
+  {
+   "kind": "skill",
+   "name": "skill-authoring",
+   "description": "Write or update a skill in koven-skills: layout, frontmatter, validation.",
+   "uid": "koven/meta/skill-authoring",
+   "identifier": "meta/skill-authoring",
+   "category": "meta",
+   "tags": [
+    "skills",
+    "authoring",
+    "frontmatter",
+    "skill-md",
+    "repo",
+    "ci",
+    "index"
+   ],
+   "path": "skills/meta/skill-authoring",
+   "source": "koven",
+   "trust_level": "trusted"
+  },
+  {
+   "kind": "skill",
+   "name": "skill-creator",
+   "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+   "uid": "anthropic-skills/meta/skill-creator",
+   "identifier": "meta/skill-creator",
+   "category": "meta",
+   "tags": [],
+   "path": "vendors/anthropics__skills/meta/skill-creator",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "stripe-link-cli",
+   "description": "Agent payments via Stripe Link — cards, SPT, approvals.",
+   "uid": "hermes-official/payments/stripe-link-cli",
+   "identifier": "payments/stripe-link-cli",
+   "category": "payments",
+   "tags": [
+    "Payments",
+    "Stripe",
+    "Link",
+    "Checkout",
+    "MPP"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/payments/stripe-link-cli",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "stripe-projects",
+   "description": "Provision SaaS services + sync creds via Stripe Projects.",
+   "uid": "hermes-official/payments/stripe-projects",
+   "identifier": "payments/stripe-projects",
+   "category": "payments",
+   "tags": [
+    "Payments",
+    "Stripe",
+    "Projects",
+    "Provisioning",
+    "Infrastructure"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/payments/stripe-projects",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "canvas",
+   "description": "Fetch Canvas LMS courses and assignments via API token.",
+   "uid": "hermes-official/productivity/canvas",
+   "identifier": "productivity/canvas",
+   "category": "productivity",
+   "tags": [
+    "Canvas",
+    "LMS",
+    "Education",
+    "Courses",
+    "Assignments"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/productivity/canvas",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "decision-questionnaire",
+   "description": "Turn an unanswerable decision into a questionnaire doc.",
+   "uid": "hermes-official/productivity/decision-questionnaire",
+   "identifier": "productivity/decision-questionnaire",
+   "category": "productivity",
+   "tags": [
+    "questionnaire",
+    "decision",
+    "async",
+    "stakeholder",
+    "discovery",
+    "communication"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/productivity/decision-questionnaire",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "here-now",
+   "description": "Publish sites to {slug}.here.now and store files in Drives.",
+   "uid": "hermes-official/productivity/here-now",
+   "identifier": "productivity/here-now",
+   "category": "productivity",
+   "tags": [
+    "here.now",
+    "herenow",
+    "publish",
+    "deploy",
+    "hosting",
+    "static-site",
+    "web",
+    "share",
+    "URL",
+    "drive",
+    "storage"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/productivity/here-now",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "live-dashboard",
+   "description": "Build self-updating dashboards from live sources.",
+   "uid": "hermes-official/productivity/live-dashboard",
+   "identifier": "productivity/live-dashboard",
+   "category": "productivity",
+   "tags": [
+    "dashboards",
+    "monitoring",
+    "status",
+    "automation",
+    "reporting"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/productivity/live-dashboard",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "siyuan",
+   "description": "Query and edit a SiYuan knowledge base via its API.",
+   "uid": "hermes-official/productivity/siyuan",
+   "identifier": "productivity/siyuan",
+   "category": "productivity",
+   "tags": [
+    "SiYuan",
+    "Notes",
+    "Knowledge Base",
+    "PKM",
+    "API"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/productivity/siyuan",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "blogwatcher",
+   "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
+   "uid": "hermes-official/research/blogwatcher",
+   "identifier": "research/blogwatcher",
+   "category": "research",
+   "tags": [
+    "RSS",
+    "Blogs",
+    "Feed-Reader",
+    "Monitoring"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/blogwatcher",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "domain-intel",
+   "description": "Passive recon of subdomains, SSL certs, WHOIS, and DNS.",
+   "uid": "hermes-official/research/domain-intel",
+   "identifier": "research/domain-intel",
+   "category": "research",
+   "tags": [
+    "Domains",
+    "OSINT",
+    "DNS",
+    "Research"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/domain-intel",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "gitnexus-explorer",
+   "description": "Serve an interactive codebase knowledge graph web UI.",
+   "uid": "hermes-official/research/gitnexus-explorer",
+   "identifier": "research/gitnexus-explorer",
+   "category": "research",
+   "tags": [
+    "gitnexus",
+    "code-intelligence",
+    "knowledge-graph",
+    "visualization"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/gitnexus-explorer",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "llm-wiki",
+   "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
+   "uid": "hermes-official/research/llm-wiki",
+   "identifier": "research/llm-wiki",
+   "category": "research",
+   "tags": [
+    "wiki",
+    "knowledge-base",
+    "research",
+    "notes",
+    "markdown",
+    "rag-alternative"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/llm-wiki",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "osint-investigation",
+   "description": "Follow the money via public records and sanctions data.",
+   "uid": "hermes-official/research/osint-investigation",
+   "identifier": "research/osint-investigation",
+   "category": "research",
+   "tags": [
+    "osint",
+    "investigation",
+    "public-records",
+    "sec",
+    "sanctions",
+    "corporate-registry",
+    "property",
+    "courts",
+    "due-diligence",
+    "journalism"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/osint-investigation",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "research-paper-writing",
+   "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+   "uid": "hermes-official/research/research-paper-writing",
+   "identifier": "research/research-paper-writing",
+   "category": "research",
+   "tags": [
+    "Research",
+    "Paper Writing",
+    "Experiments",
+    "ML",
+    "AI",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "ACL",
+    "AAAI",
+    "COLM",
+    "LaTeX",
+    "Citations",
+    "Statistical Analysis"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/research-paper-writing",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "rss-feeds",
+   "description": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
+   "uid": "hermes-official/research/rss-feeds",
+   "identifier": "research/rss-feeds",
+   "category": "research",
+   "tags": [
+    "RSS",
+    "Atom",
+    "Feeds",
+    "Monitoring",
+    "Research",
+    "Blogs",
+    "Releases"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/rss-feeds",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "scrapling",
+   "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
+   "uid": "hermes-official/research/scrapling",
+   "identifier": "research/scrapling",
+   "category": "research",
+   "tags": [
+    "Web Scraping",
+    "Browser",
+    "Cloudflare",
+    "Stealth",
+    "Crawling",
+    "Spider"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/scrapling",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "1password",
+   "description": "Set up op CLI, sign in, and read or inject secrets.",
+   "uid": "hermes-official/security/1password",
+   "identifier": "security/1password",
+   "category": "security",
+   "tags": [
+    "security",
+    "secrets",
+    "1password",
+    "op",
+    "cli"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/security/1password",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "oss-forensics",
+   "description": "GitHub supply-chain forensics: recovery, IOCs, reporting.",
+   "uid": "hermes-official/security/oss-forensics",
+   "identifier": "security/oss-forensics",
+   "category": "security",
+   "tags": [
+    "Security",
+    "Forensics",
+    "GitHub",
+    "Supply-Chain"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/security/oss-forensics",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "sherlock",
+   "description": "Find accounts for a username across 400+ platforms.",
+   "uid": "hermes-official/security/sherlock",
+   "identifier": "security/sherlock",
+   "category": "security",
+   "tags": [
+    "osint",
+    "security",
+    "username",
+    "social-media",
+    "reconnaissance"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/security/sherlock",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "reddit-reading",
+   "description": "Read Reddit: subreddits, search, threads, users. No browser.",
+   "uid": "hermes-official/social/reddit-reading",
+   "identifier": "social/reddit-reading",
+   "category": "social",
+   "tags": [
+    "Reddit",
+    "Social Media",
+    "Research",
+    "Discussions",
+    "Community"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/social/reddit-reading",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "adversarial-ux-test",
+   "description": "Roleplay a hostile user to find and triage UX pain points.",
+   "uid": "hermes-official/testing/adversarial-ux-test",
+   "identifier": "testing/adversarial-ux-test",
+   "category": "testing",
+   "tags": [
+    "qa",
+    "ux",
+    "testing",
+    "adversarial",
+    "dogfood",
+    "personas",
+    "user-testing"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/testing/adversarial-ux-test",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "cloudflare-temporary-deploy",
+   "description": "Deploy a Worker live, no account, via wrangler --temporary.",
+   "uid": "hermes-official/web/cloudflare-temporary-deploy",
+   "identifier": "web/cloudflare-temporary-deploy",
+   "category": "web",
+   "tags": [
+    "cloudflare",
+    "workers",
+    "wrangler",
+    "deploy",
+    "temporary",
+    "agent",
+    "serverless",
+    "web-development"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/cloudflare-temporary-deploy",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "har-derived-api-client",
+   "description": "Record a site's XHR into a HAR, derive an HTTP client.",
+   "uid": "hermes-official/web/har-derived-api-client",
+   "identifier": "web/har-derived-api-client",
+   "category": "web",
+   "tags": [
+    "Browser",
+    "HAR",
+    "API",
+    "Reverse-Engineering",
+    "Playwright"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/har-derived-api-client",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "page-agent",
+   "description": "Embed an in-page natural-language GUI copilot in web apps.",
+   "uid": "hermes-official/web/page-agent",
+   "identifier": "web/page-agent",
+   "category": "web",
+   "tags": [
+    "web",
+    "javascript",
+    "agent",
+    "browser",
+    "gui",
+    "alibaba",
+    "embed",
+    "copilot",
+    "saas"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/page-agent",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "publish-site",
+   "description": "Versioned site deploys to GitHub/Cloudflare/Netlify Pages.",
+   "uid": "hermes-official/web/publish-site",
+   "identifier": "web/publish-site",
+   "category": "web",
+   "tags": [
+    "publish",
+    "deploy",
+    "hosting",
+    "github-pages",
+    "cloudflare-pages",
+    "netlify",
+    "static-site",
+    "versioning",
+    "rollback",
+    "web-development"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/publish-site",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "scrollcraft",
+   "description": "Premium scroll-driven landing pages; scroll = timeline.",
+   "uid": "hermes-official/web/scrollcraft",
+   "identifier": "web/scrollcraft",
+   "category": "web",
+   "tags": [
+    "web-development",
+    "landing-page",
+    "scrollytelling",
+    "animation",
+    "design",
+    "frontend"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/scrollcraft",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "web-artifacts-builder",
+   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+   "uid": "anthropic-skills/web/web-artifacts-builder",
+   "identifier": "web/web-artifacts-builder",
+   "category": "web",
+   "tags": [],
+   "path": "vendors/anthropics__skills/web/web-artifacts-builder",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
+   "name": "webapp-testing",
+   "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+   "uid": "anthropic-skills/web/webapp-testing",
+   "identifier": "web/webapp-testing",
+   "category": "web",
+   "tags": [],
+   "path": "vendors/anthropics__skills/web/webapp-testing",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "kind": "skill",
    "name": "evm",
    "description": "Read-only EVM client: wallets, tokens, gas across 8 chains.",
-   "identifier": "blockchain/evm",
-   "category": "blockchain",
+   "uid": "hermes-official/web3/evm",
+   "identifier": "web3/evm",
+   "category": "web3",
    "tags": [
     "EVM",
     "Ethereum",
@@ -211,870 +1904,17 @@
     "Whale",
     "Security"
    ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/evm",
+   "path": "vendors/NousResearch__hermes-agent/web3/evm",
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
-   "name": "one-three-one-rule",
-   "description": "1-3-1 decision briefs: problem, three options, one pick.",
-   "identifier": "communication/one-three-one-rule",
-   "category": "communication",
-   "tags": [
-    "communication",
-    "decision-making",
-    "proposals",
-    "trade-offs"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/one-three-one-rule",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "ai-presenter-video",
-   "description": "Make a verified AI presenter video from script + image.",
-   "identifier": "creative/ai-presenter-video",
-   "category": "creative",
-   "tags": [
-    "video",
-    "presenter",
-    "avatar",
-    "lipsync",
-    "tts",
-    "captions",
-    "creative"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/ai-presenter-video",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "archify",
-   "description": "Validated interactive HTML diagrams, upstream-maintained.",
-   "identifier": "creative/archify",
-   "category": "creative",
-   "tags": [
-    "diagram",
-    "architecture",
-    "workflow",
-    "sequence",
-    "dataflow",
-    "state-machine",
-    "mermaid",
-    "html",
-    "svg"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/archify",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "auteur",
-   "description": "Design and build cinematic, award-level web pages.",
-   "identifier": "creative/auteur",
-   "category": "creative",
-   "tags": [
-    "web-design",
-    "cinematic",
-    "scroll-animation",
-    "design-system",
-    "anti-slop",
-    "frontend"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/auteur",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "baoyu-article-illustrator",
-   "description": "Article illustrations: type × style × palette consistency.",
-   "identifier": "creative/baoyu-article-illustrator",
-   "category": "creative",
-   "tags": [
-    "article-illustration",
-    "creative",
-    "image-generation"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/baoyu-article-illustrator",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "brag",
-   "description": "Project launch video via Hyperframes, upstream-maintained.",
-   "identifier": "creative/brag",
-   "category": "creative",
-   "tags": [
-    "video",
-    "launch-video",
-    "marketing",
-    "hyperframes",
-    "motion-graphics",
-    "share-copy"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/brag",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "creative-ideation",
-   "description": "Generate ideas via named methods from creative practice.",
-   "identifier": "creative/creative-ideation",
-   "category": "creative",
-   "tags": [
-    "Creative",
-    "Ideation",
-    "Brainstorming",
-    "Methods",
-    "Inspiration"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/creative-ideation",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "draw-your-font",
-   "description": "Turn a handwriting photo into an installable TTF font.",
-   "identifier": "creative/draw-your-font",
-   "category": "creative",
-   "tags": [
-    "font",
-    "handwriting",
-    "typography",
-    "ttf",
-    "woff",
-    "vision",
-    "creative"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/draw-your-font",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "hyperframes",
-   "description": "Render MP4/WebM videos from HTML compositions.",
-   "identifier": "creative/hyperframes",
-   "category": "creative",
-   "tags": [
-    "creative",
-    "video",
-    "animation",
-    "html",
-    "gsap",
-    "motion-graphics"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/hyperframes",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "impeccable",
-   "description": "Frontend design guidance, upstream-maintained (impeccable).",
-   "identifier": "creative/impeccable",
-   "category": "creative",
-   "tags": [
-    "design",
-    "frontend",
-    "ui",
-    "ux",
-    "web-design",
-    "anti-slop"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/impeccable",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "ip-as-logo",
-   "description": "Design minimal cute IP mascot marks readable at 32px.",
-   "identifier": "creative/ip-as-logo",
-   "category": "creative",
-   "tags": [
-    "logo",
-    "mascot",
-    "branding",
-    "ip-character",
-    "image-generation",
-    "creative"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/ip-as-logo",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "meme-generation",
-   "description": "Create meme PNGs from templates with Pillow text overlay.",
-   "identifier": "creative/meme-generation",
-   "category": "creative",
-   "tags": [
-    "creative",
-    "memes",
-    "humor",
-    "images"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/meme-generation",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "mono-color",
-   "description": "Generate one- or two-ink editorial print poster images.",
-   "identifier": "creative/mono-color",
-   "category": "creative",
-   "tags": [
-    "design",
-    "poster",
-    "print",
-    "duotone",
-    "risograph",
-    "editorial",
-    "image-generation"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/mono-color",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pixel-art",
-   "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
-   "identifier": "creative/pixel-art",
-   "category": "creative",
-   "tags": [
-    "creative",
-    "pixel-art",
-    "arcade",
-    "snes",
-    "nes",
-    "gameboy",
-    "retro",
-    "image",
-    "video"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/pixel-art",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "simple-english",
-   "description": "Rewrite text to ASD-STE100 Simplified Technical English.",
-   "identifier": "creative/simple-english",
-   "category": "creative",
-   "tags": [
-    "writing",
-    "documentation",
-    "ste",
-    "asd-ste100",
-    "technical-writing",
-    "editing",
-    "anti-ai-slop"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/simple-english",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "system-atlas",
-   "description": "Build explorable isometric architecture atlases as HTML.",
-   "identifier": "creative/system-atlas",
-   "category": "creative",
-   "tags": [
-    "architecture",
-    "diagrams",
-    "isometric",
-    "documentation"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/system-atlas",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "tldraw-offline",
-   "description": "Drive and script tldraw offline canvases with an agent.",
-   "identifier": "creative/tldraw-offline",
-   "category": "creative",
-   "tags": [
-    "tldraw",
-    "canvas",
-    "whiteboard",
-    "document-script",
-    "diagramming"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/tldraw-offline",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "jupyter-notebook",
-   "description": "Iterative Python via live Jupyter kernel (hamelnb).",
-   "identifier": "data-science/jupyter-notebook",
-   "category": "data-science",
-   "tags": [
-    "jupyter",
-    "notebook",
-    "repl",
-    "data-science",
-    "exploration",
-    "iterative"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/jupyter-notebook",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "docker-management",
-   "description": "Manage Docker containers, images, volumes, and Compose.",
-   "identifier": "devops/docker-management",
-   "category": "devops",
-   "tags": [
-    "docker",
-    "containers",
-    "devops",
-    "infrastructure",
-    "compose",
-    "images",
-    "volumes",
-    "networks",
-    "debugging"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/docker-management",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "watchers",
-   "description": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
-   "identifier": "devops/watchers",
-   "category": "devops",
-   "tags": [
-    "cron",
-    "polling",
-    "rss",
-    "github",
-    "http",
-    "automation",
-    "monitoring"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/watchers",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "stocks",
-   "description": "Stock quotes, history, search, compare, crypto via Yahoo.",
-   "identifier": "finance/stocks",
-   "category": "finance",
-   "tags": [
-    "Stocks",
-    "Finance",
-    "Market",
-    "Crypto",
-    "Investing"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/stocks",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "fitness-nutrition",
-   "description": "Workout planning, macros, and body metrics via wger/USDA.",
-   "identifier": "health/fitness-nutrition",
-   "category": "health",
-   "tags": [
-    "health",
-    "fitness",
-    "nutrition",
-    "gym",
-    "workout",
-    "diet",
-    "exercise"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/fitness-nutrition",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "3-statement-model",
-   "description": "Build integrated IS/BS/CF financial workbooks in Excel.",
-   "identifier": "hermes-official/3-statement-model",
-   "category": "hermes-official",
-   "tags": [
-    "finance",
-    "three-statement",
-    "income-statement",
-    "balance-sheet",
-    "cash-flow",
-    "excel",
-    "openpyxl",
-    "modeling"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/3-statement-model",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "adversarial-ux-test",
-   "description": "Roleplay a hostile user to find and triage UX pain points.",
-   "identifier": "hermes-official/adversarial-ux-test",
-   "category": "hermes-official",
-   "tags": [
-    "qa",
-    "ux",
-    "testing",
-    "adversarial",
-    "dogfood",
-    "personas",
-    "user-testing"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/adversarial-ux-test",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "agent-merge-conflict-arbiter",
-   "description": "Neutral arbiter for merge conflicts between two agents.",
-   "identifier": "hermes-official/agent-merge-conflict-arbiter",
-   "category": "hermes-official",
-   "tags": [
-    "Multi-Agent",
-    "Git",
-    "Merge-Conflict",
-    "Kanban",
-    "Arbitration"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/agent-merge-conflict-arbiter",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "agentmail",
-   "description": "Use when an agent needs AgentMail CLI email inboxes.",
-   "identifier": "hermes-official/agentmail",
-   "category": "hermes-official",
-   "tags": [
-    "Email",
-    "CLI",
-    "AgentMail",
-    "Communication"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/agentmail",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "antigravity-cli",
-   "description": "Operate the Antigravity CLI (agy): plugins, auth, sandbox.",
-   "identifier": "hermes-official/antigravity-cli",
-   "category": "hermes-official",
-   "tags": [
-    "Coding-Agent",
-    "Antigravity",
-    "CLI",
-    "Auth",
-    "Plugins",
-    "Sandbox"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/antigravity-cli",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "ascii-art",
-   "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
-   "identifier": "hermes-official/ascii-art",
-   "category": "hermes-official",
-   "tags": [
-    "ASCII",
-    "Art",
-    "Banners",
-    "Creative",
-    "Unicode",
-    "Text-Art",
-    "pyfiglet",
-    "figlet",
-    "cowsay",
-    "boxes"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/ascii-art",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "baoyu-comic",
-   "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
-   "identifier": "hermes-official/baoyu-comic",
-   "category": "hermes-official",
-   "tags": [
-    "comic",
-    "knowledge-comic",
-    "creative",
-    "image-generation"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/baoyu-comic",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "blackbox",
-   "description": "Delegate coding tasks to the Blackbox AI multi-model CLI.",
-   "identifier": "hermes-official/blackbox",
-   "category": "hermes-official",
-   "tags": [
-    "Coding-Agent",
-    "Blackbox",
-    "Multi-Agent",
-    "Judge",
-    "Multi-Model"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/blackbox",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "blogwatcher",
-   "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
-   "identifier": "hermes-official/blogwatcher",
-   "category": "hermes-official",
-   "tags": [
-    "RSS",
-    "Blogs",
-    "Feed-Reader",
-    "Monitoring"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/blogwatcher",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "canvas",
-   "description": "Fetch Canvas LMS courses and assignments via API token.",
-   "identifier": "hermes-official/canvas",
-   "category": "hermes-official",
-   "tags": [
-    "Canvas",
-    "LMS",
-    "Education",
-    "Courses",
-    "Assignments"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/canvas",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "code-wiki",
-   "description": "Generate wiki docs + Mermaid diagrams for any codebase.",
-   "identifier": "hermes-official/code-wiki",
-   "category": "hermes-official",
-   "tags": [
-    "Documentation",
-    "Mermaid",
-    "Architecture",
-    "Diagrams",
-    "Wiki",
-    "Code-Analysis"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/code-wiki",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "comps-analysis",
-   "description": "Build comparable-company valuation workbooks in Excel.",
-   "identifier": "hermes-official/comps-analysis",
-   "category": "hermes-official",
-   "tags": [
-    "finance",
-    "valuation",
-    "comps",
-    "excel",
-    "openpyxl",
-    "modeling",
-    "investment-banking"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/comps-analysis",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "concept-diagrams",
-   "description": "Generate flat, minimal educational SVG visuals as HTML.",
-   "identifier": "hermes-official/concept-diagrams",
-   "category": "hermes-official",
-   "tags": [
-    "diagrams",
-    "svg",
-    "visualization",
-    "education",
-    "physics",
-    "chemistry",
-    "engineering"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/concept-diagrams",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "dcf-model",
-   "description": "Build discounted cash flow valuation workbooks in Excel.",
-   "identifier": "hermes-official/dcf-model",
-   "category": "hermes-official",
-   "tags": [
-    "finance",
-    "valuation",
-    "dcf",
-    "excel",
-    "openpyxl",
-    "modeling",
-    "investment-banking"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/dcf-model",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "decision-questionnaire",
-   "description": "Turn an unanswerable decision into a questionnaire doc.",
-   "identifier": "hermes-official/decision-questionnaire",
-   "category": "hermes-official",
-   "tags": [
-    "questionnaire",
-    "decision",
-    "async",
-    "stakeholder",
-    "discovery",
-    "communication"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/decision-questionnaire",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "design-md",
-   "description": "Author/validate/export Google's DESIGN.md token spec files.",
-   "identifier": "hermes-official/design-md",
-   "category": "hermes-official",
-   "tags": [
-    "design",
-    "design-system",
-    "tokens",
-    "ui",
-    "accessibility",
-    "wcag",
-    "tailwind",
-    "dtcg",
-    "google"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/design-md",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "domain-intel",
-   "description": "Passive recon of subdomains, SSL certs, WHOIS, and DNS.",
-   "identifier": "hermes-official/domain-intel",
-   "category": "hermes-official",
-   "tags": [
-    "Domains",
-    "OSINT",
-    "DNS",
-    "Research"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/domain-intel",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "excalidraw",
-   "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
-   "identifier": "hermes-official/excalidraw",
-   "category": "hermes-official",
-   "tags": [
-    "Excalidraw",
-    "Diagrams",
-    "Flowcharts",
-    "Architecture",
-    "Visualization",
-    "JSON"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/excalidraw",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "excel-author",
-   "description": "Build auditable financial workbooks headless via openpyxl.",
-   "identifier": "hermes-official/excel-author",
-   "category": "hermes-official",
-   "tags": [
-    "excel",
-    "openpyxl",
-    "finance",
-    "spreadsheet",
-    "modeling"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/excel-author",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "fastmcp",
-   "description": "Build, test, and deploy Python MCP servers.",
-   "identifier": "hermes-official/fastmcp",
-   "category": "hermes-official",
-   "tags": [
-    "MCP",
-    "FastMCP",
-    "Python",
-    "Tools",
-    "Resources",
-    "Prompts",
-    "Deployment"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/fastmcp",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "gif-search",
-   "description": "Search/download GIFs from Tenor via curl + jq.",
-   "identifier": "hermes-official/gif-search",
-   "category": "hermes-official",
-   "tags": [
-    "GIF",
-    "Media",
-    "Search",
-    "Tenor",
-    "API"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/gif-search",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "gitnexus-explorer",
-   "description": "Serve an interactive codebase knowledge graph web UI.",
-   "identifier": "hermes-official/gitnexus-explorer",
-   "category": "hermes-official",
-   "tags": [
-    "gitnexus",
-    "code-intelligence",
-    "knowledge-graph",
-    "visualization"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/gitnexus-explorer",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "grill-me",
-   "description": "Adversarial plan interview before implementation.",
-   "identifier": "hermes-official/grill-me",
-   "category": "hermes-official",
-   "tags": [
-    "planning",
-    "adversarial",
-    "interview",
-    "decision-tree",
-    "pre-implementation",
-    "review",
-    "alignment"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/grill-me",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "grok",
-   "description": "Delegate coding to xAI Grok Build CLI (features, PRs).",
-   "identifier": "hermes-official/grok",
-   "category": "hermes-official",
-   "tags": [
-    "Coding-Agent",
-    "Grok",
-    "xAI",
-    "Code-Review",
-    "Refactoring",
-    "Automation"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/grok",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "here-now",
-   "description": "Publish sites to {slug}.here.now and store files in Drives.",
-   "identifier": "hermes-official/here-now",
-   "category": "hermes-official",
-   "tags": [
-    "here.now",
-    "herenow",
-    "publish",
-    "deploy",
-    "hosting",
-    "static-site",
-    "web",
-    "share",
-    "URL",
-    "drive",
-    "storage"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/here-now",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
+   "kind": "skill",
    "name": "hyperliquid",
    "description": "Hyperliquid market data, account history, trade review.",
-   "identifier": "hermes-official/hyperliquid",
-   "category": "hermes-official",
+   "uid": "hermes-official/web3/hyperliquid",
+   "identifier": "web3/hyperliquid",
+   "category": "web3",
    "tags": [
     "Hyperliquid",
     "Blockchain",
@@ -1084,359 +1924,17 @@
     "Spot",
     "DeFi"
    ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/hyperliquid",
+   "path": "vendors/NousResearch__hermes-agent/web3/hyperliquid",
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   },
   {
-   "kind": "",
-   "name": "kanban-video-orchestrator",
-   "description": "Plan and run multi-agent video production pipelines.",
-   "identifier": "hermes-official/kanban-video-orchestrator",
-   "category": "hermes-official",
-   "tags": [
-    "video",
-    "kanban",
-    "multi-agent",
-    "orchestration",
-    "production-pipeline"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/kanban-video-orchestrator",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "lbo-model",
-   "description": "Build leveraged buyout workbooks with IRR/MOIC in Excel.",
-   "identifier": "hermes-official/lbo-model",
-   "category": "hermes-official",
-   "tags": [
-    "finance",
-    "valuation",
-    "lbo",
-    "private-equity",
-    "excel",
-    "openpyxl",
-    "modeling"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/lbo-model",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "mcporter",
-   "description": "List, auth, and call MCP servers/tools from the terminal.",
-   "identifier": "hermes-official/mcporter",
-   "category": "hermes-official",
-   "tags": [
-    "MCP",
-    "Tools",
-    "API",
-    "Integrations",
-    "Interop"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/mcporter",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "merger-model",
-   "description": "Build M&A accretion/dilution workbooks in Excel.",
-   "identifier": "hermes-official/merger-model",
-   "category": "hermes-official",
-   "tags": [
-    "finance",
-    "m-and-a",
-    "merger",
-    "accretion-dilution",
-    "excel",
-    "openpyxl",
-    "modeling",
-    "investment-banking"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/merger-model",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "node-inspect-debugger",
-   "description": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
-   "identifier": "hermes-official/node-inspect-debugger",
-   "category": "hermes-official",
-   "tags": [
-    "debugging",
-    "nodejs",
-    "node-inspect",
-    "cdp",
-    "breakpoints",
-    "ui-tui"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/node-inspect-debugger",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "opencode",
-   "description": "Delegate coding to OpenCode CLI (features, PR review).",
-   "identifier": "hermes-official/opencode",
-   "category": "hermes-official",
-   "tags": [
-    "Coding-Agent",
-    "OpenCode",
-    "Autonomous",
-    "Refactoring",
-    "Code-Review"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/opencode",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "openhands",
-   "description": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
-   "identifier": "hermes-official/openhands",
-   "category": "hermes-official",
-   "tags": [
-    "Coding-Agent",
-    "OpenHands",
-    "Model-Agnostic",
-    "LiteLLM"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/openhands",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pinggy-tunnel",
-   "description": "Zero-install localhost tunnels over SSH via Pinggy.",
-   "identifier": "hermes-official/pinggy-tunnel",
-   "category": "hermes-official",
-   "tags": [
-    "Pinggy",
-    "Tunnel",
-    "Networking",
-    "SSH",
-    "Webhook",
-    "Localhost"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/pinggy-tunnel",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "polymarket",
-   "description": "Query Polymarket: markets, prices, orderbooks, history.",
-   "identifier": "hermes-official/polymarket",
-   "category": "hermes-official",
-   "tags": [
-    "polymarket",
-    "prediction-markets",
-    "market-data",
-    "trading"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/polymarket",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pptx-author",
-   "description": "Build PowerPoint decks headless with python-pptx.",
-   "identifier": "hermes-official/pptx-author",
-   "category": "hermes-official",
-   "tags": [
-    "powerpoint",
-    "pptx",
-    "python-pptx",
-    "presentation",
-    "finance"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/pptx-author",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pretext",
-   "description": "Build creative browser demos with DOM-free text layout.",
-   "identifier": "hermes-official/pretext",
-   "category": "hermes-official",
-   "tags": [
-    "creative-coding",
-    "typography",
-    "pretext",
-    "ascii-art",
-    "canvas",
-    "generative",
-    "text-layout",
-    "kinetic-typography"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/pretext",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "python-debugpy",
-   "description": "Debug Python: pdb REPL + debugpy remote (DAP).",
-   "identifier": "hermes-official/python-debugpy",
-   "category": "hermes-official",
-   "tags": [
-    "debugging",
-    "python",
-    "pdb",
-    "debugpy",
-    "breakpoints",
-    "dap",
-    "post-mortem"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/python-debugpy",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "reddit-reading",
-   "description": "Read Reddit: subreddits, search, threads, users. No browser.",
-   "identifier": "hermes-official/reddit-reading",
-   "category": "hermes-official",
-   "tags": [
-    "Reddit",
-    "Social Media",
-    "Research",
-    "Discussions",
-    "Community"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/reddit-reading",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "rss-feeds",
-   "description": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
-   "identifier": "hermes-official/rss-feeds",
-   "category": "hermes-official",
-   "tags": [
-    "RSS",
-    "Atom",
-    "Feeds",
-    "Monitoring",
-    "Research",
-    "Blogs",
-    "Releases"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/rss-feeds",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "scrapling",
-   "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
-   "identifier": "hermes-official/scrapling",
-   "category": "hermes-official",
-   "tags": [
-    "Web Scraping",
-    "Browser",
-    "Cloudflare",
-    "Stealth",
-    "Crawling",
-    "Spider"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/scrapling",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "setup-wizard-generator",
-   "description": "Generate a bash wizard guiding a human through manual setup.",
-   "identifier": "hermes-official/setup-wizard-generator",
-   "category": "hermes-official",
-   "tags": [
-    "wizard",
-    "setup",
-    "onboarding",
-    "credentials",
-    "secrets",
-    "migration",
-    "bash",
-    "human-in-the-loop"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/setup-wizard-generator",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "siyuan",
-   "description": "Query and edit a SiYuan knowledge base via its API.",
-   "identifier": "hermes-official/siyuan",
-   "category": "hermes-official",
-   "tags": [
-    "SiYuan",
-    "Notes",
-    "Knowledge Base",
-    "PKM",
-    "API"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/siyuan",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "sketch",
-   "description": "Throwaway HTML mockups: 2-3 design variants to compare.",
-   "identifier": "hermes-official/sketch",
-   "category": "hermes-official",
-   "tags": [
-    "sketch",
-    "mockup",
-    "design",
-    "ui",
-    "prototype",
-    "html",
-    "variants",
-    "exploration",
-    "wireframe",
-    "comparison"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/sketch",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "social-media-content-calendar",
-   "description": "Plan multi-platform social campaigns: briefs to posting.",
-   "identifier": "hermes-official/social-media-content-calendar",
-   "category": "hermes-official",
-   "tags": [
-    "Social-Media",
-    "Content-Calendar",
-    "Campaigns",
-    "Publishing"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/social-media-content-calendar",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
+   "kind": "skill",
    "name": "solana",
    "description": "Query Solana wallets, tokens, txs, and NFTs in USD.",
-   "identifier": "hermes-official/solana",
-   "category": "hermes-official",
+   "uid": "hermes-official/web3/solana",
+   "identifier": "web3/solana",
+   "category": "web3",
    "tags": [
     "Solana",
     "Blockchain",
@@ -1446,400 +1944,7 @@
     "DeFi",
     "NFT"
    ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/solana",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "songsee",
-   "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
-   "identifier": "hermes-official/songsee",
-   "category": "hermes-official",
-   "tags": [
-    "Audio",
-    "Visualization",
-    "Spectrogram",
-    "Music",
-    "Analysis"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/songsee",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "stripe-link-cli",
-   "description": "Agent payments via Stripe Link — cards, SPT, approvals.",
-   "identifier": "hermes-official/stripe-link-cli",
-   "category": "hermes-official",
-   "tags": [
-    "Payments",
-    "Stripe",
-    "Link",
-    "Checkout",
-    "MPP"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/stripe-link-cli",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "stripe-projects",
-   "description": "Provision SaaS services + sync creds via Stripe Projects.",
-   "identifier": "hermes-official/stripe-projects",
-   "category": "hermes-official",
-   "tags": [
-    "Payments",
-    "Stripe",
-    "Projects",
-    "Provisioning",
-    "Infrastructure"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/stripe-projects",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "subagent-driven-development",
-   "description": "Execute plans via delegate_task subagents (2-stage review).",
-   "identifier": "hermes-official/subagent-driven-development",
-   "category": "hermes-official",
-   "tags": [
-    "delegation",
-    "subagent",
-    "implementation",
-    "workflow",
-    "parallel"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/subagent-driven-development",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "repo-maintenance",
-   "description": "Operate koven-skills: sync upstream, validate, rebuild index, publish.",
-   "identifier": "meta/repo-maintenance",
-   "category": "meta",
-   "tags": [
-    "skills",
-    "ops",
-    "sync",
-    "upstream",
-    "index",
-    "ci",
-    "release",
-    "vendoring"
-   ],
-   "path": "skills/meta/repo-maintenance",
-   "source": "koven",
-   "trust_level": "trusted"
-  },
-  {
-   "kind": "",
-   "name": "skill-authoring",
-   "description": "Write or update a skill in koven-skills: layout, frontmatter, validation.",
-   "identifier": "meta/skill-authoring",
-   "category": "meta",
-   "tags": [
-    "skills",
-    "authoring",
-    "frontmatter",
-    "skill-md",
-    "repo",
-    "ci",
-    "index"
-   ],
-   "path": "skills/meta/skill-authoring",
-   "source": "koven",
-   "trust_level": "trusted"
-  },
-  {
-   "kind": "",
-   "name": "live-dashboard",
-   "description": "Build self-updating dashboards from live sources.",
-   "identifier": "productivity/live-dashboard",
-   "category": "productivity",
-   "tags": [
-    "dashboards",
-    "monitoring",
-    "status",
-    "automation",
-    "reporting"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/live-dashboard",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "llm-wiki",
-   "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
-   "identifier": "research/llm-wiki",
-   "category": "research",
-   "tags": [
-    "wiki",
-    "knowledge-base",
-    "research",
-    "notes",
-    "markdown",
-    "rag-alternative"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/llm-wiki",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "osint-investigation",
-   "description": "Follow the money via public records and sanctions data.",
-   "identifier": "research/osint-investigation",
-   "category": "research",
-   "tags": [
-    "osint",
-    "investigation",
-    "public-records",
-    "sec",
-    "sanctions",
-    "corporate-registry",
-    "property",
-    "courts",
-    "due-diligence",
-    "journalism"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/osint-investigation",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "research-paper-writing",
-   "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
-   "identifier": "research/research-paper-writing",
-   "category": "research",
-   "tags": [
-    "Research",
-    "Paper Writing",
-    "Experiments",
-    "ML",
-    "AI",
-    "NeurIPS",
-    "ICML",
-    "ICLR",
-    "ACL",
-    "AAAI",
-    "COLM",
-    "LaTeX",
-    "Citations",
-    "Statistical Analysis"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/research-paper-writing",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "1password",
-   "description": "Set up op CLI, sign in, and read or inject secrets.",
-   "identifier": "security/1password",
-   "category": "security",
-   "tags": [
-    "security",
-    "secrets",
-    "1password",
-    "op",
-    "cli"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/1password",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "oss-forensics",
-   "description": "GitHub supply-chain forensics: recovery, IOCs, reporting.",
-   "identifier": "security/oss-forensics",
-   "category": "security",
-   "tags": [
-    "Security",
-    "Forensics",
-    "GitHub",
-    "Supply-Chain"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/oss-forensics",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "sherlock",
-   "description": "Find accounts for a username across 400+ platforms.",
-   "identifier": "security/sherlock",
-   "category": "security",
-   "tags": [
-    "osint",
-    "security",
-    "username",
-    "social-media",
-    "reconnaissance"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/sherlock",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "ast-grep",
-   "description": "AST-aware structural code search and rewrite via ast-grep.",
-   "identifier": "software-development/ast-grep",
-   "category": "software-development",
-   "tags": [
-    "ast",
-    "codemod",
-    "refactoring",
-    "structural-search",
-    "code-search",
-    "rewrite",
-    "tree-sitter"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/ast-grep",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "pr-lens",
-   "description": "Draw code changes as animated architecture/data-flow SVGs.",
-   "identifier": "software-development/pr-lens",
-   "category": "software-development",
-   "tags": [
-    "diagrams",
-    "pull-requests",
-    "code-review",
-    "svg"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/pr-lens",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "rest-graphql-debug",
-   "description": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
-   "identifier": "software-development/rest-graphql-debug",
-   "category": "software-development",
-   "tags": [
-    "api",
-    "rest",
-    "graphql",
-    "http",
-    "debugging",
-    "testing",
-    "curl",
-    "integration"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/rest-graphql-debug",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "cloudflare-temporary-deploy",
-   "description": "Deploy a Worker live, no account, via wrangler --temporary.",
-   "identifier": "web-development/cloudflare-temporary-deploy",
-   "category": "web-development",
-   "tags": [
-    "cloudflare",
-    "workers",
-    "wrangler",
-    "deploy",
-    "temporary",
-    "agent",
-    "serverless",
-    "web-development"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/cloudflare-temporary-deploy",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "har-derived-api-client",
-   "description": "Record a site's XHR into a HAR, derive an HTTP client.",
-   "identifier": "web-development/har-derived-api-client",
-   "category": "web-development",
-   "tags": [
-    "Browser",
-    "HAR",
-    "API",
-    "Reverse-Engineering",
-    "Playwright"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/har-derived-api-client",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "page-agent",
-   "description": "Embed an in-page natural-language GUI copilot in web apps.",
-   "identifier": "web-development/page-agent",
-   "category": "web-development",
-   "tags": [
-    "web",
-    "javascript",
-    "agent",
-    "browser",
-    "gui",
-    "alibaba",
-    "embed",
-    "copilot",
-    "saas"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/page-agent",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "publish-site",
-   "description": "Versioned site deploys to GitHub/Cloudflare/Netlify Pages.",
-   "identifier": "web-development/publish-site",
-   "category": "web-development",
-   "tags": [
-    "publish",
-    "deploy",
-    "hosting",
-    "github-pages",
-    "cloudflare-pages",
-    "netlify",
-    "static-site",
-    "versioning",
-    "rollback",
-    "web-development"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/publish-site",
-   "source": "vendor:NousResearch/hermes-agent",
-   "trust_level": "community"
-  },
-  {
-   "kind": "",
-   "name": "scrollcraft",
-   "description": "Premium scroll-driven landing pages; scroll = timeline.",
-   "identifier": "web-development/scrollcraft",
-   "category": "web-development",
-   "tags": [
-    "web-development",
-    "landing-page",
-    "scrollytelling",
-    "animation",
-    "design",
-    "frontend"
-   ],
-   "path": "vendors/NousResearch__hermes-agent/hermes-official/scrollcraft",
+   "path": "vendors/NousResearch__hermes-agent/web3/solana",
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community"
   }
@@ -1852,9 +1957,9 @@
    "identifier": "plugins/koven-docs",
    "path": "plugins/koven-docs",
    "skills": [
-    "anthropic-skills/pdf",
-    "anthropic-skills/docx",
-    "anthropic-skills/skill-creator"
+    "documents/pdf",
+    "documents/docx",
+    "meta/skill-creator"
    ],
    "connectors": [],
    "trust_level": "trusted"

@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/research/domain-intel",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "bfb486adb1bb0013219e8f3428e563dce539a8e0e36a45a8e68e998e78d55877"
-}

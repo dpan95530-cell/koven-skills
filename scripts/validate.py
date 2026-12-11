@@ -19,8 +19,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from skillfmt import (  # noqa: E402
-    CONNECTOR_FIELDS, KNOWN_KEYS, MCP_SCHEMA, MAX_BUNDLE_BYTES, MAX_FILE_BYTES, MAX_FILES, NAME_RE,
-    PLUGIN_FIELDS, PLUGIN_SCHEMA, load_skill, source_for_path, walk_connectors, walk_plugins, walk_skills,
+    CONNECTOR_FIELDS, DOMAINS, KNOWN_KEYS, MCP_SCHEMA, MAX_BUNDLE_BYTES, MAX_FILE_BYTES, MAX_FILES,
+    NAME_RE, PLUGIN_FIELDS, PLUGIN_SCHEMA, load_skill, source_for_path, walk_connectors,
+    walk_plugins, walk_skills,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -292,6 +293,7 @@ def _check_catalog(root: Path, report: Report) -> None:
 def run(root: Path = ROOT) -> Report:
     report = Report()
     seen: dict[str, str] = {}
+    identifiers: set[str] = set()
     skills = walk_skills(root)
     if not skills:
         report.error("E000", ".", "没有找到任何技能（skills/<category>/<name>/SKILL.md）")
@@ -319,16 +321,19 @@ def run(root: Path = ROOT) -> Report:
                     item["severity"] = "info"
                     item["message"] = "上游死链（不改上游，仅记录）：" + item["message"]
 
-        identifier = f"{skill.category}/{skill.name}"
-        if identifier in seen:
-            report.error("E013", rel, f"identifier {identifier!r} 与 {seen[identifier]} 冲突（同名且同 category）")
+        uid = f"{skill.source_slug}/{skill.category}/{skill.name}"
+        if uid in seen:
+            report.error("E013", rel, f"uid {uid!r} 与 {seen[uid]} 冲突（同来源、同领域、同名）")
         else:
-            seen[identifier] = rel
+            seen[uid] = rel
+        identifiers.add(f"{skill.category}/{skill.name}")
+        if skill.category not in DOMAINS:
+            report.error("E014", rel, f"category {skill.category!r} 不在领域表里（见 skillfmt.DOMAINS）")
 
     connector_dirs = walk_connectors(root)
     connector_ids = {rel.rsplit("/", 1)[-1] for _, rel in connector_dirs}
     for plugin_dir, rel in walk_plugins(root):
-        _check_plugin(root, plugin_dir, rel, report, set(seen), connector_ids)
+        _check_plugin(root, plugin_dir, rel, report, identifiers, connector_ids)
     for conn_dir, rel in connector_dirs:
         _check_connector(conn_dir, rel, report)
     _check_catalog(root, report)

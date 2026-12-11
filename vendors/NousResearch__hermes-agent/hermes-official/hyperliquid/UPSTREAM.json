@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/blockchain/hyperliquid",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "ec8f25db713b23db74620954147b38f3e9315bca9b877386ebc8a26746572358"
-}

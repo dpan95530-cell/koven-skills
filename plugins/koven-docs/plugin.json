@@ -3,18 +3,34 @@
  "name": "koven-docs",
  "version": "0.1.0",
  "description": "Document pipeline bundle: PDF and Word handling plus the skill-creator workflow, no connectors required.",
- "author": {"name": "Koven"},
+ "author": {
+  "name": "Koven"
+ },
  "homepage": "https://github.com/dpan95530-cell/koven-skills",
  "repository": "https://github.com/dpan95530-cell/koven-skills",
  "license": "MIT",
- "keywords": ["documents", "pdf", "docx", "skills", "authoring"],
+ "keywords": [
+  "documents",
+  "pdf",
+  "docx",
+  "skills",
+  "authoring"
+ ],
  "extensions": {
   "com.koven.manifest": {
-   "skills": ["anthropic-skills/pdf", "anthropic-skills/docx", "anthropic-skills/skill-creator"],
+   "skills": [
+    "documents/pdf",
+    "documents/docx",
+    "meta/skill-creator"
+   ],
    "connectors": []
   },
   "com.nousresearch.hermes": {
-   "skills": ["anthropic-skills/pdf", "anthropic-skills/docx", "anthropic-skills/skill-creator"],
+   "skills": [
+    "documents/pdf",
+    "documents/docx",
+    "meta/skill-creator"
+   ],
    "connectors": []
   }
  }

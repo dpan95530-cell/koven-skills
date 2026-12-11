@@ -1,8 +1,0 @@
-{
- "repo": "anthropics/skills",
- "path": "skills/frontend-design",
- "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
- "license": "MIT",
- "trust_level": "community",
- "origin_sha256": "d53a0cc01606d9756f70ef3c4e4a0a36769e7e2105f24553a1aed823dfc5eb40"
-}

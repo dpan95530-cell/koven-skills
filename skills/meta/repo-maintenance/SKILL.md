@@ -68,7 +68,7 @@ python3 scripts/sync_plugin_catalog.py --tier community   # 放开社区档（29
 ## 关键设计约束（改脚本前先读）
 
 - **索引由脚本生成**，字段与 Hermes `skills-index.json` 对齐：`name/description/source/identifier/trust_level/path/tags/extra` 兼容，额外带 `category/bundle_sha256/files/upstream`。手改索引等于制造漂移。
-- **identifier = `<category>/<name>`**，全局唯一；`vendors/` 里的 category 固定为来源 slug，所以同名技能在不同来源下不会互相覆盖。
+- **category 只写领域**（封闭集合见 `skillfmt.DOMAINS` / `docs/TAXONOMY.md`）；来源在 `source` 和 `uid`（`<slug>/<领域>/<技能>`，全局唯一）。`identifier` = `<领域>/<技能>`，跨来源可能重复，别拿它当主键。
 - **`bundle_sha256`** 是「文件路径 + 每个文件 sha256」排序后的哈希：内容变它也变，可直接当版本号做增量更新。
 - **sync 按 commit sha 固定内容**，文件走 `raw.githubusercontent.com/<repo>/<sha>/<path>`：可复现、不耗 API 配额。
 - **sync 不删文件**：上游删掉的技能会残留，需要靠 `UPSTREAM.json` 比对后手工 `git rm`。批量清理前先 `--dry-run`。

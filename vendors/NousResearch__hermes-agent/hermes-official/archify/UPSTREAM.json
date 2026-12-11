@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/creative/archify",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "00f43ab23d63fcfdfa29618553a1bd5727ba8a9e963f29a6fdf71665076f389c"
-}

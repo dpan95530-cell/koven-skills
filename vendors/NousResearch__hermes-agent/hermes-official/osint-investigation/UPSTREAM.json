@@ -1,8 +1,0 @@
-{
- "repo": "NousResearch/hermes-agent",
- "path": "optional-skills/research/osint-investigation",
- "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
- "license": "MIT",
- "trust_level": "trusted",
- "origin_sha256": "17dd2dea13085bff57058577c313b1b510028ef58f5138ec38fde135ca2a64c1"
-}

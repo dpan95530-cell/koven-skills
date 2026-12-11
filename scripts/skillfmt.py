@@ -25,6 +25,34 @@ SKIP_DIRS = {
 BUNDLE_SKIP = {".git", ".venv", "__pycache__", "node_modules", ".mypy_cache"}
 SUPPORT_DIRS = ("references", "templates", "scripts", "assets", "examples")
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
+
+# 领域（category）只用这张表里的值：来源是另一个维度，放 source / uid 里
+DOMAINS = {
+    "web3", "engineering", "devops", "data", "ml", "research", "finance", "payments",
+    "documents", "design", "creative", "media", "communication", "productivity", "email",
+    "security", "agents", "testing", "web", "gaming", "health", "social", "smarthome",
+    "meta", "other",
+}
+# 上游目录名 → 领域（synonym 归一，不引入新领域）
+DOMAIN_ALIASES = {
+    "blockchain": "web3",
+    "software-development": "engineering",
+    "web-development": "web",
+    "data-science": "data",
+    "mlops": "ml",
+    "autonomous-ai-agents": "agents",
+    "dogfood": "testing",
+    "note-taking": "productivity",
+    "social-media": "social",
+    "smart-home": "smarthome",
+    "uncategorized": "other",
+}
+
+
+def normalise_domain(raw: str) -> str:
+    raw = (raw or "").strip().lower()
+    raw = DOMAIN_ALIASES.get(raw, raw)
+    return raw if raw in DOMAINS else (raw or "other")
 FRONTMATTER_RE = re.compile(r"\n---\s*\n")
 
 # frontmatter 允许的顶层键（其余进 extra，防止脏字段污染索引）
@@ -287,23 +315,26 @@ class Skill:
 
     @property
     def bundle_sha256(self) -> str:
-        h = hashlib.sha256()
-        for item in sorted(self.files, key=lambda x: x["path"]):
-            h.update(item["path"].encode())
-            h.update(b"\0")
-            h.update(item["sha256"].encode())
-            h.update(b"\n")
-        return h.hexdigest()
+        return hash_files(self.files)
+
+    @property
+    def source_slug(self) -> str:
+        """来源标签：自有技能是 `koven`，vendored 是 sources.json 里的 slug。"""
+        if isinstance(self.upstream, dict) and self.upstream.get("slug"):
+            return str(self.upstream["slug"])
+        return "koven"
 
     def to_index_entry(self) -> dict:
         fm = self.frontmatter
         meta = fm.get("metadata") if isinstance(fm.get("metadata"), dict) else {}
         hermes_meta = meta.get("hermes") if isinstance(meta.get("hermes"), dict) else {}
         entry = {
+            "kind": "skill",
             "name": self.name,
             "description": self.description,
             "source": self.source,
             "identifier": f"{self.category}/{self.name}",
+            "uid": f"{self.source_slug}/{self.category}/{self.name}",
             "trust_level": self.trust_level,
             "category": self.category,
             "path": self.path,
@@ -501,7 +532,9 @@ def load_skill(root: Path, skill_dir: Path, rel_dir: str) -> Skill:
     tags = fm.get("tags") or hermes_meta.get("tags") or []
     if isinstance(tags, str):
         tags = [t.strip() for t in tags.split(",") if t.strip()]
-    category = str(fm.get("category") or hermes_meta.get("category") or category)
+    # 自有技能允许 frontmatter 覆盖领域；vendored 以目录为准（上游 frontmatter 不可控）
+    fm_category = fm.get("category") or hermes_meta.get("category")
+    category = normalise_domain(str(fm_category or category) if source == "koven" else category)
 
     upstream = None
     upstream_file = skill_dir / "UPSTREAM.json"
