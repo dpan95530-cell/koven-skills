@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:15:47Z",
- "commit": "da97b30c005425e9d65ac4cd7d589497f9638a1d",
+ "generated_at": "2026-12-11T09:02:14Z",
+ "commit": "5eb194e3262b0198e81c8d8518c9a323d56d0a1f",
  "counts": {
   "skills": 105,
   "plugins": 2,
