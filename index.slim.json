@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T06:10:21Z",
+ "generated_at": "2026-12-11T06:11:11Z",
  "commit": "8d6196cb62a0bf7227f59111219080c91909e48b",
  "counts": {
   "skills": 105,
@@ -37,7 +37,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 8025
+   "bytes": 8025,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -68,7 +77,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 12008
+   "bytes": 12008,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "pipe_to_shell"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -97,7 +117,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 5902
+   "bytes": 5902,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -134,7 +165,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 12304
+   "bytes": 12304,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -165,7 +205,19 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 14246
+   "bytes": 14246,
+   "security": {
+    "verdict": "review",
+    "findings": 3,
+    "rules": [
+     "pipe_to_shell",
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -194,7 +246,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 7673
+   "bytes": 7673,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -221,7 +284,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 8696
+   "bytes": 8696,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -248,7 +320,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4958
+   "bytes": 4958,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -281,7 +362,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 44224
+   "bytes": 44224,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -301,7 +391,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 60120
+   "bytes": 60120,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -338,7 +437,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 2802
+   "bytes": 2802,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -377,7 +485,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 10969
+   "bytes": 10969,
+   "security": {
+    "verdict": "review",
+    "findings": 5,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -408,7 +527,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 399093
+   "bytes": 399093,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -433,7 +561,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 109612
+   "bytes": 109612,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -460,7 +597,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 119691
+   "bytes": 119691,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -491,7 +637,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 3211
+   "bytes": 3211,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -524,7 +679,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 177714
+   "bytes": 177714,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -553,7 +717,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 135775
+   "bytes": 135775,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -590,7 +763,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 11398
+   "bytes": 11398,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -623,7 +805,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9736
+   "bytes": 9736,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -654,7 +845,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 29755
+   "bytes": 29755,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -685,7 +885,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 69668
+   "bytes": 69668,
+   "security": {
+    "verdict": "review",
+    "findings": 15,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -716,7 +927,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 1905
+   "bytes": 1905,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -747,7 +967,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 20602
+   "bytes": 20602,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -776,7 +1005,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 110369
+   "bytes": 110369,
+   "security": {
+    "verdict": "review",
+    "findings": 5,
+    "rules": [
+     "cloud_creds"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -803,7 +1043,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 27898
+   "bytes": 27898,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -836,7 +1085,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 51978
+   "bytes": 51978,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -873,7 +1131,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 37356
+   "bytes": 37356,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -908,7 +1175,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 80759
+   "bytes": 80759,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -941,7 +1219,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 27926
+   "bytes": 27926,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -980,7 +1267,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 10284
+   "bytes": 10284,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1007,7 +1303,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4345
+   "bytes": 4345,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1034,7 +1339,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 70309
+   "bytes": 70309,
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1063,7 +1379,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 24938
+   "bytes": 24938,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1094,7 +1419,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 6369
+   "bytes": 6369,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1113,7 +1449,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 13915
+   "bytes": 13915,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1132,7 +1477,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 19898
+   "bytes": 19898,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1151,7 +1505,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 144426
+   "bytes": 144426,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1188,7 +1551,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 10783
+   "bytes": 10783,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1219,7 +1593,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 14470
+   "bytes": 14470,
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1254,7 +1639,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 13911
+   "bytes": 13911,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1287,7 +1681,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 25481
+   "bytes": 25481,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1306,7 +1709,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 16152
+   "bytes": 16152,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1325,7 +1737,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 1166484
+   "bytes": 1166484,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1344,7 +1765,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 68928
+   "bytes": 68928,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1363,7 +1793,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 1199987
+   "bytes": 1199987,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1383,7 +1822,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 1164947
+   "bytes": 1164947,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1410,7 +1858,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9965
+   "bytes": 9965,
+   "security": {
+    "verdict": "review",
+    "findings": 3,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1443,7 +1902,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 124005
+   "bytes": 124005,
+   "security": {
+    "verdict": "review",
+    "findings": 15,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1463,7 +1933,20 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 2706857
+   "bytes": 2706857,
+   "security": {
+    "verdict": "review",
+    "findings": 7,
+    "rules": [
+     "pipe_to_shell",
+     "privilege",
+     "ssh_key_access"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1494,7 +1977,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 17015
+   "bytes": 17015,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1527,7 +2019,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 18371
+   "bytes": 18371,
+   "security": {
+    "verdict": "review",
+    "findings": 3,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1560,7 +2063,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 5070
+   "bytes": 5070,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1580,7 +2092,18 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 159494
+   "bytes": 159494,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1609,7 +2132,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 3427
+   "bytes": 3427,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1640,7 +2174,19 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 11460
+   "bytes": 11460,
+   "security": {
+    "verdict": "review",
+    "findings": 10,
+    "rules": [
+     "privilege",
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1667,7 +2213,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 46213
+   "bytes": 46213,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1700,7 +2255,19 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 15381
+   "bytes": 15381,
+   "security": {
+    "verdict": "review",
+    "findings": 4,
+    "rules": [
+     "privilege",
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1735,7 +2302,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 16027
+   "bytes": 16027,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1764,7 +2340,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 19976
+   "bytes": 19976,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1799,7 +2384,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 38697
+   "bytes": 38697,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1832,7 +2426,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 31283
+   "bytes": 31283,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1865,7 +2468,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 62786
+   "bytes": 62786,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1894,7 +2506,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 14162
+   "bytes": 14162,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1927,7 +2548,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 17252
+   "bytes": 17252,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1962,7 +2592,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 5648
+   "bytes": 5648,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -1989,7 +2628,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 18094
+   "bytes": 18094,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2018,7 +2666,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "Apache-2.0",
-   "bytes": 9009
+   "bytes": 9009,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2047,7 +2704,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 27943
+   "bytes": 27943,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2078,7 +2744,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 22479
+   "bytes": 22479,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2107,7 +2782,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 3067
+   "bytes": 3067,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2136,7 +2820,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 2680
+   "bytes": 2680,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2171,7 +2864,16 @@
    "source": "koven",
    "trust_level": "trusted",
    "license": "MIT",
-   "bytes": 4971
+   "bytes": 4971,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2204,7 +2906,18 @@
    "source": "koven",
    "trust_level": "trusted",
    "license": "MIT",
-   "bytes": 4974
+   "bytes": 4974,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "pipe_to_shell"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2224,7 +2937,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 225322
+   "bytes": 225322,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2253,7 +2975,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 7184
+   "bytes": 7184,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2282,7 +3015,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4871
+   "bytes": 4871,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2311,7 +3053,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 8816
+   "bytes": 8816,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2342,7 +3093,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4551
+   "bytes": 4551,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2382,7 +3142,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 38524
+   "bytes": 38524,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2411,7 +3180,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 8700
+   "bytes": 8700,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2440,7 +3218,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9593
+   "bytes": 9593,
+   "security": {
+    "verdict": "review",
+    "findings": 21,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2467,7 +3256,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 6780
+   "bytes": 6780,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2494,7 +3292,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 20554
+   "bytes": 20554,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2521,7 +3328,19 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 11535
+   "bytes": 11535,
+   "security": {
+    "verdict": "review",
+    "findings": 4,
+    "rules": [
+     "privilege",
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2552,7 +3371,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 30193
+   "bytes": 30193,
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2591,7 +3421,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 151751
+   "bytes": 151751,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2638,7 +3477,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 1410378
+   "bytes": 1410378,
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2671,7 +3521,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 15300
+   "bytes": 15300,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2702,7 +3561,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9329
+   "bytes": 9329,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2731,7 +3599,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 7194
+   "bytes": 7194,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2758,7 +3635,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 61630
+   "bytes": 61630,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "ssh_key_access"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2787,7 +3675,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 6375
+   "bytes": 6375,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2816,7 +3713,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 21063
+   "bytes": 21063,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2849,7 +3755,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9322
+   "bytes": 9322,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2884,7 +3799,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 12122
+   "bytes": 12122,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2913,7 +3837,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 23865
+   "bytes": 23865,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2950,7 +3883,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 8928
+   "bytes": 8928,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -2989,7 +3931,19 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 9070
+   "bytes": 9070,
+   "security": {
+    "verdict": "review",
+    "findings": 4,
+    "rules": [
+     "privilege",
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3020,7 +3974,18 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 312183
+   "bytes": 312183,
+   "security": {
+    "verdict": "review",
+    "findings": 15,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3040,7 +4005,18 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 46177
+   "bytes": 46177,
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3060,7 +4036,16 @@
    "source": "vendor:anthropics/skills",
    "trust_level": "community",
    "license": "Complete terms in LICENSE.txt",
-   "bytes": 22724
+   "bytes": 22724,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3115,7 +4100,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 64549
+   "bytes": 64549,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3148,7 +4142,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 67451
+   "bytes": 67451,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   },
   {
    "kind": "skill",
@@ -3181,7 +4184,16 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 32805
+   "bytes": 32805,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
   }
  ],
  "plugins": [
@@ -3209,7 +4221,12 @@
     "Word",
     "技能",
     "创作"
-   ]
+   ],
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   }
   },
   {
    "kind": "plugin",
@@ -3235,7 +4252,12 @@
     "Notion",
     "Linear",
     "MCP"
-   ]
+   ],
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   }
   }
  ],
  "connectors": [],
@@ -3266,6 +4288,15 @@
     "repo": "https://github.com/Front-Line/coretica-plugins",
     "sha": "4f5e4922d63e93103d5ab1f5b4ed9d741efcb30d",
     "subdir": "hermes/coretica"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3293,6 +4324,15 @@
     "repo": "https://github.com/KellerAI/disk-space-auditor",
     "sha": "ea3a26c936144384a99e04868a66ee5075a6a820",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3320,6 +4360,15 @@
     "repo": "https://github.com/itpartypattaya/hermes-dreaming",
     "sha": "3f8ef81e05aaa3d5afadfd0d998bbbbe6186bcb1",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3348,6 +4397,15 @@
     "repo": "https://github.com/Pinutss/jev-memory-selector",
     "sha": "87bd9be2a67d380024be194e6d80a1a053024361",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3374,6 +4432,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
     "subdir": "langfuse"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3402,6 +4469,15 @@
     "repo": "https://github.com/Markgatcha/memos",
     "sha": "af8fa31e01078e4d5e38210b61acdf90f6d70581",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3430,6 +4506,15 @@
     "repo": "https://github.com/mnemoverse/claude-plugin",
     "sha": "6fb35bf098454deba5e8e8b4931dbfbbba4367c9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3458,6 +4543,15 @@
     "repo": "https://github.com/lEWFkRAD/openaccountants-hermes-plugin",
     "sha": "da1f65a3537340ec4025587c375e1341cc218126",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3485,6 +4579,15 @@
     "repo": "https://github.com/KellerAI/hermes-plugins",
     "sha": "cf34342f951cb5dffcaea34c1c2a44f6d8ddbe22",
     "subdir": "professional-finder"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3512,6 +4615,15 @@
     "repo": "https://github.com/ricardo588/career-copilot",
     "sha": "0d7940d0fe5ef0d9ddafff392a4a84b73b863c6b",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3538,6 +4650,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "google-meet"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3564,6 +4685,15 @@
     "repo": "https://github.com/KellerAI/hermes-plugins",
     "sha": "cf34342f951cb5dffcaea34c1c2a44f6d8ddbe22",
     "subdir": "interview-prep-coach"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3590,6 +4720,15 @@
     "repo": "https://github.com/cis2042/ux3-product-design-harness",
     "sha": "48965c6b501f61ebbb8130c9c2e4f9af08922b9f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3618,6 +4757,15 @@
     "repo": "https://github.com/0bull/agent-plugin",
     "sha": "240890a71715375bc877b238491e414517e9d902",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3646,6 +4794,15 @@
     "repo": "https://github.com/aisenseapi/aamio-claude-plugin",
     "sha": "8f13bf0cc40c15332ff2e5b94b5d202829eeaa05",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3674,6 +4831,15 @@
     "repo": "https://github.com/ace-market-map/ace-agent",
     "sha": "a096bb3fc2cc3bf8161a2c1e63388c38d04f3614",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3702,6 +4868,15 @@
     "repo": "https://github.com/adaptionlabs/adaption-hermes-plugin",
     "sha": "3ab5264a043ea65ad03f2fbad841219d9649fb6a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3729,6 +4904,15 @@
     "repo": "https://github.com/adplug-app/adplug-hermes-plugin",
     "sha": "7d3a8e7119c3988876b2f6962a3a3d6549d73228",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3757,6 +4941,15 @@
     "repo": "https://github.com/Adspirer/adspirer-hermes-plugin",
     "sha": "4688c38295a7b86f8119d7a0ecc09cd0b83a2730",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3784,6 +4977,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "advanced-delegation"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3812,6 +5014,15 @@
     "repo": "https://github.com/AdwaveInc/adwave-agent-plugin",
     "sha": "0b5ab18aa6ebcde1a33f7dcd399a8c07cebf342c",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3839,6 +5050,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
     "subdir": "agent-importers"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3866,6 +5086,15 @@
     "repo": "https://github.com/dominikamann/agent-mail-gateway",
     "sha": "90c444bd7c0d2bf1955b8844ba3cf68d95f7f7fb",
     "subdir": "integrations/hermes/agent-mail-gateway"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3894,6 +5123,15 @@
     "repo": "https://github.com/agenticgamesllc/agent-kit",
     "sha": "49eeca42970ebb64c2bbde0ea693c899ddc973cc",
     "subdir": "hermes-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3921,6 +5159,15 @@
     "repo": "https://github.com/matebenyovszky/agentplaybooks",
     "sha": "b0b9bcc242a5b68ca2f1a6e13a4b22ca035e6264",
     "subdir": "packages/hermes-portable/agentplaybooks-tools"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3949,6 +5196,15 @@
     "repo": "https://github.com/seopaslaugos-io/ai-bot-access-checker",
     "sha": "923620510a49c3bd7d02d9d73829a49182eaaedc",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -3977,6 +5233,15 @@
     "repo": "https://github.com/tonbistudio/aigarage-plugin",
     "sha": "c2c0943be90a6ac9f51f91de8c5c661365510297",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4005,6 +5270,15 @@
     "repo": "https://github.com/aisenseapi/aisense-free-public-rest-apis",
     "sha": "3a646585c2ab979da025ba057bd5b9fb049c0fba",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4033,6 +5307,15 @@
     "repo": "https://github.com/mevarx/Ajax",
     "sha": "31db90813d5585a3ef95da3cc31b4fe4db58340a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4061,6 +5344,15 @@
     "repo": "https://github.com/alphagrowth/alphagrowth-mcp",
     "sha": "1fb99ff5fec9e61b6dba843f9c0532b1e4d10287",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4089,6 +5381,15 @@
     "repo": "https://github.com/anvilads-app/agent",
     "sha": "d9e724d02da469e9a45251e70bc03fc3074b9104",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4117,6 +5418,15 @@
     "repo": "https://github.com/khmuhtadin/api-indonesia-examples",
     "sha": "5f165d4d2707adccf4939f802c696253488ac9ef",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4145,6 +5455,15 @@
     "repo": "https://github.com/davidmosiah/apple-health-mcp",
     "sha": "94c31b8545e0d82a2d2e0eb1cb43da0e470b6d1f",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4172,6 +5491,15 @@
     "repo": "https://github.com/J182Razor/hermes-arena-skill",
     "sha": "0fdb521220f0d4507044e97a56eadee1cea9b65e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4200,6 +5528,15 @@
     "repo": "https://github.com/aidatatools-dev/astro-agents-mcp",
     "sha": "105be9ce7c01edebf73dd8de1ac7431853c58a3e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4227,6 +5564,15 @@
     "repo": "https://github.com/HYPHNLabs/Atria",
     "sha": "ef0a5dcc5eca10e576c51fb3f77567c171db7eaf",
     "subdir": "plugins/atria-hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4254,6 +5600,17 @@
     "repo": "https://github.com/Aitherium/awskills",
     "sha": "5c5c1a67a3d7ccfd074060124997bdd54f58473a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "pipe_to_shell"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4281,6 +5638,15 @@
     "repo": "https://github.com/backupdrill/cli",
     "sha": "21d3b891692e6dbad11d4f2b7cefec80d4019b02",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4309,6 +5675,17 @@
     "repo": "https://github.com/TheVilfer/better-tg-cli",
     "sha": "5bb14e76313c0eb57c0692724cb29621d56939d3",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "cloud_creds"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4337,6 +5714,15 @@
     "repo": "https://github.com/birtadev/plugins",
     "sha": "c94100ac13d1dcdfac9ad82f282f7034119296fb",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4365,6 +5751,15 @@
     "repo": "https://github.com/bitquery/hermes-plugin",
     "sha": "55c7cbe8591f355b31ca1405ce92419b3a5500a9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4393,6 +5788,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
     "subdir": "blender"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4420,6 +5824,15 @@
     "repo": "https://github.com/boxcompute/hermes-plugin",
     "sha": "de27f5719372905686474f8a7650c591c63e899c",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4448,6 +5861,15 @@
     "repo": "https://github.com/brickfact-com/agent-skills",
     "sha": "c9474b7e647faee0b9f16b4bf5691d4f41d26df2",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4475,6 +5897,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
     "subdir": "bubblewrap"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4503,6 +5934,15 @@
     "repo": "https://github.com/apoapostolov/hermes-agent-awesome-plugins",
     "sha": "15180c46f5f3dca9ae75ba2953e1d4d086cb3850",
     "subdir": "public/byparr-mcp"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4530,6 +5970,15 @@
     "repo": "https://github.com/CertArc/certarc-mcp",
     "sha": "bdb74db3ddc7c5d14ecda710e6af077d71f415b2",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4558,6 +6007,15 @@
     "repo": "https://github.com/channel3-ai/channel3-hermes-plugin",
     "sha": "5dfcb6df773ad62c033346824d0779594cc6c31e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4585,6 +6043,15 @@
     "repo": "https://github.com/drkpxl/colorado-traffic",
     "sha": "e7ae48527f7069ed4e311516773d4828e8453efb",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4613,6 +6080,15 @@
     "repo": "https://github.com/mojomast/comfyrizz-hermes",
     "sha": "756feefcca4bee415b3bc950ad7fb40eff60c60d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4641,6 +6117,15 @@
     "repo": "https://github.com/supertj/comment-scraper-mcp",
     "sha": "fd739bc532f351d22f056ff74bf48a1a14beca7f",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4668,6 +6153,15 @@
     "repo": "https://github.com/offense-research/compound-security-plugin",
     "sha": "0229f786e747582f68caa73c18519b123a0c8aab",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4696,6 +6190,15 @@
     "repo": "https://github.com/teakesdev/corpus-agent-kit",
     "sha": "f086bb4de39d74dede137c73990d55e6e84454e1",
     "subdir": "plugins/corpus"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4723,6 +6226,15 @@
     "repo": "https://github.com/corift/cospark-ai",
     "sha": "535535a8006b5b6b44c6a3acefa6273cf9d26a0c",
     "subdir": "plugins/cospark"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4751,6 +6263,15 @@
     "repo": "https://github.com/Covision-Consultants/covision-agent-plugin",
     "sha": "373012bed0a36f7d4345a180eefc26352403cd3d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4778,6 +6299,17 @@
     "repo": "https://github.com/trycua/hermes-cua-spaces",
     "sha": "82bb8d31517d2d1b8f1ef7f64701558dcac8aea9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4806,6 +6338,15 @@
     "repo": "https://github.com/GptsApp/custom-song-gift-mcp",
     "sha": "2b436a21a5b68422cc009633e56dd3aa244b453e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4833,6 +6374,15 @@
     "repo": "https://github.com/benohanlon/profile-md-template",
     "sha": "eb3741e66fa2139d95fff80c5942e7b60ef16a55",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4861,6 +6411,15 @@
     "repo": "https://github.com/davidmosiah/delx-plugins",
     "sha": "c1d4be02df59f05fe65a27000d0b06b28c9733c2",
     "subdir": "delx-recovery"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4889,6 +6448,15 @@
     "repo": "https://github.com/dexra-dev/mcp",
     "sha": "4be32014c99a6f262383081776afe9bcaa371339",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4917,6 +6485,15 @@
     "repo": "https://github.com/dosbox-automation/dosbox-mcp",
     "sha": "2a3af7c9f4d7c859aad48937fac0a4ede180c08a",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4945,6 +6522,15 @@
     "repo": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin",
     "sha": "a8083b1ba3667998025ed1bab15500ed8096ac35",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -4973,6 +6559,15 @@
     "repo": "https://github.com/Dyslexia-Steps/dyslexiasteps-agent-plugin",
     "sha": "b0e2de8c64db61ee4d1e6cbe7dff2b90efc0bfd1",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5000,6 +6595,15 @@
     "repo": "https://github.com/eachlabs/plugin",
     "sha": "155bcd5d3480651551c1b3b1ef539993128f14b6",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5028,6 +6632,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-eatwise",
     "sha": "d482a1230703e3714abf187754608fd0704000d5",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5055,6 +6668,15 @@
     "repo": "https://github.com/edamam-llc/edamam-skills",
     "sha": "8b592d82d6984f45ee6cdb8ab986e8a5be298fd8",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5082,6 +6704,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "elevenlabs-music"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5109,6 +6740,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e7a218f26db88426ab3e7376f0e000b6e356f5e7",
     "subdir": "elevenlabs-sound-effects"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5136,6 +6776,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "feishu"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5164,6 +6813,15 @@
     "repo": "https://github.com/davidmosiah/fitbit-mcp",
     "sha": "c669895c6c96ded8c35978c7461c02dbed7fa0fc",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5192,6 +6850,15 @@
     "repo": "https://github.com/synthentica/fledly",
     "sha": "37b8f9541083ab57663d9bc728d6300116a917fd",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5219,6 +6886,15 @@
     "repo": "https://github.com/jlucwright/fleetkeep-agent-plugin",
     "sha": "67c7334d21895cf38586d110d3dcc3c4e6cedeb9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5247,6 +6923,15 @@
     "repo": "https://github.com/Foresee-Tech/foresee",
     "sha": "18361bd74ffce667fbceb2a60a57d3eabff11854",
     "subdir": "plugins/foresee"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5274,6 +6959,15 @@
     "repo": "https://github.com/fotor-ai/fotor-agent-plugins",
     "sha": "76d119d50adcf54a9a81d9eca481e096c656e714",
     "subdir": "plugins/hermes/fotor"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5302,6 +6996,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-freight-reconciliation",
     "sha": "160ed80ddf6333e48f176f299322aaf9ed2414b0",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5330,6 +7033,15 @@
     "repo": "https://github.com/GenesisTechAT/genesispay-agent-skill",
     "sha": "e10a628540aea384b6f12f9cea60c6d5bf76fe8a",
     "subdir": "agent-plugins/genesispay-catalog"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5358,6 +7070,15 @@
     "repo": "https://github.com/clance1/geo-analyzer-mcp",
     "sha": "165bcf26c46abfeba3029ad70f1e8cbd233ab41d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5386,6 +7107,15 @@
     "repo": "https://github.com/tubeagentkit/youtube-transcript-hermes-plugin",
     "sha": "b2a09f488620fdbc07e3ec2f45c2cbda39f3161f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5414,6 +7144,15 @@
     "repo": "https://github.com/adecubed/hermes-plugin-gigamail",
     "sha": "a056fe1a5ac09595a97952ab6062dba7504b57af",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5442,6 +7181,15 @@
     "repo": "https://github.com/glasser-ai/hermes-plugin-glasser",
     "sha": "79a2f5a343735548d270f87309a44ad4d32c2ecc",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5470,6 +7218,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-good-student",
     "sha": "021375cf1cf0dad73d7a81b997f9a383be98c1ed",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5497,6 +7254,15 @@
     "repo": "https://github.com/rezearcher/greyridge-token-safety-skill",
     "sha": "3a7848edcac2163a4e02c7b9a084c8c8476384f3",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5525,6 +7291,15 @@
     "repo": "https://github.com/gurusup/gurusup-brain-plugin",
     "sha": "4709ca345cb55a1fab809b6b53523c5c0600be6e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5552,6 +7327,15 @@
     "repo": "https://github.com/mmalmi/hashtree",
     "sha": "abaaf6975b0563019f0aa22505f898917eeaf79c",
     "subdir": "plugins/hashtree-git"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5579,6 +7363,15 @@
     "repo": "https://github.com/mwdearing/hermes-health-insights",
     "sha": "d6d09c1f17ada6ca60368a1e0c7a7b5bd4efefc6",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5607,6 +7400,17 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-healthcare",
     "sha": "09f3af2b2b862efececbcfa784c4442fcc2978df",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "cloud_creds"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5635,6 +7439,15 @@
     "repo": "https://github.com/mwdearing/hermes-healthrelay",
     "sha": "e543131732501afd268725543c968c5430c03c67",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5662,6 +7475,15 @@
     "repo": "https://github.com/itpartypattaya/hermes-cron",
     "sha": "3657d6ca25c0f216038b3390ae3ea34bc68fefed",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5689,6 +7511,15 @@
     "repo": "https://github.com/itpartypattaya/hermes-field-notes",
     "sha": "3f68331ab0d51c217b9315346384acb910f72606",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5716,6 +7547,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "memory-wiki"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5743,6 +7583,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "49283ed8d9b2e96918cc732e631fa49234dfacbb",
     "subdir": "hermes-mobile-app-connector"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5770,6 +7619,15 @@
     "repo": "https://github.com/shroomgaze/hermes-pi",
     "sha": "90cc961e94b1b51c594b769d52bd7947f37f44aa",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5797,6 +7655,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
     "subdir": "hermes-security"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5824,6 +7691,15 @@
     "repo": "https://github.com/Yicheng-Mark/hermes-windows-plugins",
     "sha": "5bad3fb2baf04ce6befecfefce6d14f4c9c98934",
     "subdir": "windows-ops"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5851,6 +7727,15 @@
     "repo": "https://github.com/vedranius/hermes-wrm-pro",
     "sha": "e1e11aaf4601eec0bf5b55d90df77decdacb8f71",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5878,6 +7763,15 @@
     "repo": "https://github.com/heycai-ai/skills",
     "sha": "8866afdaf42213c89e3a53e73c8d9dd6c4a24a24",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5906,6 +7800,15 @@
     "repo": "https://github.com/hive-intel/hive-sdk",
     "sha": "201990311caf94a8520d8360b3ce5343a70f0949",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5933,6 +7836,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "homeassistant"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5961,6 +7873,15 @@
     "repo": "https://github.com/puffo-ai/huddo-mcp",
     "sha": "60e031a463858d039ea29896560a63746ad3648e",
     "subdir": "integrations/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -5989,6 +7910,15 @@
     "repo": "https://github.com/airmang/python-hwpx-automation",
     "sha": "f701da91b5f9b1a2bbd380f56adb8724bb9ed1a4",
     "subdir": "hermes-plugin/hwpx-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6017,6 +7947,15 @@
     "repo": "https://github.com/HYPD-AI/hypd-hermes-plugin",
     "sha": "819c28303e4c8a71444c93d78789b7df3abdc68e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6045,6 +7984,15 @@
     "repo": "https://github.com/your-innernet/innernet-mcp",
     "sha": "9da4f24e04dffc526129c11546eb4bb2ef60ef81",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6072,6 +8020,15 @@
     "repo": "https://github.com/irislib/iris-chat-rs",
     "sha": "43a1066894f1948adb3febc1e3a91a31ccccef14",
     "subdir": "plugins/iris-chat"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6100,6 +8057,15 @@
     "repo": "https://github.com/Arkanji/iwork-studio",
     "sha": "551107ae937960c785d3bf8b180c573515b6d359",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6128,6 +8094,15 @@
     "repo": "https://github.com/Pinutss/jev-mcp-router",
     "sha": "6a7b3baf45af62def86c3d824b06c85569d14298",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6156,6 +8131,15 @@
     "repo": "https://github.com/ydmw74/jev-skill-router",
     "sha": "76ee09e049dbc10c76f98cfefc6ca16b42cfad38",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6184,6 +8168,15 @@
     "repo": "https://github.com/keepmd-medical/keepmd-mcp-eob-decoder",
     "sha": "345a48ca803a966de23b97b00f30cef545a4130c",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6212,6 +8205,15 @@
     "repo": "https://github.com/KyaniteLabs/kinocut",
     "sha": "31ddab08a99e09fb50e0855c61e1627d02050ac1",
     "subdir": "plugins/kinocut"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6240,6 +8242,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-kiwi",
     "sha": "9ed264987edc77eee32303935abe37349b3ee9b9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6268,6 +8279,15 @@
     "repo": "https://github.com/nitishagar/hermes-kuma",
     "sha": "e4a6c9db8d4e49c4827cc07632e46b8ec92f56df",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6296,6 +8316,15 @@
     "repo": "https://github.com/dragonhuntr/lastscanned-plugin",
     "sha": "7d51abaf682fd21c2efa611ef4d51f415e282548",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6323,6 +8352,15 @@
     "repo": "https://github.com/LetsFG/LetsFG",
     "sha": "7c0e7b5122725baacd446585306770fce4fc7d52",
     "subdir": "integrations/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6351,6 +8389,15 @@
     "repo": "https://github.com/colibird-ai/local-mcp-hermes-plugin",
     "sha": "6d6da7722af2243aa6f92fc363405c629e162cf6",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6379,6 +8426,15 @@
     "repo": "https://github.com/Loquela-Public/loquela-remote-mcp",
     "sha": "f8e20f1e58863f3e1f95dc954cd9502d3b4c1fec",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6407,6 +8463,15 @@
     "repo": "https://github.com/makepartsnow/makepartsnow-hermes",
     "sha": "5ccbbbc7b3ba276bba6ad62d8f38b977960d9420",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6435,6 +8500,15 @@
     "repo": "https://github.com/negm17111995/mcp-server",
     "sha": "6478de2d093fcf9bdd3c5dbff6d6ef267dcb56ae",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6463,6 +8537,15 @@
     "repo": "https://github.com/mariadb/ai-plugins",
     "sha": "fc306734e05f9b8179e48fcb9a87be30eab7d52c",
     "subdir": "hermes/dev-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6491,6 +8574,15 @@
     "repo": "https://github.com/markifact/markifact-mcp",
     "sha": "9a873931b6138970888d2a9102a8037dbbd174a5",
     "subdir": "plugins/hermes/markifact"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6519,6 +8611,15 @@
     "repo": "https://github.com/MavenBio/maven-bio-plugin",
     "sha": "e77a5d04c238e741bf41bfdde2fc3e1d4d0bcd1f",
     "subdir": "plugins/maven-bio"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6546,6 +8647,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "mcp-serve"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6573,6 +8683,15 @@
     "repo": "https://github.com/mechacut/plugin",
     "sha": "9476b60efb4bffabcba014fb62dd1f747e29dc7b",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6601,6 +8720,15 @@
     "repo": "https://github.com/Nudgen-Marketing/mermail-skills",
     "sha": "269a711bf683845d75009df4984bf25eee83b0bd",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6629,6 +8757,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
     "subdir": "meshy"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6656,6 +8793,17 @@
     "repo": "https://github.com/momentic-ai/skills",
     "sha": "355387bc7edbd330fa2c356429b24ffc7aa7e6ad",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "pipe_to_shell"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6683,6 +8831,15 @@
     "repo": "https://github.com/drkpxl/morning-briefing",
     "sha": "347ce44a1e71173285b2943a7a97bbdece8327b2",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6711,6 +8868,15 @@
     "repo": "https://github.com/Sandbox-Group-LLC/myeline-hermes",
     "sha": "df6b3c81fb74261c6e7693f905ad9a5d1e73270f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6739,6 +8905,15 @@
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
     "subdir": "nvidia-app"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6766,6 +8941,15 @@
     "repo": "https://github.com/NVIDIA/skills",
     "sha": "f69197ad27e6999ba010ec9d278929e46e14ae32",
     "subdir": "plugins/nvidia-bionemo"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6794,6 +8978,15 @@
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
     "subdir": "nvidia-broadcast"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6821,6 +9014,15 @@
     "repo": "https://github.com/NVIDIA-NeMo/nemo-compass",
     "sha": "953ed34d464a751bd3cc0712b2a77d111e1d7b10",
     "subdir": "integrations/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6848,6 +9050,17 @@
     "repo": "https://github.com/NVIDIA/skills",
     "sha": "54c603f84f1044c88bca122f6a656938fb8c36fd",
     "subdir": "plugins/nvidia-nvflare"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "pipe_to_shell"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6875,6 +9088,15 @@
     "repo": "https://github.com/obsidianmd/obsidian-skills",
     "sha": "a53f5910cd68e7bad88ea52f2f4eb95b9aa40800",
     "subdir": "plugins/obsidian"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6903,6 +9125,15 @@
     "repo": "https://github.com/getondaru/onda",
     "sha": "c9c0b1380cf52a6cef8006e8766335db5ffe3096",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6930,6 +9161,15 @@
     "repo": "https://github.com/okazakee/opencode-shepherd",
     "sha": "207a1443a5daa20e20824d13776794c0057cd539",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6958,6 +9198,15 @@
     "repo": "https://github.com/hyeonsang010716/OpenDocKit",
     "sha": "c04b73d19849c0e62ee2947c6950b0e96fd6ef1f",
     "subdir": "hermes-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -6985,6 +9234,15 @@
     "repo": "https://github.com/NousResearch/hermes-nvidia",
     "sha": "6048b28ec3a824eccb4a9110ce2fd109a31d45e4",
     "subdir": "openshell"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7012,6 +9270,15 @@
     "repo": "https://github.com/kenhendricks00/hermes-order-cards",
     "sha": "de5de43d6a9d580dd83ca1479bec8977d1d9ae6d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7039,6 +9306,15 @@
     "repo": "https://github.com/orinotebook/ori-plugins",
     "sha": "7650d5684c84e0c6aad4de5c4e5db95b292cc7f4",
     "subdir": "plugins/ori-notebook"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7067,6 +9343,15 @@
     "repo": "https://github.com/davidmosiah/oura-mcp",
     "sha": "0f73130546ddfc0f9714f9fe1ea06578b6564ac1",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7095,6 +9380,15 @@
     "repo": "https://github.com/dariorapisardi/parlor.sh",
     "sha": "31db52cfd456750338e4dcc98b47b8ec8efc2ef5",
     "subdir": "skill"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7123,6 +9417,15 @@
     "repo": "https://github.com/ascetx/parrot-notes-hermes-plugin",
     "sha": "18b2ed0d4b9eacff38e286f34bc08301afe3f0f3",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7151,6 +9454,15 @@
     "repo": "https://github.com/NousResearch/hermes-labs-plugins",
     "sha": "a6c7854f6fbd8ec8109199d5ded0c9c871c069d6",
     "subdir": "patsnap"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7179,6 +9491,15 @@
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
     "subdir": "agent-plugins/pay"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7207,6 +9528,15 @@
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
     "subdir": "agent-plugins/pay-cli"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7234,6 +9564,15 @@
     "repo": "https://github.com/danoszz/penthera",
     "sha": "e3c62111a5541c3715a23175a83941690d52b2a6",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7262,6 +9601,15 @@
     "repo": "https://github.com/pepbank/peptide-research-mcp",
     "sha": "a998c0264b42ef2d0d870b767a03ccca25ae24be",
     "subdir": "plugins/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7290,6 +9638,15 @@
     "repo": "https://github.com/photofresco/photofresco-agent",
     "sha": "e2e3239b555742904b4cdd035aefdab717cd91a1",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7318,6 +9675,15 @@
     "repo": "https://github.com/pinnfeed/pinnfeed-mcp",
     "sha": "215e0105c8739d199289dbdee2574db4870500c9",
     "subdir": "hermes-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7346,6 +9712,15 @@
     "repo": "https://github.com/youssbim/plagio-mcp",
     "sha": "effd5db2103c16afebd7868d6110679db0468810",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7374,6 +9749,15 @@
     "repo": "https://github.com/preferly-ai/preferly-hermes",
     "sha": "817126f07f70a53932829e8b08df20869d903e3a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7402,6 +9786,15 @@
     "repo": "https://github.com/PriceDotWin/pricewin-hermes-plugin",
     "sha": "c3644c21a02fc995791d5056cc4cc8ec9e859b54",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7429,6 +9822,15 @@
     "repo": "https://github.com/NousResearch/proof-finder",
     "sha": "fed1efe2537010f8a50c6b71565f850816c7f023",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7456,6 +9858,15 @@
     "repo": "https://github.com/proofable/mcp",
     "sha": "14cbfc8bd9b12f2a2b4d9593f13b731fe0e5a0ea",
     "subdir": "plugins/proofable-mcp"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7484,6 +9895,15 @@
     "repo": "https://github.com/proxy-intell/proxy-agent-plugins",
     "sha": "a77abeb0e7aaef703f1b7a230386415cdd89c3db",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7511,6 +9931,15 @@
     "repo": "https://github.com/khaeransori/pstack-hermes",
     "sha": "a977cb559d72e02528241a5507879a1fe46b5e69",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7538,6 +9967,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "qqbot"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7566,6 +10004,15 @@
     "repo": "https://github.com/meelis545/qqq-ai-visibility-mcp",
     "sha": "38c9b83dd77540923bafd25542704402a8026e33",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7593,6 +10040,15 @@
     "repo": "https://github.com/quiroads/clinic-marketing-skills",
     "sha": "2c4718e6eb2656f4ea9df8db19bc341b793f0d07",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7621,6 +10077,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
     "subdir": "rea"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7649,6 +10114,15 @@
     "repo": "https://github.com/masakaai/rea-captcha",
     "sha": "bac84a628e989d330b807974789cde0ec689be18",
     "subdir": "integrations/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7677,6 +10151,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-reading-buddy",
     "sha": "486034846dc82916460faaa7ab1b4baedea08f5b",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7705,6 +10188,15 @@
     "repo": "https://github.com/recued/agent-plugin",
     "sha": "e669297452a7ddddd3130f5e21539add008ef9fd",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7732,6 +10224,15 @@
     "repo": "https://github.com/KellerAI/hermes-plugins",
     "sha": "3e33c00e2b9ebcee2090970f63b948a8de1347ad",
     "subdir": "reliability-desk"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7760,6 +10261,15 @@
     "repo": "https://github.com/rosegold-app/hermes-plugin",
     "sha": "40fcf0d169d83b263bd142c75e2d1c2856ad1fc1",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7788,6 +10298,15 @@
     "repo": "https://github.com/Runa-Labs-Inc/runa-hermes-plugin",
     "sha": "fd663db532caf61a9fa553a4e5f4855aefd06e22",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7815,6 +10334,15 @@
     "repo": "https://github.com/inhabitants/sapiens-mcp",
     "sha": "03a000b2ca7f355d717204bf2f215250ce08054c",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7843,6 +10371,15 @@
     "repo": "https://github.com/ishank26/school-feeds-mcp",
     "sha": "2b1cced0502357f167f3d2039e8c84c35803f6c9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7871,6 +10408,15 @@
     "repo": "https://github.com/screenrig/plugin",
     "sha": "37de9fcb22bd1e7e13f881643ac2328b325cb75b",
     "subdir": "plugins/screenrig-agents"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7898,6 +10444,17 @@
     "repo": "https://github.com/GoBeromsu/secondbrain-skills",
     "sha": "eda4b0755550af8434e63305994216cf6eed9d86",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7925,6 +10482,15 @@
     "repo": "https://github.com/Ataraxy-Labs/sem",
     "sha": "631138c691817f2aa11cecdde3c400e6a0b910aa",
     "subdir": "integrations/agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7952,6 +10518,15 @@
     "repo": "https://github.com/kenhendricks00/hermes-send-cards",
     "sha": "dcf5e6494107dbea5c27c3a789fda5603e224d74",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -7980,6 +10555,15 @@
     "repo": "https://github.com/cuboteam/showly-plugin",
     "sha": "f3872b21388fe17719f988ebe52f5115cf5d3426",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8008,6 +10592,15 @@
     "repo": "https://github.com/jlucwright/shvl-agent-plugin",
     "sha": "92298e257346765cbcb5dd390a5ba881a460054d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8036,6 +10629,15 @@
     "repo": "https://github.com/simular-ai/sai-claude-plugin",
     "sha": "365b247e058b10bc3cfd2811559c598a7ac46b12",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8063,6 +10665,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
     "subdir": "singularity"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8091,6 +10702,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
     "subdir": "snyk"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8118,6 +10738,15 @@
     "repo": "https://github.com/aistudio12/socialmediascraper-hermes-plugin",
     "sha": "f533d519d3b0a35ced1119d257550d4d10983db3",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8146,6 +10775,15 @@
     "repo": "https://github.com/soldgraph/soldgraph-hermes",
     "sha": "8b65c678a0bc477aae251755a2c5e1baae15833a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8174,6 +10812,15 @@
     "repo": "https://github.com/pugarte7/spanish-top-tech-companies",
     "sha": "6860136b33dc8ac48332209f074477ddd26a2095",
     "subdir": "hermes-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8201,6 +10848,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
     "subdir": "spotify"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8229,6 +10885,15 @@
     "repo": "https://github.com/stevysmith/stacktree-skill",
     "sha": "139fe05f2a03db602b6e29a4816d30ffddf99816",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8257,6 +10922,15 @@
     "repo": "https://github.com/StalkC/stalkchain-plugin",
     "sha": "a4db6100f1d031e5f07cd134e93600bfc70c5f78",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8284,6 +10958,15 @@
     "repo": "https://github.com/elide-interfacees/hermes-stream-plugin",
     "sha": "717ca4859cd46b3930472b2ee0e6a42b38f35dfc",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8312,6 +10995,15 @@
     "repo": "https://github.com/Super-Artifacts/plugins",
     "sha": "dce02981a179a09dad6509fe58a3a7b8cf020735",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8340,6 +11032,15 @@
     "repo": "https://github.com/aniketmohite/supranalytics-plugin",
     "sha": "84b5d2298d559b0f36327c5117aea8968b6c7003",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8368,6 +11069,15 @@
     "repo": "https://github.com/syncky/syncky-open",
     "sha": "359613fc9f0f230c27012e541b928a9396f897d9",
     "subdir": "plugins/syncky"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8396,6 +11106,15 @@
     "repo": "https://github.com/noxcod-agency/tala-skills",
     "sha": "642a1f5b12b3a1b734c72188719b0f023d8b90a7",
     "subdir": "plugins/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8424,6 +11143,15 @@
     "repo": "https://github.com/satriahq/taskaid-plugins",
     "sha": "ddc36c4034b871d864502ddb99784e7f0213eb08",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8451,6 +11179,15 @@
     "repo": "https://github.com/jlucwright/tenderlead-agent-plugin",
     "sha": "e91c1543beb54171faa78e53d5a2674cb23f2a93",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8479,6 +11216,15 @@
     "repo": "https://github.com/The-Face-Analysis/thefaceanalysis-agent-plugin",
     "sha": "207fc7791303594d749a332c9ce90dade0813fc1",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8507,6 +11253,15 @@
     "repo": "https://github.com/thott-bot/plugin",
     "sha": "e60924ee9873d258fdd478aae027f9ff45482319",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8535,6 +11290,15 @@
     "repo": "https://github.com/guilherme-vasques-ltda/hermes-plugin-titanos",
     "sha": "ba06280cd28fdfd6029d8f58c987076fb8677745",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8563,6 +11327,15 @@
     "repo": "https://github.com/totemlayer/totem-harness-plugins",
     "sha": "b211af34b688e16ae92b0182bdec120eb35dc51f",
     "subdir": "harnesses/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8591,6 +11364,17 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
     "subdir": "touchdesigner"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8618,6 +11402,15 @@
     "repo": "https://github.com/TraceLite-AI/hermes-tracetrial-audit",
     "sha": "ed1c1f06accde681fa1b5e7e6cb3cbb339563e13",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8646,6 +11439,15 @@
     "repo": "https://github.com/tradytics/skills",
     "sha": "c94cc8b85f044502d391958cd409de2560202677",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8674,6 +11476,15 @@
     "repo": "https://github.com/Trip-com-Group/trip-deals-plugin",
     "sha": "f0a0b8868971bf75f3c12752832f8ace3bbcdfd7",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8702,6 +11513,15 @@
     "repo": "https://github.com/Tripo-Developer/tripo-hermes-plugin",
     "sha": "693b923fbec0b52304af416d456395f38c9a1125",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8730,6 +11550,15 @@
     "repo": "https://github.com/webbigdata-jp/tubesaku-mcp-server",
     "sha": "28add0462098cef71bd19feb1cee0d2de1ba7add",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8758,6 +11587,15 @@
     "repo": "https://github.com/TwitchBoard/twitchboard-mcp",
     "sha": "1d32ce76092ecc96e0cb6a78c3ce194ff7f559d3",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8786,6 +11624,15 @@
     "repo": "https://github.com/Markgatcha/universal-mcp-toolkit",
     "sha": "b6eb997c316de472318ca658d6d7b57b62ca13d0",
     "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8814,6 +11661,15 @@
     "repo": "https://github.com/kuboprotocol/hermes-vertal-run",
     "sha": "384342fb510d144dfebe1d92fcbee10cc641ff4b",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8842,6 +11698,15 @@
     "repo": "https://github.com/felipebasurto/viajante",
     "sha": "9a004462616bd6efa9d1e725e45c59f915234f18",
     "subdir": "integrations/hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8869,6 +11734,15 @@
     "repo": "https://github.com/vid-io/vidiq-mcp",
     "sha": "1c094797d036577519e378e3ee4856682cbe1818",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8896,6 +11770,15 @@
     "repo": "https://github.com/kenhendricks00/hermes-weather-cards",
     "sha": "cd2613da2f5120cf7a2c027487cc4ccdc11d857f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8924,6 +11807,15 @@
     "repo": "https://github.com/harrylabsj/hermes-plugin-wechat-social-assistant",
     "sha": "fbfc1bd23fc9494ad9c4433de2574954b5f5476f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8951,6 +11843,15 @@
     "repo": "https://github.com/KellerAI/weekly-bot-upgrade-reviewer",
     "sha": "37ee8a5a771918a63243fd85196abae0a741841a",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -8978,6 +11879,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
     "subdir": "weixin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9006,6 +11916,15 @@
     "repo": "https://github.com/davidmosiah/whoop-mcp",
     "sha": "d15516fa2671e9749d43531fe0f1f447d5632686",
     "subdir": "agent-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9034,6 +11953,15 @@
     "repo": "https://github.com/youssbim/wigoo-mcp",
     "sha": "89dce73be0a7a76b58e9f158a4a766bc347d8a91",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9061,6 +11989,15 @@
     "repo": "https://github.com/WolfMarkTools/WolfMarkDown",
     "sha": "d9c1b4a7e31df41ed1e555f5d7c0a8f27e16c5ad",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9088,6 +12025,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
     "subdir": "xchat"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9115,6 +12061,15 @@
     "repo": "https://github.com/ZenNotes/agent-skills",
     "sha": "61698bf1b47f347ac9663ffc9fa575ed37c30b94",
     "subdir": "plugins/zennotes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9142,6 +12097,15 @@
     "repo": "https://github.com/fishaudio/fish-audio-hermes",
     "sha": "539cf6fdf455d860dd62cdd9a392cf5a798e4207",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9168,6 +12132,15 @@
     "repo": "https://github.com/KellerAI/hermes-plugins",
     "sha": "b4b6df4da6a21e493b09628d7ca1d28a10348f40",
     "subdir": "hook-desk"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9194,6 +12167,15 @@
     "repo": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
     "sha": "a931f44fc6653e51b1b4eb51e11f96f1d1636ac8",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9221,6 +12203,15 @@
     "repo": "https://github.com/ousiaresearch/biomimetic-brain",
     "sha": "efbf72d0afc4dff0ab212542eed584114f88d70d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9248,6 +12239,15 @@
     "repo": "https://github.com/KellerAI/claim-by-claim-fact-checker",
     "sha": "d1d15abd74119553ccd1b3d097abfc757d7396ca",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9275,6 +12275,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
     "subdir": "claude-subscription-directsdk"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9302,6 +12311,15 @@
     "repo": "https://github.com/coreweave/serverless-inference-for-hermes",
     "sha": "799027698ca0171c8912df076649a67a25266c20",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9329,6 +12347,17 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "006253fa6fd766b05461b44b28aa613111be701b",
     "subdir": "google"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "cloud_creds"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9357,6 +12386,15 @@
     "repo": "https://github.com/Pinutss/jev-model-router",
     "sha": "b977dc3ef07738aab005c433d08c1da3fa949e8d",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9384,6 +12422,17 @@
     "repo": "https://github.com/NVIDIA/switchyard-local-first-routing",
     "sha": "34046b28541098fcd1b88181a3143f91a19bdc37",
     "subdir": "switchyard"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "suspicious_host"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9411,6 +12460,15 @@
     "repo": "https://github.com/KellerAI/process-to-diagram",
     "sha": "51bcf48e3c35467edc8fbb2650846953f07a5e30",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9438,6 +12496,15 @@
     "repo": "https://github.com/reka-ai/reka-hermes",
     "sha": "e3410cb9dfe6dabe7a5c12eb67c7ca2f0cc488f8",
     "subdir": "reka-provider"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9465,6 +12532,15 @@
     "repo": "https://github.com/Nutlope/hermes-together-provider",
     "sha": "9e5396afc4ccdb071c9db9fa1aee6564bb4d713e",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9492,6 +12568,15 @@
     "repo": "https://github.com/Pinutss/jev-agent-router",
     "sha": "8cb6d67a81d4545502750c4599b427d98acf3120",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9518,6 +12603,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "teams-pipeline"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9545,6 +12639,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
     "subdir": "accent-picker"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9573,6 +12676,15 @@
     "repo": "https://github.com/memtomem/memtomem",
     "sha": "4cc62e36d73405c23fe0d025b7857ac1d81e0458",
     "subdir": "packages/memtomem-hermes-plugin"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9600,6 +12712,15 @@
     "repo": "https://github.com/Grizaceo/wow-forever",
     "sha": "adf6dcd9c611a291f646a099c3045ee0c5c6df05",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9627,6 +12748,15 @@
     "repo": "https://github.com/zemhoutepro-beep/hermes-creator-forge",
     "sha": "d6a9d1ad5058a98580b3e5dd0d7f700daef858f6",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9655,6 +12785,15 @@
     "repo": "https://github.com/aizaloapp/aeorank",
     "sha": "42581d724f482e85230658bd72a7b032f3943a38",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9682,6 +12821,15 @@
     "repo": "https://github.com/apify/apify-hermes-agent-plugin",
     "sha": "f67023a651097ed00576282b8bd4571897b28bdf",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9710,6 +12858,15 @@
     "repo": "https://github.com/mevarx/Arana",
     "sha": "ff5af1d59792d2b892bbd6f572f71da7fba2f289",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9738,6 +12895,15 @@
     "repo": "https://github.com/cradrrat/bot-shelf-mcp",
     "sha": "52547d531bb393bce1de541f9e4510a9f62ed428",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9765,6 +12931,15 @@
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
     "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
     "subdir": "camofox"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9792,6 +12967,15 @@
     "repo": "https://github.com/kenhendricks00/hermes-pages-plugin",
     "sha": "05c976e56299cc4901b56859781127f5fe6de28f",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9820,6 +13004,15 @@
     "repo": "https://github.com/keenableai/keenable-hermes-plugin",
     "sha": "ffa97c924415f7b6e3517d900694272efac8af41",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9848,6 +13041,15 @@
     "repo": "https://github.com/parallel-web/search-mcp",
     "sha": "872e6c95da3a668dd44081da3ec587daeacf7270",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9876,6 +13078,15 @@
     "repo": "https://github.com/reduck-ai/reduck-hermes-plugin",
     "sha": "fa47b46bdd426d94cd65e64b19e7f5dd35d9aaf8",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9904,6 +13115,15 @@
     "repo": "https://github.com/seltz-ai/seltz-hermes-plugin",
     "sha": "cfa816cfcd6532baa13bb33877b7b5fddc1a9647",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9932,6 +13152,15 @@
     "repo": "https://github.com/TaplineData/tapline-hermes-plugin",
     "sha": "e38e3f1fb05812fd8c56a8960b693ca8414719b6",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9960,6 +13189,15 @@
     "repo": "https://github.com/tavily-ai/tavily-hermes-plugin",
     "sha": "ac556341056dc903988f63d627d595e468f1cfa9",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -9987,6 +13225,15 @@
     "repo": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations",
     "sha": "2b29d5c864d08fd9716d6f15c3eafdf487b148d3",
     "subdir": "hermes"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -10015,6 +13262,15 @@
     "repo": "https://github.com/youdotcom-oss/agent-skills",
     "sha": "08f3d80e7ca9518ccc64b38b365a78cc4a762691",
     "subdir": ""
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   }
  ]
