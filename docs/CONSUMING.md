@@ -19,8 +19,9 @@ curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$REF/$PA
 要点：
 
 - 仓库是 **public**，`raw.githubusercontent.com` 无需 token 直接可拉。
-- 索引里的 `commit` 是**构建时**的 HEAD，首次构建可能为空（索引文件和它自身所在 commit 不可能自洽）；**锁版本请用 tag**，不要依赖这个字段。
-- 索引里的 `files` 列出技能包内全部相对路径，逐个按同一 REF 拉即可。
+- `index.json.commit` 是**完整 40 位 sha**，指向"只含内容、不含索引"的那次提交。该 sha 下 `files` 里每个路径都必然存在（维护脚本是两段式提交：先提交内容，再用该 sha 生成索引）。
+- 但**对外分发以 tag 为准**：每次真实变更会打 `vYYYY.MM.DD-N`，tag 指向索引提交，`<tag>/index.json` 与 `<tag>/<path>` 自洽。
+- `index.slim.json` 里每个技能带 `license`（SPDX 或 `NOASSERTION`）和 `bytes`；`files` 按 path 升序，用 `sorted(path, sha256)` 可复算 `bundle_sha256`。
 - 若将来改回 private：`raw` 会 404，改用 GitHub API contents（`gh api repos/<owner>/<repo>/contents/<path>?ref=<tag>`）或内置只读 token。
 
 ## B. 稀疏克隆（可靠、可离线）
@@ -62,7 +63,18 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 | `bundle_sha256` | 技能包内容哈希，变化即代表需要更新 |
 | `upstream` | 仅 vendors：`repo/path/commit/license` |
 
-`plugins[]`：`name / description / path / version / skills[]（技能 identifier 引用）/ connectors[]（连接器 slug）/ mcp_servers[] / bundle_sha256`。
+`plugins[]`：`name / description / path / version / skills[]（技能 identifier 引用）/ connectors[]（恒为空）/ mcp_servers[] / license / bytes / bundle_sha256`。
+
+`catalog_plugins[]`（外部插件，只给指针不镜像代码）：
+
+| 字段 | 说明 |
+|---|---|
+| `manifest` | `agent-plugins` / `hermes-legacy` / `unknown` |
+| `manifest_path` | 清单文件相对插件根的路径：`plugin.json` / `plugin.yaml` / `.claude-plugin/plugin.json` |
+| `portable` | **安装闸门**。`true` 当且仅当：`plugin.json`（Agent Plugins v1）存在、无 `plugin.yaml`、无 `__init__.py`、extensions 无 tools/servers/hooks/middleware/dashboard/desktop、capabilities 的 tools/hooks/middleware 为空 |
+| `kind` | 领域内细分类（`database`/`deploy`/…），只用于二级筛选 |
+| `contents` | `["skills"]` / `["skills","mcp"]` / `["native"]`，告诉市场这个包装了什么 |
+| `install` | `{repo, sha(40 位), subdir}`，按 sha checkout |
 
 ## 三类资产的用法
 

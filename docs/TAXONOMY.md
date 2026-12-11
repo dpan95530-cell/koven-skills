@@ -64,6 +64,14 @@
 | `web` | `web` |
 | `general` | `other` |
 
+### 领域内的细分类：`kind`
+
+`category` 回答"哪个领域"，`kind` 回答"这一领域里是干什么的"，供市场做二级筛选。由 `name + title + description` 关键词匹配（`sync_plugin_catalog.FINE_KINDS`，先匹配先赢，启发式）：
+
+`database`、`deploy`、`monitoring`、`payments`、`design`、`docs`、`comms`、`search`、`browser`、`media`、`analytics`、`security`、`ai-models`、`storage`、`devtools`、`productivity`、`marketing`、`other`。
+
+启发式会有误判（例如名字里带 "test" 的部署工具会落到 `devtools`）。要纠正就在 `FINE_KINDS` 里调关键词，或在 `catalog/plugins.json` 上人工覆盖后重新生成索引——`kind` 不参与任何安装判断，只是筛选项。
+
 ## 加新领域的规则
 
 先证明现有领域装不下（`other` 里有 ≥3 个同类技能），再把名字加进 `skillfmt.DOMAINS` 和本表。领域只增不改名——改名会打断下游的筛选配置。

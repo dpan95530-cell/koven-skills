@@ -55,35 +55,133 @@ def fetch_catalog(repo: str, path: str, workdir: Path) -> tuple[str, Path]:
     return sha, workdir / path
 
 
-def _http_ok(url: str, timeout: float = 15) -> bool:
-    for attempt in range(2):
+def _http_get(url: str, timeout: float = 15, attempts: int = 2) -> bytes | None:
+    for attempt in range(attempts):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "koven-skills-catalog"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return resp.status == 200
+                return resp.read() if resp.status == 200 else None
         except urllib.error.HTTPError as exc:
             if exc.code == 404:
-                return False          # 真没有，不必重试
+                return None          # 真没有，不必重试
         except Exception:
             pass
-        time.sleep(0.5 * (attempt + 1))   # 瞬时失败重试一次，避免把 portable 误判成 legacy
-    return False
+        time.sleep(0.5 * (attempt + 1))   # 瞬时失败重试，避免把 portable 误判
+    return None
 
 
-def probe_manifest(entry: dict) -> str:
-    """在 pinned sha 上看这个插件到底是可移植的 Agent Plugins，还是 Hermes 专有形态。
+# Agent Plugins 包里出现这些扩展键 = 带代码/工具，不是"纯便携包"
+NON_PORTABLE_EXTENSION_KEYS = ("tools", "servers", "hooks", "middleware", "dashboard", "desktop")
+# 细分类：先匹配先赢，用于市场二级筛选（category 仍是领域）
+FINE_KINDS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("database", ("postgres", "mysql", "sqlite", "redis", "mongodb", "sql ", "database", "db ", "neon", "supabase", "turso", "prisma")),
+    ("deploy", ("deploy", "vercel", "netlify", "railway", "cloudflare", "kubernetes", "docker", "heroku", "fly.io", "render")),
+    ("monitoring", ("sentry", "datadog", "monitor", "observability", "log", "trace", "incident", "grafana", "uptime")),
+    ("payments", ("stripe", "payment", "billing", "invoice", "subscription", "checkout", "paddle")),
+    ("design", ("figma", "design", "font", "theme", "icon", "color", "brand", "typography")),
+    ("docs", ("notion", "docs", "wiki", "confluence", "pdf", "markdown", "knowledge base", "document")),
+    ("comms", ("slack", "discord", "telegram", "email", "gmail", "outlook", "message", "chat", "sms", "twilio")),
+    ("search", ("search", "algolia", "elastic", "meilisearch", "typesense", "tavily", "exa", "brave search")),
+    ("browser", ("browser", "playwright", "puppeteer", "selenium", "scrape", "crawl", "scraping")),
+    ("media", ("image", "video", "audio", "music", "ffmpeg", "youtube", "tiktok", "gif", "podcast")),
+    ("analytics", ("analytics", "metrics", "ga4", "amplitude", "mixpanel", "posthog", "segment", "plausible")),
+    ("security", ("security", "auth", "oauth", "secret", "vault", "1password", "pentest", "vulnerability")),
+    ("ai-models", ("llm", "openai", "anthropic", "model", "embedding", "inference", "gpt", "claude", "huggingface")),
+    ("storage", ("s3", "storage", "bucket", "file", "upload", "drive", "dropbox", "box")),
+    ("devtools", ("github", "gitlab", "git ", "issue", "pull request", "ci ", "lint", "test", "code review", "linear", "jira")),
+    ("productivity", ("calendar", "task", "todo", "note", "kanban", "project management", "asana", "trello", "reminder")),
+    ("marketing", ("marketing", "campaign", "seo", "ads", "social media", "content calendar", "crm", "hubspot", "mailchimp")),
+)
 
-    - `plugin.json`  → agent-plugins（别的客户端也能装）
-    - `plugin.yaml`  → hermes-legacy（Python 插件，只有 Hermes 能跑）
+
+def fine_kind(entry: dict) -> str:
+    haystack = f"{entry.get('name','')} {entry.get('title','')} {entry.get('description','')}".lower()
+    for kind, keywords in FINE_KINDS:
+        if any(word in haystack for word in keywords):
+            return kind
+    return "other"
+
+
+# 上游只写 general/other 时，用细分类兜底推领域（避免官方插件落到 other）
+KIND_TO_DOMAIN = {
+    "database": "engineering", "deploy": "engineering", "monitoring": "engineering",
+    "devtools": "engineering", "storage": "engineering", "browser": "web",
+    "security": "security", "ai-models": "ml", "media": "media", "design": "design",
+    "docs": "productivity", "productivity": "productivity", "payments": "payments",
+    "analytics": "research", "search": "research", "comms": "communication",
+    "marketing": "communication",
+}
+
+
+def assign_taxonomy(entry: dict) -> None:
+    """就地写入 kind（细分类），并在上游只给 general/other 时用 kind 推领域。"""
+    entry["kind"] = fine_kind(entry)
+    raw = str(entry.get("upstream_category") or "").strip().lower()
+    if raw in ("", "general", "other"):
+        domain = KIND_TO_DOMAIN.get(entry["kind"], "other")
+        if domain != "other":
+            entry["category"] = domain
+
+
+def probe_manifest(entry: dict, *, deep: bool = False) -> dict:
+    """在 pinned sha 上探测插件形态，给出可判定的安装闸门字段。
+
+    portable=true 的严格定义（Koven 侧按它决定"可安装"）：
+      * 清单是 Agent Plugins v1 的 `plugin.json`（$schema 对得上），且没有 legacy `plugin.yaml`
+      * 目录里没有 `__init__.py`（有 = 带 Python 代码）
+      * plugin.json 的 extensions 里没有 tools/servers/hooks/middleware/dashboard/desktop
+      * 目录清单的 capabilities 里 provides_tools/hooks/middleware 全为空
     """
     repo_path = entry["repo"].split("github.com/")[-1].strip("/")
     prefix = f"{entry['subdir'].strip('/')}/" if entry.get("subdir") else ""
     base = f"https://raw.githubusercontent.com/{repo_path}/{entry['sha']}/{prefix}"
-    if _http_ok(f"{base}plugin.json"):
-        return "agent-plugins"
-    if _http_ok(f"{base}plugin.yaml"):
-        return "hermes-legacy"
-    return "unknown"
+
+    result = {"manifest": "unknown", "manifest_path": "", "portable": False,
+              "portable_reason": "", "contents": []}
+
+    def get(url: str):
+        return _http_get(url, timeout=25, attempts=3) if deep else _http_get(url)
+
+    plugin_json = get(f"{base}plugin.json")
+    if plugin_json is not None:
+        result["manifest"] = "agent-plugins"
+        result["manifest_path"] = "plugin.json"
+        result["contents"] = ["skills"]
+        caps = entry.get("capabilities") or {}
+        code_caps = [k for k in ("tools", "hooks", "middleware") if caps.get(k)]
+        reasons = []
+        if code_caps:
+            reasons.append(f"capabilities: {','.join(code_caps)}")
+        try:
+            manifest = json.loads(plugin_json.decode("utf-8"))
+        except Exception:
+            manifest = {}
+        ext = manifest.get("extensions") if isinstance(manifest.get("extensions"), dict) else {}
+        bad_ext = [k for ns in ext.values() if isinstance(ns, dict)
+                   for k in ns if k in NON_PORTABLE_EXTENSION_KEYS and ns.get(k)]
+        if bad_ext:
+            reasons.append(f"extensions: {','.join(sorted(set(bad_ext)))}")
+        if get(f"{base}plugin.yaml") is not None:
+            reasons.append("plugin.yaml")
+        if get(f"{base}__init__.py") is not None:
+            reasons.append("__init__.py")
+        if get(f"{base}mcp.json") is not None:
+            result["contents"].append("mcp")
+        result["portable"] = not reasons
+        result["portable_reason"] = "; ".join(reasons) or "agent-plugins-v1"
+        return result
+
+    if get(f"{base}plugin.yaml") is not None:
+        result.update({"manifest": "hermes-legacy", "manifest_path": "plugin.yaml",
+                       "portable_reason": "plugin.yaml", "contents": ["native"]})
+        return result
+
+    for candidate in (".claude-plugin/plugin.json", ".codex-plugin/plugin.json"):
+        if get(f"{base}{candidate}") is not None:
+            result.update({"manifest": "agent-plugins", "manifest_path": candidate,
+                           "portable_reason": "client-specific-manifest", "contents": ["skills"]})
+            return result
+    return result
 
 
 def normalise(entry: dict, filename: str) -> dict | None:
@@ -103,6 +201,7 @@ def normalise(entry: dict, filename: str) -> dict | None:
         "tier": str(entry.get("tier") or "community").strip('"'),
         "category": normalise_catalog_domain(str(entry.get("category") or "general")),
         "upstream_category": str(entry.get("category") or "").strip('"'),
+        "kind": "",
         "version": str(entry.get("version") or ""),
         "requires_hermes": str(entry.get("requires_hermes") or ""),
         "docs_url": str(entry.get("docs_url") or ""),
@@ -124,8 +223,42 @@ def main() -> int:
     ap.add_argument("--portable-only", action="store_true",
                     help="只保留可移植的 Agent Plugins（plugin.json）——社区档降噪的主要手段")
     ap.add_argument("--no-probe", action="store_true", help="不探测 plugin.json / plugin.yaml 形态")
+    ap.add_argument("--repair-unknown", action="store_true",
+                    help="只对现有 catalog/plugins.json 里 manifest=unknown 的条目重新探测（快）")
+    ap.add_argument("--reclassify", action="store_true",
+                    help="离线重算 kind/category（不发网络请求），用于改了关键词表之后")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+
+    if args.reclassify:
+        if not OUT.is_file():
+            print("catalog/plugins.json 不存在，先跑一次完整同步。", file=sys.stderr)
+            return 1
+        payload = json.loads(OUT.read_text(encoding="utf-8"))
+        for entry in payload.get("plugins", []):
+            assign_taxonomy(entry)
+        payload["plugins"].sort(key=lambda e: (e.get("category", ""), e.get("name", "")))
+        payload["generated_at"] = datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        cats: dict[str, int] = {}
+        for e in payload["plugins"]:
+            cats[e["category"]] = cats.get(e["category"], 0) + 1
+        print("重分类完成：" + ", ".join(f"{k}={v}" for k, v in sorted(cats.items(), key=lambda kv: -kv[1])))
+        return 0
+
+    if args.repair_unknown:
+        if not OUT.is_file():
+            print("catalog/plugins.json 不存在，先跑一次完整同步。", file=sys.stderr)
+            return 1
+        payload = json.loads(OUT.read_text(encoding="utf-8"))
+        targets = [p for p in payload.get("plugins", []) if p.get("manifest") == "unknown" or not p.get("manifest_path")]
+        for entry in targets:
+            entry.update(probe_manifest(entry, deep=True))
+        payload["generated_at"] = datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        fixed = sum(1 for e in targets if e.get("manifest") != "unknown")
+        OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"修复 {fixed}/{len(targets)} 个 unknown 条目")
+        return 0
 
     tiers = args.tier or ["official", "verified"]
     tmp = Path(tempfile.mkdtemp(prefix="hermes-catalog-"))
@@ -151,27 +284,50 @@ def main() -> int:
                 skipped["invalid"] += 1
                 continue
             entry["trust_level"] = TIER_TRUST.get(entry["tier"], "community")
+            assign_taxonomy(entry)
             entries.append(entry)
 
         entries.sort(key=lambda e: (e["category"], e["name"]))
+        for entry in entries:
+            assign_taxonomy(entry)
         if not args.no_probe and entries:
             with ThreadPoolExecutor(max_workers=12) as pool:
-                manifests = list(pool.map(probe_manifest, entries))
-            for entry, manifest in zip(entries, manifests):
-                entry["manifest"] = manifest
-                entry["portable"] = manifest == "agent-plugins"
+                probes = list(pool.map(probe_manifest, entries))
+            for entry, probe in zip(entries, probes):
+                entry.update(probe)
+            unresolved = [e for e in entries if e["manifest"] == "unknown"]
+            if unresolved:
+                for entry in unresolved:
+                    entry.update(probe_manifest(entry, deep=True))
+                still = sum(1 for e in unresolved if e["manifest"] == "unknown")
+                print(f"unknown 慢速重试：{len(unresolved)} 个 → 仍未知 {still} 个")
             if args.portable_only:
                 before = len(entries)
                 entries = [e for e in entries if e["portable"] or e["tier"] in ("official", "verified")]
                 print(f"portable-only：{before} → {len(entries)} 个（官方/认证档全保留）")
             portable = sum(1 for e in entries if e["portable"])
-            print(f"形态：{portable} 个 agent-plugins（跨客户端可装）/ "
-                  f"{len(entries) - portable} 个 hermes-legacy（仅 Hermes）")
+            print(f"形态：{portable} 个可移植包（portable=true）/ "
+                  f"{len(entries) - portable} 个仅原厂运行时（portable=false）")
+            reasons: dict[str, int] = {}
+            for e in entries:
+                if not e["portable"]:
+                    key = e.get("portable_reason", "").split(";")[0].split(":")[0] or "unknown"
+                    reasons[key] = reasons.get(key, 0) + 1
+            if reasons:
+                print("不可移植原因：" + ", ".join(f"{k}={v}" for k, v in sorted(reasons.items(), key=lambda kv: -kv[1])[:6]))
         payload = {
-            "schema_version": 1,
+            "schema_version": 2,
             "generated_at": datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "source": {"repo": args.repo, "path": args.path, "commit": sha},
             "tiers": tiers,
+            "portable_definition": ("portable=true 当且仅当：plugin.json（Agent Plugins v1）存在且 $schema 合法；"
+                                    "无 plugin.yaml、无 __init__.py；plugin.json 的 extensions 不含 "
+                                    "tools/servers/hooks/middleware/dashboard/desktop；"
+                                    "目录清单 capabilities 的 provides_tools/hooks/middleware 全为空。"
+                                    "portable=true 才代表跨客户端可安装。"),
+            "kind_definition": ("kind 是领域内的细分类（database/deploy/monitoring/... ），"
+                                "由 name+title+description 关键词匹配得出，启发式、可覆盖；"
+                                "category 仍然是领域，kind 只用于二级筛选。"),
             "count": len(entries),
             "skipped": skipped,
             "plugins": entries,

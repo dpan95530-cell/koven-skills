@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
-# 一键维护 koven-skills：同步上游 → 同步插件目录 → 校验 → 重建索引 → 导出自检 → 提交。
+# 一键维护 koven-skills：同步上游 → 同步插件目录 → 校验 → 提交内容 → 用内容 sha 生成索引 → 提交索引 → 推送 + 打 tag。
 #
-#   bash scripts/maintain.sh              # 全流程，有变化就提交并推送
-#   bash scripts/maintain.sh --no-push    # 只在本地提交，不推送
+#   bash scripts/maintain.sh              # 全流程，有变化就提交、推送、打 tag
+#   bash scripts/maintain.sh --no-push    # 只在本地提交 + 打本地 tag
 #   bash scripts/maintain.sh --dry-run    # 只跑校验，不改任何东西
 #
-# 任何一步失败都不会留下半成品：脚本在临时分支上操作，失败即回滚到 main。
+# 设计要点：
+#   * 两段式提交：先提交内容，再用该 commit 的完整 40 位 sha 生成索引 —— index.json 的 commit
+#     因此精确指向「包含全部技能文件」的那棵树，不会出现「索引在其后的提交里、路径却 404」。
+#   * 任何一步失败都回滚到原分支，不留半成品。
+#   * 每次真实变更都打 tag（vYYYY.MM.DD-N），tag 是对外唯一认可的稳定引用。
 
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -41,40 +45,62 @@ rollback() {
 }
 trap rollback ERR
 
-echo "[maintain] 1/5 同步上游技能"
+echo "[maintain] 1/6 同步上游技能"
 python3 scripts/sync_upstream.py
 
-echo "[maintain] 2/5 同步插件目录（official+verified+portable community）"
+echo "[maintain] 2/6 同步插件目录（official + verified + portable community）"
 python3 scripts/sync_plugin_catalog.py --tier official --tier verified --tier community --portable-only
 
-echo "[maintain] 3/5 校验"
+echo "[maintain] 3/6 校验"
 python3 scripts/validate.py --strict
 
-echo "[maintain] 4/5 重建索引 + 导出自检"
-python3 scripts/build_index.py
+echo "[maintain] 4/6 提交内容（不含索引）"
+git add -A -- . ':(exclude)index.json' ':(exclude)index.slim.json'
+CONTENT_CHANGED=0
+if ! git diff --cached --quiet; then
+  CONTENT_CHANGED=1
+  SUMMARY="$(git diff --cached --stat | tail -1)"
+  git -c user.name="koven-skill-bot" -c user.email="bot@users.noreply.github.com" \
+      commit -q -m "chore(auto): 内容同步 $(date -u +%Y-%m-%d)" -m "$SUMMARY"
+fi
+CONTENT_SHA="$(git rev-parse HEAD)"
+
+echo "[maintain] 5/6 用内容 sha 生成索引：${CONTENT_SHA:0:12}"
+KOVEN_SOURCE_COMMIT="$CONTENT_SHA" python3 scripts/build_index.py
 python3 scripts/export.py --client all --check
 
-echo "[maintain] 5/5 提交"
-git add -A
-if git diff --cached --quiet; then
-  echo "[maintain] 无变化，什么都没提交。"
-  git checkout "$BASE_BRANCH" >/dev/null 2>&1
-  git branch -D "$BRANCH" >/dev/null 2>&1 || true
+INDEX_CHANGED=0
+git add index.json index.slim.json
+if ! git diff --cached --quiet; then
+  INDEX_CHANGED=1
+  git -c user.name="koven-skill-bot" -c user.email="bot@users.noreply.github.com" \
+      commit -q -m "chore(index): 重建索引 @ ${CONTENT_SHA:0:12}" \
+               -m "index.commit 指向内容提交 ${CONTENT_SHA}"
+fi
+
+COUNTS="$(python3 -c 'import json;d=json.load(open("index.json"));print("/".join(str(d["counts"][k]) for k in ("skills","plugins","catalog_plugins")))')"
+
+echo "[maintain] 6/6 合并 / 推送 / 打 tag"
+git checkout "$BASE_BRANCH" >/dev/null 2>&1
+git merge --ff-only "$BRANCH" >/dev/null
+git branch -d "$BRANCH" >/dev/null 2>&1 || true
+
+if [ "$CONTENT_CHANGED" = "0" ] && [ "$INDEX_CHANGED" = "0" ]; then
+  echo "[maintain] 无变化，未提交、未打 tag。counts=${COUNTS}"
+  trap - ERR
   exit 0
 fi
 
-SUMMARY="$(git diff --cached --stat | tail -1)"
-COUNTS="$(python3 -c 'import json;d=json.load(open("index.json"));print("/".join(str(d["counts"][k]) for k in ("skills","plugins","catalog_plugins")))')"
-git -c user.name="koven-skill-bot" -c user.email="bot@users.noreply.github.com" \
-    commit -q -m "chore(auto): 维护同步 $(date -u +%Y-%m-%d) — skills/plugins/catalog=${COUNTS}" \
-                     -m "$SUMMARY"
-
-git checkout "$BASE_BRANCH" >/dev/null 2>&1
-git merge --ff-only "$BRANCH" >/dev/null
 if [ "$NO_PUSH" = "0" ]; then
   git push origin "$BASE_BRANCH"
-  echo "[maintain] 已推送 $(git rev-parse --short HEAD) — counts=${COUNTS}"
-else
-  echo "[maintain] 已本地提交（未推送） $(git rev-parse --short HEAD)"
 fi
+
+TODAY="$(date -u +%Y.%m.%d)"
+N=$(( $(git tag -l "v${TODAY}-*" | wc -l) + 1 ))
+TAG="v${TODAY}-${N}"
+git tag -a "$TAG" -m "skills snapshot ${TODAY}: ${COUNTS}" "$CONTENT_SHA"
+if [ "$NO_PUSH" = "0" ]; then
+  git push origin "$TAG"
+fi
+echo "[maintain] 完成：HEAD=$(git rev-parse --short HEAD) content=${CONTENT_SHA:0:12} tag=${TAG} counts=${COUNTS}"
 trap - ERR

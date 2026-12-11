@@ -31,12 +31,13 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX_VERSION = 3
 
 SKILL_SLIM = ("kind", "name", "description", "uid", "identifier", "category", "tags",
-              "path", "source", "trust_level")
-PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors", "trust_level")
+              "path", "source", "trust_level", "license", "bytes")
+PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors",
+               "trust_level", "license", "bytes")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")
-CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "tier", "trust_level",
-                "manifest", "portable", "install")
+CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "kind_detail", "tier",
+                "trust_level", "manifest", "manifest_path", "portable", "contents", "install")
 _LIST_FIELDS = {"tags", "skills", "connectors"}
 
 
@@ -61,13 +62,16 @@ def load_catalog(root: Path) -> list[dict]:
             "source": origin,
             "trust_level": item.get("trust_level", "community"),
             "category": normalise_catalog_domain(item.get("category", "other")),
+            "kind_detail": item.get("kind", ""),
             "tier": item.get("tier", "community"),
             "path": "",
             "version": item.get("version", ""),
             "docs": item.get("docs_url", ""),
             "capabilities": item.get("capabilities", {}),
             "manifest": item.get("manifest", ""),
+            "manifest_path": item.get("manifest_path", ""),
             "portable": bool(item.get("portable")),
+            "contents": item.get("contents", []),
             "install": {"repo": item.get("repo", ""), "sha": item.get("sha", ""),
                         "subdir": item.get("subdir", "")},
         })
@@ -75,12 +79,21 @@ def load_catalog(root: Path) -> list[dict]:
 
 
 def _git_commit() -> str:
+    """索引所描述的「内容提交」的完整 40 位 sha。
+
+    由 `KOVEN_SOURCE_COMMIT` 显式传入（maintain.sh 的两段式提交：先提交内容，再用该 sha 生成索引），
+    否则退回当前 HEAD（此时 HEAD 就是内容提交，因为索引还没提交）。
+    """
+    explicit = os.environ.get("KOVEN_SOURCE_COMMIT", "").strip()
+    if explicit:
+        return explicit
     for env_key in ("GITHUB_SHA", "GIT_COMMIT"):
-        if os.environ.get(env_key):
-            return os.environ[env_key][:12]
+        value = os.environ.get(env_key, "").strip()
+        if value:
+            return value
     try:
         return subprocess.run(
-            ["git", "-C", str(ROOT), "rev-parse", "--short=12", "HEAD"],
+            ["git", "-C", str(ROOT), "rev-parse", "HEAD"],
             capture_output=True, text=True, check=True,
         ).stdout.strip()
     except Exception:

@@ -290,6 +290,16 @@ def _check_catalog(root: Path, report: Report) -> None:
             report.error("E055", where, f"tier 非法：{item.get('tier')!r}")
         if item.get("category") not in DOMAINS:
             report.error("E056", where, f"category {item.get('category')!r} 不在领域表里")
+        if not item.get("manifest_path") and item.get("manifest") != "unknown":
+            report.error("E057", where, "缺 manifest_path（plugin.json / plugin.yaml / .claude-plugin/plugin.json）")
+        elif item.get("manifest") == "unknown":
+            report.warn("W061", where, "探测不到清单文件（网络或路径问题），已标为 unknown，市场应视为不可安装")
+        if item.get("portable") is not None and not isinstance(item.get("portable"), bool):
+            report.error("E058", where, "portable 必须是布尔值")
+        if item.get("portable") and not str(item.get("manifest_path", "")).endswith("plugin.json"):
+            report.error("E059", where, "portable=true 但 manifest_path 不是 plugin.json")
+        if item.get("tier") == "official" and item.get("category") == "other":
+            report.warn("W060", where, "官方插件没有领域（category=other），市场不会展示")
 
 
 def run(root: Path = ROOT) -> Report:
@@ -331,6 +341,8 @@ def run(root: Path = ROOT) -> Report:
         identifiers.add(f"{skill.category}/{skill.name}")
         if skill.category not in DOMAINS:
             report.error("E014", rel, f"category {skill.category!r} 不在领域表里（见 skillfmt.DOMAINS）")
+        elif skill.category == "other":
+            report.error("E060", rel, "category=other 不被市场展示；请归到具体领域（docs/TAXONOMY.md）")
 
     connector_dirs = walk_connectors(root)
     connector_ids = {rel.rsplit("/", 1)[-1] for _, rel in connector_dirs}

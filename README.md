@@ -125,13 +125,13 @@ bash scripts/maintain.sh                             # 一键：同步+校验+�
 
 ## 发布 / 锁版本
 
-应用侧要「同一次索引 + 同一批内容」，锁版本用 tag：
+每次真实变更都由 `scripts/maintain.sh` 打一个 tag（`vYYYY.MM.DD-N`）。**tag 是对外唯一认可的稳定引用**：`<tag>/index.json` 与 `<tag>/<内容路径>` 一定自洽。
 
 ```bash
-git tag -a v2026.12.11 -m "skills snapshot" && git push --tags
+git tag -a v2026.12.11-1 -m "skills snapshot"     # maintain.sh 会自动做
 ```
 
-`index.json` 顶部的 `commit` 只是构建时的 HEAD（首次构建可能为空），**tag 才是稳定引用**。
+`index.json.commit` 记的是**完整 40 位 sha**，指向"只含内容、不含索引"的那次提交——该 sha 下 `files` 里的路径都存在，可以直接按它拉；但客户端仍建议以 tag 为准。
 
 ## 约定
 

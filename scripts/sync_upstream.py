@@ -34,10 +34,11 @@ from skillfmt import normalise_domain  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
-SKIP_BLOBS = (".github/", "node_modules/", "__pycache__/", ".git/")
-MAX_FILE_BYTES = 512_000
-MAX_SKILL_BYTES = 5_000_000
-MAX_FILES = 200
+SKIP_BLOBS = (".github/", "node_modules/", "__pycache__/", ".git/", "dist/", "build/", ".next/",
+              "coverage/", ".venv/", "venv/", "target/", "vendor/bundle/")
+MAX_FILE_BYTES = 5_000_000
+MAX_SKILL_BYTES = 20_000_000
+MAX_FILES = 300
 
 
 def _token() -> str:

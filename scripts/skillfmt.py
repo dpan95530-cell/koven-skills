@@ -85,9 +85,9 @@ KNOWN_KEYS = {
     "related_skills", "homepage", "requires", "min_agent_version",
 }
 
-MAX_FILE_BYTES = 1_000_000       # 单文件上限（超出直接报错）
-MAX_BUNDLE_BYTES = 5_000_000     # 单个技能包上限
-MAX_FILES = 200
+MAX_FILE_BYTES = 5_000_000       # 单文件上限（超出直接报错）
+MAX_BUNDLE_BYTES = 20_000_000    # 单个技能包上限
+MAX_FILES = 300
 
 
 # --------------------------------------------------------------------------
@@ -363,7 +363,8 @@ class Skill:
             "path": self.path,
             "tags": self.tags,
             "version": str(fm.get("version") or ""),
-            "license": str(fm.get("license") or hermes_meta.get("license") or ""),
+            "license": str(fm.get("license") or hermes_meta.get("license")
+                           or (self.upstream or {}).get("license") or "NOASSERTION"),
             "author": str(fm.get("author") or ""),
             "platforms": fm.get("platforms") or [],
             "files": [f["path"] for f in sorted(self.files, key=lambda x: x["path"])],
