@@ -69,6 +69,7 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 - **技能**：命中后把目录整个拉下来放到客户端的 skills 目录（或只注入 `SKILL.md` 正文）。
 - **插件**：`plugin.json` 里 `extensions["com.koven.manifest"].skills/connectors` 声明打包内容；直接装插件就等于装一批技能 + MCP。
 - **连接器**：取 `mcp_server` 塞进客户端 MCP 配置（键名差异见 [FORMATS.md](FORMATS.md)），再走各家的 OAuth 授权。
+- **目录插件**（`catalog_plugins[]`）：外部插件，`path` 为空，安装信息在 `install{repo,sha,subdir}`，按 sha checkout 即可，代码不在本仓库。
 
 ## 检索建议
 

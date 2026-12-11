@@ -62,6 +62,15 @@ python3 scripts/export.py --client all --check   # 确认各客户端导出没�
 2. `connectors/<slug>/connector.json`（元数据）+ `mcp.json`（`$schema` = agent-plugins mcp schema，`mcpServers` 只有一个键且等于 slug）。
 3. 远程端点必须 `https://`；stdio 用 `command` + `args`。**查不到端点就不要加**，别凭记忆填 URL。
 
+## Workflow：同步 Hermes 插件目录
+
+```bash
+python3 scripts/sync_plugin_catalog.py            # official + verified（默认）
+python3 scripts/sync_plugin_catalog.py --tier community   # 放开社区档（2900+，慎用）
+```
+
+它只写 `catalog/plugins.json`（repo + 40 位 sha + 元数据），**不搬插件代码**。sha 必须是 40 位小写，分支/tag/短 sha 会被校验器拒（E054），和 Hermes 目录的准入规则一致。
+
 ## 关键设计约束（改脚本前先读）
 
 - **索引由脚本生成**，字段与 Hermes `skills-index.json` 对齐：`name/description/source/identifier/trust_level/path/tags/extra` 兼容，额外带 `category/bundle_sha256/files/upstream`。手改索引等于制造漂移。

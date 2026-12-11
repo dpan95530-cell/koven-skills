@@ -33,7 +33,40 @@ SKILL_SLIM = ("kind", "name", "description", "identifier", "category", "tags", "
 PLUGIN_SLIM = ("kind", "name", "description", "identifier", "path", "skills", "connectors", "trust_level")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")
+CATALOG_SLIM = ("kind", "name", "description", "identifier", "category", "tier", "trust_level", "install")
 _LIST_FIELDS = {"tags", "skills", "connectors"}
+
+
+def load_catalog(root: Path) -> list[dict]:
+    """catalog/plugins.json：外部插件目录（repo + 40 位 sha pin，不镜像代码）。"""
+    path = root / "catalog" / "plugins.json"
+    if not path.is_file():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    source = data.get("source") or {}
+    origin = f"catalog:{str(source.get('repo', '')).split('/')[-1] or 'external'}"
+    out = []
+    for item in data.get("plugins") or []:
+        out.append({
+            "kind": "plugin",
+            "name": item.get("name", ""),
+            "description": item.get("description", ""),
+            "identifier": f"{origin}/{item.get('name', '')}",
+            "source": origin,
+            "trust_level": item.get("trust_level", "community"),
+            "category": item.get("category", "general"),
+            "tier": item.get("tier", "community"),
+            "path": "",
+            "version": item.get("version", ""),
+            "docs": item.get("docs_url", ""),
+            "capabilities": item.get("capabilities", {}),
+            "install": {"repo": item.get("repo", ""), "sha": item.get("sha", ""),
+                        "subdir": item.get("subdir", "")},
+        })
+    return out
 
 
 def _git_commit() -> str:
@@ -84,7 +117,9 @@ def collect(root: Path = ROOT) -> dict:
             problems.append(f"{rel}: {exc}")
     for bucket in (skills, plugins, connectors):
         bucket.sort(key=lambda e: e["identifier"])
-    return {"skills": skills, "plugins": plugins, "connectors": connectors, "problems": problems}
+    catalog = load_catalog(root)
+    return {"skills": skills, "plugins": plugins, "connectors": connectors,
+            "catalog_plugins": catalog, "problems": problems}
 
 
 def build(root: Path = ROOT, *, stamp: bool = True) -> dict:
@@ -93,14 +128,15 @@ def build(root: Path = ROOT, *, stamp: bool = True) -> dict:
         "schema_version": INDEX_VERSION,
         "generated_at": _generated_at() if stamp else "",
         "commit": _git_commit(),
-        "counts": {k: len(data[k]) for k in ("skills", "plugins", "connectors")},
+        "counts": {k: len(data[k]) for k in ("skills", "plugins", "connectors", "catalog_plugins")},
         "skill_count": len(data["skills"]),   # 旧消费方兼容字段
     }
-    full = dict(meta, **{k: data[k] for k in ("skills", "plugins", "connectors")})
+    full = dict(meta, **{k: data[k] for k in ("skills", "plugins", "connectors", "catalog_plugins")})
     slim = dict(meta,
                 skills=_slim(data["skills"], SKILL_SLIM),
                 plugins=_slim(data["plugins"], PLUGIN_SLIM),
-                connectors=_slim(data["connectors"], CONNECTOR_SLIM))
+                connectors=_slim(data["connectors"], CONNECTOR_SLIM),
+                catalog_plugins=_slim(data["catalog_plugins"], CATALOG_SLIM))
     return {"full": full, "slim": slim, "problems": data["problems"]}
 
 
@@ -143,7 +179,8 @@ def main() -> int:
             print("请运行 python3 scripts/build_index.py 后提交。", file=sys.stderr)
             return 1
         counts = built["full"]["counts"]
-        print(f"索引最新（{counts['skills']} 技能 / {counts['plugins']} 插件 / {counts['connectors']} 连接器）。")
+        print(f"索引最新（{counts['skills']} 技能 / {counts['plugins']} 插件 / "
+              f"{counts['connectors']} 连接器 / {counts['catalog_plugins']} 目录插件）。")
         return 0
 
     _dump(full_path, built["full"])

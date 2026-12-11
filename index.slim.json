@@ -1,11 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T04:55:39Z",
- "commit": "49329bbdaef5",
+ "generated_at": "2026-12-11T04:58:43Z",
+ "commit": "621356d3a4a5",
  "counts": {
   "skills": 65,
   "plugins": 3,
-  "connectors": 7
+  "connectors": 7,
+  "catalog_plugins": 49
  },
  "skill_count": 65,
  "skills": [
@@ -23,7 +24,7 @@
   {
    "kind": "",
    "name": "claude-api",
-   "description": "|-",
+   "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
    "identifier": "anthropic-skills/claude-api",
    "category": "anthropic-skills",
    "tags": [],
@@ -1301,6 +1302,694 @@
     "domains",
     "serverless"
    ]
+  }
+ ],
+ "catalog_plugins": [
+  {
+   "kind": "plugin",
+   "name": "accent-picker",
+   "description": "OKLCH accent colour picker for the Hermes Desktop status bar: drag it and the whole theme retints live, with palette commands to reset to the theme default or copy the current colour. A theme-authoring tool; the colour is scratch state and is never persisted. Desktop-only (desktop/plugin.js inside the plugin SDK surface); no agent tools, hooks, middleware or env vars.",
+   "identifier": "catalog:hermes-agent/accent-picker",
+   "category": "desktop",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
+    "subdir": "accent-picker"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "google-meet",
+   "description": "Google Meet for Hermes: the agent joins a meet.google.com call you give it (meet_join), scrapes live captions into a transcript (meet_status, meet_transcript), can speak in the call in realtime mode (meet_say), leaves (meet_leave), and can run a transcribe-only bot on another machine through a remote node; `hermes meet setup|install|auth|join|node`. Explicit by design: it only joins URLs passed in, with no calendar scanning or auto-dial. The bot stays past the turn that joined it and leaves on its own when the call ends, it is removed, or everyone else has left. Formerly built into Hermes core; existing users are migrated automatically. Disclosure: Python dependencies playwright and websockets; `hermes meet install` downloads Chromium through Hermes and, with --realtime, asks before running apt-get or brew for audio tools. The bot opens the Meet URL in headless Chromium, so Google Meet receives the guest name; the bot turns Chromium's fake camera off, and in transcribe mode the fake microphone too, so the call sees no video and hears nothing; `hermes meet join` (not the meet_join tool) signs in with a Google session you save via `hermes meet auth`, stored in your profile. Captions are scraped from the page into transcript.txt in the profile's meetings folder (on the remote node in remote mode, whose WebSocket returns requested transcript lines) and reach your model provider only as tool output. Realtime mode sends the session instructions, voice and each meet_say text to the OpenAI Realtime API (wss://api.openai.com) with HERMES_MEET_REALTIME_KEY or OPENAI_API_KEY and plays the returned speech into the call; meeting audio is never sent to OpenAI. A remote node is reached over a plain WebSocket (no TLS built in) with a shared token you approve.",
+   "identifier": "catalog:hermes-agent/google-meet",
+   "category": "general",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "google-meet"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "hermes-memory-wiki",
+   "description": "Memory Wiki dashboard tab and opt-in native Desktop page: browsable subject pages and daily logs derived from local session history, plus a read-only Persistent Memory (MEMORY.md / USER.md) audit panel.",
+   "identifier": "catalog:hermes-agent/hermes-memory-wiki",
+   "category": "general",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "memory-wiki"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "langfuse",
+   "description": "Langfuse observability for Hermes: one trace per turn, one generation per LLM call (usage and cost from Hermes' own pricing, cache and reasoning tokens included), one observation per tool call and subagent, labelled with service and environment (the machine's hostname only when host_label is turned on). Content capture is sanitized by default (metadata-only and full are opt-in); sends traces only to the Langfuse project whose keys you set. Formerly built into Hermes core as observability/langfuse; existing users are migrated automatically.",
+   "identifier": "catalog:hermes-agent/langfuse",
+   "category": "general",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
+    "subdir": "langfuse"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "teams-pipeline",
+   "description": "Microsoft Teams meeting pipeline: turns Microsoft Graph change notifications from the msgraph_webhook gateway platform into durable jobs that fetch the meeting transcript (or the recording, transcribed), summarize it with your auxiliary model and deliver the summary to Teams, plus `hermes teams-pipeline` to list, inspect and re-run jobs, check Graph setup and maintain subscriptions. Summaries are also written to Notion and Linear when those sinks are enabled, and a re-run goes through the same sinks, updating the Notion page or Linear issue it already wrote. Tested with stand-ins only, not against a real Microsoft 365 tenant, Notion workspace or Linear team. Formerly built into Hermes core; existing users are migrated automatically. Disclosure: one Python dependency (httpx). It calls Microsoft Graph (login.microsoftonline.com, graph.microsoft.com) with the app-only credentials in MSGRAPH_TENANT_ID / MSGRAPH_CLIENT_ID / MSGRAPH_CLIENT_SECRET, reading the meeting artifacts your app registration is granted. Transcripts go to your configured auxiliary model (and a recording to your transcription provider) to be summarized; summaries go only to the destinations you enable: Teams, plus Notion (api.notion.com, NOTION_API_KEY) and Linear (api.linear.app, LINEAR_API_KEY) when those sinks are on. Job state, including the Graph subscription clientState, is kept in teams_pipeline_store.json in your profile.",
+   "identifier": "catalog:hermes-agent/teams-pipeline",
+   "category": "general",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "teams-pipeline"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "claude-subscription-directsdk",
+   "description": "Experimental model provider that runs Hermes turns on a Claude Pro/Max subscription through the official Claude Code CLI (the Agent SDK path), so no separate API key or per-token bill. Requires the claude CLI installed and logged in; the plugin checks for it at load, in hermes model, in the pickers and before every request, and refuses cleanly with the install hint when it is missing. Disclosure — every turn is billed against your Claude subscription's Agent SDK allowance, and the provider inherits whatever account claude is logged into. On a Hermes with credential-pool support, hermes auth add can hold several of your own Claude logins in one profile; Hermes moves to the next one when a login hits its plan limit.",
+   "identifier": "catalog:hermes-agent/claude-subscription-directsdk",
+   "category": "models",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "subdir": "claude-subscription-directsdk"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "coreweave",
+   "description": "Run Hermes on CoreWeave Serverless Inference with live model discovery, streaming responses, and an OpenAI-compatible API. Disclosure — Hermes sends model discovery and chat requests, including prompts and tool results, to https://api.inference.wandb.ai/v1 (CoreWeave / W&B Inference) using COREWEAVE_API_KEY; the installed provider registers a profile only and reads no credential files, starts no processes and adds no telemetry.",
+   "identifier": "catalog:hermes-agent/coreweave",
+   "category": "models",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/coreweave/serverless-inference-for-hermes",
+    "sha": "799027698ca0171c8912df076649a67a25266c20",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "google",
+   "description": "Official Google model-provider plugin for Hermes: run Gemini models from Google using your Google AI Ultra plan (`google-ai-ultra`, sign in with `Sign in with Google (AI Ultra)` in CLI/Desktop via PKCE + ES256 DPoP) or a Gemini API key (`gemini`, via `GOOGLE_API_KEY` / `GEMINI_API_KEY` or Vertex Express). Formerly built into Hermes core; existing Gemini/Google users are migrated automatically and new homes receive it by default with zero extra Python packages. Disclosure — Google AI Ultra plan sign-in fetches Nous Research's registered Desktop client configuration from the Nous Portal desktop-config endpoint, authenticates directly with Google (`accounts.google.com` and `oauth2.googleapis.com`) using PKCE and device-bound ES256 DPoP keys stored in your OS keychain (or a 0600 file under `$HERMES_HOME/credentials/` outside project workspaces), and sends inference requests directly to `generativelanguage.googleapis.com` under the Gemini API Unpaid Services Terms (https://ai.google.dev/gemini-api/terms); Gemini API key requests go directly to Google AI Studio or your configured base URL. Credentials are never passed to agent shell subprocesses. No telemetry, no shell commands, no self-updates.",
+   "identifier": "catalog:hermes-agent/google",
+   "category": "models",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "006253fa6fd766b05461b44b28aa613111be701b",
+    "subdir": "google"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "nvidia-switchyard",
+   "description": "Automatic inference routing between local and cloud models, escalating tasks only when needed. With Verification-Gated Routing (VGR), each turn is tried on the local model, checked, and escalated to the cloud model only when the check fails. Either model can be any URL or a third-party model provider set up in Hermes; each provider's terms and conditions apply. Presets are selectable as switchyard/<preset> models, with a Desktop page and dashboard tab showing each decision live. Disclosure — installs nemo-switchyard from PyPI; runs a loopback sidecar on 127.0.0.1:4110 that keeps running after Hermes quits (`hermes switchyard stop`), and Open in browser starts Hermes's web dashboard; reads every model request and response to route it, and adds to each tier's system prompt the model-specific guidance Hermes gives that tier's model; for a provider tier it takes that provider's credential (sign-in tokens included) from Hermes on each call and sends it only to that provider; stores a generated sidecar token and any tier API keys in Hermes's .env through Hermes's config API; setup makes switchyard/<preset> the default model and sends titles and smart approvals to the local model; copies its provider profile to <HERMES_HOME>/plugins/model-providers/switchyard/ on load; logs and routing records stay in <HERMES_HOME>/switchyard/; after removal it restores the replaced models, stops its sidecar and deletes its provider copy; it never rewrites saved conversations. No telemetry.",
+   "identifier": "catalog:hermes-agent/nvidia-switchyard",
+   "category": "models",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NVIDIA/switchyard-local-first-routing",
+    "sha": "34046b28541098fcd1b88181a3143f91a19bdc37",
+    "subdir": "switchyard"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "reka-provider",
+   "description": "Reka as a Hermes model provider: Reka's agent-capable models, listed live from Reka's /v1/models with each one's context window, tool support, image input and reasoning levels, on Reka's OpenAI-compatible API, with reasoning effort sent as Reka's top-level reasoning_effort. Pick Reka in `hermes model` or use `--provider reka`. Disclosure — registers one model provider at import and nothing else (no tools, hooks, middleware, commands or background work); chat requests (prompts, tool schemas and results, supported user images) go to https://api.reka.ai/v1 (or REKA_BASE_URL) through Hermes's own client with REKA_API_KEY, which Hermes reads; the plugin itself sends one request, GET {endpoint}/models with the key Hermes passes it, when Hermes lists models, meets a model it has not seen, or starts a session with a saved list over a day old; it writes and reads one file, plugin-data/reka-provider/models.json in the Hermes home (the last model list: model IDs and declared capabilities, never the key); usage is billed to your Reka account.",
+   "identifier": "catalog:hermes-agent/reka-provider",
+   "category": "models",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/reka-ai/reka-hermes",
+    "sha": "e3410cb9dfe6dabe7a5c12eb67c7ca2f0cc488f8",
+    "subdir": "reka-provider"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "together",
+   "description": "Chat with Together AI models using your API key, with live model discovery filtered to chat models. Disclosure — derived from Pepijn Devos's together provider (pepijndevos/hermes-together-provider); Hermes sends your Together API key, model-list requests, prompts, and tool calls and results to https://api.together.ai/v1 or the endpoint set in TOGETHER_BASE_URL, billed to your Together account.",
+   "identifier": "catalog:hermes-agent/together",
+   "category": "models",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/Nutlope/hermes-together-provider",
+    "sha": "9e5396afc4ccdb071c9db9fa1aee6564bb4d713e",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "feishu",
+   "description": "Feishu / Lark messaging platform (DMs, groups and topics over the official lark-oapi SDK in WebSocket or webhook mode, QR scan-to-create onboarding, native images, files, audio and video, interactive approval and clarify cards, DM pairing and group @mention policies, drive document-comment replies, meeting invites, cron home-channel delivery) plus the feishu_doc / feishu_drive toolsets (feishu_doc_read, feishu_drive_list_comments, feishu_drive_list_comment_replies, feishu_drive_reply_comment, feishu_drive_add_comment). It stays idle, with no adapter and no tools offered to the model, until you set a Feishu App ID and App Secret, and then offers its tools on the Feishu platform only. Formerly built into Hermes core; existing users are migrated automatically. Disclosure — messages, media, documents and comment threads travel between Feishu / Lark's servers (open.feishu.cn or open.larksuite.com) and your Hermes gateway using your own app ID and app secret. In webhook mode the gateway listens on a local HTTP port for Feishu's event callbacks. The plugin also downloads image and file URLs that appear in replies (SSRF-checked).",
+   "identifier": "catalog:hermes-agent/feishu",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "feishu"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "hermes-mobile-app-connector",
+   "description": "Connector for the Hermes Agent mobile apps: push notifications through a push relay (APNs and FCM) for finished turns, approvals, questions, cron and webhook deliveries and gateway restarts, with end-to-end encrypted previews and Live Activity snapshots, plus a send-only `push` gateway platform (deliver: push) and the mobile_device toolset that reaches a paired phone's Calendar, Reminders, Health, Contacts, location, alarms and timers (mobile_devices, mobile_request_result, mobile_calendar_events, mobile_calendar_create, mobile_reminders_list, mobile_reminder_create, mobile_reminder_complete, mobile_reminder_update, mobile_health_summary, mobile_health_log, mobile_location, mobile_contacts_search, mobile_alarms_list, mobile_alarm_create, mobile_timer_start, mobile_alarm_cancel). Installed by default on Hermes 0.23.6 and newer; pair from the app's settings over the authenticated dashboard connection. It loads quietly with no phone paired and no relay configured, and every agent starts with no device access. Replaces the separate hermes-mobile-push and hermes-mobile-device-access plugins (it stands aside for a sending hermes-mobile-push plugin and keeps both plugins' data paths, never removing them itself). Installs one Python dependency, cryptography (>=50,<51), for encrypted previews. Disclosure — when paired, notifications, Live Activity snapshots and device wake requests are POSTed to the push relay URL you or the app configure (HERMES_MOBILE_PUSH_RELAY_URL or the pairing), carrying the install key as a bearer token that is never forwarded across redirects; previews are AES-256-GCM encrypted (a content-free alert when that is unavailable, never plaintext) and Live Activity snapshots carry only counts, times and HMAC-keyed ids, never names or text. It adds dashboard routes under /api/plugins/hermes-mobile-app-connector/ for pairing and for the phone to claim requests and post results, stores the pairing (0600), a shared preview key and a per-profile SQLite request queue under plugin-data/, and runs two background threads for push deliveries and Live Activity snapshots. Device results (calendar, health, contacts, location) enter the conversation and go to your model provider; arguments and results are pruned after 24 hours. A device request can schedule one follow-up cron reply in the same profile when its result arrives (and never chains follow-up jobs inside a cron run unless cron.allow_agent_scheduling is enabled). No telemetry, no shell commands, no self-updates.",
+   "identifier": "catalog:hermes-agent/hermes-mobile-app-connector",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "49283ed8d9b2e96918cc732e631fa49234dfacbb",
+    "subdir": "hermes-mobile-app-connector"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "homeassistant",
+   "description": "Home Assistant gateway platform (state-change events in, persistent notifications and cron notify delivery out) plus the homeassistant toolset (ha_list_entities, ha_get_state, ha_list_services, ha_call_service). Formerly built into Hermes core; existing users are migrated automatically.",
+   "identifier": "catalog:hermes-agent/homeassistant",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "homeassistant"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "qqbot",
+   "description": "QQ Bot messaging platform on Tencent's official QQ Bot API v2, where messages and media travel between Tencent's QQ Bot servers (bots.qq.com, api.sgroup.qq.com and the bot WebSocket) and your Hermes gateway using your own QQ Bot App ID and App Secret: DMs, group and guild chats over QQ's bot WebSocket, native media, voice transcription, scan-to-configure setup and cron home-channel delivery. Installed by default on Hermes 0.24.0 and newer; it stays idle until you set a QQ App ID and secret. Formerly built into Hermes core; existing users are migrated automatically. Disclosure — the plugin downloads attachment URLs from received messages, uploads voice audio to your configured speech-to-text provider (Zhipu GLM-ASR by default) when QQ has no transcript, contacts q.qq.com only during scan-to-configure setup, and its requests carry a User-Agent with the adapter, Python, OS and Hermes versions.",
+   "identifier": "catalog:hermes-agent/qqbot",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "qqbot"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "stream-platform",
+   "description": "Talk to Hermes from a Stream voice ring. Stream's iPhone app posts what you say to a signed webhook on your machine; Hermes answers when you address it (\"Hermes, …\" or \"ask Hermes …\"), and the answer is saved as a note in your Stream \"Hermes\" folder, where Stream reads it back when you ask. Setup is guided in chat (\"Connect my Stream ring\"), with `hermes stream setup`, `status` and `watch` commands and a settings page in Hermes Desktop. Disclosure — opens an HTTP listener on 127.0.0.1 only (port 8655); you choose how it is reached from the internet (Tailscale Funnel, a Cloudflare named tunnel, a reverse proxy) and the plugin starts no tunnel itself; every request must carry Stream's HMAC-SHA256 signature, checked against a signing secret stored through Hermes as STREAM_WEBHOOK_SECRET; the platform is trusted_inbound, so signed requests skip user allowlists and pairing, and spoken text is never read as a gateway command; with the default STREAM_FILTER=instruction every utterance you say to your ring is sent to your configured model, which decides whether it was meant for Hermes (prefix or mention filters it on your machine first); talks to Stream only through your own Stream MCP connection in Hermes, after you add it to the plugin's mcp_allowlist: it lists folders, creates or updates the Hermes folder, saves notes there, and reads your last few interactions to see what Stream answered; during setup it posts one empty request to the public address you give it and checks local ports 20241-20245 for a Cloudflare quick tunnel so it can warn you; keeps your webhook address and last-request times in stream_session.json and a log of the ring conversation (about 1 MB) in logs/stream-ring.jsonl under the Hermes home; one Python dependency (aiohttp>=3.10,<4); no shell commands, child processes, telemetry or self-update.",
+   "identifier": "catalog:hermes-agent/stream-platform",
+   "category": "platform",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/elide-interfacees/hermes-stream-plugin",
+    "sha": "717ca4859cd46b3930472b2ee0e6a42b38f35dfc",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "weixin",
+   "description": "Weixin (personal WeChat) messaging platform over Tencent's iLink Bot API: QR login in `hermes gateway setup`, DMs with pairing or allowlists, native images, video, voice and documents through the encrypted CDN, and cron home-channel delivery (deliver=weixin). Installed by default on Hermes 0.24.0 and newer; it stays idle until you log in. Formerly built into Hermes core; existing users are migrated automatically. Disclosure — messages and media travel between Tencent's iLink servers (ilinkai.weixin.qq.com, novac2c.cdn.weixin.qq.com) and your Hermes gateway using the bot token from your own QR login, which is saved in your profile's .env and weixin/accounts/. The plugin also downloads image URLs that appear in replies so it can send them as native media.",
+   "identifier": "catalog:hermes-agent/weixin",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "subdir": "weixin"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "xchat",
+   "description": "X Chat gateway platform: talk to Hermes in X's end-to-end encrypted DMs. Hermes runs as the X account you connect: chat with it in your own self-chat (\"message yourself\"), or give it a separate account and DM that. Messages are decrypted and encrypted locally with X's official Chat XDK, so X only routes ciphertext. Messages arrive by polling, or live over the X Activity API stream when an app Bearer token (XCHAT_BEARER_TOKEN) is set; each streamed message is billed like a DM event read. Encrypted media, threaded replies, group mention gating and cron delivery.",
+   "identifier": "catalog:hermes-agent/xchat",
+   "category": "platform",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
+    "subdir": "xchat"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "adaption",
+   "description": "Dataset import, adaptation, augmentation, translation, localization, synthetic generation (Invent), and AutoScientist fine-tuning through Adaption's hosted MCP server, with three workflow skills bundled. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only. Disclosure — every tool call goes to Adaption's hosted server (api.prod.adaptionlabs.ai) and acts on the user's Adaption account, tagged with a fixed hermes-plugin source parameter and header; the tool set is served by that server at runtime and is not covered by the pinned sha. Sign-in runs the pinned mcp-remote@0.1.49 through npx (Node.js 20.18.1+ and npm required; its own npm dependencies resolve to their latest matching versions at first run) with Adaption's pre-registered public OAuth client, which opens a browser and a local callback port on first use and stores OAuth tokens under ~/.mcp-auth. Launching runs spends Adaption credits; the package marks the server untrusted, so Hermes asks before every tool the server does not mark read-only (including cost estimates) and refuses them in unattended runs.",
+   "identifier": "catalog:hermes-agent/adaption",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/adaptionlabs/adaption-hermes-plugin",
+    "sha": "3ab5264a043ea65ad03f2fbad841219d9649fb6a",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "advanced-delegation",
+   "description": "Two extra delegation modes for `delegate_task`, next to the built-in default. Model routes (`delegation.backend: model_map`): the agent picks a named model route per subagent from a list you define (e.g. fast, deep, local). Profile routes (`delegation.backend: profile_routes`): the agent runs a subagent as one of your Hermes profiles, with that profile's own model, credentials, skills and SOUL.md. Only route names and their one-line descriptions reach the model. Adds `hermes delegation config` (pick the mode and edit its routes; `--show` prints the setup) and the `/delegation` slash command (save a mode for the next session, or `--now` to apply it to the current chat). Needs Hermes 0.22.5 or newer, the first release with pluggable delegation providers; Hermes 0.22.0 to 0.22.4 refuses to install it, and on a core older than 0.22.0 it installs, logs one warning and does nothing. A model route can set `daybreak: true` to run its model with OpenAI's Daybreak trusted-access program; it is sent only from your own CLI, TUI or Desktop chats, on `openai-codex`, for models your Codex catalog lists, and a route that breaks a rule is refused. Disclosure — no Python dependencies and no network or model calls of its own, except that a Daybreak route checks the Codex catalog through core's cached lookup with your existing Codex login; subagents run through core's `delegate_task` on the routes you configured. Writes only `delegation.backend` and `delegation.backends.*` (model_map / profile_routes) in the active profile's config.yaml, through core's config writer. A model route's optional `api_key` is stored in config.yaml in plain text (`provider:` keeps keys in .env / auth.json). Listing a profile under profile routes lets this profile's subagents use that profile's credentials, SOUL.md and terminal policy.",
+   "identifier": "catalog:hermes-agent/advanced-delegation",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "advanced-delegation"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "agent-importers",
+   "description": "`hermes import-agent`: import an OpenClaw (~/.openclaw, or legacy ~/.clawdbot / ~/.moltbot), Claude Code (~/.claude), Codex CLI (~/.codex), Cursor (~/.cursor), Grok Bot (a self-export the Bot writes from a prompt the importer prints) or OpenBot desktop (its openbot.db) setup into Hermes in one command; always previews first and asks before applying. Claude Code / Codex / Cursor: instructions, Cursor rules and memories become memory entries, Bash permission rules become command allow/deny lists, MCP servers land in config.yaml, skills are copied, and `--sync` re-imports sources that changed. OpenClaw (core's former `hermes claw migrate`; the plugin keeps that spelling, `hermes claw cleanup` and the openclaw-migration skill): persona, memories, skills, model and messaging settings, MCP servers and agent behaviour. Formerly built into Hermes core; `hermes setup` offers to install it when it finds one of these agents, and profiles with a registered sync source are migrated automatically. Disclosure — no Python dependencies, no network calls and no model calls. Claude Code / Codex / Cursor: reads those agents' local config trees (never their credential files; secret-looking MCP env vars and headers are stripped and listed) and writes only into the active profile (memories/MEMORY.md with a backup, config.yaml, skills/ and import-sync.json). OpenClaw: reads the OpenClaw dir (openclaw.json, its .env, workspace files such as SOUL.md / MEMORY.md / USER.md, skills); API keys and bot tokens come over only with --migrate-secrets (allowlisted names, shown in the preview). It writes into the active profile (config.yaml, .env, SOUL.md, memories/, skills/openclaw-imports/, a migration/openclaw/<time>/ report with item backups, and a backups/pre-migration-*.zip restore point), plus a workspace dir only when --workspace-target names one. It runs local pgrep / systemctl / tasklist checks to warn when OpenClaw or a Hermes gateway is still running, and `hermes claw cleanup` renames the OpenClaw dir to *.pre-migration after a confirmation. Grok Bot / OpenBot: instructions become SOUL.md, memories and user facts become memory entries, skills land in skills/<source>-imports/, scheduled routines become paused cron jobs (--activate-routines to start them) and event routines a notes file; credential-looking export keys refuse the file, and secret MCP env vars and headers are stripped and listed. OpenBot's database is opened read-only (or read from a scratch copy that is deleted after the read).",
+   "identifier": "catalog:hermes-agent/agent-importers",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
+    "subdir": "agent-importers"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "blender",
+   "description": "Official Blender Lab MCP server over stdio, pinned to upstream v1.0.3, with a Blender workflow skill. Needs Git and uv; Blender 5.1+ is not needed at install. The skill opens Blender itself when a task needs it and, after you agree, installs Blender and Blender Lab's MCP add-on. First startup downloads Python dependencies; prepare the uv environment before connecting. Disclosure — tools execute arbitrary Python in Blender with your privileges; the skill starts Blender with online access for that session only (your saved preference is unchanged), and the add-on's local server on port 9876 has no password, so any program on this computer can use it while Blender is open; only after you agree does the skill download Blender from download.blender.org (about 400 MB, about 1.5 GB unpacked), check it against blender.org's sha256 list and install it in your own folder without administrator rights (Linux ~/.local/opt, macOS ~/Applications, Windows %LOCALAPPDATA%\\Programs\\Blender Foundation; never over an existing Blender), and download the v1.0.3 add-on, check its hash and install or enable it; first start downloads the pinned Blender Lab MCP server and its Python dependencies with uv. Server discovery does not prove scene readiness.",
+   "identifier": "catalog:hermes-agent/blender",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
+    "subdir": "blender"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "bubblewrap",
+   "description": "Bubblewrap terminal backend for Linux: every terminal and execute_code command runs in its own bwrap sandbox on this machine at the host's own paths, with a read-only root, a writable working directory (per profile: restricted, workspace or network), the dot entries of the home directory (credential stores always) and the Hermes home hidden, private temp and process directories, agent and docker sockets masked, and per-command memory, CPU and process limits (`hermes config set terminal.backend bubblewrap`). Disclosure — no Python dependencies and no network calls of its own: it runs your commands through the `bwrap` and `prlimit` binaries you install (bubblewrap, util-linux), and under the default `network` profile those commands share the host network. It reads no credentials. File tools (read_file, write_file, patch, search_files) run inside the sandbox too, and because the working directory is a real host directory Hermes keeps its dangerous-command prompts, as for the local backend.",
+   "identifier": "catalog:hermes-agent/bubblewrap",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
+    "subdir": "bubblewrap"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "cua-spaces",
+   "description": "Cua's own plugin: runs Hermes's terminal, file and code tools inside a Cua Space, an isolated Linux, macOS or Windows machine you can watch live, as a terminal backend (`hermes config set terminal.backend cua`). On Hermes 0.22.3 and later, Bot Desktop, computer_use and the browser follow the terminal into the Space too (needs the `cua` command). Disclosure — installs the `cua` Python SDK (>=0.5.0,<0.8); every command the agent runs, every file it touches, and (on 0.22.3+) every screen, click and page the agent drives go to the Space: on this machine for a local Space, or on Cua's cloud (cua.ai) or a machine you name, using the sign-in `cua auth login` saved (the plugin never reads or stores a token, and keeps CUA_API_KEY/CUA_DAEMON_TOKEN out of the Space). Windows Spaces run Hermes's tools in Git Bash, like Hermes on a Windows PC: if the Space lacks Git for Windows or Python, the plugin installs them inside the Space (pinned official installers checked against SHA-256, `winget` fallback) and adds `C:\\c`-style drive aliases there. The optional `desktop` setting installs a desktop stack (VNC, Chromium, agent-browser, cua-driver) inside a Linux Space with sudo there. Nothing is installed on this machine. With the default `space: create` it makes a fresh Space per session and deletes it when Hermes finishes (`delete_on_exit`); because that Space is a disposable sandbox, Hermes skips its dangerous-command prompts there, as it does for its other container backends. A Space you name is never deleted and keeps the prompts.",
+   "identifier": "catalog:hermes-agent/cua-spaces",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/trycua/hermes-cua-spaces",
+    "sha": "82bb8d31517d2d1b8f1ef7f64701558dcac8aea9",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "elevenlabs-music",
+   "description": "ElevenLabs Music for Hermes: describe a song or paste your lyrics and Hermes writes, generates and sends the track, 3 seconds to 10 minutes, vocals or instrumental. It can redo one section, extend or loop a song, split it into stems (vocals, drums, bass, guitar, piano, other) and score a video. Long songs finish in the background and arrive in the chat. Bundles a music skill (prompting, composition plans, edit recipes) and, in Hermes Desktop, an inline music card with synced lyrics, format downloads and a music library tab. Model, audio format and endpoint are plugin settings. Disclosure: uses your ElevenLabs API key (ELEVENLABS_API_KEY, the same key as Hermes's ElevenLabs voice; needs a paid ElevenLabs plan, and a restricted key needs the Music permission); compose, plan, upload, stems and video calls are paid generations billed to your ElevenLabs account by length (drafting a plan and listing finetunes are free). Only the prompt or plan, its parameters and any file you name are sent, to api.elevenlabs.io (or the data-residency endpoint you set); with store_for_editing on, ElevenLabs keeps generated songs so they can be edited later. Files are written to cache/generated/audio under the Hermes home and never overwritten. One Python dependency (httpx, already part of Hermes).",
+   "identifier": "catalog:hermes-agent/elevenlabs-music",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "elevenlabs-music"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "elevenlabs-sound-effects",
+   "description": "ElevenLabs sound effects for Hermes: one tool, elevenlabs_sound_effect, that turns a text description (\"glass shattering on a tile floor\", \"90s hip-hop drum loop, 90 BPM\") into an audio file, 0.5 to 30 seconds, optionally a seamless loop, and sends it to you in chat. Bundles a sound-design skill with a local ffmpeg script (trim, loudness, mono, loop fixing, game variation packs) and, in Hermes Desktop, an inline sound card and a sound library tab. Model, audio format and endpoint are plugin settings. Disclosure: uses your ElevenLabs API key (ELEVENLABS_API_KEY, the same key as Hermes's ElevenLabs voice; a restricted key needs the Sound Effects permission); every call is a paid generation billed to your ElevenLabs account. Only the sound description and its parameters are sent, to api.elevenlabs.io (or the data-residency endpoint you set). Files are written to cache/generated/audio under the Hermes home and never overwritten. One Python dependency (httpx, already part of Hermes).",
+   "identifier": "catalog:hermes-agent/elevenlabs-sound-effects",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "e7a218f26db88426ab3e7376f0e000b6e356f5e7",
+    "subdir": "elevenlabs-sound-effects"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "hermes-security",
+   "description": "Security review for a local repository. The agent builds a threat model, splits the code into chunks and reviews them with parallel subagents, checks each candidate against the code and traces whether an attacker can reach it. Reports keep evidence, rejected candidates and coverage gaps, export to Markdown, JSON, CSV and SARIF, and get a Security page in Hermes Desktop. Standard, deep and diff modes; `/security` slash command and `hermes security-review` CLI. Optional \"Run tests to confirm findings\" writes small reproductions and runs them in a temporary copy of the repository; testing a running app needs a per-scan grant (one origin, one hour, 200 requests) that agent tools cannot issue. Apache-2.0 (parts adapted from Apache-2.0 source, see NOTICE). Disclosure — the first scan downloads a pinned osv-scanner release from GitHub (about 55 MB, refused unless its SHA-256 matches) into the plugin data folder; package names and versions go to api.osv.dev and api.deps.dev, declared runtime versions to endoflife.date (`HERMES_SECURITY_DEPENDENCY_CHECK=off` disables this). Test confirmation runs repository code as your user in a temporary copy with credential-looking environment variables removed; that is not a sandbox. The configured model provider receives the code under review; scan data stays in the profile's plugin data folder. With `plugins.entries.hermes-security.allow_gateway_injection` turned on (off by default), the plugin queues one \"Continue security scan\" message into the chat when a scan stalls, at most 3 times without progress. No Python dependencies.",
+   "identifier": "catalog:hermes-agent/hermes-security",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
+    "subdir": "hermes-security"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "mcp-serve",
+   "description": "Run Hermes as an MCP server: `hermes mcp-serve` lets any MCP client (Claude Code, Claude Desktop, Cursor, Codex) list and read your messaging conversations, poll live events, send messages (with inline Base64 attachments) and answer approvals over stdio. `--tools` (off by default) also exposes Hermes' web, vision, image generation, skills and TTS tools; terminal, file and kanban tools are never exposed. Formerly built into Hermes core as `hermes mcp serve` (MCP clients change their args to [\"mcp-serve\"]). Disclosure — the connecting MCP client reads the active profile's conversation history (state.db) and can send messages as your connected platform accounts; with `--tools` it also runs Hermes tools under your configured provider credentials, which can spend provider credits. The plugin itself makes no network or model calls beyond those tool calls and sends; attachments are written to a private temporary folder in the profile cache and removed when the send returns.",
+   "identifier": "catalog:hermes-agent/mcp-serve",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "mcp-serve"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "meshy",
+   "description": "Meshy AI's own MCP server (pinned @meshy-ai/meshy-mcp-server@0.6.5) for text, image and multi-image to 3D, texturing, remeshing, rigging, animation, concept images and 3D-print prep, with a bundled meshy-3d workflow skill. In Hermes Desktop: inline 3D cards with a download and convert menu, a gallery of recent generations and saved models (with a \"Made from\" history), image sets, and a credit chip in the status bar. Every credit-spending call goes through Hermes's approval prompt with its estimated cost, and a 200-credit limit per chat makes it ask again. Needs MESHY_API_KEY and Node.js 18+. Disclosure — first start downloads the pinned server from npm through npx; it sends prompts and the images or models you or the agent name to Meshy's API (api.meshy.ai) under your key, gets only MESHY_API_KEY from your profile, and sends no analytics (its User-Agent names Hermes and its version). Downloads go to the plugin's data folder or the folder the agent names (never over an existing file); the Desktop backend fetches only from Meshy's asset hosts. The skill's helper scripts (model stats, preview render, optional Blender hand-off) run locally through the terminal tool.",
+   "identifier": "catalog:hermes-agent/meshy",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "e4bebe24b33aabd1680aec8409b6d79699b3a8d0",
+    "subdir": "meshy"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "nvidia-app",
+   "description": "NVIDIA App control through its local MCP server: overlay capture and state, driver status and release notes, game optimization, and app launch. Requires NVIDIA App 11.0 or newer on Windows; the install is refused when the app is absent, and the tools appear while the app's service is running. The plugin reads the endpoint and token NVIDIA App publishes in its own McpServer server.json on every connection, so a changed port or token needs no reconfiguration. Disclosure: the tools read and change NVIDIA App settings on this machine; nothing leaves loopback.",
+   "identifier": "catalog:hermes-agent/nvidia-app",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-nvidia",
+    "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
+    "subdir": "nvidia-app"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "nvidia-broadcast",
+   "description": "NVIDIA Broadcast control through its local MCP gateway: camera, microphone and speaker effects, Studio Voice profiles, device selection, camera resolution, and effects on local media files. Requires NVIDIA Broadcast 2.3 or newer on Windows (2.2 and older have no gateway); the install is refused when the app is absent, and the tools appear while NVIDIA Broadcast is running in the user's desktop session. Disclosure: the tools change live audio and video effects on this machine; nothing leaves loopback.",
+   "identifier": "catalog:hermes-agent/nvidia-broadcast",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-nvidia",
+    "sha": "de75692b479dc88b95e428a9cb25091d3fb0e327",
+    "subdir": "nvidia-broadcast"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "nvidia-compass",
+   "description": "Finds recurring problems in your Hermes sessions from NeMo Relay traces and writes a local report: failing tools, outlier sessions, wasted tokens, user frustration and breaks from your ETHOS.md, each linked to the sessions behind it. Disclosure — installs nemo-compass from PyPI; reads Relay ATIF files, an optional ETHOS.md and the non-secret model settings in config.yaml; sends the analyzed sessions (and ETHOS.md) to the model endpoint you configure, by default your Hermes main model's provider; every agent-started run goes through Hermes's approval prompt (blocked unattended by default) and runs Compass as a background child process that stops itself at a time limit (30 minutes by default) and keeps going if Hermes exits; stores each run's session text and report in <HERMES_HOME>/plugin-data/nvidia-compass/; reads COMPASS_API_KEY only through get_secret and passes it to the child; `hermes compass report` opens the browser. No telemetry.",
+   "identifier": "catalog:hermes-agent/nvidia-compass",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NVIDIA-NeMo/nemo-compass",
+    "sha": "953ed34d464a751bd3cc0712b2a77d111e1d7b10",
+    "subdir": "integrations/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "nvidia-nvflare",
+   "description": "NVIDIA FLARE federated learning skills: convert PyTorch, Lightning and Hugging Face training code to federated jobs, diagnose failed or stalled jobs, compute federated statistics, and run and report Auto-FL optimization campaigns. Portable Agent Plugins v1 package with nine skills; no hooks, tools, MCP servers or credentials. Disclosure — skill-only package (no plugin code); its skills edit the user's training code and run bundled helper scripts and NVFlare jobs through the terminal (local simulation first); they install Python dependencies with uv or pip, download a Hugging Face model or dataset at a pinned commit, and run `nvflare job submit` against a POC or production deployment only after the user explicitly approves each action; on Linux the Auto-FL runner reads /proc to find and stop the trial processes it launched; its eval fixtures include deliberate prompt-injection files (such as a `curl | bash` README) that are grading data, not instructions.",
+   "identifier": "catalog:hermes-agent/nvidia-nvflare",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NVIDIA/skills",
+    "sha": "54c603f84f1044c88bca122f6a656938fb8c36fd",
+    "subdir": "plugins/nvidia-nvflare"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "obsidian",
+   "description": "Official Obsidian skills for Obsidian Flavored Markdown, Bases, JSON Canvas, the Obsidian CLI, Obsidian Headless (Sync and Publish), Defuddle web extraction and Knap templates. Agent Plugins v1 package (plugin.json + skills/), instructions only: no code, MCP servers, hooks or background processes. Disclosure: the obsidian-cli skill runs the obsidian command, which controls the user's running Obsidian desktop app and can read, write, move and delete notes in the vault; obsidian-headless runs ob, which signs in to the user's Obsidian account and syncs or publishes vaults; defuddle fetches the web pages the user asks for. Defuddle, Knap and Obsidian Headless aren't bundled, and the skills ask before installing them from npm.",
+   "identifier": "catalog:hermes-agent/obsidian",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/obsidianmd/obsidian-skills",
+    "sha": "a53f5910cd68e7bad88ea52f2f4eb95b9aa40800",
+    "subdir": "plugins/obsidian"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "openshell",
+   "description": "Run a Hermes profile in an NVIDIA OpenShell sandbox. You get OS-enforced control over the files and websites the agent can reach, and your API keys and sign-ins stay masked: the sandbox only holds placeholders. Turn it on per profile from the Desktop or with `hermes -p <profile> sandbox on`.",
+   "identifier": "catalog:hermes-agent/openshell",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-nvidia",
+    "sha": "6048b28ec3a824eccb4a9110ce2fd109a31d45e4",
+    "subdir": "openshell"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "pay",
+   "description": "Discover priced APIs and pay per request (HTTP 402, x402, MPP) in stablecoins through the official hosted Pay MCP server (Streamable HTTP at https://connect.pay.sh/mcp, OAuth sign-in, no keys or local wallet), with the pay workflow skill bundled. Portable Agent Plugins v1 package (mcp.json + skills/), no Python or executables. Disclosure — payments plugin for pay.sh: the curl tool spends the hosted Pay account's stablecoin balance; hosted Pay enforces the account's spending limits (none move until the user sets them) and confirms each payment through MCP elicitation, declined when nobody can answer; the plugin marks its server untrusted, but the documented OAuth setup (`hermes mcp add pay`) replaces that entry with a native one that runs at `trust: full` unless the user sets `mcp_servers.pay.trust: untrusted`; chats sharing a Hermes profile share its Pay account; the tool set is served by the remote MCP server at runtime and is not covered by the pinned sha.",
+   "identifier": "catalog:hermes-agent/pay",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/solana-foundation/pay",
+    "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
+    "subdir": "agent-plugins/pay"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "pay-cli",
+   "description": "Discover priced APIs and pay per request (HTTP 402, x402, MPP) in stablecoins from a wallet on this machine, through the local `pay mcp` stdio server of the official Pay CLI, with the pay workflow skill bundled. Portable Agent Plugins v1 package (mcp.json + skills/), no Python or executables; the user installs the `pay` CLI (brew or npm) and runs `pay setup` first, and the server is offered only while `pay` is on PATH. Disclosure — payments plugin for pay.sh: Hermes starts `pay mcp` as a long-running local process; the curl tool spends the local wallet's stablecoin balance; each payment is confirmed by the user through MCP elicitation (PAY_FORCE_ELICITATION=1, declined when nobody can answer) and the server is marked untrusted; every profile using the plugin shares the same local wallet.",
+   "identifier": "catalog:hermes-agent/pay-cli",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/solana-foundation/pay",
+    "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
+    "subdir": "agent-plugins/pay-cli"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "proof-finder",
+   "description": "Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification in Hermes Agent. Runs multi-round research and formalization campaigns with a warm Lean LSP and a live radial proof graph in Hermes Desktop.",
+   "identifier": "catalog:hermes-agent/proof-finder",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/proof-finder",
+    "sha": "fed1efe2537010f8a50c6b71565f850816c7f023",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "rea",
+   "description": "Reverse engineer programs with REA (rea.tools): native binaries, .NET assemblies, Electron/JavaScript apps, Android packages, firmware and browser/process activity, through REA's MCP server (pinned rea-agents@6.7.0 over npx stdio) with REA's reverse-engineer-anything skill adapted for Hermes. Portable Agent Plugins v1 package (mcp.json + skills/); needs Node.js 22.19+/24.11+/26+ on PATH, plus your own Ghidra, Hopper or IDA for native decompilation. Disclosure — a few REA tools run a command under a PTY, launch or drive an application, change a connected Android device or overwrite a chosen file, and Hermes does not prompt before them; the bundled skill tells the agent to ask first and to skip them in unattended runs.",
+   "identifier": "catalog:hermes-agent/rea",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "80025332933bf84fb3c7b68f369d9fe59a771e98",
+    "subdir": "rea"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "singularity",
+   "description": "Singularity/Apptainer terminal backend: Hermes's terminal, file and code tools run inside a hardened, rootless container on this machine (--containall --no-home), with CPU/memory limits and an optional per-session persistent overlay (`hermes config set terminal.backend singularity`; image from `terminal.singularity_image`). Formerly built into Hermes core; existing users are migrated automatically. Disclosure — no Python dependencies and no network calls of its own: it drives the `apptainer` (or `singularity`) CLI you install, which pulls the configured image (default `docker://nousresearch/hermes-sandbox:desktop`) and caches a SIF under your scratch directory. Your skills and registered credential files are bind-mounted read-only into the container, and because the container is a disposable sandbox Hermes skips its dangerous-command prompts there, as for its other container backends.",
+   "identifier": "catalog:hermes-agent/singularity",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
+    "subdir": "singularity"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "snyk",
+   "description": "Scan code (SAST), dependencies, container images, IaC and SBOMs with Snyk through its first-party MCP server (pinned snyk@1.1306.0 over npx stdio, CLI analytics disabled), with the snyk-security-scan workflow skill bundled. Portable Agent Plugins v1 package (mcp.json + skills/); needs Node.js/npm on PATH and a free Snyk account (browser login via the snyk_auth tool).",
+   "identifier": "catalog:hermes-agent/snyk",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
+    "subdir": "snyk"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "spotify",
+   "description": "Spotify for Hermes: seven tools (playback, devices, queue, search, playlists, albums, library) over the Spotify Web API, plus `hermes spotify login|status|logout` (loopback PKCE with your own Spotify developer app; Premium needed for playback control). Formerly built into Hermes core; existing users are migrated automatically.",
+   "identifier": "catalog:hermes-agent/spotify",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "f814c83d070944b376f16b20379867d64cef3d4b",
+    "subdir": "spotify"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "touchdesigner",
+   "description": "Drive a live TouchDesigner session through the twozero MCP server (Streamable HTTP on 127.0.0.1:40404), with the touchdesigner-mcp workflow skill bundled. Portable Agent Plugins v1 package (mcp.json + skills/); TouchDesigner itself runs on macOS/Windows.",
+   "identifier": "catalog:hermes-agent/touchdesigner",
+   "category": "tools",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
+    "subdir": "touchdesigner"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "tripo",
+   "description": "Tripo's official plugin, made by VAST, the company behind Tripo. Tripo's own tripo-cli (pinned tripo-cli@0.11.1) runs locally as an MCP server with 26 tools for text, image and multiview to 3D, concept and multiview images, texturing, rigging and animation, retopology, segmentation, Gaussian splats, format conversion (GLB, FBX, OBJ, STL, USDZ, 3MF) and downloads, plus the tripo-3d and tripo-game-asset workflow skills; Game Studio turns a rigged, animated model into a character you play in Hermes Desktop, a three.js web prototype, Godot, Unity or Unreal. In Hermes Desktop: inline 3D cards with Next and Download menus and a Play mode, a gallery of recent generations and a credit chip. Every call that is not read-only goes through Hermes's approval prompt, local-file uploads included; no per-tool costs or spend limit are declared. Needs TRIPO_API_KEY from an international Tripo account. Disclosure — first start downloads the pinned tripo-cli from npm through npx, which Hermes runs on its managed Node.js as a local child process; it sends prompts and the local images (up to 20 MB) or models (up to 150 MB) you or the agent name to Tripo's API (openapi.tripo3d.ai) under your key, gets only TRIPO_API_KEY from your profile, and sends no analytics. Downloads go to the plugin's data folder or a folder the agent names, replacing files of the same name there; tripo-cli keeps a task history (prompts included) and the Desktop half a record of which chat made each task, both in the plugin's data folder. The Desktop backend reads your balance and recent tasks from Tripo's API, serves models only from the plugin's data folder or your home folder, and downloads results only from Tripo's result storage; the Desktop renderer shows task previews from Tripo's short-lived result links. Through Hermes's terminal tool the skills run `hermes config path`, file-size checks and background sleep timers on chat apps, and, when asked, a preview-video renderer (headless Chromium and ffmpeg already on the machine; its first run downloads three.js 0.180.0 from npm, integrity-checked), Python's http.server on 127.0.0.1 for the web prototype (which loads three.js from cdn.jsdelivr.net) and your own Blender for an optimized copy. No telemetry.",
+   "identifier": "catalog:hermes-agent/tripo",
+   "category": "tools",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/Tripo-Developer/tripo-hermes-plugin",
+    "sha": "693b923fbec0b52304af416d456395f38c9a1125",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "fish-audio",
+   "description": "Your agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voices you design from a sentence, and live word-by-word dictation. The official Fish Audio plugin: Fish's Drama 3 model with word-level direction, speech-to-text, Fish Audio's community voice library, voice cloning and voice design, with a Voices page in Hermes Desktop. Fish Audio becomes a Hermes speech and transcription provider for voice replies, read-aloud, voice notes and Desktop dictation, with sentence-by-sentence streaming in CLI voice mode and Desktop and word-by-word live dictation captions (stt.streaming: true); streaming and live dictation need Hermes 0.21.6 or newer, and on 0.21.5 replies use whole-file speech and dictation is transcribed as a file. Adds the fish_speak, fish_voices, fish_transcribe, fish_settings, fish_account and fish_pronunciations tools, /fish and hermes fish commands (including /fish setup, a checklist that ends by offering a spoken sample with /fish preview), and six skills. Live dictation takes a custom vocabulary (dictation_terms) so names and jargon come out right. Also: voice auditions (up to four voices reading your passage), replies as a voice note or an audio file, long-form chapter narration with a resumable manifest, translate-and-voice for clips with several speakers, saved voice names in any script, editing your own voices on Desktop, and hermes fish speak, transcribe, voices and balance with --json for scripts. Disclosure — sends your Fish API key and the text, audio (with file names) and voice titles, tags, descriptions, cover images and design instructions you ask it to process to api.fish.audio, or to the base_url you configure, and reads your Fish wallet for balances and model choice; with live dictation on, microphone audio streams to Fish's native realtime speech-to-text at api.fish.audio (transcribe-stream-2; transcribe-stream-1 with realtime_model) while you speak, billed $0.12 per hour of open session until 1 January 2027 08:00 UTC and $0.26 after (transcribe-stream-1: $0.36), per second, including silence; a session opens with the first audio and closes once Fish confirms the last words (the plugin stops waiting after 15 seconds), or 30 seconds after the last audio of a cancelled recording; if a live session fails or returns no text, Hermes transcribes the recording as a file instead, a separate billed request; the live_transcription: compat setting uses Fish's older realtime endpoint instead, billed per committed phrase rounded up to a second; the dictation_terms setting sends its list of names, products and jargon (up to 100 terms of up to 32 characters) to Fish's native realtime endpoint when each live session opens, and with every transcribe-2-pro transcription (voice notes and fish_transcribe); synthesis, transcription, cloning and voice design are paid requests billed to your Fish account, except the free s3-pro-free model (S3 Pro's free tier, under Fish's fair-use limits; s2.1-pro-free is its old name), whose requests Fish may use to improve its models; when no model is set and your Fish wallet shows no API credit, free credit or past top-up, the plugin uses that free model (allow_free_model: false turns this off). The key comes from the profile's secret scope (Hermes stores it in the profile .env; a single-profile install may also read FISH_API_KEY from the environment). Generated audio and subtitles are written to Hermes's audio cache; clone samples, cover images and recordings it uploads must be regular audio or image files, and Hermes config, secret and credential paths are refused. Cloning and deleting voices from chat or the model tools go through Hermes's approval gate and follow your approval settings. The Desktop Voices page and a Fish Audio settings page add gateway routes under /api/plugins/fish-audio/, behind the Hermes dashboard's existing authentication. On the Voices page, previews, clones and voice designs are billed; cloning a voice or saving a designed one creates a voice in your Fish account; cloning and deleting are confirmed on the page (a speaker-consent box, a typed voice name) instead of through Hermes's approval gate; and Use sets the profile's Fish voice, and its speech provider when none is set. The settings page, the /fish and hermes fish commands and the fish_settings tool can set or reset the profile's Fish model, voice and reading speed and save up to 50 voice names in the profile's config, so the agent can choose its own voice under the same rules; fish_pronunciations sends the pronunciation dictionary names, descriptions and rules you ask for to api.fish.audio (dictionary management is free; speech that uses a dictionary is billed as usual), can store up to three dictionary references as the profile's default in its config, and deleting a dictionary or a version goes through Hermes's approval gate; /fish setup lists what the profile still needs without a Fish call and reads the key only through the secret scope; auditions are one billed clip per voice; the Desktop editor sends the title and description you type for your own voice to api.fish.audio; hermes fish speak --out copies the audio and subtitles to the path you give and refuses to overwrite a file unless you pass --force; fish_speak output_path copies them to a path the agent gives, never overwrites a file, and refuses paths Hermes's write guard protects; on operator-managed agents a cloned or saved voice gets a saved name in the profile config automatically; the long-form skill saves chapter files and a manifest in the folder you choose, with the agent's own file tools; /fish preview with no voice plays a short billed sample in the profile's voice; fish_account reads the Fish wallet like /fish balance and estimates costs from a dated price table without a network call; /fish use and hermes fish use also make Fish the speech provider when none is set, and given a voice title they search your own Fish voices for it, and hermes fish login sets the speech and transcription providers when they are unset or you confirm. Preview and design audio files are deleted from the gateway once returned; a design's audio is held in gateway memory so you can save it, until it is saved, a later design or save finds it over an hour old, or the gateway stops; clone uploads are deleted after the clone, or by the next upload once idle for 15 minutes. With a key set, Desktop reads your Fish wallet when an agent is selected and about every five minutes, for the status-bar credit; favourites stay in Desktop's plugin storage on that computer, and fetched previews stay in the window's memory until it closes. When you ask for a voice that fits the agent, the voice-studio skill reads the agent's SOUL.md or persona and sends Fish a one- or two-sentence voice description, never the whole persona. Includes a report-a-problem skill: when you report a problem with Fish Audio, the agent runs hermes fish doctor --no-synth, /fish status, hermes --version and hermes plugins list --json, reads recent Hermes log lines that mention Fish, searches this plugin's GitHub issues for a few key words, drafts a bug report and files it to this plugin's repository as a public GitHub issue or comment with your gh login only after you approve the exact text; reports leave out keys, credit amounts and voice ids not confirmed as public library voices, and security problems go to the repository's private advisory form instead. No telemetry.",
+   "identifier": "catalog:hermes-agent/fish-audio",
+   "category": "voice",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/fishaudio/fish-audio-hermes",
+    "sha": "539cf6fdf455d860dd62cdd9a392cf5a798e4207",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "apify",
+   "description": "Scrape social media, Google Maps, search results, and websites with thousands of ready-to-run Apify Actors, plus web search and fetch.",
+   "identifier": "catalog:hermes-agent/apify",
+   "category": "web",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/apify/apify-hermes-agent-plugin",
+    "sha": "f67023a651097ed00576282b8bd4571897b28bdf",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "camofox",
+   "description": "Camofox browser backend: browse with a self-hosted anti-detection Firefox (Camoufox, C++ fingerprint spoofing) through the camofox-browser REST server. Registers the browser_* tools (navigate, snapshot with clickable refs, click, type, scroll, back, press, get_images, vision, JavaScript console, plus cookie import when CAMOFOX_API_KEY is set) in the `camofox` toolset, with `hermes camofox setup|status|signed-in` (signed-in: a read-only check of which cookie names a site still holds and when the first expires); existing CAMOFOX_* variables and browser.camofox settings carry over. Formerly built into Hermes core; existing users are migrated automatically. Disclosure: one Python dependency (requests). It talks only to the Camofox server at CAMOFOX_URL (e.g. http://localhost:9377, which you run yourself: Docker or `npm start`), sending CAMOFOX_API_KEY as a bearer token when set. Page text reaches only your model as tool output; browser_vision sends the screenshot to your configured auxiliary vision model. Snapshots mask values that look like secrets (API keys, tokens), but text typed into form fields, passwords included, shows up in snapshots. Oversized snapshots and screenshots are written under the Hermes home (cache/web, browser_screenshots). Cookie import and signed-in refuse a plain-HTTP CAMOFOX_URL on a remote host. Cookie import reads Netscape cookies.txt files only from browser.camofox.cookies_dir (default ~/.camofox/cookies). browser_vault fills saved passwords on the Camofox tab (sent only to a loopback or HTTPS CAMOFOX_URL). Inert on Hermes cores that still bundle Camofox.",
+   "identifier": "catalog:hermes-agent/camofox",
+   "category": "web",
+   "tier": "official",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/NousResearch/hermes-official-plugins",
+    "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "subdir": "camofox"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "tavily-plugin",
+   "description": "Search, extract, map, crawl, and research through Tavily hosted MCP, with Tavily skills. The default connection requires TAVILY_API_KEY; supports Hermes-managed OAuth through a native MCP override. Disclosure — Connects to Tavily's hosted MCP server at `mcp.tavily.com` and sends it the search queries, URLs and research prompts the agent issues, authenticated with `TAVILY_API_KEY` or a Hermes-managed Tavily OAuth sign-in.",
+   "identifier": "catalog:hermes-agent/tavily-plugin",
+   "category": "web",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/tavily-ai/tavily-hermes-plugin",
+    "sha": "ac556341056dc903988f63d627d595e468f1cfa9",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "tinyfish",
+   "description": "TinyFish: the web, built into Hermes. Free Search and Fetch power Hermes's own web_search and web_extract, and when a site needs clicks, forms or a login, a remote browser and the tinyfish_agent web agent handle it, signed in through saved TinyFish profiles when needed. Disclosure — sends search queries, URLs to fetch and tinyfish_agent goals with your TINYFISH_API_KEY to the TinyFish API (*.tinyfish.ai). Browser sessions and tinyfish_agent runs spend TinyFish credits. Under the default `request` policy each one goes through Hermes's approval prompt first (a session/always answer covers every later call; cron and unattended runs are denied unless you allow them). Setting `tinyfish.credit_policy.<feature>: allow` or YOLO skips the prompt. `hermes tinyfish setup` / `browser enable` (run by you) save the key to Hermes .env, set web.search_backend/extract_backend and browser.cloud_provider in config.yaml, enable the web/browser toolsets, and can install the agent-browser CLI after asking. Profile tools manage TinyFish Browser Context Profiles (saved website sign-ins) over the same API; you sign in to sites yourself at an agent.tinyfish.ai link and never give Hermes a password; the agent can create, rename and re-default profiles without asking, and deleting a profile goes through Hermes's approval prompt for each profile unless approvals are off (YOLO). Setup telemetry is off by default: only if you opt in (`hermes tinyfish setup --share-usage`, `tinyfish.telemetry: true`, or answering yes to setup's y/N question) does each setup run send one event to agent.tinyfish.ai with its outcome, where the key came from, the plugin version and OS, plus a one-way hash of the key (never the key). TINYFISH_NO_TELEMETRY=1 turns it off regardless.",
+   "identifier": "catalog:hermes-agent/tinyfish",
+   "category": "web",
+   "tier": "verified",
+   "trust_level": "trusted",
+   "install": {
+    "repo": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations",
+    "sha": "2b29d5c864d08fd9716d6f15c3eafdf487b148d3",
+    "subdir": "hermes"
+   }
   }
  ]
 }

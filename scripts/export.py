@@ -40,7 +40,15 @@ def _load(root: Path) -> dict:
     skills = [load_skill(root, d, rel) for d, rel in walk_skills(root)]
     plugins = [load_plugin(root, d, rel) for d, rel in walk_plugins(root)]
     connectors = [load_connector(root, d, rel) for d, rel in walk_connectors(root)]
-    return {"skills": skills, "plugins": plugins, "connectors": connectors}
+    catalog_path = root / "catalog" / "plugins.json"
+    catalog = []
+    if catalog_path.is_file():
+        try:
+            payload = json.loads(catalog_path.read_text(encoding="utf-8"))
+            catalog = payload.get("plugins") or []
+        except Exception:
+            catalog = []
+    return {"skills": skills, "plugins": plugins, "connectors": connectors, "catalog": catalog}
 
 
 def _safe_names(skills) -> dict[str, str]:
@@ -263,11 +271,19 @@ def main() -> int:
         out = out_root / client
         out.mkdir(parents=True, exist_ok=True)
         written = EXPORTERS[client](data, out, root)
+        if data["catalog"]:
+            _write_json(out / "plugins-catalog.json", {
+                "count": len(data["catalog"]),
+                "note": "外部插件：按 repo + sha 安装，代码不镜像到本仓库",
+                "plugins": data["catalog"],
+            })
+            written.append("plugins-catalog.json")
         _write_json(out / "manifest.json", {
             "client": client,
             "skills": len(data["skills"]),
             "plugins": len(data["plugins"]),
             "connectors": len(data["connectors"]),
+            "catalog_plugins": len(data["catalog"]),
             "files": written,
         })
         summary[client] = len(written)

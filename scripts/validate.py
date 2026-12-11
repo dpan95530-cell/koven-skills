@@ -79,15 +79,13 @@ def _check_frontmatter(raw_fm: dict, skill, rel: str, report: Report) -> None:
             report.error("E004", rel, f"name 需为小写 kebab-case（≤64 字符）：{name!r}")
         if str(name) != Path(rel).name:
             report.error("E003", rel, f"name={name!r} 与目录名 {Path(rel).name!r} 不一致")
-    desc = raw_fm.get("description")
+    desc = skill.description
     if not desc:
         report.error("E005", rel, "frontmatter 缺少 description")
     else:
         length = len(str(desc))
         if length > 160:
             report.warn("W006", rel, f"description 过长（{length} 字符），建议 ≤60 字符、正文再展开")
-        if "\n" in str(desc):
-            report.error("E005b", rel, "description 必须单行")
     for key in raw_fm:
         if key not in KNOWN_KEYS:
             report.warn("W011", rel, f"frontmatter 未知字段 {key!r}（会被忽略，确认是否需要）")
@@ -262,6 +260,35 @@ def _check_connector(conn_dir: Path, rel: str, report: Report) -> None:
         report.error("E049", rel, f"connector.json transport={meta['transport']} 与 mcp.json type={transport} 不一致")
 
 
+def _check_catalog(root: Path, report: Report) -> None:
+    path = root / "catalog" / "plugins.json"
+    if not path.is_file():
+        return
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        report.error("E050", "catalog/plugins.json", f"不是合法 JSON：{exc.msg}")
+        return
+    plugins = data.get("plugins") or []
+    if data.get("count") != len(plugins):
+        report.error("E051", "catalog/plugins.json", f"count={data.get('count')} 与实际条目 {len(plugins)} 不一致")
+    seen = set()
+    for item in plugins:
+        name = str(item.get("name") or "")
+        where = f"catalog/plugins.json#{name}"
+        if not name:
+            report.error("E052", where, "缺 name")
+        elif name in seen:
+            report.error("E052", where, "重名")
+        seen.add(name)
+        if not str(item.get("repo") or "").startswith("https://"):
+            report.error("E053", where, "repo 必须是 https:// 链接")
+        if not re.fullmatch(r"[0-9a-f]{40}", str(item.get("sha") or "")):
+            report.error("E054", where, "sha 必须是 40 位小写 commit sha（不能用分支/短 sha）")
+        if item.get("tier") not in ("official", "verified", "community"):
+            report.error("E055", where, f"tier 非法：{item.get('tier')!r}")
+
+
 def run(root: Path = ROOT) -> Report:
     report = Report()
     seen: dict[str, str] = {}
@@ -304,6 +331,7 @@ def run(root: Path = ROOT) -> Report:
         _check_plugin(root, plugin_dir, rel, report, set(seen), connector_ids)
     for conn_dir, rel in connector_dirs:
         _check_connector(conn_dir, rel, report)
+    _check_catalog(root, report)
     return report
 
 

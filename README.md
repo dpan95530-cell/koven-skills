@@ -35,6 +35,21 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 
 上游来源清单在 `sources.json`（白名单 `include`，只收 MIT/Apache 且真有用的）。目前聚合：`anthropics/skills`（13 个文档/设计/工程技能）+ `NousResearch/hermes-agent optional-skills`（50 个：区块链、金融建模、开发调试、研究、安全）。
 
+## 能不能直接用 Hermes 的插件
+
+能，而且不用镜像代码。Hermes 的插件本身就是 **Agent Plugins 1.0.0**：一个 `plugin.json`（`$schema` 指向 agent-plugins.org），私有能力放在 `extensions["com.nousresearch.hermes"]`。它的官方目录 `NousResearch/hermes-agent` 的 `plugin-catalog/` 里每条都是"仓库 + 40 位 commit sha"的精确 pin，安装就是 checkout 那个 sha。
+
+所以本仓库做的是**目录同步**，不是源码搬运：
+
+```bash
+python3 scripts/sync_plugin_catalog.py      # 产出 catalog/plugins.json
+```
+
+- 只收 `official` + `verified` 两档（当前 49 个），`community` 有 2900+ 条，噪声太大，按需用 `--tier community` 再开。
+- 每条含 `repo / sha / subdir / category / version / docs_url / capabilities{tools,hooks,requires_env}`，安装端按 sha 拉，天然可复现、也可审计。
+- 校验器强制 sha 为 40 位小写（分支、短 sha、tag 一律拒绝），和 Hermes 目录的准入规则一致。
+- 导出到各客户端时，这批会以 `plugins-catalog.json` 出现，标注"按 repo + sha 安装，代码不镜像"。
+
 ## 下发给哪个客户端
 
 ```bash

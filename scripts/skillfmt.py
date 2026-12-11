@@ -42,13 +42,40 @@ MAX_FILES = 200
 # --------------------------------------------------------------------------
 # YAML 子集解析（PyYAML 缺失时使用）
 # --------------------------------------------------------------------------
+def _scan_quoted(text: str, quote: str) -> tuple[str | None, int]:
+    """扫描带引号的纯量，返回 (内文, 结束引号位置)；未闭合返回 (None, -1)。"""
+    i, out = 1, []
+    while i < len(text):
+        ch = text[i]
+        if quote == "'":
+            if ch == "'":
+                if i + 1 < len(text) and text[i + 1] == "'":  # '' 是转义的单引号
+                    out.append("'")
+                    i += 2
+                    continue
+                return "".join(out), i
+            out.append(ch)
+            i += 1
+        else:
+            if ch == "\\" and i + 1 < len(text):
+                out.append({"n": "\n", "t": "\t", '"': '"', "\\": "\\"}.get(text[i + 1], text[i + 1]))
+                i += 2
+                continue
+            if ch == '"':
+                return "".join(out), i
+            out.append(ch)
+            i += 1
+    return None, -1
+
+
 def _scalar(text: str):
     text = text.strip()
     if not text:
         return None
-    if (text[0] == text[-1]) and text[0] in ("'", '"') and len(text) >= 2:
-        inner = text[1:-1]
-        return inner.replace('\\"', '"') if text[0] == '"' else inner
+    if text[0] in ("'", '"'):
+        value, _pos = _scan_quoted(text, text[0])
+        if value is not None:
+            return value
     if text.startswith("[") and text.endswith("]"):
         inner = text[1:-1].strip()
         if not inner:
@@ -115,6 +142,35 @@ def _parse_list(lines, i, indent):
     return items, i
 
 
+BLOCK_SCALAR_RE = re.compile(r"^([|>])([+-]?)$")
+
+
+def _read_block_scalar(lines, i, indent, style: str, chomp: str) -> tuple[str, int]:
+    """`key: |` / `key: >-` 折叠块：吃缩进更深的连续行。"""
+    block = []
+    while i < len(lines) and lines[i][0] > indent:
+        block.append(lines[i][1])
+        i += 1
+    if style == "|":
+        text = "\n".join(block)
+    else:  # '>' 折叠：单换行变空格，空行变换行
+        parts, buf = [], []
+        for line in block:
+            if line:
+                buf.append(line)
+            else:
+                parts.append(" ".join(buf))
+                buf = []
+        if buf:
+            parts.append(" ".join(buf))
+        text = "\n".join(parts)
+    if chomp == "-":
+        return text.rstrip("\n"), i
+    if chomp == "+":
+        return text + "\n", i
+    return text + "\n", i
+
+
 def _parse_map(lines, i, indent):
     result: dict = {}
     while i < len(lines):
@@ -132,13 +188,40 @@ def _parse_map(lines, i, indent):
             continue
         key = key.strip()
         rest = rest.strip()
+        block = BLOCK_SCALAR_RE.match(rest)
+        if block:
+            value, i = _read_block_scalar(lines, i + 1, lvl, block.group(1), block.group(2))
+            result[key] = value.rstrip("\n") if block.group(2) == "-" else value
+            continue
+        if rest and rest[0] in ("'", '"'):
+            quote = rest[0]
+            joined, j = rest, i + 1
+            # 引号跨行的纯量：续行缩进更深，直到引号闭合
+            while _scan_quoted(joined, quote)[0] is None and j < len(lines) and lines[j][0] > lvl:
+                joined += " " + lines[j][1]
+                j += 1
+            value, _pos = _scan_quoted(joined, quote)
+            if value is not None:
+                result[key] = value
+                i = j
+                continue
         if rest:
-            result[key] = _scalar(rest)
-            i += 1
+            value = _scalar(rest)
+            # YAML 的普通纯量可以续行（缩进更深、不是 key、不是列表项）
+            j, cont = i + 1, []
+            while (j < len(lines) and lines[j][0] > lvl
+                   and not lines[j][1].startswith("- ")
+                   and not re.match(r"^[A-Za-z0-9_.\-]+:(\s|$)", lines[j][1])):
+                cont.append(lines[j][1])
+                j += 1
+            if cont and isinstance(value, str):
+                value = " ".join([value, *cont])
+            result[key] = value
+            i = j
             continue
         nxt = i + 1
-        if nxt < len(lines) and lines[nxt][0] == lvl + 2 and lines[nxt][1].startswith("- "):
-            result[key], i = _parse_list(lines, nxt, lvl + 2)
+        if nxt < len(lines) and lines[nxt][0] >= lvl and lines[nxt][1].startswith("- "):
+            result[key], i = _parse_list(lines, nxt, lines[nxt][0])
         elif nxt < len(lines) and lines[nxt][0] > lvl:
             result[key], i = _parse_map(lines, nxt, lines[nxt][0])
         else:
@@ -156,6 +239,14 @@ def _mini_yaml(text: str) -> dict:
 
 
 def parse_yaml(text: str) -> dict:
+    stripped = text.lstrip()
+    if stripped.startswith("{"):  # 有些 .yaml 其实是 JSON 文档
+        import json
+        try:
+            data = json.loads(stripped)
+            return data if isinstance(data, dict) else {}
+        except Exception:
+            pass
     if _yaml is not None:
         try:
             parsed = _yaml.safe_load(text)
@@ -423,7 +514,8 @@ def load_skill(root: Path, skill_dir: Path, rel_dir: str) -> Skill:
 
     return Skill(
         name=str(fm.get("name") or skill_dir.name),
-        description=str(fm.get("description") or ""),
+        # YAML 折行会把描述拆成多行：索引/校验统一折叠成单行
+        description=" ".join(str(fm.get("description") or "").split()),
         path=rel_dir,
         category=category,
         source=source,
