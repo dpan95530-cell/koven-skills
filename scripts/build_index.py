@@ -160,6 +160,17 @@ def _strip_volatile(index: dict) -> dict:
     return clone
 
 
+def _unchanged(path: Path, data: dict) -> bool:
+    """只比实质内容：generated_at / commit 变化不该产生新提交。"""
+    if not path.is_file():
+        return False
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    return _strip_volatile(old) == _strip_volatile(data)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="索引过期则失败（不写文件）")
@@ -192,11 +203,18 @@ def main() -> int:
               f"{counts['connectors']} 连接器 / {counts['catalog_plugins']} 目录插件）。")
         return 0
 
-    _dump(full_path, built["full"])
-    _dump(slim_path, built["slim"])
+    wrote = []
+    for path, payload in ((full_path, built["full"]), (slim_path, built["slim"])):
+        if not _unchanged(path, payload):
+            _dump(path, payload)
+            wrote.append(path.name)
     counts = built["full"]["counts"]
-    print(f"已写入 {full_path.name} / {slim_path.name}："
-          f"{counts['skills']} 技能 / {counts['plugins']} 插件 / {counts['connectors']} 连接器")
+    summary = (f"{counts['skills']} 技能 / {counts['plugins']} 插件 / "
+               f"{counts['connectors']} 连接器 / {counts['catalog_plugins']} 目录插件")
+    if wrote:
+        print(f"已写入 {' / '.join(wrote)}：{summary}")
+    else:
+        print(f"索引无实质变化，未改写：{summary}")
     if not built["full"]["commit"]:
         print("[note] commit 为空（构建时还没有 HEAD）。锁版本请用 git tag，见 docs/CONSUMING.md", file=sys.stderr)
 

@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -55,12 +56,18 @@ def fetch_catalog(repo: str, path: str, workdir: Path) -> tuple[str, Path]:
 
 
 def _http_ok(url: str, timeout: float = 15) -> bool:
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "koven-skills-catalog"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.status == 200
-    except Exception:
-        return False
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "koven-skills-catalog"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.status == 200
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                return False          # 真没有，不必重试
+        except Exception:
+            pass
+        time.sleep(0.5 * (attempt + 1))   # 瞬时失败重试一次，避免把 portable 误判成 legacy
+    return False
 
 
 def probe_manifest(entry: dict) -> str:
@@ -176,7 +183,18 @@ def main() -> int:
         if args.dry_run:
             return 0
         OUT.parent.mkdir(parents=True, exist_ok=True)
-        OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        text = json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
+        if OUT.is_file():
+            try:
+                old = json.loads(OUT.read_text(encoding="utf-8"))
+            except Exception:
+                old = {}
+            compare_old = {k: v for k, v in old.items() if k != "generated_at"}
+            compare_new = {k: v for k, v in payload.items() if k != "generated_at"}
+            if compare_old == compare_new:
+                print("目录无实质变化，未改写 catalog/plugins.json")
+                return 0
+        OUT.write_text(text, encoding="utf-8")
         print(f"已写入 {OUT.relative_to(ROOT)}")
         return 0
     finally:
