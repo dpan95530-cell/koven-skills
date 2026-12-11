@@ -31,14 +31,16 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX_VERSION = 3
 
 SKILL_SLIM = ("kind", "name", "description", "description_zh", "uid", "identifier", "category",
-              "subcategory", "tags", "tags_zh", "path", "source", "trust_level", "license", "bytes")
+              "subcategory", "tags", "tags_zh", "path", "source", "trust_level", "license", "bytes",
+              "security", "translation")
 PLUGIN_SLIM = ("kind", "name", "description", "description_zh", "identifier", "path", "skills",
-               "connectors", "trust_level", "license", "bytes", "category", "subcategory", "tags_zh")
+               "connectors", "trust_level", "license", "bytes", "category", "subcategory", "tags_zh",
+               "security")
 CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category", "transport",
                   "url", "command", "auth", "tags")
 CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "category",
                 "subcategory", "kind_detail", "tier", "trust_level", "manifest", "manifest_path",
-                "portable", "contents", "tags_zh", "install")
+                "portable", "contents", "tags_zh", "install", "security", "translation")
 _LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
 
 
@@ -228,6 +230,26 @@ def _dump(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def _first_diff(current: dict, expected: dict) -> str:
+    """给 CI 日志用：指出第一个不一致的位置，别让人猜。"""
+    for key in ("counts", "skills", "plugins", "connectors", "catalog_plugins", "schema_version"):
+        if key not in current or key not in expected:
+            return f"{key} 缺失"
+        a, b = current[key], expected[key]
+        if a == b:
+            continue
+        if isinstance(a, list) and isinstance(b, list):
+            if len(a) != len(b):
+                return f"{key} 长度 {len(a)} vs {len(b)}"
+            for i, (x, y) in enumerate(zip(a, b)):
+                if x != y:
+                    name = x.get("uid") or x.get("name") or x.get("identifier") or i
+                    fields = [f for f in set(x) | set(y) if x.get(f) != y.get(f)]
+                    return f"{key}[{name}] 字段 {sorted(fields)[:6]}"
+        return f"{key} 值不同"
+    return "无差异（可能是顺序问题）"
+
+
 def _strip_volatile(index: dict) -> dict:
     clone = json.loads(json.dumps(index, ensure_ascii=False))
     clone.pop("generated_at", None)
@@ -272,7 +294,8 @@ def main() -> int:
             current = _strip_volatile(json.loads(path.read_text(encoding="utf-8")))
             expected = _strip_volatile(built[key])
             if current != expected:
-                stale.append(f"{path.name} 与仓库内容不一致")
+                detail = _first_diff(current, expected)
+                stale.append(f"{path.name} 与仓库内容不一致 ({detail})")
         if stale:
             for item in stale:
                 print(f"[stale] {item}", file=sys.stderr)
