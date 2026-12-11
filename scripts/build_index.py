@@ -202,14 +202,19 @@ def _strip_volatile(index: dict) -> dict:
 
 
 def _unchanged(path: Path, data: dict) -> bool:
-    """只比实质内容：generated_at / commit 变化不该产生新提交。"""
+    """判断是否需要重写文件：只忽略 generated_at。
+
+    `commit` 必须参与比较——两段式提交里唯一的变化就是它（内容提交没变、索引要指过去）。
+    """
     if not path.is_file():
         return False
     try:
         old = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return False
-    return _strip_volatile(old) == _strip_volatile(data)
+    left = {k: v for k, v in old.items() if k != "generated_at"}
+    right = {k: v for k, v in data.items() if k != "generated_at"}
+    return left == right
 
 
 def main() -> int:
