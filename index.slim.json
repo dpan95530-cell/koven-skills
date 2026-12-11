@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T05:18:33Z",
- "commit": "2000e81bed68",
+ "generated_at": "2026-12-11T05:24:26Z",
+ "commit": "394007ae95e4",
  "counts": {
   "skills": 105,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 555
+  "catalog_plugins": 567
  },
  "skill_count": 105,
  "skills": [
@@ -2683,7 +2683,7 @@
    "category": "models",
    "tier": "official",
    "trust_level": "trusted",
-   "manifest": "unknown",
+   "manifest": "hermes-legacy",
    "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -4661,70 +4661,6 @@
   },
   {
    "kind": "plugin",
-   "name": "crosodo",
-   "description": "Cottage food and home bakery law lookups for US states and counties through Crosodo's remote MCP (https://crosodo.com/api/mcp): state rules, county permits, label requirements, Crosodo Certified credentials, and optional label-packet check…",
-   "identifier": "catalog:hermes-agent/crosodo",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/Terahertz-Inc/crosodo-mcp",
-    "sha": "0acc98a34c1d58251ff1047c67b74ed2bc1b905b",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "crossly",
-   "description": "Crossly (crossly.net, multi-marketplace crosslisting for resellers) through Crossly's official seller MCP server: crosspost listings to eBay, Poshmark, Mercari, Depop, Etsy, Grailed, Vinted, Whatnot, Shopify and more, reprice and delist, m…",
-   "identifier": "catalog:hermes-agent/crossly",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/crossly-dev/crossly-skills",
-    "sha": "c6cae83f37655203ee665782f7aae04d0f81ad40",
-    "subdir": "plugins/hermes"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "crowdwisdom-mcp",
-   "description": "Crowd sentiment for US stocks, ETFs, crypto, futures and FX through CrowdWisdom Trading's official MCP server (Streamable HTTP at https://api.crowdwisdomtrading.com/mcp, no sign-in, no keys in config). Two read-only tools, get_crowd_sentim…",
-   "identifier": "catalog:hermes-agent/crowdwisdom-mcp",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/CrowdWisdomTradingx402/crowdwisdomtrading-python",
-    "sha": "5c38cd8d2c3d30a0830ce9edb0cbc7cdbe4dc671",
-    "subdir": "plugins/mcp"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "csharp-game-editor",
-   "description": "Give it one feature for the Unity project open in your editor, and it builds the scripts, objects and scene in one plan, stops that plan when the compile reports an error CS line, and plays the scene when the compile is clean. Disclosure —…",
-   "identifier": "catalog:hermes-agent/csharp-game-editor",
-   "category": "tools",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/TakeshiTGAL/hermes-plugin-csharp-game-editor",
-    "sha": "87f7217f4baae369dbf1df405418c0f7ad711336",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
    "name": "cua-spaces",
    "description": "Cua's own plugin: runs Hermes's terminal, file and code tools inside a Cua Space, an isolated Linux, macOS or Windows machine you can watch live, as a terminal backend (`hermes config set terminal.backend cua`). On Hermes 0.22.3 and later,…",
    "identifier": "catalog:hermes-agent/cua-spaces",
@@ -4789,6 +4725,54 @@
   },
   {
    "kind": "plugin",
+   "name": "details",
+   "description": "Find curated website design references, inspect motion and implementation evidence, and retrieve reusable Vault components. Includes the details-design skill. Every tool call sends its arguments to https://api.details.so/mcp using the conn…",
+   "identifier": "catalog:hermes-agent/details",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/koppkvn/details-plugin",
+    "sha": "ba7651d28bdbecb0e82f431b0c8d6dbc169ad3e0",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "devtune",
+   "description": "DevTune through its official hosted MCP server (Streamable HTTP at https://devtune.ai/api/mcp): what AI answer engines say about a product and who they cite instead, AI crawler and referral traffic, the ranked queue of fixes with briefs an…",
+   "identifier": "catalog:hermes-agent/devtune",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/devtunehq/skills",
+    "sha": "bb38e20a34a7577d359fd9a508caa1cf1ef8b1a7",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "dexra",
+   "description": "Read-only Solana risk checks for liquidity pools, actual Orca Whirlpools Position accounts and proposed swaps, with a task-specific skill and hosted Streamable HTTP MCP connection. Requires a registered-account API key for analytical tools…",
+   "identifier": "catalog:hermes-agent/dexra",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/dexra-dev/mcp",
+    "sha": "4be32014c99a6f262383081776afe9bcaa371339",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "dial",
    "description": "Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events. Disclosure — hosted-only connector: every tool call and its arguments go to getdial.ai, and results (phone numbers, message bodies, call transcr…",
    "identifier": "catalog:hermes-agent/dial",
@@ -4837,6 +4821,22 @@
   },
   {
    "kind": "plugin",
+   "name": "dsers",
+   "description": "DSers multi-platform dropshipping plugin for dropshippers, combining eight bundled workflow skills with a remote MCP connection for supplier discovery, product sourcing, listing editing, product publishing, profit and pricing, store manage…",
+   "identifier": "catalog:hermes-agent/dsers",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/dsers/dsers-agent-plugin",
+    "sha": "f53c7348705e74ed7eaa304e772e006a253d4b10",
+    "subdir": "plugins/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "dynamoi",
    "description": "Music promotion for independent artists through Dynamoi's hosted MCP. Make free Smart Links, review Spotify and YouTube campaign results and audience analytics, check platform connections, prepare campaign drafts and apply for optional dis…",
    "identifier": "catalog:hermes-agent/dynamoi",
@@ -4848,6 +4848,22 @@
    "install": {
     "repo": "https://github.com/getDynamoi/agent-plugins",
     "sha": "ba3f8cad537a92925aa55bd95c8126b2c7947d47",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "dyscalculia",
+   "description": "Cited dyscalculia statistics from dyscalculia.io through its hosted MCP server (Streamable HTTP at https://mcp.dyscalculia.io/mcp, no sign-in, no keys): prevalence figures by study and age, 93 references with DOI and PMID, chart datasets o…",
+   "identifier": "catalog:hermes-agent/dyscalculia",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin",
+    "sha": "a8083b1ba3667998025ed1bab15500ed8096ac35",
     "subdir": ""
    }
   },
@@ -7595,8 +7611,8 @@
    "category": "tools",
    "tier": "verified",
    "trust_level": "trusted",
-   "manifest": "unknown",
-   "portable": false,
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
@@ -7611,12 +7627,60 @@
    "category": "tools",
    "tier": "verified",
    "trust_level": "trusted",
-   "manifest": "unknown",
-   "portable": false,
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
     "subdir": "agent-plugins/pay-cli"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "penthera",
+   "description": "Offline, rule-based security checks run through the terminal: a repo scan, dependency capabilities, a passive scan of a URL you own, and an audit of your AI agent config (skills, MCP servers, hooks, permissions). A skill only: no tools, ho…",
+   "identifier": "catalog:hermes-agent/penthera",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/danoszz/penthera",
+    "sha": "e3c62111a5541c3715a23175a83941690d52b2a6",
+    "subdir": "plugin"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "pepbank-peptide-research",
+   "description": "Peptide research for your agent through the PepBank MCP server (https://pepbank.io/mcp/apps): study findings with the source sentence and PMID or DOI for each, the evidence class (human, animal, laboratory, predicted), registered clinical…",
+   "identifier": "catalog:hermes-agent/pepbank-peptide-research",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/pepbank/peptide-research-mcp",
+    "sha": "a998c0264b42ef2d0d870b767a03ccca25ae24be",
+    "subdir": "plugins/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "phishnoo-sandbox",
+   "description": "Explore synthetic security awareness metrics and file example threat reports. Disclosure: tool requests and the operator-issued sandbox key go to the hosted Phishnoo MCP server. Hermes gates write-capable calls for approval.",
+   "identifier": "catalog:hermes-agent/phishnoo-sandbox",
+   "category": "tools",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/PangPang83/phishnoo-skills",
+    "sha": "00eaeeea54cc5c99b72be167ed422329ffb34299",
+    "subdir": "hermes"
    }
   },
   {
@@ -10608,6 +10672,134 @@
    "install": {
     "repo": "https://github.com/zer0person/github-locker-mcp",
     "sha": "cfdbe54c9760b85c3eb1253a80f33ceb5d574baf",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "hermes-pages",
+   "description": "Offline-first response pages with explicit publishing and guided free Cloudflare Pages hosting. Disclosure — renders pages locally into a workspace under the Hermes home (hermes-pages); publishing runs the user's own installed Wrangler (wi…",
+   "identifier": "catalog:hermes-agent/hermes-pages",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/kenhendricks00/hermes-pages-plugin",
+    "sha": "05c976e56299cc4901b56859781127f5fe6de28f",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "interfaze",
+   "description": "Interfaze, a model built for deterministic tasks, with accurate and verifiable output in one call: web search, web scraping, OCR for images, PDFs and Word documents, speech-to-text, object and GUI detection, translation, classification and…",
+   "identifier": "catalog:hermes-agent/interfaze",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/InterfazeAI/interfaze-agent-plugin",
+    "sha": "d9b038029e13c04c2895cbde98d1528557551789",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "keenable-plugin",
+   "description": "Web search and page fetching through Keenable's hosted MCP server, with search and research skills: single-site and publish-date filters, result and snippet limits, and page fetches that return only what a prompt asks for. Works without an…",
+   "identifier": "catalog:hermes-agent/keenable-plugin",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/keenableai/keenable-hermes-plugin",
+    "sha": "ffa97c924415f7b6e3517d900694272efac8af41",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "linkbunny-exchange",
+   "description": "Run contextual nofollow link exchanges for sites you control, one approved action at a time. Disclosure — runs `npx -y @linkbunny/mcp@0.1.12` as a local stdio process (needs Node.js 22+; the first run downloads it from npm). The server sen…",
+   "identifier": "catalog:hermes-agent/linkbunny-exchange",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/hboon/linkbunny-exchange-hermes",
+    "sha": "3ea035dd1b2a7b0f2668064ed74a2f39b6fee4eb",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "linkbunny-placement-checker",
+   "description": "Check a public page for a specific backlink and see its href, anchor text, and nofollow status.",
+   "identifier": "catalog:hermes-agent/linkbunny-placement-checker",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/hboon/linkbunny-placement-checker-hermes",
+    "sha": "6639d3544bc850395bde33128883ab228924a10f",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "novada-mcp",
+   "description": "Novada's hosted MCP server (Streamable HTTP at https://mcp.novada.com/mcp, OAuth sign-in with your Novada account, no keys in config): web search, page extraction, multi-source research with citations, structured SERP and platform data, an…",
+   "identifier": "catalog:hermes-agent/novada-mcp",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Novada-proxy/novada-hermes-plugin",
+    "sha": "a916d9443f8332de8a98fbb5699136ba7464887d",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "opendata-best",
+   "description": "Live structured data from 114 public websites through OpenData Best's MCP server (Streamable HTTP at https://ai.opendata.best/mcp, OAuth sign-in, no keys in config): product search and prices, hotels and flights, job postings, property lis…",
+   "identifier": "catalog:hermes-agent/opendata-best",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/kaneliu120/opendata-best-mcp",
+    "sha": "5253996656f067d12d33e47f7b6402e4660cae11",
+    "subdir": "plugins/opendata-best"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "parallel-search",
+   "description": "Free web search, page fetching, and other web tools through Parallel's hosted MCP, with a setup skill bundled. No account or API key required. Tool inputs are sent to Parallel. Adds direct MCP tools alongside Hermes's native web providers.",
+   "identifier": "catalog:hermes-agent/parallel-search",
+   "category": "web",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/parallel-web/search-mcp",
+    "sha": "872e6c95da3a668dd44081da3ec587daeacf7270",
     "subdir": ""
    }
   },

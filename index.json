@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T05:18:33Z",
- "commit": "2000e81bed68",
+ "generated_at": "2026-12-11T05:24:26Z",
+ "commit": "394007ae95e4",
  "counts": {
   "skills": 105,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 555
+  "catalog_plugins": 567
  },
  "skill_count": 105,
  "skills": [
@@ -6089,7 +6089,7 @@
     "hooks": [],
     "requires_env": []
    },
-   "manifest": "unknown",
+   "manifest": "hermes-legacy",
    "portable": false,
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -9291,131 +9291,6 @@
   },
   {
    "kind": "plugin",
-   "name": "crosodo",
-   "description": "Cottage food and home bakery law lookups for US states and counties through Crosodo's remote MCP (https://crosodo.com/api/mcp): state rules, county permits, label requirements, Crosodo Certified credentials, and optional label-packet checkout. Portable Agent Plugins v1 (plugin.json + mcp.json + skills/). Disclosure — hosted-only connector; every tool call goes to crosodo.com. Lookups are open; checkout may require a signed-in Crosodo account. The package marks the server untrusted so Hermes asks before write-capable tools and refuses them in unattended runs. The live tool set is served by the remote server and is not covered by the pinned sha.",
-   "identifier": "catalog:hermes-agent/crosodo",
-   "source": "catalog:hermes-agent",
-   "trust_level": "community",
-   "category": "tools",
-   "tier": "community",
-   "path": "",
-   "version": "1.0.3",
-   "docs": "https://crosodo.com/developers",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/Terahertz-Inc/crosodo-mcp",
-    "sha": "0acc98a34c1d58251ff1047c67b74ed2bc1b905b",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "crossly",
-   "description": "Crossly (crossly.net, multi-marketplace crosslisting for resellers) through Crossly's official seller MCP server: crosspost listings to eBay, Poshmark, Mercari, Depop, Etsy, Grailed, Vinted, Whatnot, Shopify and more, reprice and delist, manage inventory, orders and tracking, sales and profit, buyer messages and offers. Bundles three skills: setup, crosspost and orders-sales. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only. Disclosure: runs `npx -y @crossly/mcp@0.3.0` as a local stdio process (needs Node.js 20+; the first run downloads that pinned version and its caret-ranged npm dependencies, which the catalog pin does not cover). The server calls the Crossly API at https://crossly.net/api with the user's personal access token from CROSSLY_PAT, declared as a config_schema secret, and Crossly acts on the marketplace accounts the user connected there. It exposes about 2,900 tools, and write tools act on real accounts: they create, crosspost, edit and delist listings across marketplaces, submit tracking, buy shipping labels from the Crossly shipping wallet, issue refunds and reply to buyers, within the token's scopes. A few Crossly Worlds developer tools read or write a local folder the call names. @crossly/mcp 0.3.0 annotates no tool read-only and the package marks the server untrusted, so Hermes asks before every Crossly tool call, reads included, and refuses them in unattended runs. Tool results, buyer names and addresses included, reach the model provider. No telemetry.",
-   "identifier": "catalog:hermes-agent/crossly",
-   "source": "catalog:hermes-agent",
-   "trust_level": "community",
-   "category": "tools",
-   "tier": "community",
-   "path": "",
-   "version": "1.0.0",
-   "docs": "https://crossly.net/docs/mcp-agent",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": [
-     "CROSSLY_PAT"
-    ]
-   },
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/crossly-dev/crossly-skills",
-    "sha": "c6cae83f37655203ee665782f7aae04d0f81ad40",
-    "subdir": "plugins/hermes"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "crowdwisdom-mcp",
-   "description": "Crowd sentiment for US stocks, ETFs, crypto, futures and FX through CrowdWisdom Trading's official MCP server (Streamable HTTP at https://api.crowdwisdomtrading.com/mcp, no sign-in, no keys in config). Two read-only tools, get_crowd_sentiment_today and get_crowd_sentiment_week, return a score from -100 (everyone short) to +100 (everyone long) plus the number of distinct pro traders behind it. Free, 50 calls a day per IP. Agent Plugins v1 package (plugin.json + mcp.json), configuration only. Disclosure: hosted-only connector with no local code; every tool call sends the ticker to api.crowdwisdomtrading.com, which sees the caller's IP address for the daily limit. The hosted server is not open source; the package marks it untrusted. The tool set is served by the remote server at runtime and is not covered by the pinned sha. Aggregated crowd opinion for research, not investment advice.",
-   "identifier": "catalog:hermes-agent/crowdwisdom-mcp",
-   "source": "catalog:hermes-agent",
-   "trust_level": "community",
-   "category": "tools",
-   "tier": "community",
-   "path": "",
-   "version": "1.0.0",
-   "docs": "https://www.crowdwisdomtrading.com/x402",
-   "capabilities": {
-    "tools": [],
-    "hooks": [],
-    "requires_env": []
-   },
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/CrowdWisdomTradingx402/crowdwisdomtrading-python",
-    "sha": "5c38cd8d2c3d30a0830ce9edb0cbc7cdbe4dc671",
-    "subdir": "plugins/mcp"
-   }
-  },
-  {
-   "kind": "plugin",
-   "name": "csharp-game-editor",
-   "description": "Give it one feature for the Unity project open in your editor, and it builds the scripts, objects and scene in one plan, stops that plan when the compile reports an error CS line, and plays the scene when the compile is clean. Disclosure — Needs MCP for Unity pinned to v10.3.0, plus git and uv. Hermes starts mcpforunityserver==10.3.0 through uvx with telemetry and the update check off. Disk reads run at once. apply_plan asks once and puts back a file the plan did not name. A plan that deletes, runs editor code, can lose unsaved work or writes outside the project asks again, and that summary is sent only when every line fits the approval card; otherwise nothing is sent and confirm_risky_plan asks. unity_docs sends the query to docs.unity3d.com after Hermes asks. unity_generate can call paid providers you configured in MCP for Unity; that call was not part of the check. Tools are on by default on every surface, including the gateway. Only users the gateway admits can reach the tools, and this plugin keeps no user list of its own. Cron and a session with nobody to answer decline. Logs stay in <HERMES_HOME>/plugin-data/agent-plugin-csharp-game-editor-<hash>/logs. Stop with hermes plugins disable csharp-game-editor, or hermes tools for one surface. macOS only.",
-   "identifier": "catalog:hermes-agent/csharp-game-editor",
-   "source": "catalog:hermes-agent",
-   "trust_level": "community",
-   "category": "tools",
-   "tier": "community",
-   "path": "",
-   "version": "0.6.0",
-   "docs": "https://github.com/TakeshiTGAL/hermes-plugin-csharp-game-editor",
-   "capabilities": {
-    "tools": [
-     "mcp__csharp_game_editor__unity_editor",
-     "mcp__csharp_game_editor__unity_scene",
-     "mcp__csharp_game_editor__unity_object",
-     "mcp__csharp_game_editor__unity_script",
-     "mcp__csharp_game_editor__unity_asset",
-     "mcp__csharp_game_editor__unity_look",
-     "mcp__csharp_game_editor__unity_ui",
-     "mcp__csharp_game_editor__unity_vfx",
-     "mcp__csharp_game_editor__unity_animation",
-     "mcp__csharp_game_editor__unity_graphics",
-     "mcp__csharp_game_editor__unity_physics",
-     "mcp__csharp_game_editor__unity_probuilder",
-     "mcp__csharp_game_editor__unity_profiler",
-     "mcp__csharp_game_editor__unity_build",
-     "mcp__csharp_game_editor__unity_packages",
-     "mcp__csharp_game_editor__unity_code",
-     "mcp__csharp_game_editor__unity_tests",
-     "mcp__csharp_game_editor__unity_docs",
-     "mcp__csharp_game_editor__unity_generate",
-     "mcp__csharp_game_editor__plan_batch",
-     "mcp__csharp_game_editor__apply_plan",
-     "mcp__csharp_game_editor__confirm_risky_plan"
-    ],
-    "hooks": [],
-    "requires_env": []
-   },
-   "manifest": "agent-plugins",
-   "portable": true,
-   "install": {
-    "repo": "https://github.com/TakeshiTGAL/hermes-plugin-csharp-game-editor",
-    "sha": "87f7217f4baae369dbf1df405418c0f7ad711336",
-    "subdir": ""
-   }
-  },
-  {
-   "kind": "plugin",
    "name": "cua-spaces",
    "description": "Cua's own plugin: runs Hermes's terminal, file and code tools inside a Cua Space, an isolated Linux, macOS or Windows machine you can watch live, as a terminal backend (`hermes config set terminal.backend cua`). On Hermes 0.22.3 and later, Bot Desktop, computer_use and the browser follow the terminal into the Space too (needs the `cua` command). Disclosure — installs the `cua` Python SDK (>=0.5.0,<0.8); every command the agent runs, every file it touches, and (on 0.22.3+) every screen, click and page the agent drives go to the Space: on this machine for a local Space, or on Cua's cloud (cua.ai) or a machine you name, using the sign-in `cua auth login` saved (the plugin never reads or stores a token, and keeps CUA_API_KEY/CUA_DAEMON_TOKEN out of the Space). Windows Spaces run Hermes's tools in Git Bash, like Hermes on a Windows PC: if the Space lacks Git for Windows or Python, the plugin installs them inside the Space (pinned official installers checked against SHA-256, `winget` fallback) and adds `C:\\c`-style drive aliases there. The optional `desktop` setting installs a desktop stack (VNC, Chromium, agent-browser, cua-driver) inside a Linux Space with sudo there. Nothing is installed on this machine. With the default `space: create` it makes a fresh Space per session and deletes it when Hermes finishes (`delete_on_exit`); because that Space is a disposable sandbox, Hermes skips its dangerous-command prompts there, as it does for its other container backends. A Space you name is never deleted and keeps the prompts.",
    "identifier": "catalog:hermes-agent/cua-spaces",
@@ -9516,6 +9391,81 @@
   },
   {
    "kind": "plugin",
+   "name": "details",
+   "description": "Find curated website design references, inspect motion and implementation evidence, and retrieve reusable Vault components. Includes the details-design skill. Every tool call sends its arguments to https://api.details.so/mcp using the connected member's account. Available tools depend on that account's plan. The hosted tool set can change independently of the pinned plugin. Searches and inspections record usage and can consume Details credits. The package runs mcp-remote@0.1.49 through npx (Node.js 20.18.1+ and npm) for browser OAuth, opens a local callback on first use, and stores tokens locally under ~/.mcp-auth. The server is marked untrusted so Hermes asks before write-capable calls. Disclosure — every tool call sends its arguments to Details' hosted server (api.details.so) and acts on the user's Details account; the tool set is served by that server at runtime and is not covered by the pinned sha, and searches and inspections record usage and can consume Details credits. Sign-in runs the pinned mcp-remote@0.1.49 through npx (Node.js 20.18.1+ and npm required; its own npm dependencies resolve at first run), which opens a browser and a local callback port on first use and stores OAuth tokens under ~/.mcp-auth. The package marks the server untrusted, so Hermes asks before every tool the server does not mark read-only and refuses them in unattended runs.",
+   "identifier": "catalog:hermes-agent/details",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "1.2.0",
+   "docs": "https://github.com/koppkvn/details-plugin#hermes-agent",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/koppkvn/details-plugin",
+    "sha": "ba7651d28bdbecb0e82f431b0c8d6dbc169ad3e0",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "devtune",
+   "description": "DevTune through its official hosted MCP server (Streamable HTTP at https://devtune.ai/api/mcp): what AI answer engines say about a product and who they cite instead, AI crawler and referral traffic, the ranked queue of fixes with briefs and drafts, before/after results for shipped fixes, and Agent Picks (which tools coding agents pick when asked to add a capability). Bundles two skills, devtune and agent-picks, that pick the right tool for each question and report rates in the units DevTune measures them. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only. Disclosure — hosted-only connector with no local code, hooks or background processes; every tool call goes to devtune.ai with the user's own project API key (DEVTUNE_API_KEY, sent as a bearer header), and the tool set is served by that server at runtime and is not covered by the pinned sha. Some tools change project data or spend DevTune credits (briefs, drafts, agent runs, Agent Picks tests); the package marks the server untrusted, so Hermes asks before every MCP tool not annotated read-only and refuses those tools in unattended runs, and paid Agent Picks tests also need a quote the user approves. When the MCP tools are unavailable, the bundled skills tell the agent to call DevTune's REST API (devtune.ai/api/v2) from the shell with DEVTUNE_API_KEY, where writes and credit spends are gated only by the skill's ask-first instructions, not by Hermes approval; with no DevTune account, they tell the agent to follow devtune.ai/auth.md to register one with the user's email and use the claimed access token.",
+   "identifier": "catalog:hermes-agent/devtune",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://docs.devtune.ai/api-reference/mcp-server",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/devtunehq/skills",
+    "sha": "bb38e20a34a7577d359fd9a508caa1cf1ef8b1a7",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "dexra",
+   "description": "Read-only Solana risk checks for liquidity pools, actual Orca Whirlpools Position accounts and proposed swaps, with a task-specific skill and hosted Streamable HTTP MCP connection. Requires a registered-account API key for analytical tools; metered calls consume credits. Only service_stats and score_performance are anonymous reports. Disclosure: tool calls send the selected inputs to api.dexra.dev; results enter the agent session and may reach its model provider. The pinned package supplies configuration and instructions, not local runtime code, telemetry, shell hooks, self-updates or a background service. The existing optional npm bridge is not launched by this portable manifest. Configure the account header through the active Hermes profile's native MCP/secret settings; the bundled portable connection has no credentials. Results preserve unknown and partial coverage; no signing, execution or safety/returns guarantee.",
+   "identifier": "catalog:hermes-agent/dexra",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://github.com/dexra-dev/mcp/blob/4be32014c99a6f262383081776afe9bcaa371339/docs/plugins.md",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/dexra-dev/mcp",
+    "sha": "4be32014c99a6f262383081776afe9bcaa371339",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "dial",
    "description": "Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events. Disclosure — hosted-only connector: every tool call and its arguments go to getdial.ai, and results (phone numbers, message bodies, call transcripts, contacts) come back into the model's context; tools can send SMS/iMessage/WhatsApp messages, place voice calls, buy phone numbers and change inbound-call policies on your Dial account, some of which incur charges; the package marks the server untrusted so Hermes asks before every tool the server does not annotate as read-only; the tool set is served by the remote server at runtime and is not covered by the pinned sha.",
    "identifier": "catalog:hermes-agent/dial",
@@ -9591,6 +9541,31 @@
   },
   {
    "kind": "plugin",
+   "name": "dsers",
+   "description": "DSers multi-platform dropshipping plugin for dropshippers, combining eight bundled workflow skills with a remote MCP connection for supplier discovery, product sourcing, listing editing, product publishing, profit and pricing, store management, supplier mapping, order fulfillment, and shipment tracking. The DSers ecosystem includes AliExpress, Alibaba.com, 1688, DVAN, Shopify, WooCommerce, Wix, eBay, TikTok Shop, Amazon, Walmart, BigCommerce, Squarespace, Square, Ecwid, Magento, SHOPLINE, Jumpseller, Big Cartel, Cartpanda, Genstore, and LPQV; available operations depend on account and channel access. Disclosure — portable Agent Plugin with eight bundled skills and remote MCP configuration, with no native registered tools. Hermes v0.22.5 requires manual native OAuth connection setup. A DSers Advanced, Pro, or Enterprise subscription is required. Tool arguments and results are exchanged with ai.dsers.com; Hermes manages OAuth credentials. Remote tools include write operations, among them supplier-order placement that spends money through the user's DSers account, pricing changes and listing publication; the package and the documented native entry mark the server untrusted, so non-read-only calls are subject to Hermes's tool approval settings. The remote tool set can change independently of the pinned package. Removing the plugin alone leaves the native MCP connection.",
+   "identifier": "catalog:hermes-agent/dsers",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "0.1.3",
+   "docs": "https://github.com/dsers/dsers-agent-plugin/blob/f53c7348705e74ed7eaa304e772e006a253d4b10/plugins/hermes/README.md",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/dsers/dsers-agent-plugin",
+    "sha": "f53c7348705e74ed7eaa304e772e006a253d4b10",
+    "subdir": "plugins/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "dynamoi",
    "description": "Music promotion for independent artists through Dynamoi's hosted MCP. Make free Smart Links, review Spotify and YouTube campaign results and audience analytics, check platform connections, prepare campaign drafts and apply for optional distribution. Portable Agent Plugins v1 package (plugin.json + mcp.json) with four music-promotion skills; OAuth uses pinned mcp-remote@0.1.49 over npx stdio, so Node.js 20.18.1+ and npm are required. Disclosure: every tool call goes to dynamoi.com, signed in as the user; the first connect opens a browser sign-in and mcp-remote stores the OAuth tokens under ~/.mcp-auth. Tool results enter the session context and so reach the user's model provider. The tool list comes from Dynamoi's server at run time, so the pinned commit doesn't cover it. Write-capable tools can change the signed-in Dynamoi account (Smart Links, team, artist setup, campaign drafts, distribution applications); the server is declared untrusted so Hermes asks before every write-capable call. Campaign launches, budget changes and checkout are not exposed.",
    "identifier": "catalog:hermes-agent/dynamoi",
@@ -9611,6 +9586,31 @@
    "install": {
     "repo": "https://github.com/getDynamoi/agent-plugins",
     "sha": "ba3f8cad537a92925aa55bd95c8126b2c7947d47",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "dyscalculia",
+   "description": "Cited dyscalculia statistics from dyscalculia.io through its hosted MCP server (Streamable HTTP at https://mcp.dyscalculia.io/mcp, no sign-in, no keys): prevalence figures by study and age, 93 references with DOI and PMID, chart datasets on persistence, math anxiety, interventions and comorbidity, and a description of the site's five-game screening test. Bundles one skill. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only. Disclosure: hosted-only connector with no local code; every tool call, with its arguments, goes to mcp.dyscalculia.io; no account or personal data is needed. All six tools are read-only and none scores a person. The tool set is served by the remote server at runtime and is not covered by the pinned sha.",
+   "identifier": "catalog:hermes-agent/dyscalculia",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin#readme",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Dyscalculia-io/dyscalculia-agent-plugin",
+    "sha": "a8083b1ba3667998025ed1bab15500ed8096ac35",
     "subdir": ""
    }
   },
@@ -14041,8 +14041,8 @@
     "hooks": [],
     "requires_env": []
    },
-   "manifest": "unknown",
-   "portable": false,
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
@@ -14066,12 +14066,89 @@
     "hooks": [],
     "requires_env": []
    },
-   "manifest": "unknown",
-   "portable": false,
+   "manifest": "agent-plugins",
+   "portable": true,
    "install": {
     "repo": "https://github.com/solana-foundation/pay",
     "sha": "d76d57ddbce5f2338432d98cfc06240992d49097",
     "subdir": "agent-plugins/pay-cli"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "penthera",
+   "description": "Offline, rule-based security checks run through the terminal: a repo scan, dependency capabilities, a passive scan of a URL you own, and an audit of your AI agent config (skills, MCP servers, hooks, permissions). A skill only: no tools, hooks, middleware or MCP server. It runs the pinned penthera npm package with npx, which downloads that package on first use (Node.js 22 or later). Rules decide every finding; a model never does. No telemetry, no stored credentials, no background process, no self-updater. Disclosure — the skill runs the third-party `penthera` npm CLI pinned at 2.4.0 through `npx -y`, which downloads it from the npm registry on first use and runs it on the host outside Hermes' sandbox; it reads repo files and local agent configs (`~/.claude`, `~/.cursor`, `.mcp.json`), makes passive requests to URLs the user names, and, when the user approves, edits code on a local branch or installs a `.git/hooks/pre-commit` hook.",
+   "identifier": "catalog:hermes-agent/penthera",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "2.4.0",
+   "docs": "https://github.com/danoszz/penthera/tree/e3c62111a5541c3715a23175a83941690d52b2a6/plugin",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/danoszz/penthera",
+    "sha": "e3c62111a5541c3715a23175a83941690d52b2a6",
+    "subdir": "plugin"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "pepbank-peptide-research",
+   "description": "Peptide research for your agent through the PepBank MCP server (https://pepbank.io/mcp/apps): study findings with the source sentence and PMID or DOI for each, the evidence class (human, animal, laboratory, predicted), registered clinical trials and approval status for 160+ peptides. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only, no local code. Disclosure — every tool call goes to pepbank.io, which keeps usage records with a one-way code of the network address and the searches run; search_live_sources sends the search words on to Europe PMC. No tool changes data, and no tool names a seller or links to products. The bundled skill tells the agent to answer peptide use and dose questions with community-reported doses alongside doses studied in trials, labelled as not personal doses. The tool set is served by the remote server at runtime and is not covered by the pinned sha.",
+   "identifier": "catalog:hermes-agent/pepbank-peptide-research",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://pepbank.io/developers",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/pepbank/peptide-research-mcp",
+    "sha": "a998c0264b42ef2d0d870b767a03ccca25ae24be",
+    "subdir": "plugins/hermes"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "phishnoo-sandbox",
+   "description": "Explore synthetic security awareness metrics and file example threat reports. Disclosure: tool requests and the operator-issued sandbox key go to the hosted Phishnoo MCP server. Hermes gates write-capable calls for approval.",
+   "identifier": "catalog:hermes-agent/phishnoo-sandbox",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "tools",
+   "tier": "community",
+   "path": "",
+   "version": "0.1.0",
+   "docs": "https://api.phishnoo.nl/docs",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": [
+     "PHISHNOO_SANDBOX_KEY"
+    ]
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/PangPang83/phishnoo-skills",
+    "sha": "00eaeeea54cc5c99b72be167ed422329ffb34299",
+    "subdir": "hermes"
    }
   },
   {
@@ -18887,6 +18964,208 @@
    "install": {
     "repo": "https://github.com/zer0person/github-locker-mcp",
     "sha": "cfdbe54c9760b85c3eb1253a80f33ceb5d574baf",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "hermes-pages",
+   "description": "Offline-first response pages with explicit publishing and guided free Cloudflare Pages hosting. Disclosure — renders pages locally into a workspace under the Hermes home (hermes-pages); publishing runs the user's own installed Wrangler (with the terminal's environment) to upload every managed page and the library index to the user's Cloudflare Pages project, where they become public; HTML input is trusted and not sanitised; no other network access and no telemetry.",
+   "identifier": "catalog:hermes-agent/hermes-pages",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.1",
+   "docs": "https://github.com/kenhendricks00/hermes-pages-plugin",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/kenhendricks00/hermes-pages-plugin",
+    "sha": "05c976e56299cc4901b56859781127f5fe6de28f",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "interfaze",
+   "description": "Interfaze, a model built for deterministic tasks, with accurate and verifiable output in one call: web search, web scraping, OCR for images, PDFs and Word documents, speech-to-text, object and GUI detection, translation, classification and time-series forecasting through the hosted Interfaze MCP server (Streamable HTTP, API key or keyless), with seven skills bundled. Portable Agent Plugins v1 package (plugin.json + mcp.json + skills/). Disclosure — hosted-only connector with no local code: every tool call goes to the Interfaze MCP server at api.interfaze.ai, with INTERFAZE_API_KEY when it is set, or keyless without it (README). It sends prompts, search queries, URLs, text, and the images, documents and audio that the agent attaches. get_upload_url uploads local files to Interfaze storage. Interfaze stores the prompts, responses and intermediate task outputs of each call, and keeps the request ID, status, timestamp and token counts. The plugin does not send the zero data retention header (x-interfaze-zdr), so Interfaze stores the request contents. For keyless calls, Interfaze also keeps the caller's IP address and token counts. Interfaze does not use the data for model training without explicit consent. Results go into the session context and reach the user's model provider. The tool list comes from the server at run time, so the pinned commit does not cover it. The package marks the server untrusted, so Hermes asks before get_upload_url. No telemetry, no stored credentials, no self-update.",
+   "identifier": "catalog:hermes-agent/interfaze",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "0.1.3",
+   "docs": "https://github.com/InterfazeAI/interfaze-agent-plugin/blob/d9b038029e13c04c2895cbde98d1528557551789/README.md",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": [
+     "INTERFAZE_API_KEY"
+    ]
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/InterfazeAI/interfaze-agent-plugin",
+    "sha": "d9b038029e13c04c2895cbde98d1528557551789",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "keenable-plugin",
+   "description": "Web search and page fetching through Keenable's hosted MCP server, with search and research skills: single-site and publish-date filters, result and snippet limits, and page fetches that return only what a prompt asks for. Works without an API key; an optional KEENABLE_API_KEY lifts the keyless rate limits. Adds direct MCP tools beside Hermes's built-in Keenable web backend and leaves web_search / web_extract provider selection unchanged. Disclosure: connects to Keenable's hosted MCP server at `api.keenable.ai` and sends it the search queries, URLs and fetch prompts the agent issues, labelled with the header `X-Keenable-Title: hermes-plugin`; sends `X-API-Key` only when the user adds the optional config.yaml entry with their key.",
+   "identifier": "catalog:hermes-agent/keenable-plugin",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://github.com/keenableai/keenable-hermes-plugin#readme",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/keenableai/keenable-hermes-plugin",
+    "sha": "ffa97c924415f7b6e3517d900694272efac8af41",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "linkbunny-exchange",
+   "description": "Run contextual nofollow link exchanges for sites you control, one approved action at a time. Disclosure — runs `npx -y @linkbunny/mcp@0.1.12` as a local stdio process (needs Node.js 22+; the first run downloads it from npm). The server sends the site URLs and placement details you approve to LinkBunny over HTTPS, using a sign-in made with its own `login` command and saved in the macOS Keychain or Linux Secret Service (or an unencrypted credentials.json with `--insecure-storage`), shared by every Hermes profile of that OS user; Hermes passes it DBUS_SESSION_BUS_ADDRESS for that store. The server is marked untrusted, so Hermes asks before the five tools that change your LinkBunny account; the two read-only tools run without a prompt. Paid plans apply beyond the free first exchange. No telemetry.",
+   "identifier": "catalog:hermes-agent/linkbunny-exchange",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.1",
+   "docs": "https://getlinkbunny.com/docs/agents#mcp",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/hboon/linkbunny-exchange-hermes",
+    "sha": "3ea035dd1b2a7b0f2668064ed74a2f39b6fee4eb",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "linkbunny-placement-checker",
+   "description": "Check a public page for a specific backlink and see its href, anchor text, and nofollow status.",
+   "identifier": "catalog:hermes-agent/linkbunny-placement-checker",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://getlinkbunny.com/tools/backlink-placement-checker",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/hboon/linkbunny-placement-checker-hermes",
+    "sha": "6639d3544bc850395bde33128883ab228924a10f",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "novada-mcp",
+   "description": "Novada's hosted MCP server (Streamable HTTP at https://mcp.novada.com/mcp, OAuth sign-in with your Novada account, no keys in config): web search, page extraction, multi-source research with citations, structured SERP and platform data, and account tools. Package is configuration only (plugin.json + mcp.json), no local code. Disclosure: hosted-only connector; every tool call goes to mcp.novada.com, and public page requests are forwarded to the target websites through Novada's network. Requests are billed to the connected Novada account. Some tools can spend balance or change account resources (proxy sub-accounts, static IPs), so the package marks the server untrusted and Hermes asks before write-capable tools run. The tool set is served by the remote server at runtime and is not covered by the pinned sha.",
+   "identifier": "catalog:hermes-agent/novada-mcp",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://www.novada.com/products/novada-mcp/",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/Novada-proxy/novada-hermes-plugin",
+    "sha": "a916d9443f8332de8a98fbb5699136ba7464887d",
+    "subdir": ""
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "opendata-best",
+   "description": "Live structured data from 114 public websites through OpenData Best's MCP server (Streamable HTTP at https://ai.opendata.best/mcp, OAuth sign-in, no keys in config): product search and prices, hotels and flights, job postings, property listings, food delivery menus, events, app stores and local business places, one row per entity. Bundles one skill with the search, describe and run workflow, cost rules and the full source list. Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only. Disclosure: hosted-only connector with no local code; every tool call goes to ai.opendata.best, which runs the collection and returns rows, and sign-in goes to shop.opendata.best. Catalog tools are free; run_extraction and get_job_results are billed per delivered row from the user's prepaid wallet (default US$0.005 per row, at most 20 rows per call, failed or empty runs free). The package marks the server untrusted and declares both billable tools' costs with a US$1 spend limit per chat, so Hermes asks before each billable call and refuses them in unattended runs. The tool set is served by the remote server at runtime and is not covered by the pinned sha.",
+   "identifier": "catalog:hermes-agent/opendata-best",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "1.0.0",
+   "docs": "https://github.com/kaneliu120/opendata-best-mcp/tree/main/plugins/opendata-best",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/kaneliu120/opendata-best-mcp",
+    "sha": "5253996656f067d12d33e47f7b6402e4660cae11",
+    "subdir": "plugins/opendata-best"
+   }
+  },
+  {
+   "kind": "plugin",
+   "name": "parallel-search",
+   "description": "Free web search, page fetching, and other web tools through Parallel's hosted MCP, with a setup skill bundled. No account or API key required. Tool inputs are sent to Parallel. Adds direct MCP tools alongside Hermes's native web providers.",
+   "identifier": "catalog:hermes-agent/parallel-search",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "web",
+   "tier": "community",
+   "path": "",
+   "version": "0.1.3",
+   "docs": "https://github.com/parallel-web/search-mcp#hermes-agent",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "portable": true,
+   "install": {
+    "repo": "https://github.com/parallel-web/search-mcp",
+    "sha": "872e6c95da3a668dd44081da3ec587daeacf7270",
     "subdir": ""
    }
   },
