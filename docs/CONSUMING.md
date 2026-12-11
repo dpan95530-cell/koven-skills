@@ -8,16 +8,19 @@
 # 1) 拉轻量索引（约几百 KB，含 name/description/tags 足够做检索）
 curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/index.slim.json
 
-# 2) 命中后按 path 拉完整技能包（commit 固定，内容不可变）
-SHA=$(python3 -c "import json;print(json.load(open('index.slim.json'))['commit'])")
-curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$SHA/$PATH/SKILL.md"
+# 2) 固定版本：用 tag（推荐），tag 指向的 commit 永远可复现
+REF=v2026.12.11
+curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$REF/index.json" -o index.json
+
+# 3) 命中后按 path 拉完整技能包（用同一个 REF，内容不可变）
+curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$REF/$PATH/SKILL.md"
 ```
 
 要点：
 
-- `index.json` / `index.slim.json` 顶部有 `commit` 字段；**用 commit 而不是 `main` 拉技能文件**，避免索引和文件不同步。
-- 索引里的 `files` 列出技能包内全部相对路径，逐个按同一 commit 拉即可。
-- 私有仓库：把 `raw.githubusercontent.com` 换成 GitHub API 的 contents 端点 + token，或在应用侧用 `gh api`。
+- 索引里的 `commit` 是**构建时**的 HEAD，首次构建可能为空（索引文件和它自身所在 commit 不可能自洽）；**锁版本请用 tag**，不要依赖这个字段。
+- 索引里的 `files` 列出技能包内全部相对路径，逐个按同一 REF 拉即可。
+- 私有仓库：`raw.githubusercontent.com` 不带 token 会 404，改用 GitHub API contents 端点（`gh api repos/<owner>/<repo>/contents/<path>?ref=<tag>`）或应用侧内置只读 token。要彻底省事就把仓库设为 public。
 
 ## B. 稀疏克隆（可靠、可离线）
 

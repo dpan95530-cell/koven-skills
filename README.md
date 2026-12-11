@@ -63,6 +63,16 @@ python3 scripts/sync_upstream.py --only anthropic-skills
 - `ci.yml`：每次 push/PR 跑 `validate --strict` + `build_index --check`。索引过期或校验失败直接红。
 - `sync.yml`：每周一 + 手动触发，拉 `sources.json` 里 enabled 的来源，重建索引后开 PR 到 `automation/upstream-sync` 分支，由你审。
 
+## 发布 / 锁版本
+
+应用侧要「同一次索引 + 同一批技能文件」，锁版本用 tag：
+
+```bash
+git tag -a v2026.12.11 -m "skills snapshot" && git push --tags
+```
+
+`index.json` 顶部的 `commit` 只是构建时的 HEAD（首次构建可能为空），**tag 才是稳定引用**。
+
 ## 约定
 
 - `index.json` / `index.slim.json` **永不手改**，只由脚本生成。

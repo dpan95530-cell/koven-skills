@@ -65,10 +65,11 @@ def collect(root: Path = ROOT) -> tuple[list[dict], list[str]]:
 
 def build(root: Path = ROOT, *, stamp: bool = True) -> dict:
     entries, problems = collect(root)
+    commit = _git_commit()
     index = {
         "schema_version": INDEX_VERSION,
         "generated_at": _generated_at() if stamp else "",
-        "commit": _git_commit(),
+        "commit": commit,
         "skill_count": len(entries),
         "skills": entries,
     }
@@ -125,6 +126,8 @@ def main() -> int:
     _dump(slim_path, built["slim"])
     count = built["full"]["skill_count"]
     print(f"已写入 {full_path.name} / {slim_path.name}：{count} 个技能")
+    if not built["full"]["commit"]:
+        print("[note] commit 为空（构建时还没有 HEAD）。锁版本请用 git tag，见 docs/CONSUMING.md", file=sys.stderr)
     if args.print_stats or True:
         by_source: dict[str, int] = {}
         for entry in built["full"]["skills"]:
