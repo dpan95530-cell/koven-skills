@@ -41,7 +41,7 @@ CONNECTOR_SLIM = ("kind", "name", "description", "identifier", "slug", "category
 CATALOG_SLIM = ("kind", "name", "description", "description_zh", "identifier", "category",
                 "subcategory", "kind_detail", "tier", "trust_level", "manifest", "manifest_path",
                 "portable", "contents", "tags_zh", "install", "security", "translation",
-                "featured", "featured_why")
+                "featured", "featured_why", "capability", "capability_why")
 _LIST_FIELDS = {"tags", "tags_zh", "skills", "connectors", "contents"}
 
 

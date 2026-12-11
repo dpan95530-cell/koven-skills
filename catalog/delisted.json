@@ -1,0 +1,678 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-11T11:51:35Z",
+ "note": "按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。",
+ "count": 134,
+ "items": [
+  {
+   "name": "0bull",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "aamio",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "adspirer",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "adwave",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "agentic-kingdoms",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "ai-bot-access-checker",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "aigarage",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "aisense",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "alphagrowth",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "anvilads",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "api-indonesia",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "astro-agents",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "atria",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "awskills",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "biomimetic-brain",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "bot-shelf",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "brickfact",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "career-copilot",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "certarc",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "channel3",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "colorado-traffic",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "comfyrizz",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "comment-scraper",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "coretica",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "corpus",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "cospark",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "covision",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "custom-song-gift",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "cyoa-profile",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "delx-recovery",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "disk-space-auditor",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "dosbox-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "dyscalculia",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "dyslexiasteps",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "eatwise",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "edamam",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "fitbit-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "fledly",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "fleetkeep-agent-plugin",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "foresee",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "freight-reconciliation",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "genesispay-catalog",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "gigamail",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "glasser",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "good-student",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "greyridge-token-safety",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "gurusup-brain",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hashtree-git",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "health-insights",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "healthcare",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "healthrelay",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hermes-dreaming",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hermes-windows-ops",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hermes-wrm-pro",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "heycai-clinic-skills",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hook-desk",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "huddo",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hypd-ai-ads",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "interview-prep-coach",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "iris-chat",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "jev-agent-router",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "jev-mcp-router",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "jev-memory-selector",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "jev-skill-router-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "keenable-plugin",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "keepmd-mcp-eob-decoder",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "kiwi-shopping",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "lastscanned",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "letsfg",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "local-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "loquela-remote",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "make-parts-now",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "maqami-travel",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "mariadb-dev",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "mechacut",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "mnemoverse",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "myeline",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "nvidia-bionemo",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "onda",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "openaccountants",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "order-cards",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "ori-notebook",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "oura-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "parrotnotes",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "penthera",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "pepbank-peptide-research",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "photofresco",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "plagio",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "preferly",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "pricewin",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "professional-finder",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "proofable-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "proxy",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "pstack-hermes",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "qqq-ai-visibility",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "quiroads-clinic-marketing",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "rea-captcha",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "reading-buddy",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "recued",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "reliability-desk",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "rosegold",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "runa",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "school-feeds-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "screenrig",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "sem-weave",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "showly",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "shvl-agent-plugin",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "socialmediascraper",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "soldgraph",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "spanish-top-tech-companies",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "stacktree",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "stalkchain",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "supranalytics",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "syncky",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "tala",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "tenderlead-agent-plugin",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "thefaceanalysis",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "thott-bot",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "titanos-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "totem",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "trip-deals",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "tubesaku-creator-insights",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "twitchboard",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "umt",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "ux3-product-design-harness",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "viajante",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "weather-cards",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "wechat-social-assistant",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "weekly-bot-upgrade-reviewer",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "whoop-mcp",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "wigoo",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "wolfmarkdown",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "wow-forever",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "zennotes",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  }
+ ]
+}

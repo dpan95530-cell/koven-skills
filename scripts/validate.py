@@ -279,6 +279,14 @@ def _check_catalog(root: Path, report: Report) -> None:
         where = f"catalog/plugins.json#{name}"
         if not name:
             report.error("E052", where, "缺 name")
+        try:
+            curation = json.loads((ROOT / "catalog" / "curation.json").read_text(encoding="utf-8"))
+            allowed = {n for spec in (curation.get("capabilities") or {}).values()
+                       for n in (spec.get("keep") or [])}
+        except Exception:
+            allowed = set()
+        if allowed and name not in allowed:
+            report.error("E054", where, "不在 catalog/curation.json 白名单里（按能力收录，先加白名单再收录）")
         if item.get("portable") is False:
             report.error("E053", where,
                          "Koven 只用声明式能力（skills/commands/agents/MCP），"

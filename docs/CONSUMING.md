@@ -99,3 +99,19 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 - **`category` 由 `catalog/classification.json` 人工判定**，不是从描述里猜的。
 - **`featured` / `featured_why`**：20 个精选，按推荐顺序排在 `catalog_plugins` 最前面；
   市场可以只渲染 featured 或用它做首屏。
+
+## 收录逻辑：按能力收，不镜像上游目录（2026-12-11 起）
+
+上游插件目录里有大量「单个商家的商业闭环」（诊所广告、货运对账、LEGO 比价、游戏攻略……），
+全量镜像会让市场变成一堆没人想装的条目。所以现在改成**白名单制**：
+
+- `catalog/curation.json` 定义能力分组（search / memory / docs / browser / compute / security / …），
+  每个能力 **最多 3 个**，官方/认证优先，社区件必须能说清「装完立刻能干的一件具体事」
+- 不在白名单的插件**不收录**，但写进 `catalog/delisted.json` 留档（名字 + 档位 + 理由）
+- 想加回：把名字写进 `curation.json` 对应能力的 `keep`，下次同步自动恢复
+- 校验 `E054`：`catalog/plugins.json` 出现白名单外的条目直接红
+
+当前：**69 个插件**（原 203 个 portable 中收录 69，剔除 43 个非 portable，未入选 134）。
+
+索引里每个插件条目多两个字段：`capability`（能力分组）与 `capability_why`（这个能力干什么用），
+市场可以按能力分组渲染，比按领域更贴合「我要让智能体会做什么」。

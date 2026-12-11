@@ -85,6 +85,52 @@ KIND_TO_DOMAIN = {
 
 
 CLASSIFICATION_PATH = ROOT / "catalog" / "classification.json"
+CURATION_PATH = ROOT / "catalog" / "curation.json"
+DELISTED_PATH = ROOT / "catalog" / "delisted.json"
+
+
+def load_curation() -> tuple[dict, dict]:
+    """按能力收录的白名单：{name: capability} 与 {capability: why}。"""
+    if not CURATION_PATH.is_file():
+        return {}, {}
+    try:
+        data = json.loads(CURATION_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}, {}
+    keep, why = {}, {}
+    for cap, spec in (data.get("capabilities") or {}).items():
+        why[cap] = spec.get("why", "")
+        for name in spec.get("keep") or []:
+            keep[name] = cap
+    return keep, why
+
+
+def apply_curation(entries: list[dict], why: dict) -> tuple[list[dict], list[dict]]:
+    """只留白名单里的插件；其余进 delisted（留档，可随时加回）。"""
+    keep, why_map = load_curation()
+    kept, delisted = [], []
+    for entry in entries:
+        cap = keep.get(entry.get("name", ""))
+        if cap:
+            entry["capability"] = cap
+            entry["capability_why"] = why_map.get(cap, "")
+            kept.append(entry)
+        else:
+            delisted.append({"name": entry.get("name", ""), "tier": entry.get("tier", ""),
+                             "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"})
+    return kept, delisted
+
+
+def write_delisted(delisted: list[dict]) -> None:
+    payload = {
+        "schema_version": 1,
+        "generated_at": datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "note": ("按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 "
+                 "catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。"),
+        "count": len(delisted),
+        "items": sorted(delisted, key=lambda e: (e.get("tier", ""), e.get("name", ""))),
+    }
+    DELISTED_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def load_classification() -> dict:
@@ -245,8 +291,12 @@ def main() -> int:
             if not assign_taxonomy(entry, curated):
                 missing.append(entry.get("name"))
             kept.append(entry)
+        kept, delisted = apply_curation(kept, {})
         payload["plugins"] = kept
         payload["count"] = len(kept)
+        payload["excluded_non_portable"] = sorted(dropped)
+        write_delisted(delisted)
+        print(f"按能力收录：{len(kept)} 个入选，{len(delisted)} 个未入选（见 catalog/delisted.json）")
         if dropped:
             payload["excluded_non_portable"] = sorted(dropped)
             print(f"剔除需要宿主运行时的插件 {len(dropped)} 个（{before} → {len(kept)}）")
@@ -321,6 +371,10 @@ def main() -> int:
             entries = [e for e in entries if e["portable"]]
             print(f"portable-only：{before} → {len(entries)} 个"
                   f"（Koven 只用声明式能力，需要宿主运行时的插件一律不收录）")
+            curated_entries, delisted = apply_curation(entries, {})
+            write_delisted(delisted)
+            print(f"按能力收录：{len(curated_entries)} 个入选，{len(delisted)} 个未入选")
+            entries = curated_entries
             portable = sum(1 for e in entries if e["portable"])
             print(f"形态：{portable} 个可移植包（portable=true）/ "
                   f"{len(entries) - portable} 个仅原厂运行时（portable=false）")
