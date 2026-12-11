@@ -1,8 +1,7 @@
 name: sync-upstream
 
 on:
-  schedule:
-    - cron: "0 3 * * 1"   # 每周一 03:00 UTC
+  # 定时同步交给 Hermes 的 cron（scripts/maintain.sh）；这里保留手动触发 + 人工 PR 流程
   workflow_dispatch:
     inputs:
       only:

@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/baoyu-article-illustrator",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "1a33c080ac4b4ae5937061c94c1ed326a2c05a7ccd5ba047515019e8e2d97e09"
+}

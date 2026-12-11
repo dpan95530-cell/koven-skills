@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/hyperframes",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "1bdcc6feb82d436d2f31907936d1dba70d119f36296df9c53b5e2c52685bb8f9"
+}

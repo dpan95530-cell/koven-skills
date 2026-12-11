@@ -113,6 +113,8 @@ def main() -> int:
     ap.add_argument("--repo", default=DEFAULT_REPO)
     ap.add_argument("--path", default=DEFAULT_PATH)
     ap.add_argument("--tier", action="append", default=[])
+    ap.add_argument("--portable-only", action="store_true",
+                    help="只保留可移植的 Agent Plugins（plugin.json）——社区档降噪的主要手段")
     ap.add_argument("--no-probe", action="store_true", help="不探测 plugin.json / plugin.yaml 形态")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -145,11 +147,15 @@ def main() -> int:
 
         entries.sort(key=lambda e: (e["category"], e["name"]))
         if not args.no_probe and entries:
-            with ThreadPoolExecutor(max_workers=8) as pool:
+            with ThreadPoolExecutor(max_workers=12) as pool:
                 manifests = list(pool.map(probe_manifest, entries))
             for entry, manifest in zip(entries, manifests):
                 entry["manifest"] = manifest
                 entry["portable"] = manifest == "agent-plugins"
+            if args.portable_only:
+                before = len(entries)
+                entries = [e for e in entries if e["portable"] or e["tier"] in ("official", "verified")]
+                print(f"portable-only：{before} → {len(entries)} 个（官方/认证档全保留）")
             portable = sum(1 for e in entries if e["portable"])
             print(f"形态：{portable} 个 agent-plugins（跨客户端可装）/ "
                   f"{len(entries) - portable} 个 hermes-legacy（仅 Hermes）")

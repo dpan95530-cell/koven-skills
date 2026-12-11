@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/baoyu-comic",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "23167634b1ba0fbfaac05c89cf80a523b0088babcd9227e9482cc406c8cea7f8"
+}

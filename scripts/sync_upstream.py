@@ -21,6 +21,7 @@ import fnmatch
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -159,21 +160,27 @@ def sync_source(gh: Gh, cfg: dict, *, force: bool, dry_run: bool) -> dict:
             report.append({"skill": skill_name, "status": "would_write", "files": len(members)})
             continue
 
+        # 先全部下载到内存，任何一个失败就整条丢弃——绝不留半拷贝的技能
+        contents: dict[str, bytes] = {}
         ok = True
         for entry in members:
             rel = entry["path"][len(skill_dir) + 1:] if skill_dir else entry["path"]
-            data = gh.get_raw(repo, commit_sha, entry["path"])
+            data = gh.get_raw(repo, commit_sha, entry["path"]) or gh.get_raw(repo, commit_sha, entry["path"])
             if data is None:
                 ok = False
                 break
-            dest = target / rel
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(data)
+            contents[rel] = data
 
         if not ok:
+            shutil.rmtree(target, ignore_errors=True)
             failed += 1
             report.append({"skill": skill_name, "status": "download_failed"})
             continue
+
+        for rel, data in contents.items():
+            dest = target / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
 
         manifest = {
             "repo": repo,

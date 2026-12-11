@@ -14,9 +14,9 @@
     "pdf", "docx", "xlsx", "pptx", "doc-coauthoring",
     "skill-creator", "mcp-builder", "webapp-testing", "web-artifacts-builder", "claude-api",
     "canvas-design", "frontend-design", "brand-guidelines", "theme-factory",
-    "internal-comms"
+    "internal-comms", "algorithmic-art"
    ],
-   "exclude": ["template", "algorithmic-art", "slack-gif-creator", "*internal*"]
+   "exclude": ["template", "slack-gif-creator", "*internal*"]
   },
   {
    "slug": "hermes-official",
@@ -29,19 +29,28 @@
    "include": [
     "evm", "hyperliquid", "solana",
     "fastmcp", "mcporter",
-    "docker-management", "watchers",
+    "docker-management", "watchers", "setup-wizard-generator", "pinggy-tunnel",
     "ast-grep", "code-wiki", "pr-lens", "python-debugpy", "subagent-driven-development",
     "rest-graphql-debug", "node-inspect-debugger", "grill-me",
-    "publish-site", "page-agent", "cloudflare-temporary-deploy", "har-derived-api-client", "scrollcraft",
+    "opencode", "grok", "blackbox", "openhands", "antigravity-cli", "dynamic-workflow",
+    "agent-merge-conflict-arbiter",
+    "publish-site", "page-agent", "cloudflare-temporary-deploy", "har-derived-api-client",
+    "scrollcraft", "cloudflare-temporary-deploy",
     "jupyter-notebook",
     "research-paper-writing", "blogwatcher", "rss-feeds", "scrapling",
+    "domain-intel", "osint-investigation", "llm-wiki", "gitnexus-explorer",
     "dcf-model", "comps-analysis", "excel-author", "stocks", "polymarket", "pptx-author",
     "3-statement-model", "lbo-model", "merger-model",
     "stripe-link-cli", "stripe-projects", "agentmail",
-    "canvas", "live-dashboard", "decision-questionnaire",
-    "1password", "sherlock",
+    "canvas", "live-dashboard", "decision-questionnaire", "siyuan", "here-now",
+    "1password", "sherlock", "oss-forensics",
     "gif-search", "songsee", "reddit-reading",
-    "excalidraw", "concept-diagrams", "design-md", "simple-english", "one-three-one-rule"
+    "excalidraw", "concept-diagrams", "design-md", "simple-english", "one-three-one-rule",
+    "ascii-art", "meme-generation", "pixel-art", "baoyu-comic", "baoyu-article-illustrator",
+    "ai-presenter-video", "auteur", "impeccable", "archify", "system-atlas", "tldraw-offline",
+    "sketch", "draw-your-font", "mono-color", "ip-as-logo", "pretext", "hyperframes",
+    "kanban-video-orchestrator", "social-media-content-calendar", "creative-ideation", "brag",
+    "adversarial-ux-test", "fitness-nutrition"
    ],
    "exclude": []
   },

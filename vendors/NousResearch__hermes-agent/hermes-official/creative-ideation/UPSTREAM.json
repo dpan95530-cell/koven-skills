@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/creative-ideation",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "0449e141e8c750202d0cf1495bb1f5d3d343ecd938842379a860cf026c2e06d0"
+}

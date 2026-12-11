@@ -55,6 +55,8 @@ my-plugin/
 
 ## 连接器（MCP）
 
+> 本仓库**不维护**连接器（应用侧自己管）；下面这张表保留作格式参考。
+
 Hermes 的"连接应用"（Cloudflare / Vercel / Supabase / Notion 那一屏）**不是技能仓库提供的内容**，而是 Nous portal 托管目录 `/api/v1/connectors/catalog` 里的托管 MCP 连接器：每条含 slug、名称、分类、工具清单、OAuth 授权，点"连接"走 OAuth 拿到账号凭证，工具调用经网关转发。
 
 自建应用要等价能力，就用 MCP server 定义，落到各家配置文件：

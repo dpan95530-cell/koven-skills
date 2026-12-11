@@ -1,7 +1,7 @@
 {
  "repo": "NousResearch/hermes-agent",
  "path": "optional-skills/finance/pptx-author",
- "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "b3e410e3ff3937aeb8b24e7a2f255beea6bf88158b7b57d8180ee271e0b173c4"

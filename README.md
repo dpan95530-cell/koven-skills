@@ -1,6 +1,6 @@
 # koven-skills
 
-给智能体应用用的**能力来源仓库**：技能（skills）、插件（plugins）、连接器（connectors）各一份 canonical 内容，下发给各家 agent 客户端。产物是两份机器可读索引：
+给智能体应用用的**能力来源仓库**：技能（skills）和插件（plugins）各一份 canonical 内容，下发给各家 agent 客户端。MCP 连接器由应用侧维护，不在本仓库。产物是两份机器可读索引：
 
 | 文件 | 用途 | 体积 |
 |---|---|---|
@@ -15,13 +15,12 @@
 curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/index.slim.json
 ```
 
-## 三类资产
+## 两类资产
 
 | 资产 | 位置 | 标准 | 干什么 |
 |---|---|---|---|
 | 技能 | `skills/<category>/<name>/SKILL.md` | [Agent Skills](https://agentskills.io/specification) | 按需加载的操作手册 |
-| 插件 | `plugins/<name>/plugin.json` | [Agent Plugins 1.0.0](https://agent-plugins.org/) | 把技能 + MCP 打包成一个可安装单元 |
-| 连接器 | `connectors/<slug>/{connector.json,mcp.json}` | MCP | 外部服务（Notion / Linear / Stripe / Sentry / Supabase / Vercel / Neon） |
+| 插件 | `plugins/<name>/plugin.json` | [Agent Plugins 1.0.0](https://agent-plugins.org/) | 把一组技能打包成一个可安装单元 |
 
 技能的**发现**靠索引，**加载**靠客户端扫目录，所以索引是静态产物、仓库就是数据库、CI 就是索引器——没人需要手写每一个技能。
 
@@ -74,7 +73,6 @@ python3 scripts/export.py --client all --out dist
 skills/<category>/<name>/SKILL.md           自有技能
 vendors/<owner>__<repo>/<category>/<name>/  聚合技能（必须带 UPSTREAM.json）
 plugins/<name>/plugin.json                  插件清单（Agent Plugins 1.0.0）
-connectors/<slug>/{connector.json,mcp.json} 连接器元数据 + MCP 定义
 templates/SKILL.md.tmpl                     新技能模板
 sources.json                                上游来源清单（白名单）
 scripts/skillfmt.py                         frontmatter 解析 / bundle 哈希（零依赖）
@@ -97,7 +95,15 @@ python3 scripts/build_index.py --check              # CI：索引是否与目录
 python3 scripts/sync_upstream.py --dry-run          # 干跑聚合
 python3 scripts/sync_upstream.py --only hermes-official
 python3 scripts/export.py --client all --out dist   # 按客户端导出
+python3 scripts/sync_plugin_catalog.py               # 同步 Hermes 插件目录
+bash scripts/maintain.sh                             # 一键：同步+校验+重建+提交+推送
 ```
+
+## 谁来维护
+
+仓库由 Hermes 自动维护：cron `koven-skills 每周维护`（每周一 09:00 Asia/Shanghai）跑 `scripts/maintain.sh`，同步上游技能与插件目录、校验、重建索引、自检导出，通过后自动提交推送，然后验证 CI 并把结果投到 Inbox。失败会自动回滚到 main、不留半成品。
+
+人工介入只需要做一件事：看报告里"需要人决策"的部分（license、被 too_large 跳过的技能、要新开的上游来源）。
 
 ## CI
 
@@ -119,6 +125,6 @@ git tag -a v2026.12.11 -m "skills snapshot" && git push --tags
 - `index.json` / `index.slim.json` **永不手改**，只由脚本生成。
 - 技能目录名 = frontmatter `name`；`identifier = <category>/<name>` 全局唯一。
 - 插件用 Agent Plugins 1.0.0 的 `plugin.json`，`extensions["com.koven.manifest"]` 声明打包哪些技能/连接器。
-- 连接器只收**官方文档里查到端点**的，`connector.json` 的 `verified_at` 记录核验日期。
+- 连接器（MCP）不在本仓库维护——应用侧自己管；各家配置键名差异仍记录在 `docs/FORMATS.md` 备查。
 - `vendors/` 只收 license 允许再分发的上游技能，原文 license 保留在 `UPSTREAM.json`。
 - 正文写「必须照做的东西」，细节沉到 `references/`。

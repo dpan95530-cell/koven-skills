@@ -1,7 +1,7 @@
 {
  "repo": "NousResearch/hermes-agent",
  "path": "optional-skills/blockchain/evm",
- "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "eb6823a4ab125a5128327a67e5535c9ca041a1289414dd3c2457ec8948399108"

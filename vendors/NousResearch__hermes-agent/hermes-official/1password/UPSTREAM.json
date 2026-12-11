@@ -1,7 +1,7 @@
 {
  "repo": "NousResearch/hermes-agent",
  "path": "optional-skills/security/1password",
- "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "f580bd22b601bb99491a49c799613f678fcd5eb0de7479a1ec09af1b6ed94ba7"

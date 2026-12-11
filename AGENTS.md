@@ -17,7 +17,7 @@
 3. **不往 `vendors/` 手写技能。** 那里只由 `scripts/sync_upstream.py` 写；手写的一律放 `skills/<category>/<name>/`。
 4. **不加未知 frontmatter 字段。** 允许：`name description version author license platforms metadata tags category allowed-tools related_skills homepage requires min_agent_version`（Agent Skills 规范的 6 个字段之外的信息，优先塞 `metadata`）。
 5. **插件用 Agent Plugins 1.0.0 的 `plugin.json`**，`$schema` 必须是 `https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`；打包的技能/连接器写在 `extensions["com.koven.manifest"]`，引用必须真实存在。
-6. **连接器必须有 `connector.json` + `mcp.json`**：`docs` 是官方文档 https 链接，`verified_at` 是你亲自核对端点的日期，远程端点必须 `https://`。**不许凭记忆填 URL**，查不到就不加。
+6. **不维护连接器。** MCP 连接器由应用侧维护，`connectors/` 目录已移除；插件里的 `connectors` 引用必须保持为空。
 7. **不写真实密钥**，只用 `<YOUR_TOKEN>` 之类占位符。CI 会按正则拦 AWS/GitHub/OpenAI/Slack/Telegram/私钥。
 8. **引用即存在。** 正文写 `references/x.md` 就必须有那个文件，否则 `E008`。
 9. **一个技能 ≤200 文件 / ≤5MB / 单文件 ≤1MB**；正文 ≤2000 行，超出拆 `references/`。

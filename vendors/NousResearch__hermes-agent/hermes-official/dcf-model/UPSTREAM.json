@@ -1,7 +1,7 @@
 {
  "repo": "NousResearch/hermes-agent",
  "path": "optional-skills/finance/dcf-model",
- "commit": "65ca6de366c7df2e7d92fe9406713b10ac1904f5",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "2a90d301110c9caaf0bcc8e0bf6d93d9b5599f9f047ac6df29606f7ace0ea851"

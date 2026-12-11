@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/autonomous-ai-agents/blackbox",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "f0c94eab4467b54c7fd590c7dde0e7524e2a1e16a2c18ca171d3909fddaa47c7"
+}

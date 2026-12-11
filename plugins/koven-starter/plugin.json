@@ -2,20 +2,35 @@
  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
  "name": "koven-starter",
  "version": "0.1.0",
- "description": "Starter bundle: skill authoring and repo ops skills, wired to the Notion and Linear connectors.",
- "author": {"name": "Koven"},
+ "description": "Starter bundle: skill authoring and repo ops skills, plus the Notion and Linear MCP servers wired in.",
+ "author": {
+  "name": "Koven"
+ },
  "homepage": "https://github.com/dpan95530-cell/koven-skills",
  "repository": "https://github.com/dpan95530-cell/koven-skills",
  "license": "MIT",
- "keywords": ["skills", "starter", "authoring", "notion", "linear", "mcp"],
+ "keywords": [
+  "skills",
+  "starter",
+  "authoring",
+  "notion",
+  "linear",
+  "mcp"
+ ],
  "extensions": {
   "com.koven.manifest": {
-   "skills": ["meta/skill-authoring", "meta/repo-maintenance"],
-   "connectors": ["notion", "linear"]
+   "skills": [
+    "meta/skill-authoring",
+    "meta/repo-maintenance"
+   ],
+   "connectors": []
   },
   "com.nousresearch.hermes": {
-   "skills": ["meta/skill-authoring", "meta/repo-maintenance"],
-   "connectors": ["notion", "linear"]
+   "skills": [
+    "meta/skill-authoring",
+    "meta/repo-maintenance"
+   ],
+   "connectors": []
   }
  }
 }

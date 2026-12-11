@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/kanban-video-orchestrator",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "abfb5a444ee1c7cd092f182a003fa5c068245d8cf30b8e1e24b6726245e3bd95"
+}

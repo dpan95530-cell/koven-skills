@@ -95,9 +95,15 @@ def _generated_at() -> str:
     return ts.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def _slim(entries: list[dict], fields: tuple[str, ...]) -> list[dict]:
-    return [{k: (e.get(k) if e.get(k) is not None else ([] if k in _LIST_FIELDS else ""))
-             for k in fields} for e in entries]
+def _slim(entries: list[dict], fields: tuple[str, ...], max_desc: int = 0) -> list[dict]:
+    out = []
+    for e in entries:
+        item = {k: (e.get(k) if e.get(k) is not None else ([] if k in _LIST_FIELDS else ""))
+                for k in fields}
+        if max_desc and isinstance(item.get("description"), str) and len(item["description"]) > max_desc:
+            item["description"] = item["description"][: max_desc - 1].rstrip() + "…"
+        out.append(item)
+    return out
 
 
 def collect(root: Path = ROOT) -> dict:
@@ -139,7 +145,7 @@ def build(root: Path = ROOT, *, stamp: bool = True) -> dict:
                 skills=_slim(data["skills"], SKILL_SLIM),
                 plugins=_slim(data["plugins"], PLUGIN_SLIM),
                 connectors=_slim(data["connectors"], CONNECTOR_SLIM),
-                catalog_plugins=_slim(data["catalog_plugins"], CATALOG_SLIM))
+                catalog_plugins=_slim(data["catalog_plugins"], CATALOG_SLIM, max_desc=240))
     return {"full": full, "slim": slim, "problems": data["problems"]}
 
 

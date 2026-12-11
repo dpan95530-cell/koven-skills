@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/creative/ai-presenter-video",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "19f09a43a1286b43daabdf0c962759c4bf3ac617499cbec9b3a5e5a76e8e660d"
+}

@@ -44,7 +44,7 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 
 ## 索引字段契约（schema_version = 2）
 
-顶层：`schema_version / generated_at / commit / counts{skills,plugins,connectors} / skill_count`（兼容旧字段），下面三个数组 `skills[] / plugins[] / connectors[]`。
+顶层：`schema_version / generated_at / commit / counts{skills,plugins,catalog_plugins} / skill_count`（兼容旧字段），下面三个数组 `skills[] / plugins[] / catalog_plugins[]`（`connectors[]` 恒为空，连接器由应用侧维护）。
 
 `skills[]`：
 
@@ -62,13 +62,10 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 
 `plugins[]`：`name / description / path / version / skills[]（技能 identifier 引用）/ connectors[]（连接器 slug）/ mcp_servers[] / bundle_sha256`。
 
-`connectors[]`：`slug / name / description / category / transport（stdio|streamable-http|sse）/ url 或 command / auth / docs / verified_at / mcp_server`（完整 server 定义，可直接合并进 `mcpServers`）。
-
 ## 三类资产的用法
 
 - **技能**：命中后把目录整个拉下来放到客户端的 skills 目录（或只注入 `SKILL.md` 正文）。
-- **插件**：`plugin.json` 里 `extensions["com.koven.manifest"].skills/connectors` 声明打包内容；直接装插件就等于装一批技能 + MCP。
-- **连接器**：取 `mcp_server` 塞进客户端 MCP 配置（键名差异见 [FORMATS.md](FORMATS.md)），再走各家的 OAuth 授权。
+- **插件**：`plugin.json` 里 `extensions["com.koven.manifest"].skills` 声明打包内容；直接装插件就等于装一批技能 + MCP。
 - **目录插件**（`catalog_plugins[]`）：外部插件，`path` 为空，安装信息在 `install{repo,sha,subdir}`，按 sha checkout 即可，代码不在本仓库。
 
 ## 检索建议

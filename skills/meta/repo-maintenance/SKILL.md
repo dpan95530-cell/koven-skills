@@ -48,19 +48,13 @@ python3 scripts/build_index.py --check    # 确认与目录一致（CI 同款）
 python3 scripts/export.py --client all --check   # 确认各客户端导出没坏
 ```
 
-## Workflow：加一个插件 / 连接器
-
-插件（Agent Plugins 1.0.0）：
+## Workflow：加一个插件
 
 1. `plugins/<name>/plugin.json`，`$schema` 必须是 `https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`，`name` 等于目录名。
-2. 用 `extensions["com.koven.manifest"]` 声明 `{"skills": ["<category>/<name>", ...], "connectors": ["<slug>", ...]}`，引用必须真实存在（校验器会拦 E036/E037）。
+2. 用 `extensions["com.koven.manifest"]` 声明 `{"skills": ["<category>/<name>", ...]}`；引用必须真实存在（校验器会拦 E036）。
 3. 不要往插件目录里复制技能：导出时 `scripts/export.py` 按引用把技能打进去，canonical 只有一份。
 
-连接器：
-
-1. 先查官方文档拿到端点，`docs` 填那个页面，`verified_at` 填你核对的日期。
-2. `connectors/<slug>/connector.json`（元数据）+ `mcp.json`（`$schema` = agent-plugins mcp schema，`mcpServers` 只有一个键且等于 slug）。
-3. 远程端点必须 `https://`；stdio 用 `command` + `args`。**查不到端点就不要加**，别凭记忆填 URL。
+> MCP 连接器由应用侧维护，本仓库不再提供 `connectors/`；插件里的 `connectors` 一律留空。
 
 ## Workflow：同步 Hermes 插件目录
 
@@ -74,7 +68,7 @@ python3 scripts/sync_plugin_catalog.py --tier community   # 放开社区档（29
 ## 关键设计约束（改脚本前先读）
 
 - **索引由脚本生成**，字段与 Hermes `skills-index.json` 对齐：`name/description/source/identifier/trust_level/path/tags/extra` 兼容，额外带 `category/bundle_sha256/files/upstream`。手改索引等于制造漂移。
-- **identifier = `<category>/<name>`**，全局唯一；`vendors/` 里的 category 是上游子目录名，所以同名技能在不同来源下不会互相覆盖。
+- **identifier = `<category>/<name>`**，全局唯一；`vendors/` 里的 category 固定为来源 slug，所以同名技能在不同来源下不会互相覆盖。
 - **`bundle_sha256`** 是「文件路径 + 每个文件 sha256」排序后的哈希：内容变它也变，可直接当版本号做增量更新。
 - **sync 按 commit sha 固定内容**，文件走 `raw.githubusercontent.com/<repo>/<sha>/<path>`：可复现、不耗 API 配额。
 - **sync 不删文件**：上游删掉的技能会残留，需要靠 `UPSTREAM.json` 比对后手工 `git rm`。批量清理前先 `--dry-run`。

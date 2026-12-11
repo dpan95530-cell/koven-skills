@@ -1,0 +1,8 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "path": "optional-skills/dogfood/adversarial-ux-test",
+ "commit": "5c4ff013698c0e5671910d370684faf813b03a9e",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "39acf6929da16407114f8b44e0722c013d6da7e93c0e40f054f64259b2aabd55"
+}
