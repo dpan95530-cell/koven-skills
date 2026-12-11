@@ -1,0 +1,85 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-11T04:46:03Z",
+ "commit": "",
+ "skill_count": 6,
+ "skills": [
+  {
+   "name": "docx",
+   "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+   "identifier": "anthropic-skills/docx",
+   "category": "anthropic-skills",
+   "tags": [],
+   "path": "vendors/anthropics__skills/anthropic-skills/docx",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "name": "pdf",
+   "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+   "identifier": "anthropic-skills/pdf",
+   "category": "anthropic-skills",
+   "tags": [],
+   "path": "vendors/anthropics__skills/anthropic-skills/pdf",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "name": "skill-creator",
+   "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+   "identifier": "anthropic-skills/skill-creator",
+   "category": "anthropic-skills",
+   "tags": [],
+   "path": "vendors/anthropics__skills/anthropic-skills/skill-creator",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "name": "webapp-testing",
+   "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+   "identifier": "anthropic-skills/webapp-testing",
+   "category": "anthropic-skills",
+   "tags": [],
+   "path": "vendors/anthropics__skills/anthropic-skills/webapp-testing",
+   "source": "vendor:anthropics/skills",
+   "trust_level": "community"
+  },
+  {
+   "name": "repo-maintenance",
+   "description": "Operate koven-skills: sync upstream, validate, rebuild index, publish.",
+   "identifier": "meta/repo-maintenance",
+   "category": "meta",
+   "tags": [
+    "skills",
+    "ops",
+    "sync",
+    "upstream",
+    "index",
+    "ci",
+    "release",
+    "vendoring"
+   ],
+   "path": "skills/meta/repo-maintenance",
+   "source": "koven",
+   "trust_level": "trusted"
+  },
+  {
+   "name": "skill-authoring",
+   "description": "Write or update a skill in koven-skills: layout, frontmatter, validation.",
+   "identifier": "meta/skill-authoring",
+   "category": "meta",
+   "tags": [
+    "skills",
+    "authoring",
+    "frontmatter",
+    "skill-md",
+    "repo",
+    "ci",
+    "index"
+   ],
+   "path": "skills/meta/skill-authoring",
+   "source": "koven",
+   "trust_level": "trusted"
+  }
+ ]
+}

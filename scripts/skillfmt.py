@@ -1,0 +1,322 @@
+"""SKILL.md 解析与技能包工具。
+
+刻意保持零第三方依赖：优先用 PyYAML，缺失时退回内置的 frontmatter 子集解析器，
+这样 CI、本地、agent 沙箱里都能跑同一套逻辑。
+"""
+
+from __future__ import annotations
+
+import hashlib
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+try:  # 可选加速/更完整
+    import yaml as _yaml
+except ModuleNotFoundError:  # pragma: no cover
+    _yaml = None
+
+# 仓库遍历时要跳过的目录（避免把仓库级 scripts/docs 当成技能）
+SKIP_DIRS = {
+    ".git", ".github", ".venv", "__pycache__", "node_modules",
+    "scripts", "docs", "templates",
+}
+# 技能包内部收集文件时要跳过的目录（技能自带的 scripts/ 必须保留！）
+BUNDLE_SKIP = {".git", ".venv", "__pycache__", "node_modules", ".mypy_cache"}
+SUPPORT_DIRS = ("references", "templates", "scripts", "assets", "examples")
+NAME_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
+FRONTMATTER_RE = re.compile(r"\n---\s*\n")
+
+# frontmatter 允许的顶层键（其余进 extra，防止脏字段污染索引）
+KNOWN_KEYS = {
+    "name", "description", "version", "author", "license", "platforms",
+    "metadata", "tags", "category", "allowed-tools", "allowed_tools",
+    "related_skills", "homepage", "requires", "min_agent_version",
+}
+
+MAX_FILE_BYTES = 1_000_000       # 单文件上限（超出直接报错）
+MAX_BUNDLE_BYTES = 5_000_000     # 单个技能包上限
+MAX_FILES = 200
+
+
+# --------------------------------------------------------------------------
+# YAML 子集解析（PyYAML 缺失时使用）
+# --------------------------------------------------------------------------
+def _scalar(text: str):
+    text = text.strip()
+    if not text:
+        return None
+    if (text[0] == text[-1]) and text[0] in ("'", '"') and len(text) >= 2:
+        inner = text[1:-1]
+        return inner.replace('\\"', '"') if text[0] == '"' else inner
+    if text.startswith("[") and text.endswith("]"):
+        inner = text[1:-1].strip()
+        if not inner:
+            return []
+        return [_scalar(part) for part in _split_inline(inner)]
+    low = text.lower()
+    if low in ("true", "yes"):
+        return True
+    if low in ("false", "no"):
+        return False
+    if low in ("null", "~"):
+        return None
+    if re.fullmatch(r"-?\d+", text):
+        return int(text)
+    if re.fullmatch(r"-?\d+\.\d+", text):
+        return float(text)
+    # 只有「空白 + #」才算注释，避免 URL/描述里的 # 被截断
+    if " #" in text:
+        text = text.split(" #", 1)[0].rstrip()
+    return text
+
+
+def _split_inline(inner: str) -> list[str]:
+    parts, buf, quote = [], "", ""
+    for ch in inner:
+        if quote:
+            buf += ch
+            if ch == quote:
+                quote = ""
+        elif ch in ("'", '"'):
+            quote = ch
+            buf += ch
+        elif ch == ",":
+            parts.append(buf)
+            buf = ""
+        else:
+            buf += ch
+    if buf.strip():
+        parts.append(buf)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def _indent_of(line: str) -> int:
+    return len(line) - len(line.lstrip(" "))
+
+
+def _logical_lines(text: str) -> list[tuple[int, str]]:
+    out = []
+    for raw in text.splitlines():
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        out.append((_indent_of(raw), raw.strip()))
+    return out
+
+
+def _parse_list(lines, i, indent):
+    items = []
+    while i < len(lines):
+        lvl, content = lines[i]
+        if lvl < indent or not content.startswith("- "):
+            break
+        items.append(_scalar(content[2:]))
+        i += 1
+    return items, i
+
+
+def _parse_map(lines, i, indent):
+    result: dict = {}
+    while i < len(lines):
+        lvl, content = lines[i]
+        if lvl < indent:
+            break
+        if lvl > indent:
+            i += 1
+            continue
+        if content.startswith("- "):
+            break
+        key, sep, rest = content.partition(":")
+        if not sep:
+            i += 1
+            continue
+        key = key.strip()
+        rest = rest.strip()
+        if rest:
+            result[key] = _scalar(rest)
+            i += 1
+            continue
+        nxt = i + 1
+        if nxt < len(lines) and lines[nxt][0] == lvl + 2 and lines[nxt][1].startswith("- "):
+            result[key], i = _parse_list(lines, nxt, lvl + 2)
+        elif nxt < len(lines) and lines[nxt][0] > lvl:
+            result[key], i = _parse_map(lines, nxt, lines[nxt][0])
+        else:
+            result[key] = None
+            i += 1
+    return result, i
+
+
+def _mini_yaml(text: str) -> dict:
+    lines = _logical_lines(text)
+    if not lines:
+        return {}
+    parsed, _ = _parse_map(lines, 0, lines[0][0])
+    return parsed if isinstance(parsed, dict) else {}
+
+
+def parse_yaml(text: str) -> dict:
+    if _yaml is not None:
+        try:
+            parsed = _yaml.safe_load(text)
+            return parsed if isinstance(parsed, dict) else {}
+        except Exception:
+            pass
+    return _mini_yaml(text)
+
+
+# --------------------------------------------------------------------------
+# SKILL.md
+# --------------------------------------------------------------------------
+def split_frontmatter(text: str) -> tuple[dict, str]:
+    text = text.lstrip("\ufeff")
+    if not text.startswith("---"):
+        return {}, text
+    match = FRONTMATTER_RE.search(text[3:])
+    if not match:
+        return {}, text
+    fm_raw = text[3: match.start() + 3]
+    body = text[match.end() + 3:]
+    return parse_yaml(fm_raw), body
+
+
+@dataclass
+class Skill:
+    name: str
+    description: str
+    path: str                      # 仓库相对路径，如 skills/meta/skill-authoring
+    category: str
+    source: str                    # koven | vendor:<owner/repo>
+    trust_level: str = "trusted"   # builtin | trusted | community
+    frontmatter: dict = field(default_factory=dict)
+    body: str = ""
+    files: list[dict] = field(default_factory=list)   # [{path, bytes, sha256}]
+    tags: list[str] = field(default_factory=list)
+    upstream: dict | None = None
+
+    @property
+    def bundle_sha256(self) -> str:
+        h = hashlib.sha256()
+        for item in sorted(self.files, key=lambda x: x["path"]):
+            h.update(item["path"].encode())
+            h.update(b"\0")
+            h.update(item["sha256"].encode())
+            h.update(b"\n")
+        return h.hexdigest()
+
+    def to_index_entry(self) -> dict:
+        fm = self.frontmatter
+        meta = fm.get("metadata") if isinstance(fm.get("metadata"), dict) else {}
+        hermes_meta = meta.get("hermes") if isinstance(meta.get("hermes"), dict) else {}
+        entry = {
+            "name": self.name,
+            "description": self.description,
+            "source": self.source,
+            "identifier": f"{self.category}/{self.name}",
+            "trust_level": self.trust_level,
+            "category": self.category,
+            "path": self.path,
+            "tags": self.tags,
+            "version": str(fm.get("version") or ""),
+            "license": str(fm.get("license") or hermes_meta.get("license") or ""),
+            "author": str(fm.get("author") or ""),
+            "platforms": fm.get("platforms") or [],
+            "files": [f["path"] for f in sorted(self.files, key=lambda x: x["path"])],
+            "bytes": sum(f["bytes"] for f in self.files),
+            "bundle_sha256": self.bundle_sha256,
+        }
+        if hermes_meta.get("homepage"):
+            entry["homepage"] = hermes_meta["homepage"]
+        if self.upstream:
+            entry["upstream"] = self.upstream
+        return entry
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def bundle_files(skill_dir: Path) -> list[dict]:
+    files = []
+    for path in sorted(skill_dir.rglob("*")):
+        if not path.is_file() or path.is_symlink():
+            continue
+        if any(part in BUNDLE_SKIP for part in path.relative_to(skill_dir).parts):
+            continue
+        rel = path.relative_to(skill_dir).as_posix()
+        files.append({"path": rel, "bytes": path.stat().st_size, "sha256": _sha256_file(path)})
+    return files
+
+
+def source_for_path(rel_dir: str, root: Path) -> tuple[str, str, str, int | None]:
+    """从路径推导 (source, category, trust_level, vendor 深度)。
+
+    skills/<category>/<name>            -> koven
+    vendors/<owner>__<repo>/<category>/<name> -> vendor:<owner>/<repo>
+    """
+    parts = Path(rel_dir).parts
+    if parts and parts[0] == "vendors" and len(parts) >= 4:
+        owner_repo = parts[1].replace("__", "/", 1)
+        return f"vendor:{owner_repo}", parts[2], "community", 3
+    if parts and parts[0] == "skills" and len(parts) >= 3:
+        return "koven", parts[1], "trusted", 2
+    if parts and parts[0] == "skills" and len(parts) == 2:
+        return "koven", "uncategorized", "trusted", 1
+    return "koven", "uncategorized", "trusted", 1
+
+
+def walk_skills(root: Path) -> list[tuple[Path, str]]:
+    """返回 [(技能目录, 仓库相对路径)]。"""
+    root = Path(root)
+    found = []
+    for skill_md in sorted(root.rglob("SKILL.md")):
+        rel_parts = skill_md.relative_to(root).parts
+        if any(part in SKIP_DIRS for part in rel_parts):
+            continue
+        skill_dir = skill_md.parent
+        rel = skill_dir.relative_to(root).as_posix()
+        if rel == ".":
+            continue
+        found.append((skill_dir, rel))
+    return found
+
+
+def load_skill(root: Path, skill_dir: Path, rel_dir: str) -> Skill:
+    md_path = skill_dir / "SKILL.md"
+    fm, body = split_frontmatter(md_path.read_text(encoding="utf-8"))
+    source, category, trust, _ = source_for_path(rel_dir, Path(root))
+
+    meta = fm.get("metadata") if isinstance(fm.get("metadata"), dict) else {}
+    hermes_meta = meta.get("hermes") if isinstance(meta.get("hermes"), dict) else {}
+
+    tags = fm.get("tags") or hermes_meta.get("tags") or []
+    if isinstance(tags, str):
+        tags = [t.strip() for t in tags.split(",") if t.strip()]
+    category = str(fm.get("category") or hermes_meta.get("category") or category)
+
+    upstream = None
+    upstream_file = skill_dir / "UPSTREAM.json"
+    if upstream_file.is_file():
+        import json
+        try:
+            upstream = json.loads(upstream_file.read_text(encoding="utf-8"))
+        except Exception:
+            upstream = None
+
+    return Skill(
+        name=str(fm.get("name") or skill_dir.name),
+        description=str(fm.get("description") or ""),
+        path=rel_dir,
+        category=category,
+        source=source,
+        trust_level=trust,
+        frontmatter=fm,
+        body=body,
+        files=bundle_files(skill_dir),
+        tags=[str(t) for t in tags],
+        upstream=upstream,
+    )

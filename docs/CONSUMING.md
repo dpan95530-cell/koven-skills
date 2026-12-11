@@ -1,0 +1,59 @@
+# 应用侧如何消费这套技能索引
+
+三种接法，按「简单 → 强一致」排序。**推荐 A 起步，需要锁定版本时切 B。**
+
+## A. 静态索引 + raw 拉取（默认）
+
+```bash
+# 1) 拉轻量索引（约几百 KB，含 name/description/tags 足够做检索）
+curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/index.slim.json
+
+# 2) 命中后按 path 拉完整技能包（commit 固定，内容不可变）
+SHA=$(python3 -c "import json;print(json.load(open('index.slim.json'))['commit'])")
+curl -sL "https://raw.githubusercontent.com/dpan95530-cell/koven-skills/$SHA/$PATH/SKILL.md"
+```
+
+要点：
+
+- `index.json` / `index.slim.json` 顶部有 `commit` 字段；**用 commit 而不是 `main` 拉技能文件**，避免索引和文件不同步。
+- 索引里的 `files` 列出技能包内全部相对路径，逐个按同一 commit 拉即可。
+- 私有仓库：把 `raw.githubusercontent.com` 换成 GitHub API 的 contents 端点 + token，或在应用侧用 `gh api`。
+
+## B. 稀疏克隆（可靠、可离线）
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/dpan95530-cell/koven-skills.git
+cd koven-skills && git sparse-checkout set index.json index.slim.json skills
+```
+
+优点：一次拿到索引 + 全部手写技能，`git pull` 增量更新；`bundle_sha256` 用来判断哪些技能真的变了。
+
+## C. 安装到本地技能目录（Hermes / Claude 风格）
+
+本仓库目录结构就是「每个技能一个目录 + SKILL.md」，因此可直接作为 tap / skills 源：
+
+```
+<app_home>/skills/<category>/<skill>/SKILL.md
+```
+
+`vendors/` 里的技能同样可以直接软链或复制进 `<app_home>/skills/`，前提是你的加载器递归扫描 SKILL.md（Hermes 支持 `skills/<category>/<name>/` 两层）。
+
+## 索引字段契约
+
+| 字段 | 说明 |
+|---|---|
+| `schema_version` | 索引结构版本，破坏性变更时 +1 |
+| `commit` | 生成索引时的仓库 commit（拉文件时固定用它） |
+| `skills[].identifier` | `<category>/<name>`，全局唯一，做去重/安装目录名 |
+| `skills[].source` | `koven`（自有）或 `vendor:<owner>/<repo>` |
+| `skills[].trust_level` | `trusted`（自有）/ `community`（同步来的） |
+| `skills[].path` | 仓库内相对路径，如 `skills/meta/skill-authoring` |
+| `skills[].tags` | 检索词，做关键词召回 |
+| `skills[].bundle_sha256` | 技能包内容哈希，变化即代表需要更新 |
+| `skills[].upstream` | 仅 vendors：`repo/path/commit/license` |
+
+## 检索建议
+
+1. 先用 `index.slim.json` 做关键词/BM25 召回（`name` 权重最高，其次 `tags`，再 `description`）。
+2. 只把命中的技能正文注入上下文，不要全量注入。
+3. `trusted` 优先；`community` 首次使用前应过一遍内容（`vendors/` 里存在 prompt-injection 风险，与 Hermes 的 `skills_guard` 同源问题）。

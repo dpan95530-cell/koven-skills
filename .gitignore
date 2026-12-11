@@ -1,0 +1,17 @@
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 同步/构建残留
+*.tmp
+*.bak
+.cache/

@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "_comment": "上游技能来源清单。sync_upstream.py 按此把技能聚合进 vendors/<owner>__<repo>/<category>/<name>/，并写 UPSTREAM.json 保留溯源。只放 license 明确允许再分发的仓库；proprietary 的不要加。白名单 include 优先，避免一次拉几百个技能。",
+ "sources": [
+  {
+   "slug": "anthropic-skills",
+   "repo": "anthropics/skills",
+   "path": "skills",
+   "category": "",
+   "license": "MIT",
+   "trust_level": "community",
+   "enabled": true,
+   "include": ["pdf", "docx", "skill-creator", "webapp-testing"],
+   "exclude": ["*internal*"]
+  },
+  {
+   "slug": "openai-skills",
+   "repo": "openai/skills",
+   "path": "skills/.curated",
+   "category": "",
+   "license": "见仓库 LICENSE",
+   "trust_level": "community",
+   "enabled": false,
+   "include": ["*"],
+   "exclude": []
+  },
+  {
+   "slug": "hermes-official",
+   "repo": "NousResearch/hermes-agent",
+   "path": "optional-skills",
+   "category": "",
+   "license": "MIT",
+   "trust_level": "trusted",
+   "enabled": false,
+   "include": ["*"],
+   "exclude": []
+  }
+ ]
+}
