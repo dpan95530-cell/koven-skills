@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T11:51:53Z",
- "commit": "6364cf4b11a0fd182a39cc4e0f2e2d6ed0fe58e3",
+ "generated_at": "2026-12-11T11:52:50Z",
+ "commit": "7bce6f94d5a7148dcb35faa40d49f96679618c64",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -7381,6 +7381,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取",
    "contents": [
     "skills",
     "mcp"
@@ -7429,6 +7431,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取",
    "contents": [
     "skills",
     "mcp"
@@ -7477,6 +7481,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取",
    "contents": [
     "skills",
     "mcp"
@@ -7527,6 +7533,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索",
    "contents": [
     "skills",
     "mcp"
@@ -7577,6 +7585,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索",
    "contents": [
     "skills",
     "mcp"
@@ -7625,6 +7635,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查",
    "contents": [
     "skills",
     "mcp"
@@ -7673,6 +7685,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出",
    "contents": [
     "skills",
     "mcp"
@@ -7721,6 +7735,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑",
    "contents": [
     "skills"
    ],
@@ -7770,6 +7786,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回",
    "contents": [
     "skills",
     "mcp"
@@ -7818,6 +7836,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回",
    "contents": [
     "skills",
     "mcp"
@@ -7866,6 +7886,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "testing",
+   "capability_why": "E2E 测试与执行轨迹审计",
    "contents": [
     "skills"
    ],
@@ -7915,6 +7937,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "compute",
+   "capability_why": "给智能体一台机器/一个沙箱去跑代码",
    "contents": [
     "skills",
     "mcp"
@@ -7963,6 +7987,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "compute",
+   "capability_why": "给智能体一台机器/一个沙箱去跑代码",
    "contents": [
     "skills"
    ],
@@ -8010,6 +8036,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "browser",
+   "capability_why": "带登录态的浏览器自动化",
    "contents": [
     "skills",
     "mcp"
@@ -8060,6 +8088,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据",
    "contents": [
     "skills",
     "mcp"
@@ -8108,6 +8138,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据",
    "contents": [
     "skills",
     "mcp"
@@ -8156,6 +8188,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情",
    "contents": [
     "skills",
     "mcp"
@@ -8204,6 +8238,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "email",
+   "capability_why": "给智能体一个真邮箱",
    "contents": [
     "skills"
    ],
@@ -8251,6 +8287,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "tasks",
+   "capability_why": "任务清单与每日简报",
    "contents": [
     "skills"
    ],
@@ -8298,6 +8336,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "tasks",
+   "capability_why": "任务清单与每日简报",
    "contents": [
     "skills",
     "mcp"
@@ -8346,6 +8386,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入",
    "contents": [
     "skills"
    ],
@@ -8393,6 +8435,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "delegation",
+   "capability_why": "把编码任务交给其他 CLI/会话",
    "contents": [
     "skills"
    ],
@@ -8440,6 +8484,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回",
    "contents": [
     "skills",
     "mcp"
@@ -8488,6 +8534,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "delegation",
+   "capability_why": "把编码任务交给其他 CLI/会话",
    "contents": [
     "skills"
    ],
@@ -8535,6 +8583,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批",
    "contents": [
     "skills",
     "mcp"
@@ -8585,6 +8635,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入",
    "contents": [
     "skills",
     "mcp"
@@ -8633,6 +8685,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批",
    "contents": [
     "skills",
     "mcp"
@@ -8683,6 +8737,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批",
    "contents": [
     "skills"
    ],
@@ -8730,6 +8786,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "creative",
+   "capability_why": "3D 与视觉创作",
    "contents": [
     "skills",
     "mcp"
@@ -8778,6 +8836,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑",
    "contents": [
     "skills"
    ],
@@ -8825,6 +8885,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑",
    "contents": [
     "skills"
    ],
@@ -8872,6 +8934,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑",
    "contents": [
     "skills"
    ],
@@ -8919,6 +8983,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "creative",
+   "capability_why": "3D 与视觉创作",
    "contents": [
     "skills",
     "mcp"
@@ -8967,6 +9033,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "devops",
+   "capability_why": "监控与备份",
    "contents": [
     "skills"
    ],
@@ -9014,6 +9082,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "devops",
+   "capability_why": "监控与备份",
    "contents": [
     "skills",
     "mcp"
@@ -9062,6 +9132,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出",
    "contents": [
     "skills",
     "mcp"
@@ -9110,6 +9182,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出",
    "contents": [
     "skills",
     "mcp"
@@ -9158,6 +9232,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿",
    "contents": [
     "skills"
    ],
@@ -9205,6 +9281,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "email",
+   "capability_why": "给智能体一个真邮箱",
    "contents": [
     "skills",
     "mcp"
@@ -9253,6 +9331,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情",
    "contents": [
     "skills",
     "mcp"
@@ -9303,6 +9383,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情",
    "contents": [
     "skills",
     "mcp"
@@ -9351,6 +9433,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "health",
+   "capability_why": "个人健康数据读取",
    "contents": [
     "skills",
     "mcp"
@@ -9399,6 +9483,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据",
    "contents": [
     "skills",
     "mcp"
@@ -9447,6 +9533,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据",
    "contents": [
     "skills"
    ],
@@ -9494,6 +9582,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入",
    "contents": [
     "skills"
    ],
@@ -9541,6 +9631,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程",
    "contents": [
     "skills"
    ],
@@ -9588,6 +9680,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程",
    "contents": [
     "skills"
    ],
@@ -9635,6 +9729,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程",
    "contents": [
     "skills"
    ],
@@ -9682,6 +9778,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "models",
+   "capability_why": "多模型路由与专用模型能力",
    "contents": [
     "skills",
     "mcp"
@@ -9730,6 +9828,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "models",
+   "capability_why": "多模型路由与专用模型能力",
    "contents": [
     "skills"
    ],
@@ -9779,6 +9879,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "ads",
+   "capability_why": "广告投放与优化",
    "contents": [
     "skills"
    ],
@@ -9826,6 +9928,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接",
    "contents": [
     "skills",
     "mcp"
@@ -9874,6 +9978,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接",
    "contents": [
     "skills"
    ],
@@ -9921,6 +10027,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "ads",
+   "capability_why": "广告投放与优化",
    "contents": [
     "skills",
     "mcp"
@@ -9969,6 +10077,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑",
    "contents": [
     "skills"
    ],
@@ -10016,6 +10126,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接",
    "contents": [
     "skills",
     "mcp"
@@ -10064,6 +10176,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索",
    "contents": [
     "skills",
     "mcp"
@@ -10112,6 +10226,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿",
    "contents": [
     "skills"
    ],
@@ -10159,6 +10275,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "research-deep",
+   "capability_why": "专利与专业文献检索",
    "contents": [
     "skills",
     "mcp"
@@ -10209,6 +10327,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "research-deep",
+   "capability_why": "专利与专业文献检索",
    "contents": [
     "skills",
     "mcp"
@@ -10257,6 +10377,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查",
    "contents": [
     "skills",
     "mcp"
@@ -10305,6 +10427,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查",
    "contents": [
     "skills"
    ],
@@ -10352,6 +10476,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿",
    "contents": [
     "skills"
    ],
@@ -10398,6 +10524,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "testing",
+   "capability_why": "E2E 测试与执行轨迹审计",
    "contents": [
     "skills"
    ],
@@ -10445,6 +10573,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据",
    "contents": [
     "skills",
     "mcp"
@@ -10493,6 +10623,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据",
    "contents": [
     "skills",
     "mcp"
@@ -10541,6 +10673,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "seo",
+   "capability_why": "SEO / AI 可见性体检",
    "contents": [
     "skills",
     "mcp"
@@ -10589,6 +10723,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "browser",
+   "capability_why": "带登录态的浏览器自动化",
    "contents": [
     "skills",
     "mcp"
@@ -10637,6 +10773,8 @@
    "manifest": "agent-plugins",
    "manifest_path": "plugin.json",
    "portable": true,
+   "capability": "seo",
+   "capability_why": "SEO / AI 可见性体检",
    "contents": [
     "skills",
     "mcp"

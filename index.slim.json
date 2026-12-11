@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T11:51:53Z",
- "commit": "6364cf4b11a0fd182a39cc4e0f2e2d6ed0fe58e3",
+ "generated_at": "2026-12-11T11:52:50Z",
+ "commit": "7bce6f94d5a7148dcb35faa40d49f96679618c64",
  "counts": {
   "skills": 105,
   "plugins": 2,
@@ -4280,8 +4280,8 @@
    },
    "featured": true,
    "featured_why": "联网搜索 + 正文抽取，最通用的一个装备",
-   "capability": "",
-   "capability_why": ""
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取"
   },
   {
    "kind": "plugin",
@@ -4321,8 +4321,8 @@
    },
    "featured": true,
    "featured_why": "免费搜索与抓取，量大时不用心疼额度",
-   "capability": "",
-   "capability_why": ""
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取"
   },
   {
    "kind": "plugin",
@@ -4362,8 +4362,8 @@
    },
    "featured": true,
    "featured_why": "搜索带引用，回答能标到出处",
-   "capability": "",
-   "capability_why": ""
+   "capability": "search",
+   "capability_why": "联网搜索与正文抽取"
   },
   {
    "kind": "plugin",
@@ -4403,8 +4403,8 @@
    },
    "featured": true,
    "featured_why": "新闻/公司/领英检索，做尽调用",
-   "capability": "",
-   "capability_why": ""
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索"
   },
   {
    "kind": "plugin",
@@ -4444,8 +4444,8 @@
    },
    "featured": true,
    "featured_why": "一次接 YouTube、Maps、TikTok、X 等公共数据",
-   "capability": "",
-   "capability_why": ""
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索"
   },
   {
    "kind": "plugin",
@@ -4485,8 +4485,8 @@
    },
    "featured": true,
    "featured_why": "官方：代码、依赖、容器、IaC 一次扫完",
-   "capability": "",
-   "capability_why": ""
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查"
   },
   {
    "kind": "plugin",
@@ -4526,8 +4526,8 @@
    },
    "featured": true,
    "featured_why": "把 PDF/Word/PPT/Excel 读成 Markdown，喂给模型最省事",
-   "capability": "",
-   "capability_why": ""
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出"
   },
   {
    "kind": "plugin",
@@ -4568,8 +4568,8 @@
    },
    "featured": true,
    "featured_why": "把 Obsidian 库当第二大脑用，笔记即上下文",
-   "capability": "",
-   "capability_why": ""
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑"
   },
   {
    "kind": "plugin",
@@ -4609,8 +4609,8 @@
    },
    "featured": true,
    "featured_why": "Markdown 长期记忆，跨多个编码智能体共享",
-   "capability": "",
-   "capability_why": ""
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回"
   },
   {
    "kind": "plugin",
@@ -4650,8 +4650,8 @@
    },
    "featured": true,
    "featured_why": "本地优先记忆，事实存一次处处可召回",
-   "capability": "",
-   "capability_why": ""
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回"
   },
   {
    "kind": "plugin",
@@ -4692,8 +4692,8 @@
    },
    "featured": true,
    "featured_why": "写、跑、修 E2E 测试，回归不用手点",
-   "capability": "",
-   "capability_why": ""
+   "capability": "testing",
+   "capability_why": "E2E 测试与执行轨迹审计"
   },
   {
    "kind": "plugin",
@@ -4733,8 +4733,8 @@
    },
    "featured": true,
    "featured_why": "Python/JS/Bash/Go/Rust 云端沙箱执行，跑不可信代码安全",
-   "capability": "",
-   "capability_why": ""
+   "capability": "compute",
+   "capability_why": "给智能体一台机器/一个沙箱去跑代码"
   },
   {
    "kind": "plugin",
@@ -4773,8 +4773,8 @@
    },
    "featured": true,
    "featured_why": "给智能体开一台真 Linux 虚拟机",
-   "capability": "",
-   "capability_why": ""
+   "capability": "compute",
+   "capability_why": "给智能体一台机器/一个沙箱去跑代码"
   },
   {
    "kind": "plugin",
@@ -4814,8 +4814,8 @@
    },
    "featured": true,
    "featured_why": "在你自己的 Chrome 里跑浏览器脚本，登录态现成",
-   "capability": "",
-   "capability_why": ""
+   "capability": "browser",
+   "capability_why": "带登录态的浏览器自动化"
   },
   {
    "kind": "plugin",
@@ -4855,8 +4855,8 @@
    },
    "featured": true,
    "featured_why": "YouTube 字幕与检索，做内容/研究省时间",
-   "capability": "",
-   "capability_why": ""
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据"
   },
   {
    "kind": "plugin",
@@ -4896,8 +4896,8 @@
    },
    "featured": true,
    "featured_why": "链上数据：价格、K 线、DEX 成交",
-   "capability": "",
-   "capability_why": ""
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据"
   },
   {
    "kind": "plugin",
@@ -4937,8 +4937,8 @@
    },
    "featured": true,
    "featured_why": "期权与市场数据，交易研究常用",
-   "capability": "",
-   "capability_why": ""
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情"
   },
   {
    "kind": "plugin",
@@ -4977,8 +4977,8 @@
    },
    "featured": true,
    "featured_why": "给智能体一个真邮箱，收发都能自动化",
-   "capability": "",
-   "capability_why": ""
+   "capability": "email",
+   "capability_why": "给智能体一个真邮箱"
   },
   {
    "kind": "plugin",
@@ -5017,8 +5017,8 @@
    },
    "featured": true,
    "featured_why": "每天自动生成一份个人简报",
-   "capability": "",
-   "capability_why": ""
+   "capability": "tasks",
+   "capability_why": "任务清单与每日简报"
   },
   {
    "kind": "plugin",
@@ -5058,8 +5058,8 @@
    },
    "featured": true,
    "featured_why": "任务与日程，人和智能体共用一份清单",
-   "capability": "",
-   "capability_why": ""
+   "capability": "tasks",
+   "capability_why": "任务清单与每日简报"
   },
   {
    "kind": "plugin",
@@ -5098,8 +5098,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入"
   },
   {
    "kind": "plugin",
@@ -5138,8 +5138,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "delegation",
+   "capability_why": "把编码任务交给其他 CLI/会话"
   },
   {
    "kind": "plugin",
@@ -5179,8 +5179,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "memory",
+   "capability_why": "长期记忆，跨会话/跨工具可召回"
   },
   {
    "kind": "plugin",
@@ -5219,8 +5219,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "delegation",
+   "capability_why": "把编码任务交给其他 CLI/会话"
   },
   {
    "kind": "plugin",
@@ -5260,8 +5260,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批"
   },
   {
    "kind": "plugin",
@@ -5301,8 +5301,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入"
   },
   {
    "kind": "plugin",
@@ -5344,8 +5344,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批"
   },
   {
    "kind": "plugin",
@@ -5384,8 +5384,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "messaging",
+   "capability_why": "IM 接入与对外发送前的审批"
   },
   {
    "kind": "plugin",
@@ -5425,8 +5425,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "creative",
+   "capability_why": "3D 与视觉创作"
   },
   {
    "kind": "plugin",
@@ -5465,8 +5465,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑"
   },
   {
    "kind": "plugin",
@@ -5505,8 +5505,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑"
   },
   {
    "kind": "plugin",
@@ -5545,8 +5545,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "media-gen",
+   "capability_why": "图像/视频/语音生成与编辑"
   },
   {
    "kind": "plugin",
@@ -5586,8 +5586,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "creative",
+   "capability_why": "3D 与视觉创作"
   },
   {
    "kind": "plugin",
@@ -5626,8 +5626,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "devops",
+   "capability_why": "监控与备份"
   },
   {
    "kind": "plugin",
@@ -5667,8 +5667,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "devops",
+   "capability_why": "监控与备份"
   },
   {
    "kind": "plugin",
@@ -5708,8 +5708,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出"
   },
   {
    "kind": "plugin",
@@ -5749,8 +5749,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "docs",
+   "capability_why": "把办公文档读成 Markdown / 直接产出"
   },
   {
    "kind": "plugin",
@@ -5789,8 +5789,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿"
   },
   {
    "kind": "plugin",
@@ -5830,8 +5830,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "email",
+   "capability_why": "给智能体一个真邮箱"
   },
   {
    "kind": "plugin",
@@ -5871,8 +5871,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情"
   },
   {
    "kind": "plugin",
@@ -5912,8 +5912,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "markets",
+   "capability_why": "股票/期权/预测市场行情"
   },
   {
    "kind": "plugin",
@@ -5953,8 +5953,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "health",
+   "capability_why": "个人健康数据读取"
   },
   {
    "kind": "plugin",
@@ -5994,8 +5994,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据"
   },
   {
    "kind": "plugin",
@@ -6034,8 +6034,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "video",
+   "capability_why": "视频字幕、剪辑与创作者数据"
   },
   {
    "kind": "plugin",
@@ -6074,8 +6074,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "agent-infra",
+   "capability_why": "多智能体协作、Computer-Use、工具接入"
   },
   {
    "kind": "plugin",
@@ -6114,8 +6114,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程"
   },
   {
    "kind": "plugin",
@@ -6154,8 +6154,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程"
   },
   {
    "kind": "plugin",
@@ -6194,8 +6194,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "hermes-ops",
+   "capability_why": "Hermes 自身的运维与技能工程"
   },
   {
    "kind": "plugin",
@@ -6235,8 +6235,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "models",
+   "capability_why": "多模型路由与专用模型能力"
   },
   {
    "kind": "plugin",
@@ -6277,8 +6277,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "models",
+   "capability_why": "多模型路由与专用模型能力"
   },
   {
    "kind": "plugin",
@@ -6317,8 +6317,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "ads",
+   "capability_why": "广告投放与优化"
   },
   {
    "kind": "plugin",
@@ -6358,8 +6358,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接"
   },
   {
    "kind": "plugin",
@@ -6398,8 +6398,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接"
   },
   {
    "kind": "plugin",
@@ -6439,8 +6439,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "ads",
+   "capability_why": "广告投放与优化"
   },
   {
    "kind": "plugin",
@@ -6479,8 +6479,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑"
   },
   {
    "kind": "plugin",
@@ -6520,8 +6520,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "publish",
+   "capability_why": "把产物发布成可访问的链接"
   },
   {
    "kind": "plugin",
@@ -6561,8 +6561,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "data-intel",
+   "capability_why": "新闻/公司/社交平台的公共数据检索"
   },
   {
    "kind": "plugin",
@@ -6601,8 +6601,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿"
   },
   {
    "kind": "plugin",
@@ -6642,8 +6642,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "research-deep",
+   "capability_why": "专利与专业文献检索"
   },
   {
    "kind": "plugin",
@@ -6683,8 +6683,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "research-deep",
+   "capability_why": "专利与专业文献检索"
   },
   {
    "kind": "plugin",
@@ -6724,8 +6724,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查"
   },
   {
    "kind": "plugin",
@@ -6764,8 +6764,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "security",
+   "capability_why": "代码、依赖、变更的安全审查"
   },
   {
    "kind": "plugin",
@@ -6803,8 +6803,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "content",
+   "capability_why": "做内容：把内容变成图示、逐句核查、社媒草稿"
   },
   {
    "kind": "plugin",
@@ -6843,8 +6843,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "testing",
+   "capability_why": "E2E 测试与执行轨迹审计"
   },
   {
    "kind": "plugin",
@@ -6884,8 +6884,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据"
   },
   {
    "kind": "plugin",
@@ -6925,8 +6925,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "crypto",
+   "capability_why": "链上行情与合约数据"
   },
   {
    "kind": "plugin",
@@ -6966,8 +6966,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "seo",
+   "capability_why": "SEO / AI 可见性体检"
   },
   {
    "kind": "plugin",
@@ -7007,8 +7007,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "browser",
+   "capability_why": "带登录态的浏览器自动化"
   },
   {
    "kind": "plugin",
@@ -7048,8 +7048,8 @@
    },
    "featured": false,
    "featured_why": "",
-   "capability": "",
-   "capability_why": ""
+   "capability": "seo",
+   "capability_why": "SEO / AI 可见性体检"
   }
  ]
 }
