@@ -32,7 +32,7 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 | 聚合 | `vendors/<owner>__<repo>/<category>/<name>/` | 脚本从上游拉，按 commit 固定，带 `UPSTREAM.json` | `community` |
 | 生成 | 同上 | 由文档/API spec/一次真实任务产出，agent 起草 + 人 review | 按来源定 |
 
-上游来源清单在 `sources.json`（白名单 `include`，只收 MIT/Apache 且真有用的）。目前聚合：`anthropics/skills`（13 个文档/设计/工程技能）+ `NousResearch/hermes-agent optional-skills`（50 个：区块链、金融建模、开发调试、研究、安全）。
+上游来源清单在 `sources.json`（白名单 `include`，只收 MIT/Apache 且真有用的）。目前聚合：`anthropics/skills`（14 个文档/设计/工程技能）+ `NousResearch/hermes-agent optional-skills`（89 个：区块链、金融建模、开发调试、研究、安全、创意）。
 
 ## 能不能直接用 Hermes 的插件
 
