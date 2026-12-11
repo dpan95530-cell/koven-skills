@@ -16,7 +16,7 @@
    ],
    "src_sha": "0993662bd9d39292",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:54:10Z"
   },
   "koven/meta/skill-authoring": {
@@ -32,7 +32,7 @@
    ],
    "src_sha": "a5660497b4c3bbee",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:54:10Z"
   },
   "hermes-official/agents/agent-merge-conflict-arbiter": {
@@ -84,7 +84,7 @@
     "编排",
     "扇出",
     "分代理",
-    "代表团",
+    "委派",
     "确认",
     "迁移",
     "审计",
@@ -771,8 +771,8 @@
   "hermes-official/engineering/subagent-driven-development": {
    "description_zh": "通过 delegate_task 子代理执行计划（两阶段审查）。",
    "tags_zh": [
-    "代表团",
-    "子代理",
+    "委派",
+    "子智能体",
     "执行",
     "工作流",
     "平行线"
@@ -791,8 +791,8 @@
     "资产负债表",
     "现金周转",
     "Excel",
-    "开放式pyxl",
-    "造型"
+    "openpyxl",
+    "建模"
    ],
    "src_sha": "6284e08db9742fae",
    "provider": "google-gtx",
@@ -804,10 +804,10 @@
    "tags_zh": [
     "金融",
     "估值",
-    "比较",
+    "可比公司",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "src_sha": "c97c66ac30e7722c",
@@ -820,25 +820,25 @@
    "tags_zh": [
     "金融",
     "估值",
-    "折算率",
+    "DCF",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "src_sha": "f38903119271f8c3",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:55:00Z"
   },
   "hermes-official/finance/excel-author": {
    "description_zh": "通过 openpyxl 构建无头的可审计财务工作簿。",
    "tags_zh": [
     "Excel",
-    "开放式pyxl",
+    "openpyxl",
     "金融",
     "表格",
-    "造型"
+    "建模"
    ],
    "src_sha": "394a11575c5a0671",
    "provider": "google-gtx",
@@ -850,11 +850,11 @@
    "tags_zh": [
     "金融",
     "估值",
-    "杠杆率",
+    "LBO",
     "私募股权",
     "Excel",
-    "开放式pyxl",
-    "造型"
+    "openpyxl",
+    "建模"
    ],
    "src_sha": "8c12a87cf35b1070",
    "provider": "google-gtx",
@@ -869,8 +869,8 @@
     "合并",
     "增生稀释",
     "Excel",
-    "开放式pyxl",
-    "造型",
+    "openpyxl",
+    "建模",
     "投资银行"
    ],
    "src_sha": "89f44115092e3dcb",
@@ -884,7 +884,7 @@
     "综合市场",
     "预测市场",
     "市场数据",
-    "贸易"
+    "交易"
    ],
    "src_sha": "1d6cb99c077ad636",
    "provider": "google-gtx",
@@ -1135,7 +1135,7 @@
    ],
    "src_sha": "dc64aa12c891733e",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:55:05Z"
   },
   "hermes-official/research/research-paper-writing": {
@@ -1210,7 +1210,7 @@
    "description_zh": "GitHub 供应链取证：恢复、IOC、报告。",
    "tags_zh": [
     "安全",
-    "法证学",
+    "取证",
     "GitHub",
     "供应链"
    ],
@@ -1362,7 +1362,7 @@
     "区块链",
     "加密货币",
     "Web3",
-    "去中心化金融",
+    "DeFi",
     "NFT",
     "ENS",
     "鲸",
@@ -1379,14 +1379,14 @@
     "Hyperliquid",
     "区块链",
     "加密货币",
-    "贸易",
+    "交易",
     "永续",
     "点",
-    "去中心化金融"
+    "DeFi"
    ],
    "src_sha": "831b1199e2ec1089",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:55:11Z"
   },
   "hermes-official/web3/solana": {
@@ -1397,7 +1397,7 @@
     "加密货币",
     "Web3",
     "远程过程调用",
-    "去中心化金融",
+    "DeFi",
     "NFT"
    ],
    "src_sha": "7ca3994313165b34",
@@ -1473,7 +1473,7 @@
    ],
    "src_sha": "f18aef9a65004833",
    "provider": "google-gtx",
-   "reviewed": false,
+   "reviewed": true,
    "updated_at": "2026-12-11T05:55:12Z"
   },
   "anthropic-skills/documents/pptx": {
