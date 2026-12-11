@@ -57,6 +57,9 @@ cd koven-skills && git sparse-checkout set index.json index.slim.json skills
 | `source` | `koven`（自有）或 `vendor:<owner>/<repo>` |
 | `trust_level` | `trusted`（自有）/ `community`（同步来的） |
 | `category` | 领域，封闭集合（`docs/TAXONOMY.md`） |
+| `subcategory` | 领域内细分类（`database`/`deploy`/`trading`/`chain`/`comms`/…），二级筛选用 |
+| `description_zh` | 中文描述（机器翻译 + 词表，`translation.reviewed` 表示人工已抽查） |
+| `tags_zh` | 中文标签 |
 | `path` | 仓库内相对路径，如 `skills/meta/skill-authoring` |
 | `tags` | 检索词，做关键词召回 |
 | `files` | 技能包内全部相对路径（按同一 REF 逐个拉） |

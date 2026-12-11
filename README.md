@@ -47,7 +47,7 @@ curl -sL https://raw.githubusercontent.com/dpan95530-cell/koven-skills/main/inde
 
 `vendors/` 下的目录就是 `<领域>/<技能>/`，所以看目录树就能按领域浏览；来源信息在 `UPSTREAM.json` 和 `source` 里。领域表与映射规则见 [docs/TAXONOMY.md](docs/TAXONOMY.md)。外部插件目录（`catalog_plugins[]`）也走同一套领域，上游的粗分类留在 `upstream_category`。
 
-**领域内还有一层 `subcategory`**（18 个值：`database`/`deploy`/`monitoring`/`devtools`/…），由 name+description+tags 关键词推导，用来解决"engineering 一个大类装下全部工程类内容"的问题——市场可以按 `category=engineering & subcategory=database` 筛。
+**领域内还有一层 `subcategory`**（18 个值：`database`/`deploy`/`monitoring`/`devtools`/…），由 name+description+tags 关键词推导，用来解决"engineering 一个大类装下全部工程类内容"的问题——市场可以按 `category=engineering & subcategory=database` 筛。当前分布：engineering 60.1%（内部最大子类 comms=24，占全体 7%）、creative 7.4%、web 5.9%、agents 4.5%、ml 2.8%、finance 2.5%。
 
 **中文字段**：每个技能和插件都有 `description_zh` + `tags_zh`（机器翻译，术语走词表），CI 校验非空；`i18n/zh.json` 存译文与人工抽查标记，见 [docs/I18N.md](docs/I18N.md)。
 

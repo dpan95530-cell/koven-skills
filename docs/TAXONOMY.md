@@ -68,7 +68,9 @@
 
 `category` 回答"哪个领域"，`kind` 回答"这一领域里是干什么的"，供市场做二级筛选。由 `name + title + description` 关键词匹配（`sync_plugin_catalog.FINE_KINDS`，先匹配先赢，启发式）：
 
-`database`、`deploy`、`monitoring`、`payments`、`design`、`docs`、`comms`、`search`、`browser`、`media`、`analytics`、`security`、`ai-models`、`storage`、`devtools`、`productivity`、`marketing`、`other`。
+`finance-modeling`、`trading`、`chain`、`research`、`testing`、`agents`、`database`、`deploy`、`monitoring`、`payments`、`design`、`docs`、`comms`、`search`、`browser`、`media`、`analytics`、`security`、`ai-models`、`storage`、`devtools`、`productivity`、`marketing`、`other`。
+
+技能和插件都用同一个 `subcategory` 字段（技能的来自 name+description+tags，插件的来自同一套关键词）；关键词按**词边界**匹配，所以 `research` 不会被 `search` 吃掉、`login` 不会命中 `log`。
 
 启发式会有误判（例如名字里带 "test" 的部署工具会落到 `devtools`）。要纠正就在 `FINE_KINDS` 里调关键词，或在 `catalog/plugins.json` 上人工覆盖后重新生成索引——`kind` 不参与任何安装判断，只是筛选项。
 
