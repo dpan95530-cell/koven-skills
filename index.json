@@ -1,14 +1,14 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T15:08:57Z",
- "commit": "0450149e4b793062358dca6b930853033d817003",
+ "generated_at": "2026-12-14T01:09:17Z",
+ "commit": "da47fa2d4e38089479fd7f2f55284f44691e90f9",
  "counts": {
-  "skills": 138,
+  "skills": 142,
   "plugins": 2,
   "connectors": 0,
   "catalog_plugins": 69
  },
- "skill_count": 138,
+ "skill_count": 142,
  "skills": [
   {
    "kind": "skill",
@@ -41,14 +41,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 8025,
-   "bundle_sha256": "5744f5df3b40f3baf4d9072dd5444cc7a38ef759468ce604403457648b46894e",
+   "bundle_sha256": "dfdb907a606b97f029afd01eb301e9082a192c3ca8c9b8aa75cd4b2c1a6b503b",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "9bd85938a9bd7a45d57953aed6aa71b5c036e3d9d07fec9f9a21b5f62d9bddef"
@@ -104,14 +104,14 @@
     "references/cli-docs.md"
    ],
    "bytes": 12008,
-   "bundle_sha256": "52f1ec6edc4e0d5fa779204ef0f863d34a2f8d4654e79fdb5388a1cd0d4b23df",
+   "bundle_sha256": "4522e4cc86c90ac3f7d82b5881e27174f698e619091254fe774508c2f9d2032a",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/antigravity-cli",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "aaa7c43da24d6ae73fdf52f127c7dad09b9f1da649e878629cf8d632571259ca"
@@ -168,14 +168,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 5902,
-   "bundle_sha256": "4db2ae79b90d6afa74e7da5c67e29a6f8b4b1d786ce1b6a61390dbee61483d59",
+   "bundle_sha256": "af9eac75424a69d52c5b31c9a250e3f0b4296f69e826e0fe502ab385d7753b61",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/blackbox",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "f0c94eab4467b54c7fd590c7dde0e7524e2a1e16a2c18ca171d3909fddaa47c7"
@@ -233,14 +233,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 36328,
-   "bundle_sha256": "0800d7fe4e5b66653d370a7463ad4fe8b3c5117e5debc2e4cf96c32cac4fa52d",
+   "bundle_sha256": "922f379b2b5fea5e301df08bdeefc18f109072695241bde2823ac82da1e18a35",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/autonomous-ai-agents/claude-code",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "190b63d06b3bb050985266ee55fdd72460e984dc159478729c9b384d05c6bfb5"
@@ -298,14 +298,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 6215,
-   "bundle_sha256": "37b8e70ba3fb0125b7bc3449e185c826f83bf3220af6b5b5eb4f002f3b0d1505",
+   "bundle_sha256": "88cfd125ef4ed17e7809b27a1e6085449c2a59de78ea0a602dea58e69d03ca4e",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/autonomous-ai-agents/codex",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "2e251f935fbb4ff99e1861566b829497e5159b4e906a68ac93762a11e55d29b0"
@@ -361,14 +361,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 18359,
-   "bundle_sha256": "644294386a0362afd108057dd618115e3a3278c8d7aee16ae54908d298db816b",
+   "bundle_sha256": "756b75a23fa54650686d17173d4d00e2a8e5ec17151b89eb73cf32fd4ccb15d3",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/autonomous-ai-agents/computer-use",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "ea4b74e18970093fcb60b1187c732704c2d0dbff4f0e01e6a37a90da10384889"
@@ -429,14 +429,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 12304,
-   "bundle_sha256": "5498a8fb8b702e4cd14411e039c698fedfcce6888b1f78a7beeeed77eeb46d2d",
+   "bundle_sha256": "da12ae99c9a65c45956e33cd13727c36ca6c7dc83a7086a9652b05da6d8441f5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/dynamic-workflow",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "6f08d1da94e84ab658a379d736d9e472adeb8d2cd36c32e7cca5cabccf7e6bd0"
@@ -495,14 +495,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 14246,
-   "bundle_sha256": "8a3bec4c2499ead4fbb4655e24e7793a0cdca752c6632c759ca2b408076709b5",
+   "bundle_sha256": "13a03b5c6329dac24e08331158a4fa264c64542cff6ff4563f9b0f2723fc2ed1",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/grok",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "67aea5e33c51be549679bf0965797431c63ba268c2384682b69bc0d6b8375336"
@@ -560,14 +560,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 7673,
-   "bundle_sha256": "1254cf66fa6fa3467fce51dca8dddad9cea997ddf6170c06916980505c951193",
+   "bundle_sha256": "9aca69cbf53f3d4ea9c20db63135e3a62ab065b624d2b586b097af072da51ca4",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/opencode",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "5d8f7821a31875803df5f8badcf930c23fb5ebdd739a3364fa65db22af08d8a1"
@@ -621,14 +621,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 8696,
-   "bundle_sha256": "cf0de89ce2d3b5a9ef71a822607fc7e7f03cf76a69f529d3395b4dd3f7787507",
+   "bundle_sha256": "45dedd6784f8b4b539d430d461003c2cdf19178f3702801bdfb7f819015d40ea",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/autonomous-ai-agents/openhands",
     "domain": "agents",
     "upstream_dir": "autonomous-ai-agents",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "449d442179d50f4730f9b73401bc7445c703b1d4658cc27db751af27a0c4bdae"
@@ -680,14 +680,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4958,
-   "bundle_sha256": "e85311c3aa4a46deb17879c0e304f1c89a6636286ceda1ccfe64b37141d87ca0",
+   "bundle_sha256": "ee460fabaee4554df778cf0633ca43b54f0299d20e0c0214d439f530c5ddb01a",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/communication/one-three-one-rule",
     "domain": "communication",
     "upstream_dir": "communication",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "4fdf19138dc8b566ff662963ea081461342e547b4bd56d917e4765ee7aaaa48a"
@@ -749,7 +749,7 @@
     "scripts/preflight.py"
    ],
    "bytes": 44224,
-   "bundle_sha256": "edb0efd57b8ffcfb0bb8e89bcf609bb48216c5e1f074a6d59358080154917213",
+   "bundle_sha256": "7019c277f203ed35c6db372a5e1c70bbd4434012b80f2df8f2e5bc08d0843fd8",
    "homepage": "https://github.com/cclank/lanshu-create-ai-presenter-video",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -757,7 +757,7 @@
     "path": "optional-skills/creative/ai-presenter-video",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "19f09a43a1286b43daabdf0c962759c4bf3ac617499cbec9b3a5e5a76e8e660d"
@@ -868,14 +868,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 2802,
-   "bundle_sha256": "1f14dbb18faec16cffc419ea848367ce5e5ceebd8c76118310257dd6d2527bab",
+   "bundle_sha256": "6b786355991eea4fe96521b3e75a9f4568614b248448810e3b72331f244d7c20",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/archify",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "00f43ab23d63fcfdfa29618553a1bd5727ba8a9e963f29a6fdf71665076f389c"
@@ -938,14 +938,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 10969,
-   "bundle_sha256": "c468f26bfe57c89457da6dab6ba5a9ca9b93081ffa22ebe0b58d080fc4d2894c",
+   "bundle_sha256": "5a086239ae0f82f52d525b2784761505d48350e178703acc2b7d7fc71507a822",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/ascii-art",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "12138955165a627c25e78b400ac6e83dbde1c122b2ebefec43fdb1ddd7ce0b2f"
@@ -973,6 +973,74 @@
    "translation": {
     "provider": "hermes-agent",
     "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "ascii-video",
+   "description": "ASCII video: convert video/audio to colored ASCII MP4/GIF.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "creative/ascii-video",
+   "uid": "hermes-builtin/creative/ascii-video",
+   "trust_level": "community",
+   "category": "creative",
+   "subcategory": "media",
+   "path": "vendors/NousResearch__hermes-agent/creative/ascii-video",
+   "tags": [
+    "ASCII",
+    "Video",
+    "FFmpeg",
+    "Terminal-Art"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "SHL0MS, Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/architecture.md",
+    "references/composition.md",
+    "references/effects.md",
+    "references/inputs.md",
+    "references/optimization.md",
+    "references/scenes.md",
+    "references/shaders.md",
+    "references/troubleshooting.md"
+   ],
+   "bytes": 322680,
+   "bundle_sha256": "6297a1270a8fd0604a7602cfb40f3e88ad2dec742adea17baa511a63913f374b",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "slug": "hermes-builtin",
+    "path": "skills/creative/ascii-video",
+    "domain": "creative",
+    "upstream_dir": "creative",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "518432868975a0e683e5cf8e6ddff73b3cdc00fef8d2aa926c0a4f81dcb02d9d"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "description_zh": "ASCII 视频：将视频/音频转换为彩色 ASCII MP4/GIF。",
+   "tags_zh": [
+    "ASCII",
+    "视频",
+    "FFmpeg",
+    "终端艺术"
+   ],
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -1033,14 +1101,14 @@
     "templates/scroll-flight-engine.js"
    ],
    "bytes": 399093,
-   "bundle_sha256": "06c8c137dfc06c9d37a88903d48124b92c01ee3449ff0a0dce66b15ca69bd6b9",
+   "bundle_sha256": "446e9f4e4e72dc58192e7ac5797ec2becdc4f0973709ad9f4a19acb548ce4831",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/auteur",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "55a2338a4be7187e58391a993231ebf7696ce23c7d78e2413a902a03b81169f5"
@@ -1127,7 +1195,7 @@
     "references/workflow.md"
    ],
    "bytes": 109612,
-   "bundle_sha256": "a33f97f70804cf48953ffa078cef349ed220c321a6dd27fe913a8c6cf5ddb2cf",
+   "bundle_sha256": "3b3dbbb001b23c9b8d84be2b96249359eeb2ac82465e3305accaec80f9d632bb",
    "homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-article-illustrator",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -1135,7 +1203,7 @@
     "path": "optional-skills/creative/baoyu-article-illustrator",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1a33c080ac4b4ae5937061c94c1ed326a2c05a7ccd5ba047515019e8e2d97e09"
@@ -1220,7 +1288,7 @@
     "references/workflow.md"
    ],
    "bytes": 119691,
-   "bundle_sha256": "a478a692c2c99405de2ef8f8d11a55712127739e03bfb8a55f476de9ed11082c",
+   "bundle_sha256": "df7d9607811975009b939428388b73f512ef4ed56bf5aba4e2e5311cbd60055c",
    "homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-comic",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -1228,7 +1296,7 @@
     "path": "optional-skills/creative/baoyu-comic",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "23167634b1ba0fbfaac05c89cf80a523b0088babcd9227e9482cc406c8cea7f8"
@@ -1326,7 +1394,7 @@
     "references/styles/ui-wireframe.md"
    ],
    "bytes": 71555,
-   "bundle_sha256": "ddde3d9fc990b8ea78210bd15edb0fbb37e53554ca1d014a3b0d3aeda6f2f270",
+   "bundle_sha256": "5756589f506e4cd68d0a11351b0e612e824a26d3c2c5150387ea2b2fe6f52e60",
    "homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-infographic",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -1334,7 +1402,7 @@
     "path": "skills/creative/baoyu-infographic",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1c938f6f2cb4eddc3edbb1c5de18c4a977680d4485012ee2bffff9b1a631faa3"
@@ -1388,14 +1456,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 3211,
-   "bundle_sha256": "dc2b75ebcd01716e8deb0db417d22904878f58c0bc46aa594083b541651f45bf",
+   "bundle_sha256": "3ef6ecb3cf4cdd9b52769a780aa31091f5483799cf3a3b61a98c2e8cf1ae7127",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/brag",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "96b15be2725c221c59983921f3a88feed01ef22df5a2a05b125c4f31edb37186"
@@ -1471,14 +1539,14 @@
     "templates/template.html"
    ],
    "bytes": 177714,
-   "bundle_sha256": "e3f781155b717d547a88da039634365821e6b9b04d1323a7aa9f7d944bcd8d05",
+   "bundle_sha256": "53b3eff0fec89f1a0d4244ec56692a1af4c36716a194b3b207e32411c43e3a24",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/concept-diagrams",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "fd6e65c60c446d952d16a4a336f1b4a95ff94caffc490779de89d3585b75b194"
@@ -1561,14 +1629,14 @@
     "references/methods/volume-generation.md"
    ],
    "bytes": 135775,
-   "bundle_sha256": "3d205e281d66ac9c1f30d959bfd5952d5b6fb1e61a3a6102a03288f258df8cd0",
+   "bundle_sha256": "420cfb812ab8856454e45cf0188c1c21efe680657260ca8d1cbb03ca0e8239e7",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/creative-ideation",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "0449e141e8c750202d0cf1495bb1f5d3d343ecd938842379a860cf026c2e06d0"
@@ -1627,14 +1695,14 @@
     "templates/starter.md"
    ],
    "bytes": 11398,
-   "bundle_sha256": "c09e8456b08e269cb281fb24dcc926490a3d5e1ed887d0198d9ceb494e5320fc",
+   "bundle_sha256": "634ff5a07951fb76f5dcc737031c2b0675739ae40037b5845e608dcc3fea7727",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/design-md",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "21ec36330a141e34358cce063b97dacdf404fda80d1cd9ea66509a26f07f44c3"
@@ -1695,7 +1763,7 @@
     "references/troubleshooting.md"
    ],
    "bytes": 9736,
-   "bundle_sha256": "b1e436c233881b1ef8ac035efcb5e0d1fbaa70cd990726220f6a05d4c0de34f7",
+   "bundle_sha256": "d8b9174e3bd88f2384e86e5272896be74fd419e58ef5b53d724a663361bd332a",
    "homepage": "https://github.com/danilo-znamerovszkij/draw-your-font",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -1703,7 +1771,7 @@
     "path": "optional-skills/creative/draw-your-font",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "db744b5eee670724df424d78f436ddbebd2b9ef0737decfeaf2f33fb3ff05410"
@@ -1764,14 +1832,14 @@
     "scripts/upload.py"
    ],
    "bytes": 29755,
-   "bundle_sha256": "46c50d85943cfbb852ead031981a67e3361c5f48fc0ecfff4cc2ac690d316373",
+   "bundle_sha256": "ad92cebe14a384860ac8912ab4927c80467d6e6f0af847ee269bcfe1823b3821",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/excalidraw",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "7ad32885ce83a444be113a44d40471df4e3c70bbe8fc6c0acce5737e778dbc45"
@@ -1829,7 +1897,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 35874,
-   "bundle_sha256": "249719dd6a64e8fc4cbf2a129ad6be643eee96845690f248fcb2279f12b8aec5",
+   "bundle_sha256": "136d469c470e237ee2ebe1e81bd41ff1da8283cb8969f0ed2950e7946683ca67",
    "homepage": "https://github.com/blader/humanizer",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -1837,7 +1905,7 @@
     "path": "skills/creative/humanizer",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "41717a77e2bab4a9006ec91bc01511be221ffe11843f20ac4d2d8e711df3f49e"
@@ -1901,14 +1969,14 @@
     "scripts/setup.sh"
    ],
    "bytes": 69668,
-   "bundle_sha256": "24a326e01e5b43ee1b0c9cff3a603ac4be1143db8a0f09563df3c1081963ff8f",
+   "bundle_sha256": "b71b2a64e584fe508d3e58d00323d98097915cf5d006014943675b76248684aa",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/hyperframes",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1bdcc6feb82d436d2f31907936d1dba70d119f36296df9c53b5e2c52685bb8f9"
@@ -1966,14 +2034,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 1905,
-   "bundle_sha256": "1c51505930cd89aa5dc37d83e2e5b65427825f53da83cba7492d79f496250c18",
+   "bundle_sha256": "320b9454a5ceb2614dbdb91dfff11975192349c6e5c8bb7d6b81e9c8bb727757",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/impeccable",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "fa0357d0a7b3d5155abc6530a8bb409232b95d4a38910deb860df062f1af19b6"
@@ -2030,14 +2098,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 20602,
-   "bundle_sha256": "76540cdbaf679053d913ce5440075bd9b5fdc2e4e9441ead7e32f0a291a6ebd5",
+   "bundle_sha256": "f6192929d8ce5a16d7c5ba7faf938b0618f178813c2dec7aa8d0ea71c64b18c8",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/ip-as-logo",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "bace4fa1cc0c6926e9540bd5f8428f2a7f0dd2fbe145516d72c18b6c144bfd29"
@@ -2103,14 +2171,14 @@
     "scripts/monitor.py"
    ],
    "bytes": 110369,
-   "bundle_sha256": "819171927921abf6f087702114a8cec8546e528531411cd0f7a1dd23cd930719",
+   "bundle_sha256": "fcf39b35709633bb5982e959e40edfe1d3763e467d354c2f1ad69a0fe519449f",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/kanban-video-orchestrator",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "abfb5a444ee1c7cd092f182a003fa5c068245d8cf30b8e1e24b6726245e3bd95"
@@ -2181,14 +2249,14 @@
     "scripts/setup.sh"
    ],
    "bytes": 100900,
-   "bundle_sha256": "97176d3f953c3400c2b9ffbf398cda4a3f6703d5ff59e24328e8a684067fed12",
+   "bundle_sha256": "9aac1fe2385f642f1bb3bc48e264af861090cd98894f19e265da9663891497ce",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/manim-video",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "09560ee49adcd36e1aff5c276e12bf987b86189daa3d14c5f15ebecd1ae547da"
@@ -2244,14 +2312,14 @@
     "scripts/templates.json"
    ],
    "bytes": 27898,
-   "bundle_sha256": "b646f72edeaaf4341a17b965f61840becd7fdfa5259465e5a95fe27df533d686",
+   "bundle_sha256": "967ee25f974a60d10efb83ed3ac1998ee2a4c0e15e19cc2e97832e5594476b9e",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/meme-generation",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "20cc30bb5c06b3122cc3bfc82bf081886e9cf72a74176f7a313d024698046890"
@@ -2316,14 +2384,14 @@
     "references/visual-language.md"
    ],
    "bytes": 51978,
-   "bundle_sha256": "f76f658a25489b0f631d8c15390a96a446eae5e3fe3d9243ff2bc22126eda8be",
+   "bundle_sha256": "6fbd8588dfeae21815513c534b4972f4747d42d124fb92a519b879f19b9cd1bb",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/mono-color",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "97589c502af76e45755dc1562d9f7d9c97e1f2b7c62502f0f1ae0df40edc269e"
@@ -2399,14 +2467,14 @@
     "templates/viewer.html"
    ],
    "bytes": 171347,
-   "bundle_sha256": "f8bb6b01a3541942d23fb28e9353dc463f59728236f390899185b5b48f753035",
+   "bundle_sha256": "93181c96c82fa362c2b02aedbb53c71706ea244f4bc9c7e1b78cd57fd37b70dc",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/p5js",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "054646582523cae8491c35c674e6db6aaaaea334c16dfc72928d51ccdb599209"
@@ -2474,14 +2542,14 @@
     "scripts/pixel_art_video.py"
    ],
    "bytes": 37356,
-   "bundle_sha256": "a62e10275797383710de1b890be3cc0bfda6473569fbe5f50f910847a852dab7",
+   "bundle_sha256": "9b6b7842de5b7eeb07fa42719847e89e019e052ab70b50cd444e8f67dcde6b72",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/pixel-art",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "12ad997c0c8738f1399c72b1800ada63dfed94825ac8ec54e673a3aea1736ce2"
@@ -2545,14 +2613,14 @@
     "templates/hello-orb-flow.html"
    ],
    "bytes": 80759,
-   "bundle_sha256": "333d650b713227c2adf00af68ec1b0603972f8658e1c5883a6fc846591f5fc1c",
+   "bundle_sha256": "fb378818c7a81aa8da987baf611a4c97625e5de47fecb3bd4b0099d5444c27a0",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/pretext",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "9cbb7f78e45b5a3d048d16d382ce18ebfe839057b4840f9f7ba0854780c4df14"
@@ -2613,7 +2681,7 @@
     "references/use-cases.md"
    ],
    "bytes": 27926,
-   "bundle_sha256": "27df65c3a4f4a6a9e01960504c7dc39fb39412c28109fa5daf03d9479777006a",
+   "bundle_sha256": "97120e91452d0d5f2f83f7b2a5c1b1cfc2a288bb8433ebffc59bd3d8e8f85669",
    "homepage": "https://github.com/AminBlg/SimpleEnglish",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -2621,7 +2689,7 @@
     "path": "optional-skills/creative/simple-english",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c3557b3476d26fd810f620cce592185a10500df56af0a36a3652fed0eb619b69"
@@ -2682,14 +2750,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 10284,
-   "bundle_sha256": "08290c3e5081eb0398f586e2772b9409d0bfcfe4423ccf5d63c360ac34223eb6",
+   "bundle_sha256": "c59c0f02f0a768abd1ea099e6d6b2a803281b0ebf19eb0f923c9c67ccb7c1719",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/sketch",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c1e4058319901502df46369331e2d84e649af0fd12b3c9f36eee4d7d7058b00c"
@@ -2747,14 +2815,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4345,
-   "bundle_sha256": "7201ed225e276bc1120cb48b992316512ae2da3095294c1a72cbd5bcea83e822",
+   "bundle_sha256": "10d776f591460735d61aec32cd943f1919ed1e9e980a6f2df6f0a8f21c65aac1",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/social-media-content-calendar",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "37258d2ba1736e8d7ef1e4eaab2fbf3c93b241c9850a3e2327740f4e6cc5bd87"
@@ -2808,14 +2876,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 11323,
-   "bundle_sha256": "671b01bd932e6a408a60ec0c8fa236f205ee4e533b4325d0d24365d8e725876b",
+   "bundle_sha256": "d49d4b4dc807866cb4fc5fdf4a62b860eb04c7be3c6837cbbecc62a667f434f5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/songwriting-and-ai-music",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "7e05a70fd85151d3db848e2c319817337e919334558a1f37c9bad08a1902e11d"
@@ -2874,14 +2942,14 @@
     "references/process-and-lessons.md"
    ],
    "bytes": 70309,
-   "bundle_sha256": "11245cc01f97641b8146c569d0be70562e6adff1f86ebdbee0f00e50ec715c31",
+   "bundle_sha256": "eaf2c4543d6868ae7b29aecfef1297279a881d6e9d435bc7aaab3f5e9d4c3a90",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/system-atlas",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "9436364ad5eddd6bf66f515a97a0f1b23ba614e0e420c0f19427fffa57d65281"
@@ -2937,14 +3005,14 @@
     "scripts/validate_shapes.mjs"
    ],
    "bytes": 24938,
-   "bundle_sha256": "4613195c750612119b3bc706ff7aeb5ec8de512d980ab9be68e5fc16d60a473d",
+   "bundle_sha256": "b455c08104ae4cdd7e8af820f7117dfee00773b5da16f08601405dd4a013b7da",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/creative/tldraw-offline",
     "domain": "creative",
     "upstream_dir": "creative",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "b0d084d7edb82fbe495d05044336ab6f019f37c5ad6bb7e99774344253b1917a"
@@ -2999,14 +3067,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 6369,
-   "bundle_sha256": "822d1cd9fb3745f1f476876219f7423d57a08083e676b563c89e7397f5a3ddb8",
+   "bundle_sha256": "6a496cc2fd8584e0ca7712e0b411c8be266f92ea853c5e3387cec1a5b4414119",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/data-science/jupyter-notebook",
     "domain": "data",
     "upstream_dir": "data-science",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "931ceb35e54b639be746608f38b3426141508e9d9b4c4b694cc3c13ffa05cf84"
@@ -3064,14 +3132,14 @@
     "templates/template.html"
    ],
    "bytes": 18667,
-   "bundle_sha256": "ef80312bd63600198b6d542200b571302439301509b33f182541420dda5cf7b9",
+   "bundle_sha256": "bf4133e5c4b989a961e25f5139d16bea0309eb82d3ff44c1ae31c00221e7f69a",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/architecture-diagram",
     "domain": "design",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "0223a71e4cf8e3577cf094955828a91672720befda44cb054f79804dde9e136d"
@@ -3309,14 +3377,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 25551,
-   "bundle_sha256": "b3806619220b3a5824d2299530643adda7825a3268d3e07120f4c7f471a88045",
+   "bundle_sha256": "9a82ae3768f882427027b116d4c55ee4a01615645016d86047e221a3849c95f0",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/claude-design",
     "domain": "design",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "610c1b2a430af17f69d60aa6166a5f7845bbbc8d87b438b242a1b3170e99d32f"
@@ -3479,14 +3547,14 @@
     "templates/zapier.md"
    ],
    "bytes": 876088,
-   "bundle_sha256": "4f49013f2abb2dd3430efee1e0bfb9f79160db821beb15dda4b6efaf1cb82670",
+   "bundle_sha256": "86b5a091a51ee6067f569d3855c044fed264b039e17054449e9762c45b143cd8",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/creative/popular-web-designs",
     "domain": "design",
     "upstream_dir": "creative",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c44087a200d153c5e01f0f9ef240919aca018c1da04169690584b463c2d80b84"
@@ -3605,14 +3673,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 10783,
-   "bundle_sha256": "3cfd001d72d1f49e6b4ee4f5cf0bf235f21460627273a5ab7ab3a2ea27fadf1c",
+   "bundle_sha256": "bd6ecf7a57e6d71e83ca93de107bc7c60477614dcf7f5dc549ea56d05ef25e2c",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/devops/docker-management",
     "domain": "devops",
     "upstream_dir": "devops",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "214e455cd4fc7b92751c4aefbdbfa628296af4b3b9ca7aa719aafd88605a6215"
@@ -3673,14 +3741,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 14470,
-   "bundle_sha256": "47b2d707da7a3a9df743a526a9c579a76cbc004a12eb4742473461c5afbf43d1",
+   "bundle_sha256": "fc58695c0313464a3a5dbf1e4713614dd978dbb10d34b5cf26bbdc06b1660fb6",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/devops/pinggy-tunnel",
     "domain": "devops",
     "upstream_dir": "devops",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "dad36283689debc24921aadbaa01f6c9202837da1e5e65606cb304dc81e75e48"
@@ -3738,14 +3806,14 @@
     "templates/template.sh"
    ],
    "bytes": 13911,
-   "bundle_sha256": "4a4929d47d0949f0d314f11ba2ce621b5a5f410d896cc879f96746ef879430f9",
+   "bundle_sha256": "f7646ac422df4c57a3e238372b63e96e2b25d9243ab6a77c7ecd0b81e600aae0",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/devops/setup-wizard-generator",
     "domain": "devops",
     "upstream_dir": "devops",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "86e3b4642dafa7f4867814b4db48b4782366247c89dc95376724d6811ea835da"
@@ -3807,14 +3875,14 @@
     "scripts/watch_rss.py"
    ],
    "bytes": 25481,
-   "bundle_sha256": "f99b65b4572889224ac757c9a221379bb81d6d9c447cd011f192d4eb9c04511d",
+   "bundle_sha256": "c577f0861db11b458b7b4fcb802fbef224739b811d4bb925cb32a5a980b8e631",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/devops/watchers",
     "domain": "devops",
     "upstream_dir": "devops",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "e62f4fdead86b1e2b5ccdb2ff199b41f066d446ed0e3b9eb0003514b0dad5dd4"
@@ -4290,7 +4358,7 @@
     "references/websockets.md"
    ],
    "bytes": 9965,
-   "bundle_sha256": "d2d98648fbeb6d0a2a83dfdb00860f06d46c25266d93ef246d45f70120195f2b",
+   "bundle_sha256": "bd0a9c24ad6f2d35d7ecc1e386f450d8cfa589d4de6b03ffca291dee3f48a920",
    "homepage": "https://agentmail.to",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -4298,7 +4366,7 @@
     "path": "optional-skills/email/agentmail",
     "domain": "email",
     "upstream_dir": "email",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "cf97de3f3453da696d5ace07780813db1729f39fcfe0042d34ad155559fb7f23"
@@ -4352,18 +4420,18 @@
     "SKILL.md",
     "UPSTREAM.json"
    ],
-   "bytes": 5792,
-   "bundle_sha256": "27afa0e4bc87309f4cd75729f94fc065d69763334cc99fbb4d487e54a4cfd324",
+   "bytes": 5851,
+   "bundle_sha256": "aa57e23ee4f8f4b78882ef9d29398a669d080d3c0e748a4a8be88f033526f019",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/email/email-inbox-triage",
     "domain": "email",
     "upstream_dir": "email",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
-    "origin_sha256": "b74713334e867b88b3ca06bb0c85a1557a1d9235c5746ed6983ec7619039ea99"
+    "origin_sha256": "5781370d8de076e36ad76ee9acde4fca3444c5ad1beca10d3846e2a23b54ed1f"
    },
    "security": {
     "verdict": "clean",
@@ -4416,7 +4484,7 @@
     "references/message-composition.md"
    ],
    "bytes": 17312,
-   "bundle_sha256": "0fc03e241f81cd8509787025edab70f0afc83a5977ff164e1111d37a19ffce42",
+   "bundle_sha256": "b5fd5d3a172aba0327cb8554507cedda29eb4f5078ef2b7e70e871183ac591f4",
    "homepage": "https://github.com/pimalaya/himalaya",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -4424,7 +4492,7 @@
     "path": "skills/email/himalaya",
     "domain": "email",
     "upstream_dir": "email",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "ed8829e9b7a90ac4f3e14c834d61cf5d0181936e32441b406ee93864b74242e7"
@@ -4495,14 +4563,14 @@
     "tests/smoke.sh"
    ],
    "bytes": 124005,
-   "bundle_sha256": "20cfb5d7f7c15eceb3af6fcdc41906f8a9b54fe6a47ed1fb93926c4a71608b1a",
+   "bundle_sha256": "0b55e46ea81bd730fc7819d96abd1ba32b2edcd3ed8c9f8a001c085daa2c814b",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/ast-grep",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "3038e04957a8ae737edfbc730bb62a8443e20a181b655373502ec21a223906aa"
@@ -4733,14 +4801,14 @@
     "templates/module.md"
    ],
    "bytes": 17015,
-   "bundle_sha256": "b0c8c7fc4a3073cb252fa9d0778521a97b17e4fafd965d448be237d4bbe49d1f",
+   "bundle_sha256": "ee80a495cd5f5c7626286fdb443ae42918995c4209c0bf0f6e821690eca1c3a8",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/code-wiki",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "6550c84c6bbb55ad6fd7dc2fe4eae79f5681e8641e7ca163276bae93f40dbb9f"
@@ -4796,14 +4864,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 3994,
-   "bundle_sha256": "fba448ec77c236ab14e59600f53493767b36ffa0a5bcbe0bced243cbe9f7d81f",
+   "bundle_sha256": "5004d9b63df4b0f9236a7dadaac1b93789541142c1420668de4f1045d91350bf",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/codebase-inspection",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "88082dc7e2b0f54e092be7b64253c4c521581af0d056cd1f7c4a18015d63e180"
@@ -4860,14 +4928,14 @@
     "templates/dogfood-report-template.md"
    ],
    "bytes": 14232,
-   "bundle_sha256": "74d8f03139eb585d623f6b8b3e6626e478a62c11abb7cefbf66f41856441d1f6",
+   "bundle_sha256": "8578e0800b1e4cd54894f0605c70fbdab17cf5717269f95f8cf5d23387d5e914",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/dogfood",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "8ad3cdceed13a04debfff6ecad8802e5fffe666a05ae01858a0300dbfd90ecf3"
@@ -4928,7 +4996,7 @@
     "templates/file_processor.py"
    ],
    "bytes": 18371,
-   "bundle_sha256": "1b8d369c8c3aca6f0a79a153b742dcbb72b7239e55e4b47debd25820ff641981",
+   "bundle_sha256": "ba9f59be161213b47ade8547f5b72d65296d1a5e773e0a65cce170040c76c966",
    "homepage": "https://gofastmcp.com",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -4936,7 +5004,7 @@
     "path": "optional-skills/mcp/fastmcp",
     "domain": "engineering",
     "upstream_dir": "mcp",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c37e1533f028fd99195f13389bb2012be6aa8778329b8982968dfd36981d7411"
@@ -5012,14 +5080,14 @@
     "templates/pr-body-feature.md"
    ],
    "bytes": 88020,
-   "bundle_sha256": "1a6b49572277360851501a26f0c6cce30b0476535219240f70081dcb9c02aaad",
+   "bundle_sha256": "9e851dcf6a0b6c180b63e247cf896d56d73627ce731b5bd28bc44087465de2a5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/github",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "264080c724d3c63001e73e1d12827755cbd7047a74b9f012c6fe809dbecd39dc"
@@ -5083,14 +5151,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 5070,
-   "bundle_sha256": "e9aee21faa7c02b1e0d29785861b6bca85932c2bf61389a2ee58c2152ac9eb4c",
+   "bundle_sha256": "60bcea1b1fd8b72d29f43b18fcb92edd1568517eadd1cd94a9961aabd28c8c20",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/grill-me",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "db8fc3d395c5cae8743ac30c6df0d4b3178ef4f8be7bf669636008b7aa822c36"
@@ -5204,7 +5272,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 3427,
-   "bundle_sha256": "768b7571e562ca98c079dd213a0af3302b85028fe81238472e615ace6064228c",
+   "bundle_sha256": "2b7b13d678c7744327f9a2980683013e2369e08c2c1a993b8b6ad171867263ef",
    "homepage": "https://mcporter.dev",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -5212,7 +5280,7 @@
     "path": "optional-skills/mcp/mcporter",
     "domain": "engineering",
     "upstream_dir": "mcp",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "91dccd87f0ab67fc9e92b6c9b08b2f892e7c7257c59e70a215ecc67b66bdb5bf"
@@ -5269,14 +5337,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 11460,
-   "bundle_sha256": "c793328d57b973f082471abdfb5959ee43214297559dc413223219c7eaa5b99c",
+   "bundle_sha256": "3a51d51a255a084e1fa510bd3664a9cd3aa096ac1e22f6cf4623acd36cafffa5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/node-inspect-debugger",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "402d21fb3a5afc34c58a7aa46ddadc9ae12260f32f1773143b4e12cced59c886"
@@ -5335,14 +5403,14 @@
     "references/graph-document.md"
    ],
    "bytes": 46213,
-   "bundle_sha256": "3e90d4dae5ffda17f07a7fc1e4bb6cba06383b92695e101063a5fbf975609d44",
+   "bundle_sha256": "7fed896a3ff37a31609f87ae8a5dde1e26fd8f4824c8dbb99ebdcf131b071545",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/pr-lens",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "17bd6e936ab01ab186320db44d2af00f12065047e4637bc57926a0abcbf58333"
@@ -5396,14 +5464,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 15381,
-   "bundle_sha256": "abef03812d9717768510ede9863cafe88aa0cf49a75bfba443b07d4aeebff39d",
+   "bundle_sha256": "fffcaa8e32ba32c4ad82f44924913f9b1887d663ccd0c138005de90ceb96b4b6",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/python-debugpy",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "fb4be0236360069756c13ab61ccfeeca5a245035433206f1e37847f96fa19e47"
@@ -5462,14 +5530,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9166,
-   "bundle_sha256": "18041d491fa2f3136ebb7457d8b0c3cd9a8d59c67031b8f3a0181eb70fa62bca",
+   "bundle_sha256": "6cb3ed0c76395b8c034fd97f19e76927a1fa78e50b23cebbcebcd956697a28e9",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/requesting-code-review",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "f2e37aedc0ece6841b67b2825e9e26bf6426615e6c5fef66afcd55a9d9db7035"
@@ -5527,14 +5595,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 16027,
-   "bundle_sha256": "75dfb5b1497c9a2c3d870b41214f875f10ad02f9efd28632ea30ad7d335bcebf",
+   "bundle_sha256": "6b536e47302efca8cb9f85c3d390c6dadcf980a20af44bc30f1ecebcc74d6b41",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/rest-graphql-debug",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "b06186e35b4a7ded8ed5cb2e993fcd136f44f53aa9d3e0133f83c47db746a28c"
@@ -5590,14 +5658,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9419,
-   "bundle_sha256": "87e61e3d2e37bf32de6768c9c4a22730438ae5e418fda19be72962c351f7e6d7",
+   "bundle_sha256": "773fe240059c9ff21d6b244cc8dc4f1f4b4da93990b0ee5a192f34eb10bcf9cb",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/devops/sdlc-review",
     "domain": "engineering",
     "upstream_dir": "devops",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "3b22146bd994b34d878500f0470900a7383da5aa5c925783ed2dc27335fa463d"
@@ -5652,14 +5720,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 15070,
-   "bundle_sha256": "c8fee2cc48dd40ba42dde80e093ebb762bb7164e593cca4653550fd59c4444d3",
+   "bundle_sha256": "a153a8137b763f5b57a15f77176252d5e272ad96a3b814bf50d735b75fcdf8ca",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/simplify-code",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "592db2fcfcdf4301445ae236aa48de686ce22d8b9f8c1876abc2c7d7fd233ab1"
@@ -5720,14 +5788,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9091,
-   "bundle_sha256": "c369f64b564536e7e0deb4bcfc6fa8b6c3ab90015fe62c4f44b33fbc3d8b7291",
+   "bundle_sha256": "1b2bde06e34179ac990d3d6dd4900465f0eb53a7ce2fd53075ab081ff7a78d15",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/spike",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "31f036407efe99feddc6d920af02091ed970b4fe3883e4bedb7a2587c2e261a4"
@@ -5788,14 +5856,14 @@
     "references/gates-taxonomy.md"
    ],
    "bytes": 19976,
-   "bundle_sha256": "a6fe56aa60973fd3f1b59853e9abc2d85ee2606420479f3d6e7771cd97a60392",
+   "bundle_sha256": "1763b004f795c2fef020481446e3e8a574b889bf8b03c27ba7085cded37adb1c",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/software-development/subagent-driven-development",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "a1a659b46ce70eebec02e92cb3387c6cd24837ed28f11f0a412a4ecde37ea4dc"
@@ -5849,14 +5917,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 14442,
-   "bundle_sha256": "a52b6481756d9cf05dd1c9e9f2c6e581c4608d1dc4f079bf3b65292863d63ebc",
+   "bundle_sha256": "7c62d23dc4266e5833528d690c72fe69643a4ed38352549c1253d3cb87f7dfb1",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/systematic-debugging",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "a366fa029e68b16ba557cff1cb1e48f2147c5451384d7ac65af8fd3576c83b9d"
@@ -5910,14 +5978,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 10686,
-   "bundle_sha256": "23af205d09b1434bbbb44bd82e833ca54184f3cb460a31094c2c356306cb2c78",
+   "bundle_sha256": "670944205085b0d140a78d6937b6600a092a7b3e1db25b9637465390af75433c",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/software-development/test-driven-development",
     "domain": "engineering",
     "upstream_dir": "software-development",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c48d5d146d65010d729d90f12365541fc4bd25c6441e3319d466dfa2fccdd781"
@@ -5977,14 +6045,14 @@
     "references/sec-filings.md"
    ],
    "bytes": 38697,
-   "bundle_sha256": "87e324a1aed22ebcc4289f0717e9cfa0d6ebd9b9af655aba15f198d4ca503a74",
+   "bundle_sha256": "e9aef50ca00c1be6535e8a5ca7c398005c1aa2f67cc296f2e32a230ef2204d2c",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/3-statement-model",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "30ac48bce0dac99719eef8f6b5066ce89b0be6e842f229f95d9b865460f905a9"
@@ -6043,14 +6111,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 31283,
-   "bundle_sha256": "72475a0ef44ade26a3e1f0b4c543b8a0922ce3ed0bf8a581593ee727d0cd790a",
+   "bundle_sha256": "bc95bbb1b5f8acab6bb7cb9cc95a2055d071dabe8dfb376d167af969b9fe6b59",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/comps-analysis",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "2c5d94e6282682b1ee8dc8d6ec0214305098c901219e138d9f42f2e1b585cf42"
@@ -6111,14 +6179,14 @@
     "scripts/validate_dcf.py"
    ],
    "bytes": 62786,
-   "bundle_sha256": "922c39b7e4817d3e020840a842506c06171302eaeeaae2aca5c77ea807caa5a1",
+   "bundle_sha256": "fe4a884eb739c9df2a80c4c4cdc8146d44162505b85788c5cf3ae24db41577c5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/dcf-model",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "2a90d301110c9caaf0bcc8e0bf6d93d9b5599f9f047ac6df29606f7ace0ea851"
@@ -6175,14 +6243,14 @@
     "scripts/recalc.py"
    ],
    "bytes": 14162,
-   "bundle_sha256": "8c75ae7a45bd5c9d922e2d231baf7a933a35034c864c6ac4b31cda0ade1b4aaf",
+   "bundle_sha256": "db9d92913c592da6c0a775823abbb54d34d23d127f642a464fef261a35bcf0f7",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/excel-author",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "4d54662907a664aad211ac6d57a0adce1cdba918591e5e635f8ed5c319ec8a59"
@@ -6238,14 +6306,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 17252,
-   "bundle_sha256": "f47ef5145c17c7d27126950896f8c8d64150be602a3f30933c39212b255bd2c2",
+   "bundle_sha256": "86e1d27a50a6ed4b4edd66e643e1bf854b4fd67172e07595ccb1c43c0a3e9bd5",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/lbo-model",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "e8e7f5840fc85d8d75dc3d0fb3cc1032e3e3938ce46455f9a8b0c525840f613d"
@@ -6304,14 +6372,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 5648,
-   "bundle_sha256": "b840fe20c0d181325d7ed1ef98521c7b9e884cc145a32fcb421b9093ea0685ef",
+   "bundle_sha256": "d327640c534d20137689da977128c0d07fc55e84f6d9a89d6edd1a1326f21811",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/merger-model",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "4a915810e9861cd33e08847d368269f65b0f06954e013fdcbe676b25e7e594dd"
@@ -6369,14 +6437,14 @@
     "scripts/polymarket.py"
    ],
    "bytes": 18094,
-   "bundle_sha256": "a90f10dc194968b3a0f193c4c2dc7a8e1bb7ccde0ea8b3243f29cbd311eb25e2",
+   "bundle_sha256": "112db0fbbe90eee0839980ba629fafe59cd99762f064c1008e8054d3e46be38b",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/polymarket",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "d8d3fbeb969ac3b664389bb5ca95b8df1b8323b57678332ca273069e5550d2c2"
@@ -6429,14 +6497,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9009,
-   "bundle_sha256": "6184f8a89ddecb8e859940541c7431af5c61103c7c78e07f4292db5be952e406",
+   "bundle_sha256": "6553ecf4c528ddc0e2a3999b7a0fd474f310070fd3e1b21ea4348a236008ee89",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/pptx-author",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "b3e410e3ff3937aeb8b24e7a2f255beea6bf88158b7b57d8180ee271e0b173c4"
@@ -6491,14 +6559,14 @@
     "scripts/stocks_client.py"
    ],
    "bytes": 27943,
-   "bundle_sha256": "baf247b41da10edb5cca8fd65279a284dc12ba380ba0f4def8291efffbce4fc9",
+   "bundle_sha256": "38d026314702996a2b4a93b5882e4675fa890e5d93b41fb840157cb021702008",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/finance/stocks",
     "domain": "finance",
     "upstream_dir": "finance",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "05d5c57bdec999df8a71420f8c3c2c7361cb5c775952f1bda5586592aced388f"
@@ -6557,14 +6625,14 @@
     "scripts/nutrition_search.py"
    ],
    "bytes": 22479,
-   "bundle_sha256": "1d8df76e0053bbb5c61952ed04b4474c275c6badab90e599f1c98ce717fdf433",
+   "bundle_sha256": "50d4585ea2f4bfbeb88bf49534aed1fd0da6a9f17fdfe36b23fec2b6987b0614",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/health/fitness-nutrition",
     "domain": "health",
     "upstream_dir": "health",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "8756991b94dc459419e362682fe0c8953594fa3978a8345d4926261e8b1d199f"
@@ -6618,14 +6686,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 3067,
-   "bundle_sha256": "4a7d9558d72f508f4ea0bacaeae1f3fc426db7fb60782aab977a32403cf63bd5",
+   "bundle_sha256": "7d0f3768f81af1480e797fe7ce69e819293660631fe6ad069061642b0d1ebff6",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/media/gif-search",
     "domain": "media",
     "upstream_dir": "media",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "65df35aa79367955a0df5e1b876d102a1388a4781c7c6862a64532ce1c041c3d"
@@ -6679,7 +6747,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 2680,
-   "bundle_sha256": "a203a204011463a8b9ee9df40831499b2e8ece927379b653412b21bc39262d49",
+   "bundle_sha256": "ddffb00da66ce9f1a7a7385e3325e7e2ca330e23f115ed4605c710ee6fc7e348",
    "homepage": "https://github.com/steipete/songsee",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -6687,7 +6755,7 @@
     "path": "optional-skills/media/songsee",
     "domain": "media",
     "upstream_dir": "media",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "f36dca75f1faab9ff6d681552c10690c243a4e5ab015e94c6f6459b355785132"
@@ -6742,14 +6810,14 @@
     "scripts/fetch_transcript.py"
    ],
    "bytes": 10071,
-   "bundle_sha256": "2c21b96518bdac09fd462872965242de1b79b49dfcf95d45f71e468b9d127414",
+   "bundle_sha256": "f95c53f1124fc49ba9792dd14d857601b96decd340ebac139b4bd2e98eac3445",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/media/youtube-content",
     "domain": "media",
     "upstream_dir": "media",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1e356df60c5d6b4c3fd96c839536c0a46febd587133dd722d77e62caffba2578"
@@ -6978,14 +7046,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 7184,
-   "bundle_sha256": "7cdc9ba6746a18f4a9dfca2a5078b7a4f23b4c5a1fa7aaf7a3023429caab7867",
+   "bundle_sha256": "f20ed26d58006a8338a0c5d5133812029636e70fde1b3d37eead174c07a82874",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/payments/stripe-link-cli",
     "domain": "payments",
     "upstream_dir": "payments",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "64352662536b52a2193d53f3d0e2e4730b57e2f134597bf92104af8e2a600e07"
@@ -7040,14 +7108,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4871,
-   "bundle_sha256": "50e2cf7f45730f46d4aa73d8ef8d0934e0037459e980669a8f3734853184dff1",
+   "bundle_sha256": "c57fe1132d84addc997c41dd0f4f2698db0ce051e9e3599479a9712faa83045d",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/payments/stripe-projects",
     "domain": "payments",
     "upstream_dir": "payments",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "cca38c0d111e54567e6a1afa55e6cdaa7f0de68922139b650fb1d1b6484458d8"
@@ -7102,14 +7170,14 @@
     "scripts/canvas_api.py"
    ],
    "bytes": 8816,
-   "bundle_sha256": "6e512fcb5456b1a986c999995e754df4a4cdd2fabb3a95f436f8c9bb30545299",
+   "bundle_sha256": "941b1bbe7cc6af2b2e35daea32c85ee5f957d8327e12ff346e08f578a1a10326",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/productivity/canvas",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "da0e7534aea134736bec7ed97e78df4614047bc6020aa9d3f3926cdb0e9c13a1"
@@ -7164,14 +7232,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4551,
-   "bundle_sha256": "cc6767f06f37699c1e44e69b451b222d81624f329a0ce20721bf5765bdebbe38",
+   "bundle_sha256": "33078c842121f09b41d82f11bc318bbab82885e1072a3aed8d7800d49ba059d6",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/productivity/decision-questionnaire",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "4891a0c9355d3b7a01d7a7ac5d98c306e0c96fc2601b35a84564c427fc9610b1"
@@ -7226,14 +7294,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4285,
-   "bundle_sha256": "626947cc332e518de667fa3b066f432115956fbc9cb4ac319a74541393540681",
+   "bundle_sha256": "8f883a47b7ee70df763bb98de65dfc4fd38a8f273b7714f2c3cff26faeeace60",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/document-to-action-items",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1910bdc4f4b906b92544a5c057b9876ed505efeec525b7738d55a6df9588703e"
@@ -7294,7 +7362,7 @@
     "scripts/publish.sh"
    ],
    "bytes": 38524,
-   "bundle_sha256": "6a4691713cb4404c25bb4f7e38485031703200dca5dc0e524376629fd4c195ae",
+   "bundle_sha256": "e46556d81e139cbf830ae03c60fc982024725d424eba0dfcec639332530630df",
    "homepage": "https://here.now",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -7302,7 +7370,7 @@
     "path": "optional-skills/productivity/here-now",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "cdd092792cf0c6bb5c285ea3a62108d6884326e2eea43357dddb43d0b7295a8f"
@@ -7361,14 +7429,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 8700,
-   "bundle_sha256": "f2ef3be4b46916ebb5d30259d2913f3feaad117d7c4575dac1aad9e3e505798e",
+   "bundle_sha256": "19f3434285e2233d0263234d78bfee478be3ff035a2d9040b35f70a88ac7c1fc",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/productivity/live-dashboard",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "a472323d1fb56bba37f72f294db23323181bf110761dbd9b48f0b9326a9e7924"
@@ -7430,14 +7498,14 @@
     "scripts/maps_client.py"
    ],
    "bytes": 53735,
-   "bundle_sha256": "c40e7fb2953061da959aeac83ad45c87b4f7fb598459b3f7fa0d3e4ce8dc4628",
+   "bundle_sha256": "7a9c0a13d51e4955e8919f25cc14c12db45d06d2d703f1a4347963c23edbc754",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/maps",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "fb650d313b16c5a3f56020db44850af469f58d1d788fcb4f6ec901ae172beb4b"
@@ -7496,18 +7564,18 @@
     "SKILL.md",
     "UPSTREAM.json"
    ],
-   "bytes": 4166,
-   "bundle_sha256": "84f4473af7c6f37427fc6025780b198b331e037e0ea5e43cf726284946d13df6",
+   "bytes": 4148,
+   "bundle_sha256": "5a3df4ad42bda887b4846a8afac1892fcec1dd298c06a9ce0b0e433fd21ea520",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/meeting-action-items",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
-    "origin_sha256": "397ce11664f18722c77c7bd66c4b7c384b04fc75c7d59a61fd5854f29c8525c6"
+    "origin_sha256": "9ed1aa2c0dcad193337c7c054b84283aaaa7ecdcc1a26cdc5d8aaba3ee71f646"
    },
    "security": {
     "verdict": "clean",
@@ -7592,14 +7660,14 @@
     "tests/test_xlsx_skill.py"
    ],
    "bytes": 250413,
-   "bundle_sha256": "ef2fc6f16244b29378755b2bb96b31e77fbcd823fefc50d25c9568a81ed624a8",
+   "bundle_sha256": "c2965c65c2d67722a08eb36978811663bd2b6e284a99b4a0c1498ab176667d88",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/microsoft-office",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "3a720f40e6c4d7329ba895498f5a61cf1c2af72ace201c3b1f80f203775bd233"
@@ -7656,14 +7724,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 3446,
-   "bundle_sha256": "07fd952d55edb28a5402b055068e776f620f71cfa0702d7c5a0ca7879b355ed1",
+   "bundle_sha256": "1919d9d9978149ce0bd4a639fca009a6fd2d934c01dd36a3ec218eda282aa177",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/note-taking/obsidian",
     "domain": "productivity",
     "upstream_dir": "note-taking",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c58db98e6e6b2a47281c82aa9bdb46411dab62808b44e0842e7f9129313f8637"
@@ -7716,14 +7784,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4765,
-   "bundle_sha256": "ac00a1743c8190c12a70950402910230d3d20c4b790440861b3d002a271fca3d",
+   "bundle_sha256": "fa3d8852ee122a6172c66dc475debb8addd9fdffe604131a8e224a9d9d70e1bf",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/product-price-monitor",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "d25d5e50563d3089be54857cf42518e656b4474b353356ebd50682e674fed530"
@@ -7777,7 +7845,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 9593,
-   "bundle_sha256": "898acd5bc14c285add008952573d900c3507556ce2c4ff7451828392b145889d",
+   "bundle_sha256": "3c417f950ecfb8e9bfdd3156510c293c659fcb59b42013ab7ed39e8003229d11",
    "homepage": "https://github.com/siyuan-note/siyuan",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -7785,7 +7853,7 @@
     "path": "optional-skills/productivity/siyuan",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "8554496db465b98179a61a2ae024c21068f42b9009b3a437890fb6bd0a9a9fb3"
@@ -7838,18 +7906,18 @@
     "SKILL.md",
     "UPSTREAM.json"
    ],
-   "bytes": 4325,
-   "bundle_sha256": "9914238d1607f036de472bd3929a8b7b959b7c10f8c0aabcd76bf4a42b9d49c1",
+   "bytes": 4287,
+   "bundle_sha256": "2d32640e611359901855619b87f80cf14ebc8730c5242b61e8e4e4e243c5ef7c",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/productivity/weekly-review-planning",
     "domain": "productivity",
     "upstream_dir": "productivity",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
-    "origin_sha256": "4064b34937d5d9063e4ff173147a289b26ed8214f0143fc425170f4b3bfddfe6"
+    "origin_sha256": "1105daa5e6cd8cfb3059a44180658416cc3bcdf908dc16177c7a5a721ea433ec"
    },
    "security": {
     "verdict": "clean",
@@ -7902,14 +7970,14 @@
     "scripts/search_arxiv.py"
    ],
    "bytes": 15044,
-   "bundle_sha256": "f070375927671f1fe07caeb4eea65f2e92f17bc6c77be0aeac40fd564a3b05e5",
+   "bundle_sha256": "f54051535f660e392f2a682475dc0f1cb1c382f89aa33f8eb6bdc9556037b3a0",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/research/arxiv",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "127fe2141d51ffa367b45bc820909cd39332050083d35a27320d1f3c37000093"
@@ -7963,7 +8031,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 6780,
-   "bundle_sha256": "e9a275f88427efd1612e9e0d23c467358a0589b9590d5c7c83e872d12377e0fe",
+   "bundle_sha256": "5c4adafb66edce844227781ea9c1a635988c461559581c22992fc57ea67773ed",
    "homepage": "https://github.com/JulienTant/blogwatcher-cli",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -7971,7 +8039,7 @@
     "path": "optional-skills/research/blogwatcher",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "7d70b7ca88ca3d924f72bbc74ce754a822d849b6129214ff6681efcb1934493b"
@@ -8023,14 +8091,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 4978,
-   "bundle_sha256": "58378bf6db8b96c824d639b3c9b561f094cf2ab2dcdbf2db995a4c04dfbe8a09",
+   "bundle_sha256": "ce074830735584f2fb62bc1974579be6bf74677594e3fa3ee7638b585bd87150",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/research/competitor-news-monitor",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "5699986adff86aac991f4304bfd4989c47d3b046883b23b11779c7fe7fce78ae"
@@ -8083,14 +8151,14 @@
     "scripts/domain_intel.py"
    ],
    "bytes": 20554,
-   "bundle_sha256": "37c141bf30805f500703b84af26c5ea6f66cd6ed74524b0fa8e624abb8535181",
+   "bundle_sha256": "df6d673a0a9b8975c9459c7a74f167e28d9c3dfa37e35549b0a9f37cb8ee8032",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/research/domain-intel",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "bfb486adb1bb0013219e8f3428e563dce539a8e0e36a45a8e68e998e78d55877"
@@ -8143,14 +8211,14 @@
     "scripts/proxy.mjs"
    ],
    "bytes": 11535,
-   "bundle_sha256": "3ea2e70cb4ad83041b6730ab0aea4d67e44eddd948f955c404f5b98678e4844b",
+   "bundle_sha256": "7d6e4785b9cfbf4ea9d23893f5e16ef6cb4e2c13fe443a130015075684d5defa",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/research/gitnexus-explorer",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "06f46bcb4924a08935567c1b28e3921c7ee3ce116abe3a50d8484e16f016e2a2"
@@ -8210,14 +8278,14 @@
     "scripts/sources.py"
    ],
    "bytes": 45168,
-   "bundle_sha256": "b3d80c5eedb48f8195053ad8eaac70855f838cc82dd8366f617376240181b082",
+   "bundle_sha256": "824c6b03269401c47ee067c9f970184b82d552d509e70f3f4f72105c60d19b2e",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/research/grounded-citations",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "d52f9acf4dd2ab9af9a85ac5d36df0ecd3d57d73bb3b96bec6a22aff219a85ce"
@@ -8274,14 +8342,14 @@
     "references/typed-graph.md"
    ],
    "bytes": 30193,
-   "bundle_sha256": "2bbe760f46e3d0a8d74f44543cb67d615152f0a24b10fa16b25d721af89d4996",
+   "bundle_sha256": "866239050ddfe30f9f40609c7ba7bbf020427e5600d983526147e5574ad655d2",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/research/llm-wiki",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1b9ac3e3a245f03ee1ecf6d7526340a97c97a247831936bb0c3a38dcceb40387"
@@ -8371,14 +8439,14 @@
     "templates/source-template.md"
    ],
    "bytes": 151751,
-   "bundle_sha256": "f4e30e0bc051bde208d913ac2a81802b8d93825e998155f6aa729c6f1bbc40b6",
+   "bundle_sha256": "16e5e74cce4aa97c3d95cd19b7537dfb1f57d23babab3995c46ffb01ea8d3943",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/research/osint-investigation",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "17dd2dea13085bff57058577c313b1b510028ef58f5138ec38fde135ca2a64c1"
@@ -8400,6 +8468,141 @@
     "法院",
     "尽职调查",
     "新闻学"
+   ],
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "research-paper-writing",
+   "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "research/research-paper-writing",
+   "uid": "hermes-official/research/research-paper-writing",
+   "trust_level": "community",
+   "category": "research",
+   "subcategory": "research",
+   "path": "vendors/NousResearch__hermes-agent/research/research-paper-writing",
+   "tags": [
+    "Research",
+    "Paper Writing",
+    "Experiments",
+    "ML",
+    "AI",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "ACL",
+    "AAAI",
+    "COLM",
+    "LaTeX",
+    "Citations",
+    "Statistical Analysis"
+   ],
+   "version": "1.1.0",
+   "license": "MIT",
+   "author": "Orchestra Research",
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json",
+    "references/autoreason-methodology.md",
+    "references/checklists.md",
+    "references/citation-workflow.md",
+    "references/experiment-patterns.md",
+    "references/human-evaluation.md",
+    "references/paper-types.md",
+    "references/phase5-paper-drafting.md",
+    "references/reviewer-guidelines.md",
+    "references/sources.md",
+    "references/writing-guide.md",
+    "templates/README.md",
+    "templates/aaai2026/README.md",
+    "templates/aaai2026/aaai2026-unified-supp.tex",
+    "templates/aaai2026/aaai2026-unified-template.tex",
+    "templates/aaai2026/aaai2026.bib",
+    "templates/aaai2026/aaai2026.bst",
+    "templates/aaai2026/aaai2026.sty",
+    "templates/acl/README.md",
+    "templates/acl/acl.sty",
+    "templates/acl/acl_latex.tex",
+    "templates/acl/acl_lualatex.tex",
+    "templates/acl/acl_natbib.bst",
+    "templates/acl/anthology.bib.txt",
+    "templates/acl/custom.bib",
+    "templates/acl/formatting.md",
+    "templates/colm2025/README.md",
+    "templates/colm2025/colm2025_conference.bib",
+    "templates/colm2025/colm2025_conference.bst",
+    "templates/colm2025/colm2025_conference.pdf",
+    "templates/colm2025/colm2025_conference.sty",
+    "templates/colm2025/colm2025_conference.tex",
+    "templates/colm2025/fancyhdr.sty",
+    "templates/colm2025/math_commands.tex",
+    "templates/colm2025/natbib.sty",
+    "templates/iclr2026/fancyhdr.sty",
+    "templates/iclr2026/iclr2026_conference.bib",
+    "templates/iclr2026/iclr2026_conference.bst",
+    "templates/iclr2026/iclr2026_conference.pdf",
+    "templates/iclr2026/iclr2026_conference.sty",
+    "templates/iclr2026/iclr2026_conference.tex",
+    "templates/iclr2026/math_commands.tex",
+    "templates/iclr2026/natbib.sty",
+    "templates/icml2026/algorithm.sty",
+    "templates/icml2026/algorithmic.sty",
+    "templates/icml2026/example_paper.bib",
+    "templates/icml2026/example_paper.pdf",
+    "templates/icml2026/example_paper.tex",
+    "templates/icml2026/fancyhdr.sty",
+    "templates/icml2026/icml2026.bst",
+    "templates/icml2026/icml2026.sty",
+    "templates/icml2026/icml_numpapers.pdf",
+    "templates/neurips2025/Makefile",
+    "templates/neurips2025/extra_pkgs.tex",
+    "templates/neurips2025/main.tex",
+    "templates/neurips2025/neurips.sty"
+   ],
+   "bytes": 1410378,
+   "bundle_sha256": "c25962d2b06142e807958aabc8e4c54783108a5838875d0b365593b4a262d5dc",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "slug": "hermes-official",
+    "path": "optional-skills/research/research-paper-writing",
+    "domain": "research",
+    "upstream_dir": "research",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "272766bd5432410066f2067862ce8007a0f2a64d11fbbe3e5cc2a95b05e1eeab"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "description_zh": "写 NeurIPS/ICML/ICLR 论文：从设计到投稿。",
+   "tags_zh": [
+    "研究",
+    "论文写作",
+    "实验",
+    "机器学习",
+    "人工智能",
+    "神经信息处理系统",
+    "ICML",
+    "ICLR",
+    "前交叉韧带",
+    "AAAI",
+    "科尔姆",
+    "乳胶",
+    "引文",
+    "统计分析"
    ],
    "translation": {
     "provider": "hermes-agent",
@@ -8440,14 +8643,14 @@
     "scripts/feed.py"
    ],
    "bytes": 15300,
-   "bundle_sha256": "6a9d0af6a4fa8efda841d3ad1340c9acb62343293617eb5acfb5911d15ca2aea",
+   "bundle_sha256": "1d25a084a585046a0856dc7d86b569c35e910ef895fee2daf54744cad5867e6f",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/research/rss-feeds",
     "domain": "research",
     "upstream_dir": "research",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "7922b6eaf9cc71913a617ab60ccdbf31c1f684d620021d936a328c97ef611650"
@@ -8466,6 +8669,70 @@
     "研究",
     "博客",
     "发布"
+   ],
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "scrapling",
+   "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "research/scrapling",
+   "uid": "hermes-official/research/scrapling",
+   "trust_level": "community",
+   "category": "research",
+   "subcategory": "deploy",
+   "path": "vendors/NousResearch__hermes-agent/research/scrapling",
+   "tags": [
+    "Web Scraping",
+    "Browser",
+    "Cloudflare",
+    "Stealth",
+    "Crawling",
+    "Spider"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "FEUAZUR",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "SKILL.md",
+    "UPSTREAM.json"
+   ],
+   "bytes": 9329,
+   "bundle_sha256": "45850dfda627699709a0fee77caa58ca9f71a507b156f0aa6c5d0bfe49e7b9c5",
+   "homepage": "https://github.com/D4Vinci/Scrapling",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "slug": "hermes-official",
+    "path": "optional-skills/research/scrapling",
+    "domain": "research",
+    "upstream_dir": "research",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "6a5a96e7c1a73cf8f5b18c6db93bf1ac4a96555b05db6411960f8f55e83e0454"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "description_zh": "用隐蔽浏览与 Cloudflare 绕过能力抓取站点。",
+   "tags_zh": [
+    "网页抓取",
+    "浏览器",
+    "Cloudflare",
+    "隐身",
+    "爬行",
+    "蜘蛛"
    ],
    "translation": {
     "provider": "hermes-agent",
@@ -8505,14 +8772,14 @@
     "references/get-started.md"
    ],
    "bytes": 7194,
-   "bundle_sha256": "a9eec535949f8538030ab06601687291ab32581ac93ee61216dcfbfc4dfb32f1",
+   "bundle_sha256": "f95fc888d79808e30ae3a3cc6ce79dff326083488459d8155348e57c05690038",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/security/1password",
     "domain": "security",
     "upstream_dir": "security",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "f580bd22b601bb99491a49c799613f678fcd5eb0de7479a1ec09af1b6ed94ba7"
@@ -8572,14 +8839,14 @@
     "templates/malicious-package-report.md"
    ],
    "bytes": 61630,
-   "bundle_sha256": "08f525039d665e98ac04d918e6ba5bc2d94092c4ff99bfc2875bdfc4780aab38",
+   "bundle_sha256": "f61f0f5285b15ef9c08e67ec4acaeaa766529f8721550ee6785b3237b680ddf0",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/security/oss-forensics",
     "domain": "security",
     "upstream_dir": "security",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "48c16db64f131a654e56de68f1dd64ad28f809d99b031d25a4c79c4ffaf009de"
@@ -8634,14 +8901,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 6375,
-   "bundle_sha256": "ec445055d794ea0c328389a9fd9e95bf499ff1270a772aca659327c8ed96c4e9",
+   "bundle_sha256": "bd7db0dea0dfd99b79af48683fd2ad2dca8e90a390665293a7d514950094cd37",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/security/sherlock",
     "domain": "security",
     "upstream_dir": "security",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "a2379614438d2dd4ff0c035e04b8687d8ddfc617a211b5b09aa2bb03f068dd8b"
@@ -8696,14 +8963,14 @@
     "scripts/reddit.py"
    ],
    "bytes": 21063,
-   "bundle_sha256": "dd6d1148364df3a2d6c72578b2748d7e46f1d7f5434fcddd858817171bdc3739",
+   "bundle_sha256": "022eebc491f795f4bc7fb21e6001c6a0a9eab94ac2028a06b0c30e9bd37c81ce",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/social-media/reddit-reading",
     "domain": "social",
     "upstream_dir": "social-media",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "c582abf6418c2ac2f8a108dff8bb346c8dee72b9413d79b23cb0b155d8883478"
@@ -8756,7 +9023,7 @@
     "UPSTREAM.json"
    ],
    "bytes": 16691,
-   "bundle_sha256": "2a2319da25e64fba3a5a57f3b01b1cf81e5a2fc594db49f4446a322d865c3ad2",
+   "bundle_sha256": "feeaeca21ab2dc887031d2384c8d144d2dd710cb56175caa878ce8d76cc3a33d",
    "homepage": "https://github.com/xdevplatform/xurl",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
@@ -8764,7 +9031,7 @@
     "path": "skills/social-media/xurl",
     "domain": "social",
     "upstream_dir": "social-media",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "6a2119a3ab2ebff8f4f17bba607db13ff84ce22c78d97c645dd1c0041f576a13"
@@ -8823,14 +9090,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9322,
-   "bundle_sha256": "ebf320e8ca341c6777e9fd710ad06866b7a7eb14082dd7c5c2ac1c9506b9edac",
+   "bundle_sha256": "0467075b835a103a651bcdb6cbc6321f48de71c905ccabd8c71069a7fd460a3b",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/dogfood/adversarial-ux-test",
     "domain": "testing",
     "upstream_dir": "dogfood",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "39acf6929da16407114f8b44e0722c013d6da7e93c0e40f054f64259b2aabd55"
@@ -8888,14 +9155,14 @@
     "scripts/recover_page.py"
    ],
    "bytes": 13998,
-   "bundle_sha256": "47f50073c2f5a0555e8a5381e43a30f534b30e06aa31258f60ff2fca87885469",
+   "bundle_sha256": "61bfce0aed9de3ad5b444aeac79f7fce436284b5c76a4349de03da1bf53bef42",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-builtin",
     "path": "skills/web/blocked-page-recovery",
     "domain": "web",
     "upstream_dir": "web",
-    "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "04121a2538543594cd3b84a522ea4e11c315e86e680e9ace8b8ec1bf74a9161a"
@@ -8954,14 +9221,14 @@
     "scripts/parse_deploy_output.py"
    ],
    "bytes": 12122,
-   "bundle_sha256": "5509cc7de55ab3b7799b2d32476ce8186e0a23d07d9984c8aff37f4a8d20dab4",
+   "bundle_sha256": "85a032dd783850e52862549113ddaba2dcba442882dce379f7e881da97aaabe3",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/web-development/cloudflare-temporary-deploy",
     "domain": "web",
     "upstream_dir": "web-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "f5ae0650acce6d120517f91082317c216c25f96a6e68980620a01ec844191d95"
@@ -9021,14 +9288,14 @@
     "scripts/har_to_client.py"
    ],
    "bytes": 23865,
-   "bundle_sha256": "4b5cac43954fc6fc6e422d7e03d68f656d20f9df35826dfeeecf02a98d3553a7",
+   "bundle_sha256": "4c0516eaa2f56336ab1151ad0eac1eb8a8e694e79c88e20ac8bff2539524c113",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/web-development/har-derived-api-client",
     "domain": "web",
     "upstream_dir": "web-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "b3e237bd57c729f2d0ef30b8f6cd9dd0ed1082071454b733fe9fdeb4d8c01c57"
@@ -9086,14 +9353,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 8928,
-   "bundle_sha256": "270a3ab99f4d39852b742a95187be125c4e4ea6c50d98d99af19dfe897a4dfab",
+   "bundle_sha256": "19ced85a62bac18fa7fa03125a9a873169beecfbb302e3247f14a026b94f8798",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/web-development/page-agent",
     "domain": "web",
     "upstream_dir": "web-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "44e853192c33df869ad297c209d364896d1119cf8193e1c70f88b6485e2d9bc7"
@@ -9156,14 +9423,14 @@
     "UPSTREAM.json"
    ],
    "bytes": 9070,
-   "bundle_sha256": "df96a7384cf6a74efe4ba485ed6ecfbefacdc8943b09405ceeac2f4d334acb7f",
+   "bundle_sha256": "1d0f99efaf6f6fc42b8302efd607f4f7d19892414717c2c82e01ab19f7c81b91",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/web-development/publish-site",
     "domain": "web",
     "upstream_dir": "web-development",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "75434290aeb6e5b5a14879e2eea0ddb3ffa61c020ee6e0f3f6b51beec2454256"
@@ -9187,6 +9454,91 @@
     "版本控制",
     "回滚",
     "网络开发"
+   ],
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "scrollcraft",
+   "description": "Premium scroll-driven landing pages; scroll = timeline.",
+   "source": "vendor:NousResearch/hermes-agent",
+   "identifier": "web/scrollcraft",
+   "uid": "hermes-official/web/scrollcraft",
+   "trust_level": "community",
+   "category": "web",
+   "subcategory": "design",
+   "path": "vendors/NousResearch__hermes-agent/web/scrollcraft",
+   "tags": [
+    "web-development",
+    "landing-page",
+    "scrollytelling",
+    "animation",
+    "design",
+    "frontend"
+   ],
+   "version": "1.0.0",
+   "license": "MIT",
+   "author": "nateherkai (upstream scroll-craft), ported by Hermes Agent",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "files": [
+    "LICENSE.txt",
+    "SKILL.md",
+    "UPSTREAM.json",
+    "engine/scrollcraft.css",
+    "engine/scrollcraft.js",
+    "references/assets.md",
+    "references/device-diag.html",
+    "references/devices.md",
+    "references/feel.md",
+    "references/taste.md",
+    "references/template.html",
+    "references/uniqueness.md",
+    "references/verify.md",
+    "references/worldflight.md",
+    "references/worlds.md",
+    "scripts/doctor.mjs",
+    "scripts/encode.sh",
+    "scripts/kie.mjs",
+    "scripts/serve.mjs",
+    "scripts/shoot.mjs",
+    "scripts/workspace.mjs",
+    "scripts/worldflight-assert.mjs",
+    "templates/FINGERPRINTS.md"
+   ],
+   "bytes": 312183,
+   "bundle_sha256": "aa755013ef8638b9b0ff82faba668fbfeff62ab486e73e67d9b734b01930f805",
+   "homepage": "https://github.com/nateherkai/scroll-craft",
+   "upstream": {
+    "repo": "NousResearch/hermes-agent",
+    "slug": "hermes-official",
+    "path": "optional-skills/web-development/scrollcraft",
+    "domain": "web",
+    "upstream_dir": "web-development",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+    "license": "MIT",
+    "trust_level": "trusted",
+    "origin_sha256": "997a9f4453bacde4ee654b94191cee3ea237b14011c0186519f6723bd870f82a"
+   },
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
+   "tags_zh": [
+    "网络开发",
+    "登陆页面",
+    "滚动讲述",
+    "动画片",
+    "设计",
+    "前端"
    ],
    "translation": {
     "provider": "hermes-agent",
@@ -9345,14 +9697,14 @@
     "scripts/evm_client.py"
    ],
    "bytes": 64549,
-   "bundle_sha256": "b73230702d320ec62a3d6dcec1fce2843f57621b7f480ee2fe442cdf182baadd",
+   "bundle_sha256": "6b4bf4707cb8e12c5611b0135623c4b0aa706af700227b0f9cfdfd94f91e120f",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/blockchain/evm",
     "domain": "web3",
     "upstream_dir": "blockchain",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "eb6823a4ab125a5128327a67e5535c9ca041a1289414dd3c2457ec8948399108"
@@ -9422,14 +9774,14 @@
     "scripts/hyperliquid_client.py"
    ],
    "bytes": 67451,
-   "bundle_sha256": "ebfb2ab4f55eef5475d33ee6695e83811d7167a7fcfd951177344fec6bb7d674",
+   "bundle_sha256": "d5b2794f358f4607270f076e6f318239b279f20cbbe52fa3b30afe249226bab7",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/blockchain/hyperliquid",
     "domain": "web3",
     "upstream_dir": "blockchain",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "ec8f25db713b23db74620954147b38f3e9315bca9b877386ebc8a26746572358"
@@ -9488,14 +9840,14 @@
     "scripts/solana_client.py"
    ],
    "bytes": 32805,
-   "bundle_sha256": "c750710fa4a6eb23bcc0fa8dfe6ba3870561ee409193ce3ac4f0077938091208",
+   "bundle_sha256": "bca7a44a7a1440aea07b9ab47ddd9877c2a37c27bd77e5762cf217341051a950",
    "upstream": {
     "repo": "NousResearch/hermes-agent",
     "slug": "hermes-official",
     "path": "optional-skills/blockchain/solana",
     "domain": "web3",
     "upstream_dir": "blockchain",
-    "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+    "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
     "license": "MIT",
     "trust_level": "trusted",
     "origin_sha256": "1981773569f990289285adb8486177a512798cf8a7414b18c73256e52e913820"
@@ -10011,7 +10363,7 @@
    "tier": "community",
    "path": "",
    "version": "0.4.1",
-   "docs": "https://github.com/hyeonsang010716/OpenDocKit/tree/main/hermes-plugin",
+   "docs": "https://github.com/hyeonsang010716/OpenDocKit/tree/main/plugins/hermes-plugin",
    "capabilities": {
     "tools": [],
     "hooks": [],
@@ -10038,8 +10390,8 @@
    ],
    "install": {
     "repo": "https://github.com/hyeonsang010716/OpenDocKit",
-    "sha": "c04b73d19849c0e62ee2947c6950b0e96fd6ef1f",
-    "subdir": "hermes-plugin"
+    "sha": "a239b35da8cb26ac90faec839411b9084a282a14",
+    "subdir": "plugins/hermes-plugin"
    },
    "featured": true,
    "featured_why": "把 PDF/Word/PPT/Excel 读成 Markdown，喂给模型最省事",

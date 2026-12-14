@@ -1,14 +1,14 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T15:08:57Z",
- "commit": "0450149e4b793062358dca6b930853033d817003",
+ "generated_at": "2026-12-14T01:09:17Z",
+ "commit": "da47fa2d4e38089479fd7f2f55284f44691e90f9",
  "counts": {
-  "skills": 138,
+  "skills": 142,
   "plugins": 2,
   "connectors": 0,
   "catalog_plugins": 69
  },
- "skill_count": 138,
+ "skill_count": 142,
  "skills": [
   {
    "kind": "skill",
@@ -621,6 +621,42 @@
    "translation": {
     "provider": "hermes-agent",
     "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "ascii-video",
+   "description": "ASCII video: convert video/audio to colored ASCII MP4/GIF.",
+   "description_zh": "ASCII 视频：将视频/音频转换为彩色 ASCII MP4/GIF。",
+   "uid": "hermes-builtin/creative/ascii-video",
+   "identifier": "creative/ascii-video",
+   "category": "creative",
+   "subcategory": "media",
+   "tags": [
+    "ASCII",
+    "Video",
+    "FFmpeg",
+    "Terminal-Art"
+   ],
+   "tags_zh": [
+    "ASCII",
+    "视频",
+    "FFmpeg",
+    "终端艺术"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/creative/ascii-video",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community",
+   "license": "MIT",
+   "bytes": 322680,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
    }
   },
   {
@@ -2375,7 +2411,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 5792,
+   "bytes": 5851,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4261,7 +4297,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4166,
+   "bytes": 4148,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4459,7 +4495,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 4325,
+   "bytes": 4287,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4788,6 +4824,64 @@
   },
   {
    "kind": "skill",
+   "name": "research-paper-writing",
+   "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+   "description_zh": "写 NeurIPS/ICML/ICLR 论文：从设计到投稿。",
+   "uid": "hermes-official/research/research-paper-writing",
+   "identifier": "research/research-paper-writing",
+   "category": "research",
+   "subcategory": "research",
+   "tags": [
+    "Research",
+    "Paper Writing",
+    "Experiments",
+    "ML",
+    "AI",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "ACL",
+    "AAAI",
+    "COLM",
+    "LaTeX",
+    "Citations",
+    "Statistical Analysis"
+   ],
+   "tags_zh": [
+    "研究",
+    "论文写作",
+    "实验",
+    "机器学习",
+    "人工智能",
+    "神经信息处理系统",
+    "ICML",
+    "ICLR",
+    "前交叉韧带",
+    "AAAI",
+    "科尔姆",
+    "乳胶",
+    "引文",
+    "统计分析"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/research-paper-writing",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community",
+   "license": "MIT",
+   "bytes": 1410378,
+   "security": {
+    "verdict": "review",
+    "findings": 2,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
    "name": "rss-feeds",
    "description": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
    "description_zh": "读取 RSS/Atom/JSON 订阅源，并能从网页里发现订阅地址。",
@@ -4818,6 +4912,46 @@
    "trust_level": "community",
    "license": "MIT",
    "bytes": 15300,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "scrapling",
+   "description": "Scrape sites with stealth browsing and Cloudflare bypass.",
+   "description_zh": "用隐蔽浏览与 Cloudflare 绕过能力抓取站点。",
+   "uid": "hermes-official/research/scrapling",
+   "identifier": "research/scrapling",
+   "category": "research",
+   "subcategory": "deploy",
+   "tags": [
+    "Web Scraping",
+    "Browser",
+    "Cloudflare",
+    "Stealth",
+    "Crawling",
+    "Spider"
+   ],
+   "tags_zh": [
+    "网页抓取",
+    "浏览器",
+    "Cloudflare",
+    "隐身",
+    "爬行",
+    "蜘蛛"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/research/scrapling",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community",
+   "license": "MIT",
+   "bytes": 9329,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -5275,6 +5409,46 @@
     "rules": [
      "privilege"
     ]
+   },
+   "translation": {
+    "provider": "hermes-agent",
+    "reviewed": true
+   }
+  },
+  {
+   "kind": "skill",
+   "name": "scrollcraft",
+   "description": "Premium scroll-driven landing pages; scroll = timeline.",
+   "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
+   "uid": "hermes-official/web/scrollcraft",
+   "identifier": "web/scrollcraft",
+   "category": "web",
+   "subcategory": "design",
+   "tags": [
+    "web-development",
+    "landing-page",
+    "scrollytelling",
+    "animation",
+    "design",
+    "frontend"
+   ],
+   "tags_zh": [
+    "网络开发",
+    "登陆页面",
+    "滚动讲述",
+    "动画片",
+    "设计",
+    "前端"
+   ],
+   "path": "vendors/NousResearch__hermes-agent/web/scrollcraft",
+   "source": "vendor:NousResearch/hermes-agent",
+   "trust_level": "community",
+   "license": "MIT",
+   "bytes": 312183,
+   "security": {
+    "verdict": "clean",
+    "findings": 0,
+    "rules": []
    },
    "translation": {
     "provider": "hermes-agent",
@@ -5892,8 +6066,8 @@
    ],
    "install": {
     "repo": "https://github.com/hyeonsang010716/OpenDocKit",
-    "sha": "c04b73d19849c0e62ee2947c6950b0e96fd6ef1f",
-    "subdir": "hermes-plugin"
+    "sha": "a239b35da8cb26ac90faec839411b9084a282a14",
+    "subdir": "plugins/hermes-plugin"
    },
    "security": {
     "verdict": "clean",
