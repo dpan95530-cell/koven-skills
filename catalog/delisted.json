@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T01:18:05Z",
+ "generated_at": "2026-12-14T01:25:54Z",
  "note": "按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。",
- "count": 145,
+ "count": 144,
  "items": [
   {
    "name": "0bull",
@@ -511,11 +511,6 @@
   },
   {
    "name": "qqq-ai-visibility",
-   "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
-  },
-  {
-   "name": "quiroads-clinic-marketing",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },

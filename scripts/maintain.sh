@@ -26,7 +26,7 @@ for arg in "$@"; do
 done
 
 git rev-parse --is-inside-work-tree >/dev/null
-REPO_SLUG="$(git remote get-url origin | sed -E 's#^(git@github.com:|https://github.com:)##; s#[.]git$##')"
+REPO_SLUG="$(git remote get-url origin | sed -E 's#^(git@github.com:|https://github.com/)##; s#[.]git$##')"
 
 if [ "$DRY_RUN" = "1" ]; then
   python3 scripts/validate.py --strict
