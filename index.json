@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-14T01:18:10Z",
- "commit": "101df3b945f5ab7360abe04a12aad53bf78ede9e",
+ "generated_at": "2026-12-14T01:26:00Z",
+ "commit": "b4906a5a4bb2a62f498c5aa8aa72e7f14f4485bb",
  "counts": {
   "skills": 142,
   "plugins": 2,
@@ -10008,7 +10008,7 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
@@ -10017,8 +10017,7 @@
    ],
    "requires_hermes": ">=0.22.2",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "install": {
     "repo": "https://github.com/tavily-ai/tavily-hermes-plugin",
@@ -12897,14 +12896,15 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": false,
+    "mcp": true,
     "tools": 0,
     "hooks": 0
    },
    "env": [],
    "requires_hermes": "",
    "contents": [
-    "skills"
+    "skills",
+    "mcp"
    ],
    "install": {
     "repo": "https://github.com/Pinutss/jev-model-router",
