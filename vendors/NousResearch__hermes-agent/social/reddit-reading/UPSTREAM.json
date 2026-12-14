@@ -4,7 +4,7 @@
  "path": "optional-skills/social-media/reddit-reading",
  "domain": "social",
  "upstream_dir": "social-media",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "c582abf6418c2ac2f8a108dff8bb346c8dee72b9413d79b23cb0b155d8883478"

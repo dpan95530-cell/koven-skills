@@ -4,7 +4,7 @@
  "path": "skills/productivity/microsoft-office",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "3a720f40e6c4d7329ba895498f5a61cf1c2af72ace201c3b1f80f203775bd233"

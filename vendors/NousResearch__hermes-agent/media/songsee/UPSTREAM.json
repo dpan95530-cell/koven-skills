@@ -4,7 +4,7 @@
  "path": "optional-skills/media/songsee",
  "domain": "media",
  "upstream_dir": "media",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "f36dca75f1faab9ff6d681552c10690c243a4e5ab015e94c6f6459b355785132"

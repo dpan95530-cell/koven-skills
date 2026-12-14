@@ -4,7 +4,7 @@
  "path": "optional-skills/research/blogwatcher",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "7d70b7ca88ca3d924f72bbc74ce754a822d849b6129214ff6681efcb1934493b"

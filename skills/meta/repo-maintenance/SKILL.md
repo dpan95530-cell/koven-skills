@@ -80,6 +80,8 @@ python3 scripts/sync_plugin_catalog.py --tier community   # 放开社区档（29
 - 上游把技能放在 `skills/<name>/` 之外（如 `.claude/skills/`）→ 改 `path`，不要改脚本。
 - 中文正文的技能在 `description` 里写了句号/引号 → 必须整行加引号，否则 YAML 解析失败，CI 会报 E001/E005。
 - 一次同步几百个技能会撑大仓库 → 用 `include`/`exclude` 白名单，只收真正要用的。
+- **tag 必须指向索引提交，不是内容提交。** 用 `$CONTENT_SHA` 打 tag，tag 的树就停在上一次索引上，消费者按 tag 装到的是旧的 skills 数（2026-12 真实踩到：tag 指向内容提交，`index.slim.json` 停在上一版的 138 个技能）。正确顺序：push 索引提交 → 用 `gh api .../contents/index.slim.json?ref=<sha>` 读回并核对 counts → `git tag "$BASE_BRANCH"`。已打错的 tag 删远端重打，不要留着让旧 tag 继续被下载。
+- **`gh api` 的 repo 参数要 owner/name**：`git remote get-url origin` 带 `https://github.com/` 前缀，sed 去掉时别忘了斜杠（写成 `github.com:` 会留下整条 URL，报 `unsupported protocol scheme`）。
 
 ## Verification
 

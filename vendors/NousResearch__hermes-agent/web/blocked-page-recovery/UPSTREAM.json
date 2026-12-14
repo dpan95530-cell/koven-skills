@@ -4,7 +4,7 @@
  "path": "skills/web/blocked-page-recovery",
  "domain": "web",
  "upstream_dir": "web",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "04121a2538543594cd3b84a522ea4e11c315e86e680e9ace8b8ec1bf74a9161a"

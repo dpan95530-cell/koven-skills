@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-14T01:25:54Z",
+ "generated_at": "2026-12-14T01:35:35Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
-  "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325"
+  "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab"
  },
  "tiers": [
   "official",
@@ -2416,7 +2416,8 @@
    "portable": true,
    "portable_reason": "agent-plugins-v1",
    "contents": [
-    "skills"
+    "skills",
+    "mcp"
    ],
    "capability": "search",
    "capability_why": "联网搜索与正文抽取",

@@ -4,7 +4,7 @@
  "path": "skills/email/himalaya",
  "domain": "email",
  "upstream_dir": "email",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "ed8829e9b7a90ac4f3e14c834d61cf5d0181936e32441b406ee93864b74242e7"

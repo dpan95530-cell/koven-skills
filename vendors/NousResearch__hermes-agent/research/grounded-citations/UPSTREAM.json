@@ -4,7 +4,7 @@
  "path": "skills/research/grounded-citations",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "d52f9acf4dd2ab9af9a85ac5d36df0ecd3d57d73bb3b96bec6a22aff219a85ce"

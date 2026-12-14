@@ -4,7 +4,7 @@
  "path": "skills/software-development/requesting-code-review",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "f2e37aedc0ece6841b67b2825e9e26bf6426615e6c5fef66afcd55a9d9db7035"

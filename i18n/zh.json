@@ -17,7 +17,7 @@
    "src_sha": "0993662bd9d39292",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "koven/meta/skill-authoring": {
    "description_zh": "在本仓库编写或更新技能：目录结构、frontmatter、校验规则。",
@@ -33,7 +33,7 @@
    "src_sha": "a5660497b4c3bbee",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/agent-merge-conflict-arbiter": {
    "description_zh": "在两个智能体的改动冲突时充当中立仲裁，给出可执行的合并方案。",
@@ -47,7 +47,7 @@
    "src_sha": "697d0986d34d4781",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/antigravity-cli": {
    "description_zh": "操作 Antigravity CLI（agy）：插件、认证、沙箱。",
@@ -62,7 +62,7 @@
    "src_sha": "ee5c4cb2a28c46c1",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/blackbox": {
    "description_zh": "把编码任务交给 Blackbox AI 多模型 CLI 执行。",
@@ -76,7 +76,7 @@
    "src_sha": "eef96fbd1e7b9488",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/dynamic-workflow": {
    "description_zh": "用代码规划并行分发、对抗性验证与多轮推进。",
@@ -94,7 +94,7 @@
    "src_sha": "59c4185790c28746",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/grok": {
    "description_zh": "把编码任务交给 xAI Grok Build CLI（做功能、提 PR）。",
@@ -109,7 +109,7 @@
    "src_sha": "a7747000e9437237",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/opencode": {
    "description_zh": "把编码任务交给 OpenCode CLI（做功能、审 PR）。",
@@ -123,7 +123,7 @@
    "src_sha": "a0eb41dfae944ba5",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/agents/openhands": {
    "description_zh": "把编码任务交给 OpenHands CLI（模型无关，走 LiteLLM）。",
@@ -136,7 +136,7 @@
    "src_sha": "634d72ac4ec686b4",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/communication/one-three-one-rule": {
    "description_zh": "1-3-1 决策简报：说清问题、给三个选项、推荐一个。",
@@ -149,7 +149,7 @@
    "src_sha": "d8f870a4bda3778e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/ai-presenter-video": {
    "description_zh": "用脚本加一张图，做出可验证的 AI 数字人播报视频。",
@@ -165,7 +165,7 @@
    "src_sha": "c37e8e808b4899ad",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/archify": {
    "description_zh": "生成经过校验的交互式 HTML 架构图（上游维护）。",
@@ -183,7 +183,7 @@
    "src_sha": "d6b3a6cca3ceabe3",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/ascii-art": {
    "description_zh": "ASCII 艺术：pyfiglet、cowsay、boxes、图片转 ASCII。",
@@ -202,7 +202,7 @@
    "src_sha": "d26b06e4e33e19ff",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/auteur": {
    "description_zh": "设计并构建有电影感、获奖级水准的网页。",
@@ -217,7 +217,7 @@
    "src_sha": "b92eb69e8998cdd4",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/baoyu-article-illustrator": {
    "description_zh": "为文章配图：字体、风格、配色保持统一。",
@@ -229,7 +229,7 @@
    "src_sha": "bcf736b3a1e6168f",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/baoyu-comic": {
    "description_zh": "知识漫画（科普、传记、教程）。",
@@ -242,7 +242,7 @@
    "src_sha": "91e4ec69e19ac0ca",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/brag": {
    "description_zh": "用 Hyperframes 做项目发布视频（上游维护）。",
@@ -257,7 +257,7 @@
    "src_sha": "515c7fa7d27c12c0",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/concept-diagrams": {
    "description_zh": "生成扁平、极简的教学型 SVG 图示（HTML 承载）。",
@@ -273,7 +273,7 @@
    "src_sha": "7058b3d44fb70dd7",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/creative-ideation": {
    "description_zh": "用创意实践中成熟的命名方法批量产出点子。",
@@ -287,7 +287,7 @@
    "src_sha": "2124f5f54e5f7524",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/design-md": {
    "description_zh": "编写、校验、导出 Google DESIGN.md 设计令牌规范。",
@@ -305,7 +305,7 @@
    "src_sha": "c7cc727307a41000",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/draw-your-font": {
    "description_zh": "把一张手写字照片做成可安装的 TTF 字体。",
@@ -321,7 +321,7 @@
    "src_sha": "6c25810286859ed2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/excalidraw": {
    "description_zh": "生成手绘风格的 Excalidraw JSON 图（架构、流程、时序）。",
@@ -336,7 +336,7 @@
    "src_sha": "7deddf21efe25f75",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/hyperframes": {
    "description_zh": "把 HTML 合成渲染成 MP4 / WebM 视频。",
@@ -351,7 +351,7 @@
    "src_sha": "7261bb7d21a4391a",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/impeccable": {
    "description_zh": "前端设计指导（上游 impeccable，随源更新）。",
@@ -366,7 +366,7 @@
    "src_sha": "7682d5ce5682b2c6",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/ip-as-logo": {
    "description_zh": "设计极简可爱的 IP 吉祥物标识，32px 下仍可辨识。",
@@ -381,7 +381,7 @@
    "src_sha": "8f569fa4461adeb1",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/kanban-video-orchestrator": {
    "description_zh": "规划并运行多智能体视频生产流水线。",
@@ -395,7 +395,7 @@
    "src_sha": "810b5eb11f632271",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/meme-generation": {
    "description_zh": "用模板加 Pillow 文字叠加生成梗图 PNG。",
@@ -408,7 +408,7 @@
    "src_sha": "35c25f210027a5e7",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/mono-color": {
    "description_zh": "生成单色或双色的编辑排版风格海报图。",
@@ -424,7 +424,7 @@
    "src_sha": "ff56d14717e210e8",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/pixel-art": {
    "description_zh": "按年代调色板（NES、Game Boy、PICO-8）做像素画。",
@@ -442,7 +442,7 @@
    "src_sha": "fde6fc300271e1b1",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/pretext": {
    "description_zh": "用不依赖 DOM 的文本排版做创意浏览器演示。",
@@ -459,7 +459,7 @@
    "src_sha": "54832bc20e90d980",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/simple-english": {
    "description_zh": "按 ASD-STE100 简化技术英语规范改写文本。",
@@ -475,7 +475,7 @@
    "src_sha": "fe8e429f63d91e86",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/sketch": {
    "description_zh": "快速出 2-3 个 HTML 设计稿做对比，用完即弃。",
@@ -494,7 +494,7 @@
    "src_sha": "a7a4a08a57f117c1",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/social-media-content-calendar": {
    "description_zh": "规划多平台社媒排期：从简报排到发布。",
@@ -507,7 +507,7 @@
    "src_sha": "937dd12ba2b1d609",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/system-atlas": {
    "description_zh": "构建可探索的等距视角架构图谱（HTML）。",
@@ -520,7 +520,7 @@
    "src_sha": "45b905270649b9f2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/creative/tldraw-offline": {
    "description_zh": "用智能体驱动和脚本化离线 tldraw 画布。",
@@ -534,7 +534,7 @@
    "src_sha": "7db65b5de588ff29",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/data/jupyter-notebook": {
    "description_zh": "通过常驻 Jupyter 内核做迭代式 Python 开发。",
@@ -549,7 +549,7 @@
    "src_sha": "0756ed539e80f74a",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/devops/docker-management": {
    "description_zh": "管理 Docker 容器、镜像、卷与 Compose。",
@@ -567,7 +567,7 @@
    "src_sha": "836cd02c5240ba25",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/devops/pinggy-tunnel": {
    "description_zh": "通过 Pinggy 用 SSH 建零安装的本地端口隧道。",
@@ -582,7 +582,7 @@
    "src_sha": "3aa31cf60d7e6710",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/devops/setup-wizard-generator": {
    "description_zh": "生成引导人工完成手工配置的 bash 向导。",
@@ -599,7 +599,7 @@
    "src_sha": "d6e1d0a8d8ed918f",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/devops/watchers": {
    "description_zh": "轮询 RSS、JSON API 与 GitHub，按水位去重。",
@@ -615,7 +615,7 @@
    "src_sha": "079b00afab29ea45",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/email/agentmail": {
    "description_zh": "用 AgentMail CLI 给智能体开邮箱、收发与整理邮件。",
@@ -628,7 +628,7 @@
    "src_sha": "4d2ccc8c4476ee95",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/ast-grep": {
    "description_zh": "用 ast-grep 做 AST 级别的结构化代码搜索与改写。",
@@ -644,7 +644,7 @@
    "src_sha": "e8cece0825476775",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/code-wiki": {
    "description_zh": "为任意代码库生成 wiki 文档与 Mermaid 图。",
@@ -659,7 +659,7 @@
    "src_sha": "481211fdd3d74b60",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/fastmcp": {
    "description_zh": "用 Python 构建、测试并部署 MCP 服务器。",
@@ -675,7 +675,7 @@
    "src_sha": "8b3e5652eb53fc3e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/grill-me": {
    "description_zh": "动手前先对方案做一轮对抗式盘问。",
@@ -691,7 +691,7 @@
    "src_sha": "cc424793904c0d31",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/mcporter": {
    "description_zh": "在终端列出、授权并调用 MCP 服务器与工具。",
@@ -705,7 +705,7 @@
    "src_sha": "ca81ed40a7d81755",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/node-inspect-debugger": {
    "description_zh": "通过 --inspect 与 Chrome DevTools 协议 CLI 调试 Node.js。",
@@ -720,7 +720,7 @@
    "src_sha": "f69aaefb664fe865",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/pr-lens": {
    "description_zh": "把代码改动画成动起来的架构/数据流 SVG。",
@@ -733,7 +733,7 @@
    "src_sha": "ec3a9af29f68f0af",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/python-debugpy": {
    "description_zh": "调试 Python：pdb 交互 + debugpy 远程（DAP）。",
@@ -749,7 +749,7 @@
    "src_sha": "a542e3de69a586c2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/rest-graphql-debug": {
    "description_zh": "调试 REST/GraphQL 接口：状态码、认证、schema、最小复现。",
@@ -766,7 +766,7 @@
    "src_sha": "39baf96126869a1c",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/engineering/subagent-driven-development": {
    "description_zh": "用 delegate_task 子代理执行计划，两阶段评审。",
@@ -780,7 +780,7 @@
    "src_sha": "0cd33c2b0d2e9da2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/3-statement-model": {
    "description_zh": "在 Excel 中搭建三表联动的财务模型（利润表/资产负债表/现金流量表）。",
@@ -797,7 +797,7 @@
    "src_sha": "6284e08db9742fae",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/comps-analysis": {
    "description_zh": "在 Excel 中搭建可比公司估值模型。",
@@ -813,7 +813,7 @@
    "src_sha": "c97c66ac30e7722c",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/dcf-model": {
    "description_zh": "在 Excel 中搭建贴现现金流（DCF）估值模型。",
@@ -829,7 +829,7 @@
    "src_sha": "f38903119271f8c3",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/excel-author": {
    "description_zh": "用 openpyxl 无界面生成可审计的财务工作簿。",
@@ -843,7 +843,7 @@
    "src_sha": "394a11575c5a0671",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/lbo-model": {
    "description_zh": "在 Excel 中搭建 LBO 杠杆收购模型，含 IRR/MOIC。",
@@ -859,7 +859,7 @@
    "src_sha": "8c12a87cf35b1070",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/merger-model": {
    "description_zh": "在 Excel 中搭建并购增厚/摊薄（accretion/dilution）模型。",
@@ -876,7 +876,7 @@
    "src_sha": "89f44115092e3dcb",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/polymarket": {
    "description_zh": "查询 Polymarket：市场、价格、订单簿、历史成交。",
@@ -889,7 +889,7 @@
    "src_sha": "1d6cb99c077ad636",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/pptx-author": {
    "description_zh": "用 python-pptx 无界面生成演示文稿。",
@@ -903,7 +903,7 @@
    "src_sha": "3a716b515c1ca972",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/finance/stocks": {
    "description_zh": "股票行情、历史、检索、对比与加密资产（Yahoo 数据源）。",
@@ -917,7 +917,7 @@
    "src_sha": "3f96090e59589622",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/health/fitness-nutrition": {
    "description_zh": "训练计划、宏量营养与身体指标（wger / USDA）。",
@@ -931,7 +931,7 @@
    "src_sha": "6b733ae08eb2661d",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/media/gif-search": {
    "description_zh": "用 curl + jq 从 Tenor 搜索并下载 GIF。",
@@ -945,7 +945,7 @@
    "src_sha": "d88e3b9a57a40ce3",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/media/songsee": {
    "description_zh": "用命令行生成音频频谱与特征（mel、chroma、MFCC）。",
@@ -959,7 +959,7 @@
    "src_sha": "a1912f3621c06099",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/payments/stripe-link-cli": {
    "description_zh": "用 Stripe Link 做智能体支付：卡、SPT、审批流。",
@@ -973,7 +973,7 @@
    "src_sha": "8853ebea18d38bfa",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/payments/stripe-projects": {
    "description_zh": "用 Stripe Projects 开通 SaaS 服务并同步凭据。",
@@ -987,7 +987,7 @@
    "src_sha": "ad4d1b99ee795e85",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/productivity/canvas": {
    "description_zh": "用 API token 拉取 Canvas LMS 的课程与作业。",
@@ -1001,7 +1001,7 @@
    "src_sha": "1b85f89bde7341d2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/productivity/decision-questionnaire": {
    "description_zh": "把无法直接回答的决策变成一份可填的问卷。",
@@ -1016,7 +1016,7 @@
    "src_sha": "aa632c476e59ff97",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/productivity/here-now": {
    "description_zh": "把站点发布到 {slug}.here.now，并把文件存进 Drives。",
@@ -1035,7 +1035,7 @@
    "src_sha": "ca72912f3a6c589a",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/productivity/live-dashboard": {
    "description_zh": "用实时数据源搭建自动更新的看板。",
@@ -1049,7 +1049,7 @@
    "src_sha": "f6a6a05e1ba1970c",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/productivity/siyuan": {
    "description_zh": "通过 API 查询和编辑思源笔记知识库。",
@@ -1063,7 +1063,7 @@
    "src_sha": "9798380a7e9b3d16",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/blogwatcher": {
    "description_zh": "用 blogwatcher-cli 监控博客与 RSS/Atom 更新。",
@@ -1076,7 +1076,7 @@
    "src_sha": "bc3dc6b5d5259aac",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/domain-intel": {
    "description_zh": "被动侦察子域名、SSL 证书、WHOIS 与 DNS。",
@@ -1089,7 +1089,7 @@
    "src_sha": "cad02f3a2c3f4ef4",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/gitnexus-explorer": {
    "description_zh": "启动可交互的代码库知识图谱 Web UI。",
@@ -1102,7 +1102,7 @@
    "src_sha": "99787aababb0f8be",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/llm-wiki": {
    "description_zh": "Karpathy 的 LLM Wiki 方法：构建并查询互链 Markdown 知识库。",
@@ -1117,7 +1117,7 @@
    "src_sha": "1ec6b65b27da4645",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/osint-investigation": {
    "description_zh": "通过公共记录与制裁名单追踪资金流向。",
@@ -1136,7 +1136,7 @@
    "src_sha": "dc64aa12c891733e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/research-paper-writing": {
    "description_zh": "写 NeurIPS/ICML/ICLR 论文：从设计到投稿。",
@@ -1159,7 +1159,7 @@
    "src_sha": "279a93569b418153",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/rss-feeds": {
    "description_zh": "读取 RSS/Atom/JSON 订阅源，并能从网页里发现订阅地址。",
@@ -1175,7 +1175,7 @@
    "src_sha": "5c4f96031b6c731a",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/research/scrapling": {
    "description_zh": "用隐蔽浏览与 Cloudflare 绕过能力抓取站点。",
@@ -1190,7 +1190,7 @@
    "src_sha": "9cd74861d083422e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/security/1password": {
    "description_zh": "配置 op CLI、登录并读取或注入密钥。",
@@ -1204,7 +1204,7 @@
    "src_sha": "57d2eb87388365eb",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/security/oss-forensics": {
    "description_zh": "GitHub 供应链取证：恢复、IOC、报告。",
@@ -1217,7 +1217,7 @@
    "src_sha": "02be61fbbe7e6a5e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/security/sherlock": {
    "description_zh": "用用户名在 400+ 平台上查账号。",
@@ -1231,7 +1231,7 @@
    "src_sha": "0ce7988aa005b02e",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/social/reddit-reading": {
    "description_zh": "读 Reddit：版块、搜索、主题串、用户（不需要浏览器）。",
@@ -1245,7 +1245,7 @@
    "src_sha": "2e28229e976fe9ec",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/testing/adversarial-ux-test": {
    "description_zh": "扮演敌意用户，找出并分级 UX 痛点。",
@@ -1261,7 +1261,7 @@
    "src_sha": "07a7e5701b091124",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web/cloudflare-temporary-deploy": {
    "description_zh": "用 wrangler --temporary 免账号临时部署一个 Worker。",
@@ -1278,7 +1278,7 @@
    "src_sha": "13a661370a516c34",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web/har-derived-api-client": {
    "description_zh": "把站点的 XHR 录成 HAR，据此推导出一个 HTTP 客户端。",
@@ -1292,7 +1292,7 @@
    "src_sha": "9286b0493debc384",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web/page-agent": {
    "description_zh": "在网页应用里嵌入页内自然语言 GUI 助手。",
@@ -1310,7 +1310,7 @@
    "src_sha": "833cc7c3079d06bc",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web/publish-site": {
    "description_zh": "把站点按版本发布到 GitHub / Cloudflare / Netlify Pages。",
@@ -1329,7 +1329,7 @@
    "src_sha": "91891eb4d2035db9",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web/scrollcraft": {
    "description_zh": "做高级滚动驱动落地页：滚动即时间轴。",
@@ -1344,7 +1344,7 @@
    "src_sha": "adc7aa316ecefc17",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web3/evm": {
    "description_zh": "只读 EVM 客户端：8 条链上的钱包、代币与 gas。",
@@ -1371,7 +1371,7 @@
    "src_sha": "390e3cbfbe674cb4",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web3/hyperliquid": {
    "description_zh": "Hyperliquid 行情数据、账户历史与交易复盘。",
@@ -1387,7 +1387,7 @@
    "src_sha": "831b1199e2ec1089",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "hermes-official/web3/solana": {
    "description_zh": "查询 Solana 钱包、代币、交易与 NFT（折算美元）。",
@@ -1403,7 +1403,7 @@
    "src_sha": "7ca3994313165b34",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/creative/algorithmic-art": {
    "description_zh": "用 p5.js 创作算法艺术，带随机种子与可交互参数探索。",
@@ -1414,7 +1414,7 @@
    "src_sha": "3bcff68ab8b73118",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/design/brand-guidelines": {
    "description_zh": "把 Anthropic 官方配色与字体套用到各类产出物上。",
@@ -1424,7 +1424,7 @@
    "src_sha": "ac63e32538a74a66",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/design/frontend-design": {
    "description_zh": "新建或改造 UI 时的视觉设计指导：方向、字体与细节。",
@@ -1434,7 +1434,7 @@
    "src_sha": "61724d87a1752626",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/design/theme-factory": {
    "description_zh": "给幻灯片、文档、报告、落地页统一套主题（内置 10 套）。",
@@ -1444,7 +1444,7 @@
    "src_sha": "40b90114408f9b6c",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/documents/doc-coauthoring": {
    "description_zh": "按结构化流程陪用户共写文档、提案、技术方案与决策记录。",
@@ -1454,7 +1454,7 @@
    "src_sha": "480fa916378f623b",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/documents/docx": {
    "description_zh": "创建、读取、编辑 Word 文档（.docx/.dotx）：排版、表格、批注、模板。",
@@ -1464,7 +1464,7 @@
    "src_sha": "204081a75c3a6583",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/documents/pdf": {
    "description_zh": "读写 PDF：提取文本表格、合并拆分、填表单、加水印、加密、OCR。",
@@ -1474,7 +1474,7 @@
    "src_sha": "f18aef9a65004833",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/documents/pptx": {
    "description_zh": "只要涉及 .pptx/.potx（输入或输出）就用它：做演示、改版式、提文字与图片。",
@@ -1484,7 +1484,7 @@
    "src_sha": "27f7a9efa6160df2",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/documents/xlsx": {
    "description_zh": "以表格文件为主要输入或输出时用它：读、改、修、算、格式化 Excel。",
@@ -1495,7 +1495,7 @@
    "src_sha": "8c5e711140426417",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/engineering/claude-api": {
    "description_zh": "Claude API / Anthropic SDK 参考：模型 ID、定价、参数、流式、工具调用、MCP、缓存、迁移。",
@@ -1506,7 +1506,7 @@
    "src_sha": "e071fbca12bd9cc9",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/engineering/mcp-builder": {
    "description_zh": "指导写出高质量 MCP 服务器，让大模型通过设计良好的工具调用外部服务。",
@@ -1517,7 +1517,7 @@
    "src_sha": "ede1803c108bc160",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/meta/skill-creator": {
    "description_zh": "新建技能、改进已有技能并测量效果：写、评、优化触发描述。",
@@ -1528,7 +1528,7 @@
    "src_sha": "fae96e31f57f9ec5",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/web/web-artifacts-builder": {
    "description_zh": "用 React、Tailwind、shadcn/ui 搭建复杂多组件 HTML 产物。",
@@ -1539,7 +1539,7 @@
    "src_sha": "2792321f62f8631a",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "anthropic-skills/web/webapp-testing": {
    "description_zh": "用 Playwright 操作并测试本地 Web 应用：验证功能、调 UI、截图、看日志。",
@@ -1550,7 +1550,7 @@
    "src_sha": "9cdaa077d06bc11c",
    "provider": "hermes-agent",
    "reviewed": true,
-   "updated_at": "2026-12-14T01:25:55Z"
+   "updated_at": "2026-12-14T01:35:35Z"
   },
   "plugin:koven-docs": {
    "description_zh": "文档管道捆绑包：PDF 和 Word 处理以及技能创建者工作流程。",
