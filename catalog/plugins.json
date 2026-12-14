@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-14T01:09:09Z",
+ "generated_at": "2026-12-14T01:18:05Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
@@ -1623,8 +1623,7 @@
    "portable": true,
    "portable_reason": "agent-plugins-v1",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "capability": "models",
    "capability_why": "多模型路由与专用模型能力",

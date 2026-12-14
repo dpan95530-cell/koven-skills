@@ -26,6 +26,7 @@ for arg in "$@"; do
 done
 
 git rev-parse --is-inside-work-tree >/dev/null
+REPO_SLUG="$(git remote get-url origin | sed -E 's#^(git@github.com:|https://github.com:)##; s#[.]git$##')"
 
 if [ "$DRY_RUN" = "1" ]; then
   python3 scripts/validate.py --strict
@@ -101,12 +102,19 @@ fi
 
 if [ "$NO_PUSH" = "0" ]; then
   git push origin "$BASE_BRANCH"
+  # 打 tag 前从 API 读回远端索引（raw.githubusercontent 会被 CDN 缓存，不可信）
+  REMOTE_COUNTS="$(gh api "repos/${REPO_SLUG}/contents/index.slim.json?ref=$(git rev-parse HEAD)" -q .content | base64 -d | python3 -c 'import json,sys;d=json.load(sys.stdin);print("/".join(str(d["counts"][k]) for k in ("skills","plugins","catalog_plugins")))')"
+  if [ "$REMOTE_COUNTS" != "$COUNTS" ]; then
+    echo "[maintain] 远端索引 counts=${REMOTE_COUNTS} != 本地 ${COUNTS}，拒绝打 tag" >&2
+    exit 1
+  fi
 fi
 
 TODAY="$(date -u +%Y.%m.%d)"
 N=$(( $(git tag -l "v${TODAY}-*" | wc -l) + 1 ))
 TAG="v${TODAY}-${N}"
-git tag -a "$TAG" -m "skills snapshot ${TODAY}: ${COUNTS}" "$CONTENT_SHA"
+# tag 必须指向索引提交（HEAD）；index.commit 字段才指向内容提交
+git tag -a "$TAG" -m "skills snapshot ${TODAY}: ${COUNTS}" "$BASE_BRANCH"
 if [ "$NO_PUSH" = "0" ]; then
   git push origin "$TAG"
 fi
