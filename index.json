@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-14T01:09:17Z",
- "commit": "da47fa2d4e38089479fd7f2f55284f44691e90f9",
+ "generated_at": "2026-12-14T01:18:10Z",
+ "commit": "101df3b945f5ab7360abe04a12aad53bf78ede9e",
  "counts": {
   "skills": 142,
   "plugins": 2,
@@ -12897,15 +12897,14 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
    "env": [],
    "requires_hermes": "",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "install": {
     "repo": "https://github.com/Pinutss/jev-model-router",
