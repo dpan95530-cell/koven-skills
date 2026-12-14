@@ -4,7 +4,7 @@
  "path": "skills/software-development/dogfood",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "8ad3cdceed13a04debfff6ecad8802e5fffe666a05ae01858a0300dbfd90ecf3"

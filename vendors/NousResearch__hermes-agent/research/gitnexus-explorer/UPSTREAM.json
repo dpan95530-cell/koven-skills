@@ -4,7 +4,7 @@
  "path": "optional-skills/research/gitnexus-explorer",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "06f46bcb4924a08935567c1b28e3921c7ee3ce116abe3a50d8484e16f016e2a2"

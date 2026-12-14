@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/kanban-video-orchestrator",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "abfb5a444ee1c7cd092f182a003fa5c068245d8cf30b8e1e24b6726245e3bd95"

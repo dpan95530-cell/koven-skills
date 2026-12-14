@@ -4,7 +4,7 @@
  "path": "optional-skills/autonomous-ai-agents/antigravity-cli",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "aaa7c43da24d6ae73fdf52f127c7dad09b9f1da649e878629cf8d632571259ca"

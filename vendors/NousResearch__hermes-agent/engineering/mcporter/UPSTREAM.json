@@ -4,7 +4,7 @@
  "path": "optional-skills/mcp/mcporter",
  "domain": "engineering",
  "upstream_dir": "mcp",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "91dccd87f0ab67fc9e92b6c9b08b2f892e7c7257c59e70a215ecc67b66bdb5bf"

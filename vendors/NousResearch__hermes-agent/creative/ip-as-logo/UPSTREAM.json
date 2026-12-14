@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/ip-as-logo",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "bace4fa1cc0c6926e9540bd5f8428f2a7f0dd2fbe145516d72c18b6c144bfd29"

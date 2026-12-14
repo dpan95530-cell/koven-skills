@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/ai-presenter-video",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "19f09a43a1286b43daabdf0c962759c4bf3ac617499cbec9b3a5e5a76e8e660d"

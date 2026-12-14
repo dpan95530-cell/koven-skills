@@ -4,7 +4,7 @@
  "path": "optional-skills/research/scrapling",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "6a5a96e7c1a73cf8f5b18c6db93bf1ac4a96555b05db6411960f8f55e83e0454"

@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/stocks",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "05d5c57bdec999df8a71420f8c3c2c7361cb5c775952f1bda5586592aced388f"

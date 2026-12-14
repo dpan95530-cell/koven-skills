@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/mono-color",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "97589c502af76e45755dc1562d9f7d9c97e1f2b7c62502f0f1ae0df40edc269e"

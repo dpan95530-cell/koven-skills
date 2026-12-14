@@ -4,7 +4,7 @@
  "path": "optional-skills/devops/docker-management",
  "domain": "devops",
  "upstream_dir": "devops",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "214e455cd4fc7b92751c4aefbdbfa628296af4b3b9ca7aa719aafd88605a6215"

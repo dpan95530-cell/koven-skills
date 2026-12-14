@@ -4,7 +4,7 @@
  "path": "optional-skills/communication/one-three-one-rule",
  "domain": "communication",
  "upstream_dir": "communication",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "4fdf19138dc8b566ff662963ea081461342e547b4bd56d917e4765ee7aaaa48a"

@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/brag",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "96b15be2725c221c59983921f3a88feed01ef22df5a2a05b125c4f31edb37186"

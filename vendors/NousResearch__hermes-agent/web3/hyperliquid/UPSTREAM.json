@@ -4,7 +4,7 @@
  "path": "optional-skills/blockchain/hyperliquid",
  "domain": "web3",
  "upstream_dir": "blockchain",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "ec8f25db713b23db74620954147b38f3e9315bca9b877386ebc8a26746572358"

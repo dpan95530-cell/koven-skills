@@ -4,7 +4,7 @@
  "path": "skills/productivity/product-price-monitor",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "d25d5e50563d3089be54857cf42518e656b4474b353356ebd50682e674fed530"

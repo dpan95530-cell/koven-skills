@@ -4,7 +4,7 @@
  "path": "optional-skills/software-development/node-inspect-debugger",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab",
+ "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "402d21fb3a5afc34c58a7aa46ddadc9ae12260f32f1773143b4e12cced59c886"

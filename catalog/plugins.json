@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-14T01:35:35Z",
+ "generated_at": "2026-12-14T01:44:48Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
-  "commit": "54cbd44189afc2cf5f4da11135bfaec2dc779aab"
+  "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f"
  },
  "tiers": [
   "official",
