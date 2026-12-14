@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/merger-model",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "4a915810e9861cd33e08847d368269f65b0f06954e013fdcbe676b25e7e594dd"

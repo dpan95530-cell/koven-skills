@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/creative-ideation",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "0449e141e8c750202d0cf1495bb1f5d3d343ecd938842379a860cf026c2e06d0"

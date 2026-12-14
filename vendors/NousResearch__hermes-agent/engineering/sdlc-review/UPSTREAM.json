@@ -4,7 +4,7 @@
  "path": "skills/devops/sdlc-review",
  "domain": "engineering",
  "upstream_dir": "devops",
- "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "3b22146bd994b34d878500f0470900a7383da5aa5c925783ed2dc27335fa463d"

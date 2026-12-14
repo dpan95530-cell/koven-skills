@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-builtin",
+ "path": "skills/creative/ascii-video",
+ "domain": "creative",
+ "upstream_dir": "creative",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "518432868975a0e683e5cf8e6ddff73b3cdc00fef8d2aa926c0a4f81dcb02d9d"
+}

@@ -4,7 +4,7 @@
  "path": "optional-skills/payments/stripe-projects",
  "domain": "payments",
  "upstream_dir": "payments",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "cca38c0d111e54567e6a1afa55e6cdaa7f0de68922139b650fb1d1b6484458d8"

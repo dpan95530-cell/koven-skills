@@ -4,7 +4,7 @@
  "path": "optional-skills/software-development/pr-lens",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "17bd6e936ab01ab186320db44d2af00f12065047e4637bc57926a0abcbf58333"

@@ -4,7 +4,7 @@
  "path": "optional-skills/devops/pinggy-tunnel",
  "domain": "devops",
  "upstream_dir": "devops",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "dad36283689debc24921aadbaa01f6c9202837da1e5e65606cb304dc81e75e48"

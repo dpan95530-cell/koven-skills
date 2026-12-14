@@ -4,7 +4,7 @@
  "path": "optional-skills/productivity/here-now",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "72a33d57fb7e90f599f0a634f861871c95424cd5",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "cdd092792cf0c6bb5c285ea3a62108d6884326e2eea43357dddb43d0b7295a8f"

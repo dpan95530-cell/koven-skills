@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/research/scrapling",
+ "domain": "research",
+ "upstream_dir": "research",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "6a5a96e7c1a73cf8f5b18c6db93bf1ac4a96555b05db6411960f8f55e83e0454"
+}

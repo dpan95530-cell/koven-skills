@@ -1,0 +1,11 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "slug": "hermes-official",
+ "path": "optional-skills/web-development/scrollcraft",
+ "domain": "web",
+ "upstream_dir": "web-development",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
+ "license": "MIT",
+ "trust_level": "trusted",
+ "origin_sha256": "997a9f4453bacde4ee654b94191cee3ea237b14011c0186519f6723bd870f82a"
+}

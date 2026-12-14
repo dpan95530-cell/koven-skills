@@ -1,9 +1,9 @@
 {
  "rules_version": 3,
- "generated_at": "2026-12-11T15:08:12Z",
+ "generated_at": "2026-12-14T01:09:15Z",
  "summary": {
-  "clean": 178,
-  "review": 31,
+  "clean": 181,
+  "review": 32,
   "quarantined": 0
  },
  "items": {
@@ -191,6 +191,11 @@
      "line": 219
     }
    ]
+  },
+  "hermes-builtin/creative/ascii-video": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/creative/auteur": {
    "kind": "skill",
@@ -1007,7 +1012,30 @@
    "verdict": "clean",
    "findings": []
   },
+  "hermes-official/research/research-paper-writing": {
+   "kind": "skill",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "references/phase5-paper-drafting.md",
+     "line": 713
+    },
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "templates/README.md",
+     "line": 14
+    }
+   ]
+  },
   "hermes-official/research/rss-feeds": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
+  },
+  "hermes-official/research/scrapling": {
    "kind": "skill",
    "verdict": "clean",
    "findings": []
@@ -1105,6 +1133,11 @@
      "line": 36
     }
    ]
+  },
+  "hermes-official/web/scrollcraft": {
+   "kind": "skill",
+   "verdict": "clean",
+   "findings": []
   },
   "hermes-official/web3/evm": {
    "kind": "skill",

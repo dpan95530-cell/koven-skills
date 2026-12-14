@@ -1,11 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T11:51:35Z",
+ "generated_at": "2026-12-14T01:09:09Z",
  "note": "按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。",
- "count": 134,
+ "count": 145,
  "items": [
   {
    "name": "0bull",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "1lev1",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -46,6 +51,11 @@
   },
   {
    "name": "alphagrowth",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "anarlog",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -181,6 +191,21 @@
   },
   {
    "name": "edamam",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "eos",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "farsirouter",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "filecoin",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -390,7 +415,17 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "nostr-vpn",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "nvidia-bionemo",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "nvidia-tao-toolkit",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -515,6 +550,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "santri-skills",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "school-feeds-mcp",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -550,6 +590,16 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "sortviral",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "sous-chef",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "spanish-top-tech-companies",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -561,6 +611,11 @@
   },
   {
    "name": "stalkchain",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "supersearch-public",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },

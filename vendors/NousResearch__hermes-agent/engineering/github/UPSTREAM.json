@@ -4,7 +4,7 @@
  "path": "skills/software-development/github",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
+ "commit": "250d2d02d974a574f3d4d30427d86190b4ad0325",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "264080c724d3c63001e73e1d12827755cbd7047a74b9f012c6fe809dbecd39dc"
