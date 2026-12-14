@@ -111,7 +111,12 @@ if [ "$NO_PUSH" = "0" ]; then
 fi
 
 TODAY="$(date -u +%Y.%m.%d)"
-N=$(( $(git tag -l "v${TODAY}-*" | wc -l) + 1 ))
+# 取当天最大序号 +1（不能用 wc -l：删过 tag 后会重名，git tag 报 already exists）
+N=1
+while git rev-parse -q --verify "refs/tags/v${TODAY}-${N}" >/dev/null \
+   || git ls-remote --exit-code --tags origin "refs/tags/v${TODAY}-${N}" >/dev/null 2>&1; do
+  N=$((N + 1))
+done
 TAG="v${TODAY}-${N}"
 # tag 必须指向索引提交（HEAD）；index.commit 字段才指向内容提交
 git tag -a "$TAG" -m "skills snapshot ${TODAY}: ${COUNTS}" "$BASE_BRANCH"
