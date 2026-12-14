@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-14T01:26:00Z",
- "commit": "b4906a5a4bb2a62f498c5aa8aa72e7f14f4485bb",
+ "generated_at": "2026-12-14T01:35:40Z",
+ "commit": "305b7f75f8bc416a274e7ce2ca88eb01d41327fd",
  "counts": {
   "skills": 142,
   "plugins": 2,
@@ -3855,7 +3855,7 @@
    "source": "koven",
    "trust_level": "trusted",
    "license": "MIT",
-   "bytes": 4971,
+   "bytes": 5696,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -5745,7 +5745,8 @@
    "manifest_path": "plugin.json",
    "portable": true,
    "contents": [
-    "skills"
+    "skills",
+    "mcp"
    ],
    "tags_zh": [
     "网络",
@@ -5773,7 +5774,7 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": false,
+    "mcp": true,
     "tools": 0,
     "hooks": 0
    },
