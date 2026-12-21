@@ -1,12 +1,12 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-21T01:11:21Z",
- "commit": "aa7efb2774f50242d4e8269726a17563e0334afd",
+ "generated_at": "2026-12-21T01:24:40Z",
+ "commit": "45eeee77c89272a4b26270349c3b975fe0687fe4",
  "counts": {
   "skills": 142,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 69
+  "catalog_plugins": 68
  },
  "skill_count": 142,
  "skills": [
@@ -27,7 +27,7 @@
     "Arbitration"
    ],
    "tags_zh": [
-    "多Agent",
+    "多智能体",
     "Git",
     "合并冲突",
     "看板",
@@ -67,7 +67,7 @@
    ],
    "tags_zh": [
     "编码代理",
-    "反重力",
+    "Antigravity",
     "命令行",
     "认证",
     "插件",
@@ -108,10 +108,10 @@
    ],
    "tags_zh": [
     "编码代理",
-    "黑匣子",
-    "多Agent",
-    "法官",
-    "多型号"
+    "Blackbox",
+    "多智能体",
+    "评审",
+    "多模型"
    ],
    "path": "vendors/NousResearch__hermes-agent/agents/blackbox",
    "source": "vendor:NousResearch/hermes-agent",
@@ -234,7 +234,7 @@
     "计算机使用",
     "桌面",
     "自动化",
-    "桂",
+    "图形界面",
     "跨平台"
    ],
    "path": "vendors/NousResearch__hermes-agent/agents/computer-use",
@@ -278,9 +278,9 @@
    "tags_zh": [
     "编排",
     "扇出",
-    "分代理",
+    "子智能体",
     "委派",
-    "确认",
+    "验证",
     "迁移",
     "审计",
     "研究",
@@ -481,7 +481,7 @@
     "口型同步",
     "语音合成",
     "字幕",
-    "有创造力的"
+    "创意"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/ai-presenter-video",
    "source": "vendor:NousResearch/hermes-agent",
@@ -510,7 +510,7 @@
    "tags": [],
    "tags_zh": [
     "其他",
-    "有创造力的"
+    "创意"
    ],
    "path": "vendors/anthropics__skills/creative/algorithmic-art",
    "source": "vendor:anthropics/skills",
@@ -549,13 +549,13 @@
    ],
    "tags_zh": [
     "图表",
-    "建筑学",
+    "架构",
     "工作流",
     "顺序",
     "数据流",
     "状态机",
-    "美人鱼",
-    "html",
+    "Mermaid",
+    "HTML",
     "svg"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/archify",
@@ -598,7 +598,7 @@
     "ASCII",
     "艺术",
     "横幅",
-    "有创造力的",
+    "创意",
     "统一码",
     "文字艺术",
     "pyfiglet",
@@ -681,7 +681,7 @@
     "电影般的",
     "滚动动画",
     "设计系统",
-    "防坡度",
+    "防低质",
     "前端"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/auteur",
@@ -715,7 +715,7 @@
    ],
    "tags_zh": [
     "文章插图",
-    "有创造力的",
+    "创意",
     "图像生成"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/baoyu-article-illustrator",
@@ -751,7 +751,7 @@
    "tags_zh": [
     "漫画",
     "知识漫画",
-    "有创造力的",
+    "创意",
     "图像生成"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/baoyu-comic",
@@ -787,7 +787,7 @@
    "tags_zh": [
     "信息图表",
     "视觉总结",
-    "有创造力的",
+    "创意",
     "图像生成"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/baoyu-infographic",
@@ -904,7 +904,7 @@
     "Inspiration"
    ],
    "tags_zh": [
-    "有创造力的",
+    "创意",
     "构思",
     "头脑风暴",
     "方法",
@@ -996,7 +996,7 @@
     "ttf",
     "沃夫",
     "想象",
-    "有创造力的"
+    "创意"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/draw-your-font",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1034,7 +1034,7 @@
     "Excalidraw",
     "图表",
     "流程图",
-    "建筑学",
+    "架构",
     "可视化",
     "JSON"
    ],
@@ -1113,10 +1113,10 @@
     "motion-graphics"
    ],
    "tags_zh": [
-    "有创造力的",
+    "创意",
     "视频",
-    "动画片",
-    "html",
+    "动画",
+    "HTML",
     "通用SAP",
     "动态图形"
    ],
@@ -1160,7 +1160,7 @@
     "界面",
     "体验",
     "网页设计",
-    "防坡度"
+    "防低质"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/impeccable",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1200,7 +1200,7 @@
     "品牌推广",
     "ip字符",
     "图像生成",
-    "有创造力的"
+    "创意"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/ip-as-logo",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1236,7 +1236,7 @@
    "tags_zh": [
     "视频",
     "看板",
-    "多Agent",
+    "多智能体",
     "编排",
     "生产管道"
    ],
@@ -1274,7 +1274,7 @@
    ],
    "tags_zh": [
     "马尼姆",
-    "动画片",
+    "动画",
     "数学",
     "视频"
    ],
@@ -1309,7 +1309,7 @@
     "images"
    ],
    "tags_zh": [
-    "有创造力的",
+    "创意",
     "模因",
     "幽默",
     "图像"
@@ -1400,7 +1400,7 @@
     "可视化",
     "网页GL",
     "着色器",
-    "动画片"
+    "动画"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/p5js",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1438,11 +1438,11 @@
     "video"
    ],
    "tags_zh": [
-    "有创造力的",
+    "创意",
     "像素艺术",
     "拱廊",
     "斯内斯",
-    "其他",
+    "NES",
     "游戏男孩",
     "复古的",
     "图像",
@@ -1576,11 +1576,11 @@
     "设计",
     "界面",
     "原型",
-    "html",
+    "HTML",
     "变体",
-    "勘探",
+    "探索",
     "线框",
-    "比较"
+    "对比"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/sketch",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1656,7 +1656,7 @@
     "苏诺",
     "戏仿",
     "歌词",
-    "有创造力的"
+    "创意"
    ],
    "path": "vendors/NousResearch__hermes-agent/creative/songwriting-and-ai-music",
    "source": "vendor:NousResearch/hermes-agent",
@@ -1689,7 +1689,7 @@
     "documentation"
    ],
    "tags_zh": [
-    "建筑学",
+    "架构",
     "图表",
     "等距",
     "文档"
@@ -1769,7 +1769,7 @@
     "笔记本",
     "重复",
     "数据科学",
-    "勘探",
+    "探索",
     "迭代的"
    ],
    "path": "vendors/NousResearch__hermes-agent/data/jupyter-notebook",
@@ -1806,10 +1806,10 @@
     "cloud"
    ],
    "tags_zh": [
-    "建筑学",
+    "架构",
     "图表",
     "svg",
-    "html",
+    "HTML",
     "可视化",
     "基础设施",
     "云"
@@ -1908,11 +1908,11 @@
    ],
    "tags_zh": [
     "设计",
-    "html",
+    "HTML",
     "原型",
     "体验",
     "界面",
-    "有创造力的",
+    "创意",
     "人工制品",
     "甲板",
     "运动",
@@ -1982,9 +1982,9 @@
    "tags_zh": [
     "设计",
     "CSS",
-    "html",
+    "HTML",
     "界面",
-    "网络开发",
+    "Web 开发",
     "设计系统",
     "模板"
    ],
@@ -2558,8 +2558,8 @@
    ],
    "tags_zh": [
     "文档",
-    "美人鱼",
-    "建筑学",
+    "Mermaid",
+    "架构",
     "图表",
     "维基百科",
     "代码分析"
@@ -2726,7 +2726,7 @@
     "拉取请求",
     "议题",
     "代码审查",
-    "回购协议",
+    "仓库",
     "认证",
     "持续集成"
    ],
@@ -2802,7 +2802,7 @@
    "subcategory": "ai-models",
    "tags": [],
    "tags_zh": [
-    "人工智能模型",
+    "AI 模型",
     "工程"
    ],
    "path": "vendors/anthropics__skills/engineering/mcp-builder",
@@ -3002,7 +3002,7 @@
    "tags_zh": [
     "代码审查",
     "安全",
-    "确认",
+    "验证",
     "质量",
     "预提交",
     "自动修复"
@@ -3085,7 +3085,7 @@
     "看板",
     "评审",
     "质量",
-    "确认"
+    "验证"
    ],
    "path": "vendors/NousResearch__hermes-agent/engineering/sdlc-review",
    "source": "vendor:NousResearch/hermes-agent",
@@ -3171,7 +3171,7 @@
     "实验",
     "可行性",
     "丢弃",
-    "勘探",
+    "探索",
     "研究",
     "规划",
     "最有价值球员",
@@ -4336,7 +4336,7 @@
     "PowerPoint",
     "PPT",
     "Excel",
-    "数据集",
+    "CSV",
     "文档",
     "幻灯片",
     "电子表格"
@@ -5264,7 +5264,7 @@
     "暂时的",
     "智能体",
     "无服务器",
-    "网络开发"
+    "Web 开发"
    ],
    "path": "vendors/NousResearch__hermes-agent/web/cloudflare-temporary-deploy",
    "source": "vendor:NousResearch/hermes-agent",
@@ -5344,7 +5344,7 @@
     "javascript",
     "智能体",
     "浏览器",
-    "桂",
+    "图形界面",
     "阿里巴巴",
     "嵌入",
     "副驾驶",
@@ -5396,7 +5396,7 @@
     "静态站点",
     "版本控制",
     "回滚",
-    "网络开发"
+    "Web 开发"
    ],
    "path": "vendors/NousResearch__hermes-agent/web/publish-site",
    "source": "vendor:NousResearch/hermes-agent",
@@ -5433,10 +5433,10 @@
     "frontend"
    ],
    "tags_zh": [
-    "网络开发",
+    "Web 开发",
     "登陆页面",
     "滚动讲述",
-    "动画片",
+    "动画",
     "设计",
     "前端"
    ],
@@ -5466,7 +5466,7 @@
    "subcategory": "ai-models",
    "tags": [],
    "tags_zh": [
-    "人工智能模型",
+    "AI 模型",
     "网络"
    ],
    "path": "vendors/anthropics__skills/web/web-artifacts-builder",
@@ -5749,8 +5749,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
-    "研究"
+    "研究",
+    "搜索"
    ],
    "install": {
     "repo": "https://github.com/tavily-ai/tavily-hermes-plugin",
@@ -5802,7 +5802,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
+    "研究",
     "搜索"
    ],
    "install": {
@@ -5853,8 +5853,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
-    "研究"
+    "研究",
+    "搜索"
    ],
    "install": {
     "repo": "https://github.com/youdotcom-oss/agent-skills",
@@ -5904,7 +5904,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
+    "研究",
     "搜索"
    ],
    "install": {
@@ -5957,7 +5957,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
+    "研究",
     "搜索"
    ],
    "install": {
@@ -6010,8 +6010,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "浏览器"
+    "安全"
    ],
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -6094,58 +6093,6 @@
   },
   {
    "kind": "plugin",
-   "name": "secondbrain-skills",
-   "description": "Agent Skills for running an Obsidian vault as a second brain: capture, ingest (articles, YouTube, books, documents), concept/entity/term notes, query, lint, verify and audit, plus Obsidian Bases, Canvas/Excalidraw visualization, Web Clippe…",
-   "description_zh": "将黑曜石金库作为第二大脑运行的代理技能：捕获、摄取（文章、YouTube、书籍、文档）、概念/实体/术语注释、查询、lint、验证和审核，以及黑曜石基础、Canvas/Excalidraw 可视化、Web Clipper 模板、黑曜石 CLI 和无头同步。代理插件 v1 包（plugin.json + Skills/）：仅说明和小帮助脚本，没有 MCP 服务器、工具、挂钩或自己的后台进程。披露——通过 obsidian 命令（控制正在运行的 Obsidian 桌面应用程序，包括 obsidian eval，在应用程序中运行 JavaScript）和捆绑的 Python 脚本，读取、创建、编辑、移动和删除用户 Obsidian 保管库中的注释的技能；安装后，lint 会生成本地射手语言服务器；黑曜石视觉",
-   "identifier": "catalog:hermes-agent/secondbrain-skills",
-   "category": "productivity",
-   "subcategory": "docs",
-   "kind_detail": "docs",
-   "tier": "community",
-   "trust_level": "community",
-   "manifest": "agent-plugins",
-   "manifest_path": "plugin.json",
-   "portable": true,
-   "contents": [
-    "skills"
-   ],
-   "tags_zh": [
-    "工程",
-    "文档"
-   ],
-   "install": {
-    "repo": "https://github.com/GoBeromsu/secondbrain-skills",
-    "sha": "eda4b0755550af8434e63305994216cf6eed9d86",
-    "subdir": "plugin"
-   },
-   "security": {
-    "verdict": "review",
-    "findings": 1,
-    "rules": [
-     "privilege"
-    ]
-   },
-   "translation": {
-    "provider": "google-gtx",
-    "reviewed": false
-   },
-   "featured": true,
-   "featured_why": "把 Obsidian 库当第二大脑用，笔记即上下文",
-   "capability": "notes",
-   "capability_why": "笔记库当第二大脑",
-   "provides": {
-    "skills": true,
-    "commands": 0,
-    "agents": 0,
-    "mcp": false,
-    "tools": 0,
-    "hooks": 0
-   },
-   "env": [],
-   "requires_hermes": ""
-  },
-  {
-   "kind": "plugin",
    "name": "memtomem",
    "description": "Markdown-first long-term memory shared across your coding agents: a local memtomem MCP server plus six memory skills (index, recall, remember, search, setup, status). Notes live in ~/.memtomem and are searchable from Hermes, Claude Code, C…",
    "description_zh": "在编码代理之间共享 Markdown-first 长期记忆：本地 memtomem MCP 服务器加上六种记忆技能（索引、回忆、记住、搜索、设置、状态）。注释位于 ~/.memtomem 中，可从 Hermes、Claude Code、Codex CLI 和 Kimi Code 中搜索。在用户范围内运行。披露 - 服务器使用“uvx --python 3.12”启动，并在第一次启动时从 PyPI 下载（memtomem[onnx]==0.7.14，huggingface-hub 保持在 1.20 或更高版本），如果 uv 找不到，则使用 Python 3.12；它作为会话的 stdio MCP 服务器运行，PYTHON_DOTENV_DISABLED=1，因此它不加载 .env 文件，并且 HF_HUB_DISABLE_IMPLICIT_TOKEN=1，因此它的 Hugging Face 下载既不会打开保存的 Hugging Face 登录，也不会使用 HF_TOKEN。它读取您要求它建立索引的目录并监视其配置的索引 ro",
@@ -6163,8 +6110,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "效率",
-    "文档"
+    "智能体",
+    "存储"
    ],
    "install": {
     "repo": "https://github.com/memtomem/memtomem",
@@ -6215,7 +6162,7 @@
    ],
    "tags_zh": [
     "智能体",
-    "数据库"
+    "存储"
    ],
    "install": {
     "repo": "https://github.com/Markgatcha/memos",
@@ -6264,7 +6211,6 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
     "测试"
    ],
    "install": {
@@ -6318,7 +6264,7 @@
    ],
    "tags_zh": [
     "工程",
-    "安全"
+    "开发工具"
    ],
    "install": {
     "repo": "https://github.com/kuboprotocol/hermes-vertal-run",
@@ -6367,8 +6313,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "通讯"
+    "运维",
+    "部署"
    ],
    "install": {
     "repo": "https://github.com/boxcompute/hermes-plugin",
@@ -6469,8 +6415,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "研究"
+    "媒体"
    ],
    "install": {
     "repo": "https://github.com/tubeagentkit/youtube-transcript-hermes-plugin",
@@ -6522,8 +6467,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "财务建模"
+    "Web3",
+    "链"
    ],
    "install": {
     "repo": "https://github.com/bitquery/hermes-plugin",
@@ -6573,8 +6518,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "财务建模"
+    "金融",
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/tradytics/skills",
@@ -6623,7 +6568,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
+    "邮件",
     "通讯"
    ],
    "install": {
@@ -6673,8 +6618,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "研究"
+    "效率"
    ],
    "install": {
     "repo": "https://github.com/drkpxl/morning-briefing",
@@ -6724,8 +6668,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "浏览器"
+    "效率"
    ],
    "install": {
     "repo": "https://github.com/satriahq/taskaid-plugins",
@@ -6774,8 +6717,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "效率"
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/J182Razor/hermes-arena-skill",
@@ -6824,8 +6766,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "安全"
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/shroomgaze/hermes-pi",
@@ -6875,8 +6816,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "浏览器"
+    "智能体",
+    "存储"
    ],
    "install": {
     "repo": "https://github.com/your-innernet/innernet-mcp",
@@ -6925,8 +6866,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "通讯"
+    "智能体",
+    "监控"
    ],
    "install": {
     "repo": "https://github.com/okazakee/opencode-shepherd",
@@ -6976,8 +6917,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "通讯"
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/dariorapisardi/parlor.sh",
@@ -7027,8 +6967,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "存储"
+    "智能体",
+    "其他"
    ],
    "install": {
     "repo": "https://github.com/simular-ai/sai-claude-plugin",
@@ -7080,7 +7020,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "沟通",
     "通讯"
    ],
    "install": {
@@ -7132,8 +7072,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "设计"
+    "沟通",
+    "通讯"
    ],
    "install": {
     "repo": "https://github.com/kenhendricks00/hermes-send-cards",
@@ -7183,8 +7123,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "开发工具"
+    "创意",
+    "媒体"
    ],
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -7233,8 +7173,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "浏览器"
+    "创意",
+    "媒体"
    ],
    "install": {
     "repo": "https://github.com/eachlabs/plugin",
@@ -7283,7 +7223,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
+    "创意",
     "媒体"
    ],
    "install": {
@@ -7333,7 +7273,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
+    "创意",
     "媒体"
    ],
    "install": {
@@ -7384,8 +7324,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "存储"
+    "创意",
+    "媒体"
    ],
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
@@ -7434,8 +7374,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "数据库"
+    "运维",
+    "存储"
    ],
    "install": {
     "repo": "https://github.com/backupdrill/cli",
@@ -7485,7 +7425,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "运维",
     "监控"
    ],
    "install": {
@@ -7536,8 +7476,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "设计"
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/airmang/python-hwpx-automation",
@@ -7587,8 +7526,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "部署"
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/Arkanji/iwork-studio",
@@ -7637,8 +7575,7 @@
     "skills"
    ],
    "tags_zh": [
-    "机器学习",
-    "其他"
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/KellerAI/process-to-diagram",
@@ -7688,8 +7625,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "交易"
+    "邮件",
+    "通讯"
    ],
    "install": {
     "repo": "https://github.com/Nudgen-Marketing/mermail-skills",
@@ -7739,7 +7676,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "金融",
     "研究"
    ],
    "install": {
@@ -7790,8 +7727,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "其他"
+    "金融",
+    "交易"
    ],
    "install": {
     "repo": "https://github.com/pinnfeed/pinnfeed-mcp",
@@ -7843,8 +7780,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "文档"
+    "健康",
+    "其他"
    ],
    "install": {
     "repo": "https://github.com/davidmosiah/apple-health-mcp",
@@ -7894,8 +7831,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "部署"
+    "媒体"
    ],
    "install": {
     "repo": "https://github.com/KyaniteLabs/kinocut",
@@ -7944,8 +7880,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "媒体"
+    "媒体",
+    "分析"
    ],
    "install": {
     "repo": "https://github.com/vid-io/vidiq-mcp",
@@ -7994,8 +7930,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "其他"
+    "元",
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/matebenyovszky/agentplaybooks",
@@ -8044,8 +7980,8 @@
     "skills"
    ],
    "tags_zh": [
-    "安全",
-    "其他"
+    "元",
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/zemhoutepro-beep/hermes-creator-forge",
@@ -8094,8 +8030,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "人工智能模型"
+    "元",
+    "智能体"
    ],
    "install": {
     "repo": "https://github.com/itpartypattaya/hermes-cron",
@@ -8144,8 +8080,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "通讯"
+    "元",
+    "其他"
    ],
    "install": {
     "repo": "https://github.com/itpartypattaya/hermes-field-notes",
@@ -8196,7 +8132,7 @@
    ],
    "tags_zh": [
     "机器学习",
-    "支付"
+    "AI 模型"
    ],
    "install": {
     "repo": "https://github.com/Pinutss/jev-model-router",
@@ -8245,8 +8181,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "部署"
+    "机器学习",
+    "AI 模型"
    ],
    "install": {
     "repo": "https://github.com/NVIDIA/skills",
@@ -8297,8 +8233,8 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "安全"
+    "效率",
+    "营销"
    ],
    "install": {
     "repo": "https://github.com/adplug-app/adplug-hermes-plugin",
@@ -8348,8 +8284,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "财务建模"
+    "效率",
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/birtadev/plugins",
@@ -8398,8 +8334,8 @@
     "skills"
    ],
    "tags_zh": [
-    "网络",
-    "部署"
+    "效率",
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/kenhendricks00/hermes-pages-plugin",
@@ -8449,8 +8385,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "媒体"
+    "效率",
+    "营销"
    ],
    "install": {
     "repo": "https://github.com/markifact/markifact-mcp",
@@ -8499,7 +8435,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
+    "效率",
     "文档"
    ],
    "install": {
@@ -8550,8 +8486,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "安全"
+    "效率",
+    "文档"
    ],
    "install": {
     "repo": "https://github.com/Super-Artifacts/plugins",
@@ -8601,8 +8537,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "网络",
-    "研究"
+    "研究",
+    "搜索"
    ],
    "install": {
     "repo": "https://github.com/mevarx/Arana",
@@ -8651,8 +8587,7 @@
     "skills"
    ],
    "tags_zh": [
-    "机器学习",
-    "其他"
+    "研究"
    ],
    "install": {
     "repo": "https://github.com/KellerAI/claim-by-claim-fact-checker",
@@ -8702,7 +8637,6 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
     "研究"
    ],
    "install": {
@@ -8753,7 +8687,6 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
     "研究"
    ],
    "install": {
@@ -8806,7 +8739,6 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
     "安全"
    ],
    "install": {
@@ -8856,8 +8788,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "测试"
+    "安全"
    ],
    "install": {
     "repo": "https://github.com/offense-research/compound-security-plugin",
@@ -8906,7 +8837,8 @@
     "skills"
    ],
    "tags_zh": [
-    "媒体"
+    "社会的",
+    "通讯"
    ],
    "install": {
     "repo": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
@@ -8955,8 +8887,7 @@
     "skills"
    ],
    "tags_zh": [
-    "工程",
-    "监控"
+    "测试"
    ],
    "install": {
     "repo": "https://github.com/TraceLite-AI/hermes-tracetrial-audit",
@@ -9006,8 +8937,8 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
-    "交易"
+    "Web3",
+    "链"
    ],
    "install": {
     "repo": "https://github.com/dexra-dev/mcp",
@@ -9057,7 +8988,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "Web3",
     "链"
    ],
    "install": {
@@ -9109,7 +9040,7 @@
    ],
    "tags_zh": [
     "网络",
-    "文档"
+    "研究"
    ],
    "install": {
     "repo": "https://github.com/aizaloapp/aeorank",
@@ -9159,7 +9090,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "网络",
     "浏览器"
    ],
    "install": {
@@ -9210,7 +9141,7 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
+    "网络",
     "研究"
    ],
    "install": {
