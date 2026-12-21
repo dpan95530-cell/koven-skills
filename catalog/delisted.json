@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T01:24:33Z",
+ "generated_at": "2026-12-21T01:38:18Z",
  "note": "按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。",
- "count": 154,
+ "count": 184,
  "items": [
   {
    "name": "0bull",
@@ -20,6 +20,21 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "abstract-provider",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "account-switcher",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "adaptive-inference-routing",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "adspirer",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -28,6 +43,11 @@
    "name": "adwave",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "agent-data-tools",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "agentic-kingdoms",
@@ -43,6 +63,11 @@
    "name": "aigarage",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "air-agent-kya",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "aisense",
@@ -70,6 +95,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "ard-kit",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "astro-agents",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -95,6 +125,16 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "breeze-tts",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "brethof-brain",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "brickfact",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -115,9 +155,19 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "chanda",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "channel3",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "claim-check",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "colorado-traffic",
@@ -195,14 +245,9 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
-   "name": "dyscalculia",
+   "name": "dropstation",
    "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
-  },
-  {
-   "name": "dyslexiasteps",
-   "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "eatwise",
@@ -233,6 +278,11 @@
    "name": "fitbit-mcp",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "flashdata-plugin",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "fledly",
@@ -315,9 +365,34 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "helmswap",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "hermes-dreaming",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "hermes-market",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "hermes-notify",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "hermes-passbolt-secret-source",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "hermes-rc",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "hermes-windows-ops",
@@ -343,6 +418,11 @@
    "name": "hook-desk",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "htmi",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "hypd-ai-ads",
@@ -405,6 +485,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "listeningkit-log",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "local-mcp",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -413,6 +498,11 @@
    "name": "loquela-remote",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "mahj-trainer",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "make-parts-now",
@@ -435,9 +525,19 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "melange",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "mnemoverse",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "muster",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "myeline",
@@ -445,9 +545,19 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "netscope",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "nostr-vpn",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "obsidian-memex",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "onda",
@@ -458,6 +568,11 @@
    "name": "openaccountants",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "openany",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "order-cards",
@@ -473,6 +588,11 @@
    "name": "oura-mcp",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "pantheon",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "parrotnotes",
@@ -580,6 +700,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "ruse",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "safetocall",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -610,6 +735,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "session-flow",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "showly",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -618,6 +748,11 @@
    "name": "shvl-agent-plugin",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "socialmediascraper",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "soldgraph",
@@ -690,6 +825,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "toll",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
    "name": "totem",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -723,6 +863,16 @@
    "name": "viajante",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "waiting-on-you-desktop",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
+  },
+  {
+   "name": "warden",
+   "tier": "community",
+   "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"
   },
   {
    "name": "weather-cards",

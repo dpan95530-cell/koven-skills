@@ -236,11 +236,15 @@ def apply_manual(cache: dict, root: Path) -> int:
         if not zh:
             continue
         entry = entries.setdefault(key, {"tags_zh": [], "src_sha": "", "updated_at": now})
+        # 内容没变就别动 updated_at：否则每周都因为时间戳造一个空提交
+        touched = (entry.get("description_zh") != zh or entry.get("provider") != "hermes-agent"
+                   or not entry.get("reviewed"))
         entry["description_zh"] = zh
         entry["provider"] = "hermes-agent"
         entry["reviewed"] = True
-        entry["updated_at"] = now
-        applied += 1
+        if touched:
+            entry["updated_at"] = now
+            applied += 1
     return applied
 
 

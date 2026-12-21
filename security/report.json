@@ -1,9 +1,9 @@
 {
  "rules_version": 3,
- "generated_at": "2026-12-21T01:24:38Z",
+ "generated_at": "2026-12-21T01:38:23Z",
  "summary": {
   "clean": 181,
-  "review": 31,
+  "review": 32,
   "quarantined": 0
  },
  "items": {
@@ -1522,6 +1522,18 @@
    "kind": "catalog",
    "verdict": "clean",
    "findings": []
+  },
+  "catalog:secondbrain-skills": {
+   "kind": "catalog",
+   "verdict": "review",
+   "findings": [
+    {
+     "rule": "privilege",
+     "level": "warn",
+     "file": "catalog/plugins.json",
+     "line": 1
+    }
+   ]
   },
   "catalog:super-artifacts": {
    "kind": "catalog",

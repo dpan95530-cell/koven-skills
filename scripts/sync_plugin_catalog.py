@@ -133,6 +133,17 @@ def write_delisted(delisted: list[dict]) -> None:
     DELISTED_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+
+def load_previous() -> dict[str, dict]:
+    """上一轮 catalog/plugins.json（按 name 索引）：探测抖动时用它兜住结论，别让插件凭空消失。"""
+    if not OUT.is_file():
+        return {}
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {p.get("name"): p for p in old.get("plugins", []) if p.get("name")}
+
 def load_classification() -> dict:
     """插件的人工领域判定表。插件描述是营销文案，关键词匹配会把
     'the real design of any website' 判成 UI 设计——所以领域只认这张表。"""
@@ -367,11 +378,35 @@ def main() -> int:
                     entry.update(probe_manifest(entry, deep=True))
                 still = sum(1 for e in unresolved if e["manifest"] == "unknown")
                 print(f"unknown 慢速重试：{len(unresolved)} 个 → 仍未知 {still} 个")
+            # 探测失败不等于"不可移植"：raw 偶发限流/超时会把一个合法插件判成 unknown，
+            # 直接过滤等于每轮可能静默丢掉条目。上游 repo+sha 没变就沿用上一轮结论。
+            prev_plugins = load_previous()
+            carried_probe, probe_failed = 0, []
+            for entry in entries:
+                if entry.get("manifest") != "unknown":
+                    continue
+                old = prev_plugins.get(entry["name"]) or {}
+                same_source = (old.get("repo") == entry["repo"] and old.get("sha") == entry["sha"]
+                               and str(old.get("subdir") or "") == str(entry.get("subdir") or ""))
+                if same_source and old.get("portable") and old.get("manifest") not in (None, "", "unknown"):
+                    for key in ("manifest", "manifest_path", "portable", "portable_reason", "contents"):
+                        if key in old:
+                            entry[key] = old[key]
+                    entry["probe_carried"] = True
+                    carried_probe += 1
+                else:
+                    probe_failed.append(entry)
+            if carried_probe:
+                print(f"探测失败但上游未变：沿用上一轮 portable 结论 {carried_probe} 个")
             before = len(entries)
             entries = [e for e in entries if e["portable"]]
             print(f"portable-only：{before} → {len(entries)} 个"
                   f"（Koven 只用声明式能力，需要宿主运行时的插件一律不收录）")
             curated_entries, delisted = apply_curation(entries, {})
+            # 探测失败且无历史结论的条目留档，而不是无声消失
+            for e in probe_failed:
+                delisted.append({"name": e.get("name", ""), "tier": e.get("tier", ""),
+                                 "reason": "probe_failed：清单探测失败且无上一轮结论可沿用"})
             write_delisted(delisted)
             print(f"按能力收录：{len(curated_entries)} 个入选，{len(delisted)} 个未入选")
             entries = curated_entries
@@ -386,13 +421,7 @@ def main() -> int:
             if reasons:
                 print("不可移植原因：" + ", ".join(f"{k}={v}" for k, v in sorted(reasons.items(), key=lambda kv: -kv[1])[:6]))
         # 保留上一轮已有的中文（sync 只负责抓上游，不该把译文冲掉）
-        previous: dict[str, dict] = {}
-        if OUT.is_file():
-            try:
-                old = json.loads(OUT.read_text(encoding="utf-8"))
-                previous = {p.get("name"): p for p in old.get("plugins", [])}
-            except Exception:
-                previous = {}
+        previous = load_previous()
         for entry in entries:
             carried = previous.get(entry["name"]) or {}
             for key in ("description_zh", "tags_zh", "translation"):

@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-21T01:24:33Z",
+ "generated_at": "2026-12-21T01:38:18Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
@@ -13,7 +13,7 @@
  ],
  "portable_definition": "portable=true 当且仅当：plugin.json（Agent Plugins v1）存在且 $schema 合法；无 plugin.yaml、无 __init__.py；plugin.json 的 extensions 不含 tools/servers/hooks/middleware/dashboard/desktop；目录清单 capabilities 的 provides_tools/hooks/middleware 全为空。portable=true 才代表跨客户端可安装。",
  "kind_definition": "kind 是领域内的细分类（database/deploy/monitoring/... ），由 name+title+description 关键词匹配得出，启发式、可覆盖；category 仍然是领域，kind 只用于二级筛选。",
- "count": 68,
+ "count": 69,
  "skipped": {
   "parse": 0,
   "tier": 0,
@@ -1133,8 +1133,7 @@
    "portable": true,
    "portable_reason": "agent-plugins-v1",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "capability": "markets",
    "capability_why": "股票/期权/预测市场行情",
@@ -1179,8 +1178,7 @@
    "portable": true,
    "portable_reason": "agent-plugins-v1",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "capability": "markets",
    "capability_why": "股票/期权/预测市场行情",
@@ -1922,6 +1920,49 @@
    "capability": "notes",
    "capability_why": "笔记库当第二大脑",
    "description_zh": "黑曜石风格的 Markdown、Bases、JSON Canvas、Obsidian CLI、Obsidian Headless（同步和发布）、Defuddle Web 提取和 Knap 模板的官方黑曜石技能。代理插件 v1 包（plugin.json + Skills/），仅说明：无代码、MCP 服务器、挂钩或后台进程。披露：obsidian-cli 技能运行 obsidian 命令，该命令控制用户运行的 Obsidian 桌面应用程序，并可以读取、写入、移动和删除保管库中的笔记； obsidian-headless 运行 ob，它登录用户的 Obsidian 帐户并同步或发布保管库； defuddle 获取用户请求的网页。 Defuddle、Knap 和 Obsidian Headless 没有捆绑在一起，在从 npm 安装它们之前会询问技能。",
+   "tags_zh": [
+    "效率",
+    "文档"
+   ],
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
+   }
+  },
+  {
+   "name": "secondbrain-skills",
+   "title": "Secondbrain Skills",
+   "repo": "https://github.com/GoBeromsu/secondbrain-skills",
+   "sha": "eda4b0755550af8434e63305994216cf6eed9d86",
+   "subdir": "plugin",
+   "description": "Agent Skills for running an Obsidian vault as a second brain: capture, ingest (articles, YouTube, books, documents), concept/entity/term notes, query, lint, verify and audit, plus Obsidian Bases, Canvas/Excalidraw visualization, Web Clipper templates, the Obsidian CLI and headless Sync. Agent Plugins v1 package (plugin.json + skills/): instructions and small helper scripts only, no MCP servers, tools, hooks or background processes of its own. Disclosure — the skills read, create, edit, move and delete notes in the user's Obsidian vault, through the obsidian command (which controls the running Obsidian desktop app, including obsidian eval, which runs JavaScript in the app) and through bundled Python scripts; lint spawns a local marksman language server when one is installed; obsidian-visualize keeps the Excalidraw plugin updated through Obsidian's plugin manager and runs curl against pages and image URLs to find preview images; ingest and capture fetch the URLs the user gives them with defuddle (or yt-dlp); obsidian-clipper runs npx -y knap@0.6.0 (downloaded from npm); obsidian-sync drives ob (npm obsidian-headless), which signs in to the user's Obsidian account, stores its own session, syncs vaults (a sync can delete notes), may be run as a user-supervised ob sync --continuous daemon, and its recovery steps reinstall a specific obsidian-headless version with npm install -g. defuddle, marksman, knap and obsidian-headless are not bundled. No telemetry. Partly derived from the obsidian entry (obsidianmd/obsidian-skills, MIT; file-by-file record in NOTICE).",
+   "tier": "community",
+   "category": "productivity",
+   "upstream_category": "tools",
+   "kind": "docs",
+   "version": "0.37.1",
+   "requires_hermes": "",
+   "docs_url": "https://github.com/GoBeromsu/secondbrain-skills#readme",
+   "maintainer": "GoBeromsu",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "file": "secondbrain-skills.yaml",
+   "trust_level": "community",
+   "subcategory": "docs",
+   "classification": "curated",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "portable_reason": "agent-plugins-v1",
+   "contents": [
+    "skills"
+   ],
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑",
+   "description_zh": "将黑曜石金库作为第二大脑运行的代理技能：捕获、摄取（文章、YouTube、书籍、文档）、概念/实体/术语注释、查询、lint、验证和审核，以及黑曜石基础、Canvas/Excalidraw 可视化、Web Clipper 模板、黑曜石 CLI 和无头同步。代理插件 v1 包（plugin.json + Skills/）：仅说明和小帮助脚本，没有 MCP 服务器、工具、挂钩或自己的后台进程。披露——通过 obsidian 命令（控制正在运行的 Obsidian 桌面应用程序，包括 obsidian eval，在应用程序中运行 JavaScript）和捆绑的 Python 脚本，读取、创建、编辑、移动和删除用户 Obsidian 保管库中的注释的技能；安装后，lint 会生成本地射手语言服务器；黑曜石视觉",
    "tags_zh": [
     "效率",
     "文档"
