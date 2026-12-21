@@ -91,6 +91,18 @@ TAG_GLOSSARY = {
     "playwright": "Playwright", "scraping": "抓取", "crawler": "爬虫",
     "engineering": "工程", "general": "通用", "tools": "工具", "platform": "平台",
     "memory": "记忆", "voice": "语音", "desktop": "桌面",
+    # 补充：机器翻译把技术缩写/产品名当普通英文词翻（gui→“桂”、judge→“法官”、
+    # repo→“回购协议”），这里钉死。产品名保持原样，缩写给开发者认得的说法。
+    "gui": "图形界面", "judge": "评审", "verification": "验证", "verify": "验证",
+    "blackbox": "Blackbox", "antigravity": "Antigravity", "multi-model": "多模型",
+    "multi-agent": "多智能体", "subagents": "子智能体", "repos": "仓库",
+    "campaign": "活动", "fan-out": "扇出", "arbitration": "仲裁", "comparison": "对比",
+    "harness": "评测框架", "runtime": "运行时", "dockerfile": "Dockerfile",
+    "yaml": "YAML", "json": "JSON", "csv": "CSV", "html": "HTML", "css": "CSS",
+    "node": "Node.js", "python": "Python", "typescript": "TypeScript",
+    "creative": "创意", "mermaid": "Mermaid", "anti-slop": "防低质",
+    "animation": "动画", "architecture": "架构", "exploration": "探索",
+    "ai-models": "AI 模型", "web-development": "Web 开发", "nes": "NES",
 }
 
 
@@ -300,9 +312,14 @@ def main() -> int:
             if tags != entry.get("tags_zh"):
                 entry["tags_zh"] = tags
                 changed += 1
+        # 静态词表是权威：缓存里与它冲突的旧译（gui→“桂”、repo→“回购协议”）直接删掉，
+        # 否则下次换 key 大小写又会被回收复用。
+        stale = [k for k in glossary if k.lower() in TAG_GLOSSARY and glossary[k] != TAG_GLOSSARY[k.lower()]]
+        for k in stale:
+            glossary.pop(k, None)
         OUT.parent.mkdir(parents=True, exist_ok=True)
         OUT.write_text(json.dumps(cache, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        print(f"tags_zh 重算完成，变更 {changed} 条")
+        print(f"tags_zh 重算完成，变更 {changed} 条；清理过期词表 {len(stale)} 条")
         return 0
 
     if args.review:
