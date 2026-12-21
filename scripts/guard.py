@@ -249,6 +249,22 @@ def audit(root: Path) -> dict:
     return items
 
 
+
+def _write_if_changed(path: Path, payload: dict) -> None:
+    """内容没变就不写：generated_at 每次都变，无条件重写等于每周制造一个空提交。"""
+    def payload_without_ts(obj: dict) -> dict:
+        return {k: v for k, v in obj.items() if k != "generated_at"}
+
+    if path.is_file():
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            existing = None
+        if isinstance(existing, dict) and payload_without_ts(existing) == payload_without_ts(payload):
+            return
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="自有技能出现 block 即失败")
@@ -286,8 +302,8 @@ def main() -> int:
                   for k, v in items.items() if v["verdict"] == "quarantined"],
     }
     REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    QUARANTINE.write_text(json.dumps(quarantine, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    _write_if_changed(REPORT, report)
+    _write_if_changed(QUARANTINE, quarantine)
 
     print(f"审查 {len(items)} 个条目：clean={summary['clean']} review={summary['review']} "
           f"quarantined={summary['quarantined']}")
