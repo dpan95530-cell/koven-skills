@@ -4,8 +4,8 @@
  "path": "skills/research/arxiv",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
- "origin_sha256": "127fe2141d51ffa367b45bc820909cd39332050083d35a27320d1f3c37000093"
+ "origin_sha256": "031deb48b7c92cf0479208bd5a75e0817cc86fa7183abbfa5d3521f942086860"
 }

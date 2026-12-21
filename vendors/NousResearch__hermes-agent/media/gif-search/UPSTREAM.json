@@ -4,7 +4,7 @@
  "path": "optional-skills/media/gif-search",
  "domain": "media",
  "upstream_dir": "media",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "65df35aa79367955a0df5e1b876d102a1388a4781c7c6862a64532ce1c041c3d"

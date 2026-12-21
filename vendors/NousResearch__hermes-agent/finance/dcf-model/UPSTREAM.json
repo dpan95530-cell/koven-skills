@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/dcf-model",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "2a90d301110c9caaf0bcc8e0bf6d93d9b5599f9f047ac6df29606f7ace0ea851"

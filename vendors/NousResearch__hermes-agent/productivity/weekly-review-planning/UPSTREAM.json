@@ -4,7 +4,7 @@
  "path": "skills/productivity/weekly-review-planning",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "1105daa5e6cd8cfb3059a44180658416cc3bcdf908dc16177c7a5a721ea433ec"

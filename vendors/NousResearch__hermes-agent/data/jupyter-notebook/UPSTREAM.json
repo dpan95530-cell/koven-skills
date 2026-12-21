@@ -4,7 +4,7 @@
  "path": "optional-skills/data-science/jupyter-notebook",
  "domain": "data",
  "upstream_dir": "data-science",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "931ceb35e54b639be746608f38b3426141508e9d9b4c4b694cc3c13ffa05cf84"

@@ -4,8 +4,8 @@
  "path": "optional-skills/creative/system-atlas",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
- "origin_sha256": "9436364ad5eddd6bf66f515a97a0f1b23ba614e0e420c0f19427fffa57d65281"
+ "origin_sha256": "0850e6658ff76851d32c1790e216bfb94880dae2e674da3c070fc5ece532a0a2"
 }

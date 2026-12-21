@@ -4,7 +4,7 @@
  "path": "optional-skills/research/llm-wiki",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "1b9ac3e3a245f03ee1ecf6d7526340a97c97a247831936bb0c3a38dcceb40387"

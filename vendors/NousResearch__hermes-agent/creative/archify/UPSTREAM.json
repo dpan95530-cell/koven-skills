@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/archify",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "00f43ab23d63fcfdfa29618553a1bd5727ba8a9e963f29a6fdf71665076f389c"

@@ -4,7 +4,7 @@
  "path": "optional-skills/autonomous-ai-agents/opencode",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "5d8f7821a31875803df5f8badcf930c23fb5ebdd739a3364fa65db22af08d8a1"

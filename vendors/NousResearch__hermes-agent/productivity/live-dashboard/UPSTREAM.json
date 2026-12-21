@@ -4,7 +4,7 @@
  "path": "optional-skills/productivity/live-dashboard",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "a472323d1fb56bba37f72f294db23323181bf110761dbd9b48f0b9326a9e7924"

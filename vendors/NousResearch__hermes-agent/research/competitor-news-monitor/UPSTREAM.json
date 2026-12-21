@@ -4,7 +4,7 @@
  "path": "skills/research/competitor-news-monitor",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "5699986adff86aac991f4304bfd4989c47d3b046883b23b11779c7fe7fce78ae"

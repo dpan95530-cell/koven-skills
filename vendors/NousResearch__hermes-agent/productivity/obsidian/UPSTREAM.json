@@ -4,7 +4,7 @@
  "path": "skills/note-taking/obsidian",
  "domain": "productivity",
  "upstream_dir": "note-taking",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "c58db98e6e6b2a47281c82aa9bdb46411dab62808b44e0842e7f9129313f8637"

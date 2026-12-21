@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/3-statement-model",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "30ac48bce0dac99719eef8f6b5066ce89b0be6e842f229f95d9b865460f905a9"

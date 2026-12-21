@@ -4,7 +4,7 @@
  "path": "optional-skills/web-development/page-agent",
  "domain": "web",
  "upstream_dir": "web-development",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "44e853192c33df869ad297c209d364896d1119cf8193e1c70f88b6485e2d9bc7"

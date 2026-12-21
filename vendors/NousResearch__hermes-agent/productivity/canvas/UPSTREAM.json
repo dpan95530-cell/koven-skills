@@ -4,7 +4,7 @@
  "path": "optional-skills/productivity/canvas",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "da0e7534aea134736bec7ed97e78df4614047bc6020aa9d3f3926cdb0e9c13a1"

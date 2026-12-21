@@ -4,7 +4,7 @@
  "path": "optional-skills/web-development/har-derived-api-client",
  "domain": "web",
  "upstream_dir": "web-development",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "b3e237bd57c729f2d0ef30b8f6cd9dd0ed1082071454b733fe9fdeb4d8c01c57"

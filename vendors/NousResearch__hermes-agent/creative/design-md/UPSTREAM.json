@@ -4,7 +4,7 @@
  "path": "optional-skills/creative/design-md",
  "domain": "creative",
  "upstream_dir": "creative",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "21ec36330a141e34358cce063b97dacdf404fda80d1cd9ea66509a26f07f44c3"

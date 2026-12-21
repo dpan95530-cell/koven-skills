@@ -4,7 +4,7 @@
  "path": "optional-skills/research/rss-feeds",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "7922b6eaf9cc71913a617ab60ccdbf31c1f684d620021d936a328c97ef611650"

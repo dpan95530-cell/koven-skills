@@ -4,7 +4,7 @@
  "path": "optional-skills/research/research-paper-writing",
  "domain": "research",
  "upstream_dir": "research",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "272766bd5432410066f2067862ce8007a0f2a64d11fbbe3e5cc2a95b05e1eeab"

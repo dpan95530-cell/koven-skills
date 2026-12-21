@@ -4,7 +4,7 @@
  "path": "skills/software-development/simplify-code",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "592db2fcfcdf4301445ae236aa48de686ce22d8b9f8c1876abc2c7d7fd233ab1"

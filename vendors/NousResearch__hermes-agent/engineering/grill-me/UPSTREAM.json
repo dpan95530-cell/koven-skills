@@ -4,7 +4,7 @@
  "path": "optional-skills/software-development/grill-me",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "db8fc3d395c5cae8743ac30c6df0d4b3178ef4f8be7bf669636008b7aa822c36"

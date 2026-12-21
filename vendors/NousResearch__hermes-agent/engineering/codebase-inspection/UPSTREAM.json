@@ -4,7 +4,7 @@
  "path": "skills/software-development/codebase-inspection",
  "domain": "engineering",
  "upstream_dir": "software-development",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "88082dc7e2b0f54e092be7b64253c4c521581af0d056cd1f7c4a18015d63e180"

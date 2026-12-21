@@ -4,7 +4,7 @@
  "path": "optional-skills/devops/setup-wizard-generator",
  "domain": "devops",
  "upstream_dir": "devops",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "86e3b4642dafa7f4867814b4db48b4782366247c89dc95376724d6811ea835da"

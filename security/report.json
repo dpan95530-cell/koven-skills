@@ -1,6 +1,6 @@
 {
  "rules_version": 3,
- "generated_at": "2026-12-14T01:44:52Z",
+ "generated_at": "2026-12-21T01:11:19Z",
  "summary": {
   "clean": 181,
   "review": 32,
@@ -84,14 +84,14 @@
     {
      "rule": "pipe_to_shell",
      "level": "warn",
-     "file": "SKILL.md",
-     "line": 308
+     "file": "references/individual.md",
+     "line": 288
     },
     {
      "rule": "privilege",
      "level": "warn",
-     "file": "SKILL.md",
-     "line": 308
+     "file": "references/individual.md",
+     "line": 288
     }
    ]
   },

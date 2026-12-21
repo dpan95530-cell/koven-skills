@@ -4,7 +4,7 @@
  "path": "optional-skills/health/fitness-nutrition",
  "domain": "health",
  "upstream_dir": "health",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "8756991b94dc459419e362682fe0c8953594fa3978a8345d4926261e8b1d199f"

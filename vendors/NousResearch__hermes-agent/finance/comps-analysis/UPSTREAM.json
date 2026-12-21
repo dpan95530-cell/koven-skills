@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/comps-analysis",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "2c5d94e6282682b1ee8dc8d6ec0214305098c901219e138d9f42f2e1b585cf42"

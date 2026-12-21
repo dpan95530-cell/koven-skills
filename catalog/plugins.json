@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-14T01:44:48Z",
+ "generated_at": "2026-12-21T01:11:12Z",
  "source": {
   "repo": "NousResearch/hermes-agent",
   "path": "plugin-catalog",
-  "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f"
+  "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4"
  },
  "tiers": [
   "official",
@@ -17,7 +17,7 @@
  "skipped": {
   "parse": 0,
   "tier": 0,
-  "invalid": 2
+  "invalid": 0
  },
  "plugins": [
   {
@@ -635,7 +635,7 @@
    "name": "touchdesigner",
    "title": "touchdesigner",
    "repo": "https://github.com/NousResearch/hermes-official-plugins",
-   "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
+   "sha": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
    "subdir": "touchdesigner",
    "description": "Drive a live TouchDesigner session through the twozero MCP server (Streamable HTTP on 127.0.0.1:40404), with the touchdesigner-mcp workflow skill bundled. Portable Agent Plugins v1 package (mcp.json + skills/); TouchDesigner itself runs on macOS/Windows.",
    "tier": "official",
@@ -897,14 +897,14 @@
    "name": "opendockit",
    "title": "opendockit",
    "repo": "https://github.com/hyeonsang010716/OpenDocKit",
-   "sha": "a239b35da8cb26ac90faec839411b9084a282a14",
+   "sha": "f03c28d373201cdcf2c2e05994347039a73b0764",
    "subdir": "plugins/hermes-plugin",
-   "description": "Read local documents as Markdown: PDF, Word, PowerPoint, Excel, CSV, HWP/HWPX, OpenDocument, RTF, EPUB, HTML and email, whole or by page, slide or sheet, with a skill for reading long documents in parts. Portable Agent Plugins v1 package (mcp.json + skills/). Disclosure — runs a local stdio MCP server through uvx (opendockit[mcp]==0.4.1 with dependencies resolved as of 2026-12-04, downloaded from PyPI on first start); read-only; reads any file the user can read unless OPENDOCKIT_MCP_ROOTS names the allowed folders; no network when converting, no telemetry, no credentials; no OCR.",
+   "description": "Read local documents as Markdown: PDF, Word, PowerPoint, Excel, CSV, HWP/HWPX, OpenDocument, RTF, EPUB, HTML and email, whole or by page, slide or sheet, with a skill for reading long documents in parts. Portable Agent Plugins v1 package (mcp.json + skills/). Disclosure — runs a local stdio MCP server through uvx (opendockit[mcp]==0.4.2 with dependencies resolved as of 2026-12-11, downloaded from PyPI on first start); read-only; reads any file the user can read unless OPENDOCKIT_MCP_ROOTS names the allowed folders; no network when converting, no telemetry, no credentials; no OCR.",
    "tier": "community",
    "category": "documents",
    "upstream_category": "tools",
    "kind": "docs",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "requires_hermes": ">=0.23.0",
    "docs_url": "https://github.com/hyeonsang010716/OpenDocKit/tree/main/plugins/hermes-plugin",
    "maintainer": "hyeonsang010716",
@@ -927,9 +927,8 @@
    ],
    "capability": "docs",
    "capability_why": "把办公文档读成 Markdown / 直接产出",
-   "description_zh": "以 Markdown 形式阅读本地文档：PDF、Word、PowerPoint、Excel、CSV、HWP/HWPX、OpenDocument、RTF、EPUB、HTML 和电子邮件，全文或按页、幻灯片或表格，并具备分段阅读长文档的能力。便携式代理插件 v1 包（mcp.json + Skills/）。披露 — 通过 uvx 运行本地 stdio MCP 服务器（opendockit[mcp]==0.4.1，截至 2026 年 12 月 4 日已解决依赖项，首次启动时从 PyPI 下载）；只读；读取用户可以读取的任何文件，除非 OPENDOCKIT_MCP_ROOTS 指定了允许的文件夹；转换时没有网络、没有遥测、没有凭据；没有 OCR。",
+   "description_zh": "以 Markdown 形式阅读本地文档：PDF、Word、PowerPoint、Excel、CSV、HWP/HWPX、OpenDocument、RTF、EPUB、HTML 和电子邮件，全文或按页、幻灯片或表格，并具备分段阅读长文档的能力。便携式代理插件 v1 包（mcp.json + Skills/）。披露 — 通过 uvx 运行本地 stdio MCP 服务器（opendockit[mcp]==0.4.2，截至 2026 年 12 月 11 日已解决依赖项，首次启动时从 PyPI 下载）；只读；读取用户可以读取的任何文件，除非 OPENDOCKIT_MCP_ROOTS 指定了允许的文件夹；转换时没有网络、没有遥测、没有凭据；没有 OCR。",
    "tags_zh": [
-    "工程",
     "文档"
    ],
    "translation": {
@@ -1115,14 +1114,14 @@
    "name": "ace",
    "title": "ace",
    "repo": "https://github.com/ace-market-map/ace-agent",
-   "sha": "a096bb3fc2cc3bf8161a2c1e63388c38d04f3614",
+   "sha": "d200c5774593a8487da0f6f9b669f824bd68a921",
    "subdir": "hermes",
-   "description": "Stock market research from annual reports through the hosted ACE Streamable HTTP MCP server, plus one skill: find the listed companies in a theme, walk a supply chain (customers, suppliers, partners, competitors as the reports name them), read how a company earns and the share of revenue of each activity, and compare similar companies, with the report's own figures and words. Portable Agent Plugins v1 package (mcp.json + skills/), no plugin code. Requires a Google sign-in in the browser (add the server with auth: oauth, then hermes mcp login ace); no API key or client secret is stored in the plugin. Free to use today. Disclosure — hosted-only connector; your queries (themes, company names, filters) go to api.acemarketmap.com, and the Google sign-in gives ACE your basic profile (name, email address, picture); all nine tools are read-only, so nothing is written, sent, deleted or spent; ACE returns information from public annual reports, not investment advice.",
+   "description": "Stock market research from annual reports through the hosted ACE Streamable HTTP MCP server, plus one skill: find the listed companies in a theme, walk a supply chain (customers, suppliers, partners, competitors as the reports name them), read how a company earns and the share of revenue of each activity, and compare similar companies, with the report's own figures and words. Portable Agent Plugins v1 package (mcp.json + skills/), no plugin code. Requires a Google sign-in in the browser (add the server with auth: oauth, then hermes mcp login ace); no API key or client secret is stored in the plugin. Free to use today. Disclosure — hosted-only connector; your queries (themes, company names, filters) go to api.acemarketmap.com, and the Google sign-in gives ACE your basic profile (name, email address, picture); all ten tools are read-only, so nothing is written, sent, deleted or spent; ACE returns information from public annual reports, not investment advice.",
    "tier": "community",
    "category": "finance",
    "upstream_category": "tools",
    "kind": "research",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "requires_hermes": "",
    "docs_url": "https://www.acemarketmap.com/connect/",
    "maintainer": "ace-market-map",
@@ -2032,15 +2031,15 @@
    "name": "taskaid",
    "title": "Taskaid",
    "repo": "https://github.com/satriahq/taskaid-plugins",
-   "sha": "ddc36c4034b871d864502ddb99784e7f0213eb08",
+   "sha": "a47bc738fddc15535158ec5df646e2042cf09f5a",
    "subdir": "hermes",
-   "description": "Manage Taskaid tasks, lists and daily plans that you and your agents share, through Taskaid's hosted MCP server (Streamable HTTP at https://taskaid.ai/mcp, OAuth sign-in in the browser, no API key). Portable Agent Plugins v1 package (plugin.json + mcp.json), configuration only. Disclosure — hosted-only connector with no local code: every tool call goes to taskaid.ai, signed in as the user, and Hermes stores the OAuth tokens. Taskaid is a paid service: signing up starts a 15-day trial with a card on file, then $10 a month. Tasks, notes, lists and plans a call reads enter the session context, so they reach the user's model provider. The save_task, save_list and save_plan tools create and update the user's tasks, lists and plans. The tool list comes from Taskaid's server at run time, so the pinned commit doesn't cover it. The bundled mcp.json alone gets 401; sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth --connect-timeout 300`.",
+   "description": "Manage Taskaid tasks, lists and daily plans that you and your agents share, through Taskaid's hosted MCP server (Streamable HTTP at https://taskaid.ai/mcp, OAuth sign-in in the browser, no API key). Portable Agent Plugins v1 package (plugin.json + mcp.json), configuration only. Disclosure — hosted-only connector with no local code: every tool call goes to taskaid.ai, signed in as the user, and Hermes stores the OAuth tokens. Taskaid is a paid service: signing up starts a 15-day trial with a card on file, then $10 a month. Tasks, notes, lists and plans a call reads enter the session context, so they reach the user's model provider. The save_task, save_list and save_plan tools create and update the user's tasks, lists and plans. The tool list comes from Taskaid's server at run time, so the pinned commit doesn't cover it. The bundled mcp.json alone gets 401; sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth`.",
    "tier": "community",
    "category": "productivity",
    "upstream_category": "tools",
    "kind": "productivity",
    "version": "0.1.0",
-   "requires_hermes": ">=0.22.6",
+   "requires_hermes": ">=1.0.0",
    "docs_url": "https://taskaid.ai/integrations/hermes",
    "maintainer": "Satria Technologies Private Limited",
    "capabilities": {

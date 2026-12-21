@@ -4,7 +4,7 @@
  "path": "skills/autonomous-ai-agents/claude-code",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "190b63d06b3bb050985266ee55fdd72460e984dc159478729c9b384d05c6bfb5"

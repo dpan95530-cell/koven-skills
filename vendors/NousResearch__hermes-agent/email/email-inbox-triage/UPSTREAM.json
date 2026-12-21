@@ -4,7 +4,7 @@
  "path": "skills/email/email-inbox-triage",
  "domain": "email",
  "upstream_dir": "email",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "5781370d8de076e36ad76ee9acde4fca3444c5ad1beca10d3846e2a23b54ed1f"

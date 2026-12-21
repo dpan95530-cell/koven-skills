@@ -4,7 +4,7 @@
  "path": "skills/productivity/document-to-action-items",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "1910bdc4f4b906b92544a5c057b9876ed505efeec525b7738d55a6df9588703e"

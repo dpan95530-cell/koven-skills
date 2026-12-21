@@ -4,7 +4,7 @@
  "path": "optional-skills/security/1password",
  "domain": "security",
  "upstream_dir": "security",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "f580bd22b601bb99491a49c799613f678fcd5eb0de7479a1ec09af1b6ed94ba7"

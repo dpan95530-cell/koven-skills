@@ -4,8 +4,8 @@
  "path": "skills/autonomous-ai-agents/computer-use",
  "domain": "agents",
  "upstream_dir": "autonomous-ai-agents",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
- "origin_sha256": "ea4b74e18970093fcb60b1187c732704c2d0dbff4f0e01e6a37a90da10384889"
+ "origin_sha256": "6e3a514bff704c14ea7858aa50296bb205d144ef560d88ef51ad664c1a698e0c"
 }

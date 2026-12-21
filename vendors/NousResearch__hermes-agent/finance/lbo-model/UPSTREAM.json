@@ -4,7 +4,7 @@
  "path": "optional-skills/finance/lbo-model",
  "domain": "finance",
  "upstream_dir": "finance",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "e8e7f5840fc85d8d75dc3d0fb3cc1032e3e3938ce46455f9a8b0c525840f613d"

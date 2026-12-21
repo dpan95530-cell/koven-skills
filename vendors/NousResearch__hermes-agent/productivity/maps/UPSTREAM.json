@@ -4,7 +4,7 @@
  "path": "skills/productivity/maps",
  "domain": "productivity",
  "upstream_dir": "productivity",
- "commit": "2d3650fb62ff8a76ae5e222f5ebae809c18e299f",
+ "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
  "license": "MIT",
  "trust_level": "trusted",
  "origin_sha256": "fb650d313b16c5a3f56020db44850af469f58d1d788fcb4f6ec901ae172beb4b"

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T01:44:48Z",
+ "generated_at": "2026-12-21T01:11:12Z",
  "note": "按能力收录后未入选的插件。留在本文件里可审计：想加回就把名字写进 catalog/curation.json 对应能力的 keep 列表，下次同步自动恢复。",
- "count": 145,
+ "count": 154,
  "items": [
   {
    "name": "0bull",
@@ -105,6 +105,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "ccxt",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "certarc",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -145,7 +150,17 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "courtfit",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "covision",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "cryptyx",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -156,6 +171,11 @@
   },
   {
    "name": "cyoa-profile",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "dachmap",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -230,6 +250,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "freesaas",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "freight-reconciliation",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -246,6 +271,11 @@
   },
   {
    "name": "glasser",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "goal-prompt-coach",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -305,12 +335,12 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
-   "name": "hook-desk",
+   "name": "heypocket",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
-   "name": "huddo",
+   "name": "hook-desk",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -420,16 +450,6 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
-   "name": "nvidia-bionemo",
-   "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
-  },
-  {
-   "name": "nvidia-tao-toolkit",
-   "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
-  },
-  {
    "name": "onda",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -476,6 +496,11 @@
   },
   {
    "name": "plagio",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "pr-queue-check",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -545,7 +570,17 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "rostertrac",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "runa",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "safetocall",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -565,6 +600,11 @@
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
   {
+   "name": "searchplus",
+   "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
    "name": "sem-weave",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
@@ -576,11 +616,6 @@
   },
   {
    "name": "shvl-agent-plugin",
-   "tier": "community",
-   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
-  },
-  {
-   "name": "socialmediascraper",
    "tier": "community",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   },
@@ -727,6 +762,16 @@
   {
    "name": "zennotes",
    "tier": "community",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "nvidia-bionemo",
+   "tier": "verified",
+   "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
+  },
+  {
+   "name": "nvidia-tao-toolkit",
+   "tier": "verified",
    "reason": "未进入 curation.json：同类能力已满 3 个，或不属于核心能力"
   }
  ]
