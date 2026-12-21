@@ -1,12 +1,12 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-21T01:24:40Z",
- "commit": "45eeee77c89272a4b26270349c3b975fe0687fe4",
+ "generated_at": "2026-12-21T01:38:25Z",
+ "commit": "2646f9abc06e01a68245f04871c851eb7a834902",
  "counts": {
   "skills": 142,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 68
+  "catalog_plugins": 69
  },
  "skill_count": 142,
  "skills": [
@@ -10419,6 +10419,67 @@
   },
   {
    "kind": "plugin",
+   "name": "secondbrain-skills",
+   "description": "Agent Skills for running an Obsidian vault as a second brain: capture, ingest (articles, YouTube, books, documents), concept/entity/term notes, query, lint, verify and audit, plus Obsidian Bases, Canvas/Excalidraw visualization, Web Clipper templates, the Obsidian CLI and headless Sync. Agent Plugins v1 package (plugin.json + skills/): instructions and small helper scripts only, no MCP servers, tools, hooks or background processes of its own. Disclosure — the skills read, create, edit, move and delete notes in the user's Obsidian vault, through the obsidian command (which controls the running Obsidian desktop app, including obsidian eval, which runs JavaScript in the app) and through bundled Python scripts; lint spawns a local marksman language server when one is installed; obsidian-visualize keeps the Excalidraw plugin updated through Obsidian's plugin manager and runs curl against pages and image URLs to find preview images; ingest and capture fetch the URLs the user gives them with defuddle (or yt-dlp); obsidian-clipper runs npx -y knap@0.6.0 (downloaded from npm); obsidian-sync drives ob (npm obsidian-headless), which signs in to the user's Obsidian account, stores its own session, syncs vaults (a sync can delete notes), may be run as a user-supervised ob sync --continuous daemon, and its recovery steps reinstall a specific obsidian-headless version with npm install -g. defuddle, marksman, knap and obsidian-headless are not bundled. No telemetry. Partly derived from the obsidian entry (obsidianmd/obsidian-skills, MIT; file-by-file record in NOTICE).",
+   "identifier": "catalog:hermes-agent/secondbrain-skills",
+   "source": "catalog:hermes-agent",
+   "trust_level": "community",
+   "category": "productivity",
+   "subcategory": "docs",
+   "kind_detail": "docs",
+   "tier": "community",
+   "path": "",
+   "version": "0.37.1",
+   "docs": "https://github.com/GoBeromsu/secondbrain-skills#readme",
+   "capabilities": {
+    "tools": [],
+    "hooks": [],
+    "requires_env": []
+   },
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑",
+   "provides": {
+    "skills": true,
+    "commands": 0,
+    "agents": 0,
+    "mcp": false,
+    "tools": 0,
+    "hooks": 0
+   },
+   "env": [],
+   "requires_hermes": "",
+   "contents": [
+    "skills"
+   ],
+   "install": {
+    "repo": "https://github.com/GoBeromsu/secondbrain-skills",
+    "sha": "eda4b0755550af8434e63305994216cf6eed9d86",
+    "subdir": "plugin"
+   },
+   "featured": true,
+   "featured_why": "把 Obsidian 库当第二大脑用，笔记即上下文",
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "description_zh": "将黑曜石金库作为第二大脑运行的代理技能：捕获、摄取（文章、YouTube、书籍、文档）、概念/实体/术语注释、查询、lint、验证和审核，以及黑曜石基础、Canvas/Excalidraw 可视化、Web Clipper 模板、黑曜石 CLI 和无头同步。代理插件 v1 包（plugin.json + Skills/）：仅说明和小帮助脚本，没有 MCP 服务器、工具、挂钩或自己的后台进程。披露——通过 obsidian 命令（控制正在运行的 Obsidian 桌面应用程序，包括 obsidian eval，在应用程序中运行 JavaScript）和捆绑的 Python 脚本，读取、创建、编辑、移动和删除用户 Obsidian 保管库中的注释的技能；安装后，lint 会生成本地射手语言服务器；黑曜石视觉",
+   "tags_zh": [
+    "效率",
+    "文档"
+   ],
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
+   }
+  },
+  {
+   "kind": "plugin",
    "name": "memtomem",
    "description": "Markdown-first long-term memory shared across your coding agents: a local memtomem MCP server plus six memory skills (index, recall, remember, search, setup, status). Notes live in ~/.memtomem and are searchable from Hermes, Claude Code, Codex CLI and Kimi Code. Runs at user scope. Disclosure — the server is launched with `uvx --python 3.12` and downloaded from PyPI (memtomem[onnx]==0.7.14, with huggingface-hub held at 1.20 or later) on first start, with Python 3.12 if uv cannot find one; it runs as a stdio MCP server for the session, with PYTHON_DOTENV_DISABLED=1 so it loads no .env file and HF_HUB_DISABLE_IMPLICIT_TOKEN=1 so its Hugging Face downloads neither open a saved Hugging Face login nor use HF_TOKEN. It reads the directories you ask it to index and watches its configured index roots while it runs. With a fresh BM25-only configuration nothing else leaves the machine on its own; an existing memtomem configuration may enable Hugging Face model downloads, a remote embedding or LLM provider, Cohere reranking, search webhooks or scheduled maintenance jobs that run without a tool call and can send stored notes to the configured LLM, its fetch action downloads a URL on request, and turning reranking on through mem_do (rerank.enabled) loads the configured reranker at once, downloading the default local model from Hugging Face when it is not cached. The server runs as your user and is not confined to ~/.memtomem: actions that take a path (indexing, ingest, import) read it wherever you can, context_detect and context_diff read other coding agents' instruction files, skills, hook settings and MCP configuration, and its own writes, mostly under its configured memory and project directories, can follow existing directory links out of them and include runtime files such as locks under the system temp directory. Since 0.7.9 the context-gateway writes into other agents' files are not on MCP (the mm context CLI and the web UI keep them), and export bundles go to ~/.memtomem/exports/; see the README's \"Files outside memtomem's own data\".",
    "identifier": "catalog:hermes-agent/memtomem",
@@ -12294,15 +12355,14 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
    "env": [],
    "requires_hermes": "",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "install": {
     "repo": "https://github.com/ace-market-map/ace-agent",
@@ -12356,7 +12416,7 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
@@ -12365,8 +12425,7 @@
    ],
    "requires_hermes": ">=0.22.2",
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "install": {
     "repo": "https://github.com/pinnfeed/pinnfeed-mcp",

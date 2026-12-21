@@ -1,12 +1,12 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-21T01:24:40Z",
- "commit": "45eeee77c89272a4b26270349c3b975fe0687fe4",
+ "generated_at": "2026-12-21T01:38:25Z",
+ "commit": "2646f9abc06e01a68245f04871c851eb7a834902",
  "counts": {
   "skills": 142,
   "plugins": 2,
   "connectors": 0,
-  "catalog_plugins": 68
+  "catalog_plugins": 69
  },
  "skill_count": 142,
  "skills": [
@@ -6093,6 +6093,58 @@
   },
   {
    "kind": "plugin",
+   "name": "secondbrain-skills",
+   "description": "Agent Skills for running an Obsidian vault as a second brain: capture, ingest (articles, YouTube, books, documents), concept/entity/term notes, query, lint, verify and audit, plus Obsidian Bases, Canvas/Excalidraw visualization, Web Clippe…",
+   "description_zh": "将黑曜石金库作为第二大脑运行的代理技能：捕获、摄取（文章、YouTube、书籍、文档）、概念/实体/术语注释、查询、lint、验证和审核，以及黑曜石基础、Canvas/Excalidraw 可视化、Web Clipper 模板、黑曜石 CLI 和无头同步。代理插件 v1 包（plugin.json + Skills/）：仅说明和小帮助脚本，没有 MCP 服务器、工具、挂钩或自己的后台进程。披露——通过 obsidian 命令（控制正在运行的 Obsidian 桌面应用程序，包括 obsidian eval，在应用程序中运行 JavaScript）和捆绑的 Python 脚本，读取、创建、编辑、移动和删除用户 Obsidian 保管库中的注释的技能；安装后，lint 会生成本地射手语言服务器；黑曜石视觉",
+   "identifier": "catalog:hermes-agent/secondbrain-skills",
+   "category": "productivity",
+   "subcategory": "docs",
+   "kind_detail": "docs",
+   "tier": "community",
+   "trust_level": "community",
+   "manifest": "agent-plugins",
+   "manifest_path": "plugin.json",
+   "portable": true,
+   "contents": [
+    "skills"
+   ],
+   "tags_zh": [
+    "效率",
+    "文档"
+   ],
+   "install": {
+    "repo": "https://github.com/GoBeromsu/secondbrain-skills",
+    "sha": "eda4b0755550af8434e63305994216cf6eed9d86",
+    "subdir": "plugin"
+   },
+   "security": {
+    "verdict": "review",
+    "findings": 1,
+    "rules": [
+     "privilege"
+    ]
+   },
+   "translation": {
+    "provider": "google-gtx",
+    "reviewed": false
+   },
+   "featured": true,
+   "featured_why": "把 Obsidian 库当第二大脑用，笔记即上下文",
+   "capability": "notes",
+   "capability_why": "笔记库当第二大脑",
+   "provides": {
+    "skills": true,
+    "commands": 0,
+    "agents": 0,
+    "mcp": false,
+    "tools": 0,
+    "hooks": 0
+   },
+   "env": [],
+   "requires_hermes": ""
+  },
+  {
+   "kind": "plugin",
    "name": "memtomem",
    "description": "Markdown-first long-term memory shared across your coding agents: a local memtomem MCP server plus six memory skills (index, recall, remember, search, setup, status). Notes live in ~/.memtomem and are searchable from Hermes, Claude Code, C…",
    "description_zh": "在编码代理之间共享 Markdown-first 长期记忆：本地 memtomem MCP 服务器加上六种记忆技能（索引、回忆、记住、搜索、设置、状态）。注释位于 ~/.memtomem 中，可从 Hermes、Claude Code、Codex CLI 和 Kimi Code 中搜索。在用户范围内运行。披露 - 服务器使用“uvx --python 3.12”启动，并在第一次启动时从 PyPI 下载（memtomem[onnx]==0.7.14，huggingface-hub 保持在 1.20 或更高版本），如果 uv 找不到，则使用 Python 3.12；它作为会话的 stdio MCP 服务器运行，PYTHON_DOTENV_DISABLED=1，因此它不加载 .env 文件，并且 HF_HUB_DISABLE_IMPLICIT_TOKEN=1，因此它的 Hugging Face 下载既不会打开保存的 Hugging Face 登录，也不会使用 HF_TOKEN。它读取您要求它建立索引的目录并监视其配置的索引 ro",
@@ -7672,8 +7724,7 @@
    "manifest_path": "plugin.json",
    "portable": true,
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "tags_zh": [
     "金融",
@@ -7701,7 +7752,7 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
@@ -7723,8 +7774,7 @@
    "manifest_path": "plugin.json",
    "portable": true,
    "contents": [
-    "skills",
-    "mcp"
+    "skills"
    ],
    "tags_zh": [
     "金融",
@@ -7752,7 +7802,7 @@
     "skills": true,
     "commands": 0,
     "agents": 0,
-    "mcp": true,
+    "mcp": false,
     "tools": 0,
     "hooks": 0
    },
