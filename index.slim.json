@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-14T01:44:54Z",
- "commit": "8dd9ff8864624c000a7b50046ca34d7e0f26724d",
+ "generated_at": "2026-12-21T01:11:21Z",
+ "commit": "aa7efb2774f50242d4e8269726a17563e0334afd",
  "counts": {
   "skills": 142,
   "plugins": 2,
@@ -217,8 +217,8 @@
   {
    "kind": "skill",
    "name": "computer-use",
-   "description": "Drive the desktop background-first; escalate on signal.",
-   "description_zh": "驱动桌面后台优先；信号升级。",
+   "description": "Drive desktop apps using screenshots and UI controls.",
+   "description_zh": "使用屏幕截图和 UI 控件驱动桌面应用程序。",
    "uid": "hermes-builtin/agents/computer-use",
    "identifier": "agents/computer-use",
    "category": "agents",
@@ -241,7 +241,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 18359,
+   "bytes": 24264,
    "security": {
     "verdict": "review",
     "findings": 2,
@@ -1698,7 +1698,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 70309,
+   "bytes": 70323,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4345,7 +4345,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 250413,
+   "bytes": 326781,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4535,7 +4535,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 15044,
+   "bytes": 16851,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -4721,7 +4721,7 @@
    "source": "vendor:NousResearch/hermes-agent",
    "trust_level": "community",
    "license": "MIT",
-   "bytes": 45168,
+   "bytes": 109839,
    "security": {
     "verdict": "clean",
     "findings": 0,
@@ -6046,7 +6046,7 @@
    "kind": "plugin",
    "name": "opendockit",
    "description": "Read local documents as Markdown: PDF, Word, PowerPoint, Excel, CSV, HWP/HWPX, OpenDocument, RTF, EPUB, HTML and email, whole or by page, slide or sheet, with a skill for reading long documents in parts. Portable Agent Plugins v1 package (…",
-   "description_zh": "以 Markdown 形式阅读本地文档：PDF、Word、PowerPoint、Excel、CSV、HWP/HWPX、OpenDocument、RTF、EPUB、HTML 和电子邮件，全文或按页、幻灯片或表格，并具备分段阅读长文档的能力。便携式代理插件 v1 包（mcp.json + Skills/）。披露 — 通过 uvx 运行本地 stdio MCP 服务器（opendockit[mcp]==0.4.1，截至 2026 年 12 月 4 日已解决依赖项，首次启动时从 PyPI 下载）；只读；读取用户可以读取的任何文件，除非 OPENDOCKIT_MCP_ROOTS 指定了允许的文件夹；转换时没有网络、没有遥测、没有凭据；没有 OCR。",
+   "description_zh": "以 Markdown 形式阅读本地文档：PDF、Word、PowerPoint、Excel、CSV、HWP/HWPX、OpenDocument、RTF、EPUB、HTML 和电子邮件，全文或按页、幻灯片或表格，并具备分段阅读长文档的能力。便携式代理插件 v1 包（mcp.json + Skills/）。披露 — 通过 uvx 运行本地 stdio MCP 服务器（opendockit[mcp]==0.4.2，截至 2026 年 12 月 11 日已解决依赖项，首次启动时从 PyPI 下载）；只读；读取用户可以读取的任何文件，除非 OPENDOCKIT_MCP_ROOTS 指定了允许的文件夹；转换时没有网络、没有遥测、没有凭据；没有 OCR。",
    "identifier": "catalog:hermes-agent/opendockit",
    "category": "documents",
    "subcategory": "docs",
@@ -6061,12 +6061,11 @@
     "mcp"
    ],
    "tags_zh": [
-    "工程",
     "文档"
    ],
    "install": {
     "repo": "https://github.com/hyeonsang010716/OpenDocKit",
-    "sha": "a239b35da8cb26ac90faec839411b9084a282a14",
+    "sha": "f03c28d373201cdcf2c2e05994347039a73b0764",
     "subdir": "plugins/hermes-plugin"
    },
    "security": {
@@ -6730,7 +6729,7 @@
    ],
    "install": {
     "repo": "https://github.com/satriahq/taskaid-plugins",
-    "sha": "ddc36c4034b871d864502ddb99784e7f0213eb08",
+    "sha": "a47bc738fddc15535158ec5df646e2042cf09f5a",
     "subdir": "hermes"
    },
    "security": {
@@ -6755,7 +6754,7 @@
     "hooks": 0
    },
    "env": [],
-   "requires_hermes": ">=0.22.6"
+   "requires_hermes": ">=1.0.0"
   },
   {
    "kind": "plugin",
@@ -7390,7 +7389,7 @@
    ],
    "install": {
     "repo": "https://github.com/NousResearch/hermes-official-plugins",
-    "sha": "abec9e822a23089943dd1d476a104bf746f19f86",
+    "sha": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
     "subdir": "touchdesigner"
    },
    "security": {
@@ -7745,7 +7744,7 @@
    ],
    "install": {
     "repo": "https://github.com/ace-market-map/ace-agent",
-    "sha": "a096bb3fc2cc3bf8161a2c1e63388c38d04f3614",
+    "sha": "d200c5774593a8487da0f6f9b669f824bd68a921",
     "subdir": "hermes"
    },
    "security": {
